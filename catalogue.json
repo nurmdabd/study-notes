@@ -1,0 +1,1449 @@
+{
+  "site": {
+    "title": "Study notes",
+    "owner": "Nur Mohammad",
+    "whatsapp": "8801352679856",
+    "report_form": "https://forms.gle/NfBZ34GcGM8vAwHG6",
+    "order_endpoint": "https://script.google.com/macros/s/AKfycbyI6qt1H_VxLz4zk8gPeY1QW3rLA35StK6Q_gvABcwK8gYvr5XVSBUaR7ULoX7aA3gLUQ/exec",
+    "price_note": "At printing cost. The price can vary slightly with paper and shop rates—check each card for the exact price.",
+    "print": [
+      {
+        "name": "Black and white",
+        "available": true
+      },
+      {
+        "name": "Colour",
+        "available": false
+      }
+    ],
+    "department": {
+      "ask": false,
+      "default": "EEE",
+      "options": [
+        "EEE"
+      ]
+    },
+    "batch": {
+      "ask": false,
+      "default": "2021-22",
+      "options": [
+        "2021-22"
+      ]
+    },
+    "binding": [
+      {
+        "name": "Stapled",
+        "price": 0,
+        "available": true
+      },
+      {
+        "name": "Spiral binding",
+        "price": 0,
+        "available": false
+      }
+    ],
+    "pickup": [
+      "On campus (place confirmed on WhatsApp)"
+    ],
+    "payment": [
+      "Cash at pickup",
+      "bKash",
+      "Nagad"
+    ]
+  },
+  "subjects": [
+    {
+      "folder": "EEE329-COM",
+      "code": "EEE329",
+      "short": "COM",
+      "title": "Communication Engineering I",
+      "offerings": [
+        {
+          "dept": "EEE",
+          "semester": "3-2",
+          "code": "EEE 329",
+          "syllabus": "old",
+          "title": "Basic Communication Engineering"
+        },
+        {
+          "dept": "EEE",
+          "semester": "3-2",
+          "code": "EEE 0714 3229",
+          "syllabus": "new"
+        }
+      ]
+    },
+    {
+      "folder": "EEE337-PSII",
+      "code": "EEE337",
+      "short": "PS II",
+      "title": "Power System II",
+      "offerings": [
+        {
+          "dept": "EEE",
+          "semester": "3-2",
+          "code": "EEE 337",
+          "syllabus": "old"
+        },
+        {
+          "dept": "EEE",
+          "semester": "3-2",
+          "code": "EEE 0713 3237",
+          "syllabus": "new"
+        }
+      ]
+    },
+    {
+      "folder": "EEE339-PE",
+      "code": "EEE339",
+      "short": "PE",
+      "title": "Power Electronics",
+      "offerings": [
+        {
+          "dept": "EEE",
+          "semester": "3-2",
+          "code": "EEE 339",
+          "syllabus": "old"
+        },
+        {
+          "dept": "EEE",
+          "semester": "3-2",
+          "code": "EEE 0713 3239",
+          "syllabus": "new"
+        }
+      ]
+    },
+    {
+      "folder": "EEE421-SSD",
+      "code": "EEE421",
+      "short": "SSD",
+      "title": "Solid State Devices",
+      "offerings": [
+        {
+          "dept": "EEE",
+          "semester": "4-1",
+          "code": "EEE 421",
+          "syllabus": "old"
+        },
+        {
+          "dept": "EEE",
+          "semester": "4-1",
+          "code": "EEE 0714 4121",
+          "syllabus": "new"
+        }
+      ]
+    },
+    {
+      "folder": "EEE443-PPE",
+      "code": "EEE443",
+      "short": "PPE",
+      "title": "Power Plant Engineering",
+      "offerings": [
+        {
+          "dept": "EEE",
+          "semester": "4-1",
+          "code": "EEE 443",
+          "syllabus": "old"
+        },
+        {
+          "dept": "EEE",
+          "semester": "4-1",
+          "code": "EEE 0713 4143",
+          "syllabus": "new"
+        }
+      ]
+    },
+    {
+      "folder": "EEE445-PSP",
+      "code": "EEE445",
+      "short": "PSP",
+      "title": "Power System Protection",
+      "offerings": [
+        {
+          "dept": "EEE",
+          "semester": "4-2",
+          "code": "EEE 445",
+          "syllabus": "old"
+        },
+        {
+          "dept": "EEE",
+          "semester": "4-2",
+          "code": "EEE 0713 4245",
+          "syllabus": "new"
+        }
+      ]
+    },
+    {
+      "folder": "EEE455-VLSI",
+      "code": "EEE455",
+      "short": "VLSI",
+      "title": "VLSI Design and Testing",
+      "offerings": [
+        {
+          "dept": "EEE",
+          "semester": "4-1",
+          "code": "EEE 455",
+          "syllabus": "old"
+        },
+        {
+          "dept": "EEE",
+          "semester": "4-1",
+          "code": "EEE 0714 4155",
+          "syllabus": "new",
+          "title": "VLSI Design"
+        }
+      ]
+    },
+    {
+      "folder": "EEE459-Semi",
+      "code": "EEE459",
+      "short": "Semi",
+      "title": "Compound Semiconductor and Hetero-Junction Devices",
+      "offerings": [
+        {
+          "dept": "EEE",
+          "semester": "4-1",
+          "code": "EEE 459",
+          "syllabus": "old"
+        },
+        {
+          "dept": "EEE",
+          "semester": "4-1",
+          "code": "EEE 0714 4159",
+          "syllabus": "new"
+        }
+      ]
+    },
+    {
+      "folder": "EEE475-RF",
+      "code": "EEE475",
+      "short": "RF",
+      "title": "RF and Microwave Engineering",
+      "offerings": [
+        {
+          "dept": "EEE",
+          "semester": "4-1",
+          "code": "EEE 475",
+          "syllabus": "old"
+        },
+        {
+          "dept": "EEE",
+          "semester": "4-1",
+          "code": "EEE 0714 4175",
+          "syllabus": "new"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "EEE329-2019-20-pack",
+      "subject": "EEE329",
+      "session": "2019-20",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 68,
+      "file": "EEE329-COM/COM-2019-20-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "5bfbafb62d29ba91"
+    },
+    {
+      "id": "EEE329-2019-20-answers-pack",
+      "subject": "EEE329",
+      "session": "2019-20",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 56,
+      "file": "EEE329-COM/COM-2019-20-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "121f431438fec2fb"
+    },
+    {
+      "id": "EEE329-2019-20-question-paper",
+      "subject": "EEE329",
+      "session": "2019-20",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 2,
+      "file": "EEE329-COM/COM-2019-20-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "22199e7b5f338807"
+    },
+    {
+      "id": "EEE329-2020-21-pack",
+      "subject": "EEE329",
+      "session": "2020-21",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 92,
+      "file": "EEE329-COM/COM-2020-21-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "5a6c1060fd6e9710"
+    },
+    {
+      "id": "EEE329-2020-21-answers-pack",
+      "subject": "EEE329",
+      "session": "2020-21",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 72,
+      "file": "EEE329-COM/COM-2020-21-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "c1856e74be6f3d57"
+    },
+    {
+      "id": "EEE329-2020-21-question-paper",
+      "subject": "EEE329",
+      "session": "2020-21",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 3,
+      "file": "EEE329-COM/COM-2020-21-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "ddd0512ea5748ac7"
+    },
+    {
+      "id": "EEE329-2021-22-pack",
+      "subject": "EEE329",
+      "session": "2021-22",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 92,
+      "file": "EEE329-COM/COM-2021-22-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "a4959d7e127ecb64"
+    },
+    {
+      "id": "EEE329-2021-22-answers-pack",
+      "subject": "EEE329",
+      "session": "2021-22",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 78,
+      "file": "EEE329-COM/COM-2021-22-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "c16595f7b4e50eb3"
+    },
+    {
+      "id": "EEE329-2021-22-question-paper",
+      "subject": "EEE329",
+      "session": "2021-22",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 3,
+      "file": "EEE329-COM/COM-2021-22-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "9eb863add35022ec"
+    },
+    {
+      "id": "EEE329-2022-23-pack",
+      "subject": "EEE329",
+      "session": "2022-23",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 38,
+      "file": "EEE329-COM/COM-2022-23-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "570addda8fb82301"
+    },
+    {
+      "id": "EEE329-2022-23-answers-pack",
+      "subject": "EEE329",
+      "session": "2022-23",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 32,
+      "file": "EEE329-COM/COM-2022-23-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "9dbf1722a6f7b7df"
+    },
+    {
+      "id": "EEE329-2022-23-question-paper",
+      "subject": "EEE329",
+      "session": "2022-23",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 2,
+      "file": "EEE329-COM/COM-2022-23-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "4456bd439523b976"
+    },
+    {
+      "id": "EEE337-2020-21-pack",
+      "subject": "EEE337",
+      "session": "2020-21",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 82,
+      "file": "EEE337-PSII/PSII-2020-21-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "69b4fcf02a1bd3df"
+    },
+    {
+      "id": "EEE337-2020-21-answers-pack",
+      "subject": "EEE337",
+      "session": "2020-21",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 52,
+      "file": "EEE337-PSII/PSII-2020-21-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "525cfea0cc89a037"
+    },
+    {
+      "id": "EEE337-2020-21-question-paper",
+      "subject": "EEE337",
+      "session": "2020-21",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 2,
+      "file": "EEE337-PSII/PSII-2020-21-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "01fe0aa057b89c39"
+    },
+    {
+      "id": "EEE337-2021-22-pack",
+      "subject": "EEE337",
+      "session": "2021-22",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 102,
+      "file": "EEE337-PSII/PSII-2021-22-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "ebfb1a775a32cabe"
+    },
+    {
+      "id": "EEE337-2021-22-answers-pack",
+      "subject": "EEE337",
+      "session": "2021-22",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 64,
+      "file": "EEE337-PSII/PSII-2021-22-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "f57b052614d28075"
+    },
+    {
+      "id": "EEE337-2021-22-question-paper",
+      "subject": "EEE337",
+      "session": "2021-22",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 4,
+      "file": "EEE337-PSII/PSII-2021-22-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "527104a71ca2f3f5"
+    },
+    {
+      "id": "EEE339-2020-21-pack",
+      "subject": "EEE339",
+      "session": "2020-21",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 92,
+      "file": "EEE339-PE/PE-2020-21-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "8aed292634795437"
+    },
+    {
+      "id": "EEE339-2020-21-answers-pack",
+      "subject": "EEE339",
+      "session": "2020-21",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 62,
+      "file": "EEE339-PE/PE-2020-21-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "67e13b8d80c87263"
+    },
+    {
+      "id": "EEE339-2020-21-question-paper",
+      "subject": "EEE339",
+      "session": "2020-21",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 3,
+      "file": "EEE339-PE/PE-2020-21-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "1eb761d4a32b924a"
+    },
+    {
+      "id": "EEE339-2021-22-pack",
+      "subject": "EEE339",
+      "session": "2021-22",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 66,
+      "file": "EEE339-PE/PE-2021-22-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "b27d15bc88d6c8a0"
+    },
+    {
+      "id": "EEE339-2021-22-answers-pack",
+      "subject": "EEE339",
+      "session": "2021-22",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 48,
+      "file": "EEE339-PE/PE-2021-22-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "7655dade326c2a5b"
+    },
+    {
+      "id": "EEE339-2021-22-question-paper",
+      "subject": "EEE339",
+      "session": "2021-22",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 3,
+      "file": "EEE339-PE/PE-2021-22-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "444185826fa95966"
+    },
+    {
+      "id": "EEE421-2018-19-pack",
+      "subject": "EEE421",
+      "session": "2018-19",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 114,
+      "file": "EEE421-SSD/SSD-2018-19-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "51918125ad83e17a"
+    },
+    {
+      "id": "EEE421-2018-19-answers-pack",
+      "subject": "EEE421",
+      "session": "2018-19",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 76,
+      "file": "EEE421-SSD/SSD-2018-19-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "4a29f53e7c0ebd17"
+    },
+    {
+      "id": "EEE421-2018-19-question-paper",
+      "subject": "EEE421",
+      "session": "2018-19",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 3,
+      "file": "EEE421-SSD/SSD-2018-19-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "200d5686a1fa0803"
+    },
+    {
+      "id": "EEE421-2019-20-pack",
+      "subject": "EEE421",
+      "session": "2019-20",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 128,
+      "file": "EEE421-SSD/SSD-2019-20-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "97d64b1c99d436a6"
+    },
+    {
+      "id": "EEE421-2019-20-answers-pack",
+      "subject": "EEE421",
+      "session": "2019-20",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 82,
+      "file": "EEE421-SSD/SSD-2019-20-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "77b29fd549398cad"
+    },
+    {
+      "id": "EEE421-2019-20-question-paper",
+      "subject": "EEE421",
+      "session": "2019-20",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 4,
+      "file": "EEE421-SSD/SSD-2019-20-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "0feae5038669f962"
+    },
+    {
+      "id": "EEE421-2020-21-pack",
+      "subject": "EEE421",
+      "session": "2020-21",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 164,
+      "file": "EEE421-SSD/SSD-2020-21-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "b8af51a45b85238f"
+    },
+    {
+      "id": "EEE421-2020-21-answers-pack",
+      "subject": "EEE421",
+      "session": "2020-21",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 82,
+      "file": "EEE421-SSD/SSD-2020-21-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "897394c1a689bd4c"
+    },
+    {
+      "id": "EEE421-2020-21-question-paper",
+      "subject": "EEE421",
+      "session": "2020-21",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 3,
+      "file": "EEE421-SSD/SSD-2020-21-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "3a9c07f93ce4adc4"
+    },
+    {
+      "id": "EEE421-2021-22-pack",
+      "subject": "EEE421",
+      "session": "2021-22",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 38,
+      "file": "EEE421-SSD/SSD-2021-22-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "3ed4cd7f3b29a504"
+    },
+    {
+      "id": "EEE421-2021-22-answers-pack",
+      "subject": "EEE421",
+      "session": "2021-22",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 28,
+      "file": "EEE421-SSD/SSD-2021-22-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "8645e0478a6df45c"
+    },
+    {
+      "id": "EEE421-2021-22-question-paper",
+      "subject": "EEE421",
+      "session": "2021-22",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 1,
+      "file": "EEE421-SSD/SSD-2021-22-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "6b4575674aa1bb17"
+    },
+    {
+      "id": "EEE443-2018-19-pack",
+      "subject": "EEE443",
+      "session": "2018-19",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 72,
+      "file": "EEE443-PPE/PPE-2018-19-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "44421d46f2c33b6c"
+    },
+    {
+      "id": "EEE443-2018-19-answers-pack",
+      "subject": "EEE443",
+      "session": "2018-19",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 46,
+      "file": "EEE443-PPE/PPE-2018-19-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "7a5ec69eeeef2f17"
+    },
+    {
+      "id": "EEE443-2018-19-question-paper",
+      "subject": "EEE443",
+      "session": "2018-19",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 3,
+      "file": "EEE443-PPE/PPE-2018-19-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "c1705dc98ab68691"
+    },
+    {
+      "id": "EEE443-2019-20-pack",
+      "subject": "EEE443",
+      "session": "2019-20",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 64,
+      "file": "EEE443-PPE/PPE-2019-20-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "d4c8c7d9b9af58fd"
+    },
+    {
+      "id": "EEE443-2019-20-answers-pack",
+      "subject": "EEE443",
+      "session": "2019-20",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 40,
+      "file": "EEE443-PPE/PPE-2019-20-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "9e94abb1819aa6cc"
+    },
+    {
+      "id": "EEE443-2019-20-question-paper",
+      "subject": "EEE443",
+      "session": "2019-20",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 2,
+      "file": "EEE443-PPE/PPE-2019-20-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "38dc95f00abe936a"
+    },
+    {
+      "id": "EEE443-2020-21-pack",
+      "subject": "EEE443",
+      "session": "2020-21",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 64,
+      "file": "EEE443-PPE/PPE-2020-21-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "999d7aa0e8e0778a"
+    },
+    {
+      "id": "EEE443-2020-21-answers-pack",
+      "subject": "EEE443",
+      "session": "2020-21",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 46,
+      "file": "EEE443-PPE/PPE-2020-21-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "c0bfaaf83134b076"
+    },
+    {
+      "id": "EEE443-2020-21-question-paper",
+      "subject": "EEE443",
+      "session": "2020-21",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 2,
+      "file": "EEE443-PPE/PPE-2020-21-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "6a73bc8ea09a85af"
+    },
+    {
+      "id": "EEE445-2019-20-pack",
+      "subject": "EEE445",
+      "session": "2019-20",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 94,
+      "file": "EEE445-PSP/PSP-2019-20-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-03T10:20+06:00",
+      "source": "7922b531a4ccfd67"
+    },
+    {
+      "id": "EEE445-2019-20-answers-pack",
+      "subject": "EEE445",
+      "session": "2019-20",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 60,
+      "file": "EEE445-PSP/PSP-2019-20-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-03T10:20+06:00",
+      "source": "84ca41b55e97b458"
+    },
+    {
+      "id": "EEE445-2019-20-question-paper",
+      "subject": "EEE445",
+      "session": "2019-20",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 3,
+      "file": "EEE445-PSP/PSP-2019-20-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-03T10:20+06:00",
+      "source": "d96b2ab1a19d8072"
+    },
+    {
+      "id": "EEE445-2020-21-pack",
+      "subject": "EEE445",
+      "session": "2020-21",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 96,
+      "file": "EEE445-PSP/PSP-2020-21-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-03T10:39+06:00",
+      "source": "a8b2c2b80fef9dfa"
+    },
+    {
+      "id": "EEE445-2020-21-answers-pack",
+      "subject": "EEE445",
+      "session": "2020-21",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 64,
+      "file": "EEE445-PSP/PSP-2020-21-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-03T10:39+06:00",
+      "source": "dd2bbe7950c5be75"
+    },
+    {
+      "id": "EEE445-2020-21-question-paper",
+      "subject": "EEE445",
+      "session": "2020-21",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 3,
+      "file": "EEE445-PSP/PSP-2020-21-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-03T10:39+06:00",
+      "source": "ac62cea03dc06a6d"
+    },
+    {
+      "id": "EEE455-2018-19-pack",
+      "subject": "EEE455",
+      "session": "2018-19",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 104,
+      "file": "EEE455-VLSI/VLSI-2018-19-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "84565631a036cb3e"
+    },
+    {
+      "id": "EEE455-2018-19-answers-pack",
+      "subject": "EEE455",
+      "session": "2018-19",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 64,
+      "file": "EEE455-VLSI/VLSI-2018-19-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "bf93dfc9f48a6196"
+    },
+    {
+      "id": "EEE455-2018-19-question-paper",
+      "subject": "EEE455",
+      "session": "2018-19",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 3,
+      "file": "EEE455-VLSI/VLSI-2018-19-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "e41ffe0878923315"
+    },
+    {
+      "id": "EEE455-2019-20-pack",
+      "subject": "EEE455",
+      "session": "2019-20",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 86,
+      "file": "EEE455-VLSI/VLSI-2019-20-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "02dab3c93e78a792"
+    },
+    {
+      "id": "EEE455-2019-20-answers-pack",
+      "subject": "EEE455",
+      "session": "2019-20",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 58,
+      "file": "EEE455-VLSI/VLSI-2019-20-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "e1fda31b2a914884"
+    },
+    {
+      "id": "EEE455-2019-20-question-paper",
+      "subject": "EEE455",
+      "session": "2019-20",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 4,
+      "file": "EEE455-VLSI/VLSI-2019-20-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "ecea79fa9b815d88"
+    },
+    {
+      "id": "EEE455-2020-21-pack",
+      "subject": "EEE455",
+      "session": "2020-21",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 94,
+      "file": "EEE455-VLSI/VLSI-2020-21-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "3c53e026f40eb2b0"
+    },
+    {
+      "id": "EEE455-2020-21-answers-pack",
+      "subject": "EEE455",
+      "session": "2020-21",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 66,
+      "file": "EEE455-VLSI/VLSI-2020-21-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "5a75e735cc3e2147"
+    },
+    {
+      "id": "EEE455-2020-21-question-paper",
+      "subject": "EEE455",
+      "session": "2020-21",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 4,
+      "file": "EEE455-VLSI/VLSI-2020-21-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "15966996d206056a"
+    },
+    {
+      "id": "EEE459-2017-18-pack",
+      "subject": "EEE459",
+      "session": "2017-18",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 80,
+      "file": "EEE459-Semi/Semi-2017-18-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "94ec4c7e5b600e14"
+    },
+    {
+      "id": "EEE459-2017-18-answers-pack",
+      "subject": "EEE459",
+      "session": "2017-18",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 62,
+      "file": "EEE459-Semi/Semi-2017-18-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "c4375cc1696615f1"
+    },
+    {
+      "id": "EEE459-2017-18-question-paper",
+      "subject": "EEE459",
+      "session": "2017-18",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 3,
+      "file": "EEE459-Semi/Semi-2017-18-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "2e381923c19e95ca"
+    },
+    {
+      "id": "EEE459-2018-19-pack",
+      "subject": "EEE459",
+      "session": "2018-19",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 96,
+      "file": "EEE459-Semi/Semi-2018-19-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "b0a5a97a30c0bf7e"
+    },
+    {
+      "id": "EEE459-2018-19-answers-pack",
+      "subject": "EEE459",
+      "session": "2018-19",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 68,
+      "file": "EEE459-Semi/Semi-2018-19-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "86b430027905fb2e"
+    },
+    {
+      "id": "EEE459-2018-19-question-paper",
+      "subject": "EEE459",
+      "session": "2018-19",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 3,
+      "file": "EEE459-Semi/Semi-2018-19-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "73b54f22aaea523e"
+    },
+    {
+      "id": "EEE459-2020-21-pack",
+      "subject": "EEE459",
+      "session": "2020-21",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 128,
+      "file": "EEE459-Semi/Semi-2020-21-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "d38251b3622c9014"
+    },
+    {
+      "id": "EEE459-2020-21-answers-pack",
+      "subject": "EEE459",
+      "session": "2020-21",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 66,
+      "file": "EEE459-Semi/Semi-2020-21-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "036d71a620d54817"
+    },
+    {
+      "id": "EEE459-2020-21-question-paper",
+      "subject": "EEE459",
+      "session": "2020-21",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 3,
+      "file": "EEE459-Semi/Semi-2020-21-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "2279f496b28cf9e8"
+    },
+    {
+      "id": "EEE459-2021-22-pack",
+      "subject": "EEE459",
+      "session": "2021-22",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 28,
+      "file": "EEE459-Semi/Semi-2021-22-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "3258ff1320959c74"
+    },
+    {
+      "id": "EEE459-2021-22-answers-pack",
+      "subject": "EEE459",
+      "session": "2021-22",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 22,
+      "file": "EEE459-Semi/Semi-2021-22-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "d0d94783a22b162c"
+    },
+    {
+      "id": "EEE459-2021-22-question-paper",
+      "subject": "EEE459",
+      "session": "2021-22",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 1,
+      "file": "EEE459-Semi/Semi-2021-22-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "690477f49f86416b"
+    },
+    {
+      "id": "EEE475-2018-19-pack",
+      "subject": "EEE475",
+      "session": "2018-19",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 72,
+      "file": "EEE475-RF/RF-2018-19-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "c5ac291153497fb5"
+    },
+    {
+      "id": "EEE475-2018-19-answers-pack",
+      "subject": "EEE475",
+      "session": "2018-19",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 56,
+      "file": "EEE475-RF/RF-2018-19-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "32dfe9c498f0da0d"
+    },
+    {
+      "id": "EEE475-2018-19-question-paper",
+      "subject": "EEE475",
+      "session": "2018-19",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 3,
+      "file": "EEE475-RF/RF-2018-19-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "6036d6a1f3b90383"
+    },
+    {
+      "id": "EEE475-2019-20-pack",
+      "subject": "EEE475",
+      "session": "2019-20",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 80,
+      "file": "EEE475-RF/RF-2019-20-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "d17e7acb38817e2d"
+    },
+    {
+      "id": "EEE475-2019-20-answers-pack",
+      "subject": "EEE475",
+      "session": "2019-20",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 60,
+      "file": "EEE475-RF/RF-2019-20-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "a0bca328b74ca6b1"
+    },
+    {
+      "id": "EEE475-2019-20-question-paper",
+      "subject": "EEE475",
+      "session": "2019-20",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 2,
+      "file": "EEE475-RF/RF-2019-20-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "35b5ac4ef9a922eb"
+    },
+    {
+      "id": "EEE475-2020-21-pack",
+      "subject": "EEE475",
+      "session": "2020-21",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 82,
+      "file": "EEE475-RF/RF-2020-21-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "c6a824e7e075f6db"
+    },
+    {
+      "id": "EEE475-2020-21-pack-bn",
+      "subject": "EEE475",
+      "session": "2020-21",
+      "document": "Exam pack (Bangla)",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 82,
+      "file": "EEE475-RF/RF-2020-21-pack-Bangla.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "24ce04acb591af77"
+    },
+    {
+      "id": "EEE475-2020-21-answers-pack",
+      "subject": "EEE475",
+      "session": "2020-21",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 58,
+      "file": "EEE475-RF/RF-2020-21-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "c13d0db9e566cfa7"
+    },
+    {
+      "id": "EEE475-2020-21-question-paper",
+      "subject": "EEE475",
+      "session": "2020-21",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 3,
+      "file": "EEE475-RF/RF-2020-21-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "5fcfc75f1de2cb80"
+    },
+    {
+      "id": "EEE329-question-analysis",
+      "subject": "EEE329",
+      "session": "All papers",
+      "document": "Question analysis",
+      "detail": "Topics, marks and formulas across the papers",
+      "pages": 42,
+      "file": "EEE329-COM/COM-question-analysis.pdf",
+      "page": "analysis.html?subject=EEE329",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "02b849a2ed315105"
+    },
+    {
+      "id": "EEE329-formulas",
+      "subject": "EEE329",
+      "session": "All papers",
+      "document": "Formula summary",
+      "detail": "Every formula across the papers, by topic, with its symbols",
+      "pages": 16,
+      "file": "EEE329-COM/COM-formulas.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "c62682f1e5145f6b"
+    },
+    {
+      "id": "EEE337-question-analysis",
+      "subject": "EEE337",
+      "session": "All papers",
+      "document": "Question analysis",
+      "detail": "Topics, marks and formulas across the papers",
+      "pages": 28,
+      "file": "EEE337-PSII/PSII-question-analysis.pdf",
+      "page": "analysis.html?subject=EEE337",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "20fad7d70bf573e5"
+    },
+    {
+      "id": "EEE337-formulas",
+      "subject": "EEE337",
+      "session": "All papers",
+      "document": "Formula summary",
+      "detail": "Every formula across the papers, by topic, with its symbols",
+      "pages": 14,
+      "file": "EEE337-PSII/PSII-formulas.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "6c1c2b6d16fabff7"
+    },
+    {
+      "id": "EEE339-question-analysis",
+      "subject": "EEE339",
+      "session": "All papers",
+      "document": "Question analysis",
+      "detail": "Topics, marks and formulas across the papers",
+      "pages": 28,
+      "file": "EEE339-PE/PE-question-analysis.pdf",
+      "page": "analysis.html?subject=EEE339",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "1149554636887f1c"
+    },
+    {
+      "id": "EEE339-formulas",
+      "subject": "EEE339",
+      "session": "All papers",
+      "document": "Formula summary",
+      "detail": "Every formula across the papers, by topic, with its symbols",
+      "pages": 12,
+      "file": "EEE339-PE/PE-formulas.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "ecdea9e953492bf0"
+    },
+    {
+      "id": "EEE421-question-analysis",
+      "subject": "EEE421",
+      "session": "All papers",
+      "document": "Question analysis",
+      "detail": "Topics, marks and formulas across the papers",
+      "pages": 46,
+      "file": "EEE421-SSD/SSD-question-analysis.pdf",
+      "page": "analysis.html?subject=EEE421",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "445595ef593c7c44"
+    },
+    {
+      "id": "EEE421-formulas",
+      "subject": "EEE421",
+      "session": "All papers",
+      "document": "Formula summary",
+      "detail": "Every formula across the papers, by topic, with its symbols",
+      "pages": 20,
+      "file": "EEE421-SSD/SSD-formulas.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "c150d68a63bc8615"
+    },
+    {
+      "id": "EEE443-question-analysis",
+      "subject": "EEE443",
+      "session": "All papers",
+      "document": "Question analysis",
+      "detail": "Topics, marks and formulas across the papers",
+      "pages": 30,
+      "file": "EEE443-PPE/PPE-question-analysis.pdf",
+      "page": "analysis.html?subject=EEE443",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "00770166f2234b53"
+    },
+    {
+      "id": "EEE443-formulas",
+      "subject": "EEE443",
+      "session": "All papers",
+      "document": "Formula summary",
+      "detail": "Every formula across the papers, by topic, with its symbols",
+      "pages": 12,
+      "file": "EEE443-PPE/PPE-formulas.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "1ee914cfa4c60062"
+    },
+    {
+      "id": "EEE445-question-analysis",
+      "subject": "EEE445",
+      "session": "All papers",
+      "document": "Question analysis",
+      "detail": "Topics, marks and formulas across the papers",
+      "pages": 30,
+      "file": "EEE445-PSP/PSP-question-analysis.pdf",
+      "page": "analysis.html?subject=EEE445",
+      "printable": true,
+      "updated": "2026-12-03T10:39+06:00",
+      "source": "ff67b5261a4f2fce"
+    },
+    {
+      "id": "EEE445-formulas",
+      "subject": "EEE445",
+      "session": "All papers",
+      "document": "Formula summary",
+      "detail": "Every formula across the papers, by topic, with its symbols",
+      "pages": 12,
+      "file": "EEE445-PSP/PSP-formulas.pdf",
+      "printable": true,
+      "updated": "2026-12-03T10:39+06:00",
+      "source": "986c06b33317265a"
+    },
+    {
+      "id": "EEE455-question-analysis",
+      "subject": "EEE455",
+      "session": "All papers",
+      "document": "Question analysis",
+      "detail": "Topics, marks and formulas across the papers",
+      "pages": 38,
+      "file": "EEE455-VLSI/VLSI-question-analysis.pdf",
+      "page": "analysis.html?subject=EEE455",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "9ccdfafa7ac7ca8c"
+    },
+    {
+      "id": "EEE455-formulas",
+      "subject": "EEE455",
+      "session": "All papers",
+      "document": "Formula summary",
+      "detail": "Every formula across the papers, by topic, with its symbols",
+      "pages": 14,
+      "file": "EEE455-VLSI/VLSI-formulas.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "686e20d2d2127ed1"
+    },
+    {
+      "id": "EEE459-question-analysis",
+      "subject": "EEE459",
+      "session": "All papers",
+      "document": "Question analysis",
+      "detail": "Topics, marks and formulas across the papers",
+      "pages": 40,
+      "file": "EEE459-Semi/Semi-question-analysis.pdf",
+      "page": "analysis.html?subject=EEE459",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "e8d0445aab708898"
+    },
+    {
+      "id": "EEE459-formulas",
+      "subject": "EEE459",
+      "session": "All papers",
+      "document": "Formula summary",
+      "detail": "Every formula across the papers, by topic, with its symbols",
+      "pages": 18,
+      "file": "EEE459-Semi/Semi-formulas.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "5223e1f634614c66"
+    },
+    {
+      "id": "EEE475-question-analysis",
+      "subject": "EEE475",
+      "session": "All papers",
+      "document": "Question analysis",
+      "detail": "Topics, marks and formulas across the papers",
+      "pages": 36,
+      "file": "EEE475-RF/RF-question-analysis.pdf",
+      "page": "analysis.html?subject=EEE475",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "8e3e01d3687d9f1c"
+    },
+    {
+      "id": "EEE475-formulas",
+      "subject": "EEE475",
+      "session": "All papers",
+      "document": "Formula summary",
+      "detail": "Every formula across the papers, by topic, with its symbols",
+      "pages": 16,
+      "file": "EEE475-RF/RF-formulas.pdf",
+      "printable": true,
+      "updated": "2026-12-02T22:28+06:00",
+      "source": "03df74fdb03ff2a4"
+    }
+  ]
+}

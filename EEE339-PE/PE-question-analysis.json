@@ -1,0 +1,2728 @@
+{
+ "subject": "EEE339",
+ "title": "Power Electronics",
+ "sessions": [
+  "2021-22",
+  "2020-21"
+ ],
+ "topics": [
+  {
+   "id": "power",
+   "title": "Power computations",
+   "book": "Hart Ch. 2",
+   "tier": "Likely",
+   "symbols": [
+    {
+     "symbol": "$I_{rms}$",
+     "meaning": "rms of the whole wave (A)"
+    },
+    {
+     "symbol": "$I_n$",
+     "meaning": "rms value of harmonic $n$ (A)"
+    },
+    {
+     "symbol": "$DF$",
+     "meaning": "distortion factor"
+    },
+    {
+     "symbol": "$I_1$",
+     "meaning": "rms fundamental (A)"
+    },
+    {
+     "symbol": "$THD$",
+     "meaning": "total harmonic distortion"
+    },
+    {
+     "symbol": "$pf$",
+     "meaning": "power factor"
+    },
+    {
+     "symbol": "$P$",
+     "meaning": "average power (W)"
+    },
+    {
+     "symbol": "$S$",
+     "meaning": "apparent power, $V_{rms}I_{rms}$ (VA)"
+    },
+    {
+     "symbol": "$\\theta_1$",
+     "meaning": "angle of the fundamental current"
+    },
+    {
+     "symbol": "$CF$",
+     "meaning": "crest factor"
+    },
+    {
+     "symbol": "$I_{peak}$",
+     "meaning": "peak of the wave (A)"
+    },
+    {
+     "symbol": "$V_1$",
+     "meaning": "rms source voltage (V)"
+    }
+   ]
+  },
+  {
+   "id": "devices",
+   "title": "Power devices",
+   "book": "Rashid Ch. 2, 4, 9",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$t_{rr}$",
+     "meaning": "reverse recovery time (s)"
+    },
+    {
+     "symbol": "$t_a$",
+     "meaning": "time to the reverse peak (s)"
+    },
+    {
+     "symbol": "$t_b$",
+     "meaning": "fall time after the peak (s)"
+    },
+    {
+     "symbol": "$I_{RR}$",
+     "meaning": "peak reverse current (A)"
+    },
+    {
+     "symbol": "$di/dt$",
+     "meaning": "rate of fall of current (A/s)"
+    },
+    {
+     "symbol": "$Q_{RR}$",
+     "meaning": "stored charge removed during recovery (C)"
+    },
+    {
+     "symbol": "$I_A$",
+     "meaning": "anode current (A)"
+    },
+    {
+     "symbol": "$\\alpha_1$, $\\alpha_2$",
+     "meaning": "common-base gains of the two transistors"
+    },
+    {
+     "symbol": "$I_G$",
+     "meaning": "gate current (A)"
+    },
+    {
+     "symbol": "$I_{CBO1}$, $I_{CBO2}$",
+     "meaning": "leakage currents of the two transistors (A)"
+    },
+    {
+     "symbol": "$i$",
+     "meaning": "anode current (A)"
+    },
+    {
+     "symbol": "$t$",
+     "meaning": "time after firing (s)"
+    },
+    {
+     "symbol": "$V_m$",
+     "meaning": "peak supply voltage (V)"
+    },
+    {
+     "symbol": "$\\alpha$",
+     "meaning": "delay angle"
+    },
+    {
+     "symbol": "$R$, $L$",
+     "meaning": "load resistance (Ω) and inductance (H)"
+    },
+    {
+     "symbol": "$t_G$",
+     "meaning": "minimum gate pulse width (s)"
+    },
+    {
+     "symbol": "$t_1$",
+     "meaning": "time for the current to reach $I_H$ (s)"
+    },
+    {
+     "symbol": "$t_d$",
+     "meaning": "delay time (s)"
+    },
+    {
+     "symbol": "$I_H$",
+     "meaning": "holding current (A)"
+    }
+   ]
+  },
+  {
+   "id": "rectifiers",
+   "title": "Rectifiers",
+   "book": "Hart Ch. 3, 4",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$Z$",
+     "meaning": "load impedance ($\\Omega$)"
+    },
+    {
+     "symbol": "$R$",
+     "meaning": "load resistance ($\\Omega$)"
+    },
+    {
+     "symbol": "$L$",
+     "meaning": "load inductance (H)"
+    },
+    {
+     "symbol": "$\\omega$",
+     "meaning": "angular frequency of the source (rad/s); supply angular frequency (rad/s)"
+    },
+    {
+     "symbol": "$\\theta$",
+     "meaning": "load angle (rad)"
+    },
+    {
+     "symbol": "$i$",
+     "meaning": "load current (A); circuit current (A)"
+    },
+    {
+     "symbol": "$V_m$",
+     "meaning": "peak source voltage (V); peak line-to-line voltage (V); peak phase voltage (V)"
+    },
+    {
+     "symbol": "$t$",
+     "meaning": "time (s)"
+    },
+    {
+     "symbol": "$A$",
+     "meaning": "constant set by $i(\\alpha) = 0$ (A); constant from $i(\\alpha) = 0$ (A)"
+    },
+    {
+     "symbol": "$\\alpha$",
+     "meaning": "delay angle (rad)"
+    },
+    {
+     "symbol": "$I_o$",
+     "meaning": "average load current, $V_o/R$ (A)"
+    },
+    {
+     "symbol": "$\\beta$",
+     "meaning": "extinction angle, $i(\\beta) = 0$"
+    },
+    {
+     "symbol": "$I_{rms}$",
+     "meaning": "rms load current (A)"
+    },
+    {
+     "symbol": "$P$",
+     "meaning": "load power (W)"
+    },
+    {
+     "symbol": "$V_o$",
+     "meaning": "average output voltage (V)"
+    },
+    {
+     "symbol": "$V_{rms}$",
+     "meaning": "rms output voltage (V)"
+    },
+    {
+     "symbol": "$V_n$",
+     "meaning": "peak voltage of harmonic $n$ (V)"
+    },
+    {
+     "symbol": "$n$",
+     "meaning": "harmonic order (6, 12, 18, …)"
+    },
+    {
+     "symbol": "$I_n$",
+     "meaning": "peak current of harmonic $n$ (A)"
+    },
+    {
+     "symbol": "$I_{D,rms}$",
+     "meaning": "rms diode current (A)"
+    },
+    {
+     "symbol": "$i_a$",
+     "meaning": "line current of phase a (A)"
+    },
+    {
+     "symbol": "$i_{D1}$, $i_{D4}$",
+     "meaning": "currents of the two diodes on phase a (A)"
+    },
+    {
+     "symbol": "$I_a$",
+     "meaning": "ripple-free load current (A)"
+    },
+    {
+     "symbol": "$I_{s1}$",
+     "meaning": "rms fundamental input current (A)"
+    },
+    {
+     "symbol": "$I_s$",
+     "meaning": "rms input current (A)"
+    },
+    {
+     "symbol": "$\\text{HF}$",
+     "meaning": "harmonic factor"
+    },
+    {
+     "symbol": "$\\text{PF}$",
+     "meaning": "input power factor"
+    },
+    {
+     "symbol": "$\\phi_1$",
+     "meaning": "angle of the fundamental current"
+    },
+    {
+     "symbol": "$V_{dc}$",
+     "meaning": "average output voltage (V); dc source in the load (V)"
+    },
+    {
+     "symbol": "$I_A$, $I_R$",
+     "meaning": "average and rms thyristor currents (A)"
+    },
+    {
+     "symbol": "$I_{dc}$, $I_{rms}$",
+     "meaning": "average and rms load currents (A)"
+    },
+    {
+     "symbol": "$\\eta$",
+     "meaning": "rectification efficiency"
+    },
+    {
+     "symbol": "$\\text{TUF}$",
+     "meaning": "transformer utilization factor"
+    },
+    {
+     "symbol": "$V_s$",
+     "meaning": "rms phase voltage (V)"
+    },
+    {
+     "symbol": "$I_s = I_{rms}\\sqrt{4/6}$",
+     "meaning": "rms line current (A)"
+    },
+    {
+     "symbol": "$P_R$",
+     "meaning": "power in the resistor (W)"
+    },
+    {
+     "symbol": "$P_{dc}$",
+     "meaning": "power into the dc source (W)"
+    },
+    {
+     "symbol": "$V_n$, $I_n$",
+     "meaning": "peak harmonic voltage (V) and current (A)"
+    },
+    {
+     "symbol": "$j$",
+     "meaning": "imaginary unit"
+    },
+    {
+     "symbol": "$\\Delta i$",
+     "meaning": "peak-to-peak ripple (A)"
+    },
+    {
+     "symbol": "$I_2$",
+     "meaning": "peak second-harmonic current (A)"
+    },
+    {
+     "symbol": "$I_{D,avg}$, $I_{D,rms}$",
+     "meaning": "average and rms diode currents (A)"
+    }
+   ]
+  },
+  {
+   "id": "acvc",
+   "title": "AC control and cycloconverters",
+   "book": "Hart Ch. 5; Rashid Ch. 11",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$V_o$",
+     "meaning": "rms output voltage (V)"
+    },
+    {
+     "symbol": "$V_s$",
+     "meaning": "rms input voltage (V)"
+    },
+    {
+     "symbol": "$\\alpha$",
+     "meaning": "delay angle"
+    },
+    {
+     "symbol": "$v_{an,o}$",
+     "meaning": "output phase voltage (V)"
+    },
+    {
+     "symbol": "$v_{an}$",
+     "meaning": "supply phase voltage (V)"
+    },
+    {
+     "symbol": "$v_{ab}$",
+     "meaning": "line voltage (V)"
+    },
+    {
+     "symbol": "$a$, $b$",
+     "meaning": "supply lines conducting"
+    }
+   ]
+  },
+  {
+   "id": "dcdc",
+   "title": "DC-DC converters",
+   "book": "Hart Ch. 6",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$D$",
+     "meaning": "duty ratio"
+    },
+    {
+     "symbol": "$\\Delta i_L$",
+     "meaning": "peak-to-peak inductor ripple current (A)"
+    },
+    {
+     "symbol": "$L$",
+     "meaning": "inductance (H)"
+    },
+    {
+     "symbol": "$f$",
+     "meaning": "switching frequency (Hz)"
+    },
+    {
+     "symbol": "$I_D$",
+     "meaning": "average diode current (A)"
+    },
+    {
+     "symbol": "$I_L$",
+     "meaning": "average inductor current (A)"
+    },
+    {
+     "symbol": "$I_S$",
+     "meaning": "average switch current (A)"
+    },
+    {
+     "symbol": "$I_{max,min}$",
+     "meaning": "largest and smallest inductor current (A)"
+    },
+    {
+     "symbol": "$\\Delta V_o$",
+     "meaning": "peak-to-peak output ripple (V)"
+    },
+    {
+     "symbol": "$C$",
+     "meaning": "output capacitance (F)"
+    },
+    {
+     "symbol": "$R$",
+     "meaning": "load resistance ($\\Omega$)"
+    },
+    {
+     "symbol": "$V_o$",
+     "meaning": "output voltage (V)"
+    },
+    {
+     "symbol": "$V_s$",
+     "meaning": "input voltage (V); supply voltage (V); dc input (V)"
+    },
+    {
+     "symbol": "$I_f$",
+     "meaning": "field current (A)"
+    },
+    {
+     "symbol": "$\\delta$",
+     "meaning": "chopper duty ratio"
+    },
+    {
+     "symbol": "$R_f$",
+     "meaning": "field resistance ($\\Omega$)"
+    },
+    {
+     "symbol": "$V_a$",
+     "meaning": "armature voltage (V)"
+    },
+    {
+     "symbol": "$I_a$",
+     "meaning": "armature current (A)"
+    },
+    {
+     "symbol": "$R_a$",
+     "meaning": "armature resistance ($\\Omega$)"
+    },
+    {
+     "symbol": "$E_b$",
+     "meaning": "back voltage, $K_vI_f\\omega$ (V)"
+    },
+    {
+     "symbol": "$\\omega$",
+     "meaning": "speed (rad/s)"
+    },
+    {
+     "symbol": "$K_v$",
+     "meaning": "motor constant"
+    },
+    {
+     "symbol": "$\\omega_0$",
+     "meaning": "resonant frequency (rad/s)"
+    },
+    {
+     "symbol": "$L_r$, $C_r$",
+     "meaning": "resonant L (H) and C (F)"
+    },
+    {
+     "symbol": "$R_L$",
+     "meaning": "load (Ω)"
+    },
+    {
+     "symbol": "$Q$",
+     "meaning": "quality factor"
+    },
+    {
+     "symbol": "$\\omega_s$",
+     "meaning": "switching frequency (rad/s)"
+    }
+   ]
+  },
+  {
+   "id": "supplies",
+   "title": "DC power supplies",
+   "book": "Hart Ch. 7",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$V_o$",
+     "meaning": "output voltage (V)"
+    },
+    {
+     "symbol": "$V_{ref}$",
+     "meaning": "reference voltage (V)"
+    },
+    {
+     "symbol": "$R_1$, $R_2$",
+     "meaning": "divider resistors ($\\Omega$)"
+    },
+    {
+     "symbol": "$P_{loss}$",
+     "meaning": "power lost in the regulator (W)"
+    },
+    {
+     "symbol": "$V_s$",
+     "meaning": "input voltage (V)"
+    },
+    {
+     "symbol": "$I_L$",
+     "meaning": "load current (A)"
+    },
+    {
+     "symbol": "$\\eta$",
+     "meaning": "efficiency"
+    }
+   ]
+  },
+  {
+   "id": "inverters",
+   "title": "Inverters",
+   "book": "Hart Ch. 8",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$V_n$",
+     "meaning": "peak voltage of harmonic $n$ (V)"
+    },
+    {
+     "symbol": "$V_{dc}$",
+     "meaning": "dc source (V)"
+    },
+    {
+     "symbol": "$n$",
+     "meaning": "harmonic order, odd"
+    },
+    {
+     "symbol": "$THD$",
+     "meaning": "total harmonic distortion"
+    },
+    {
+     "symbol": "$v_o$",
+     "meaning": "output voltage (V)"
+    },
+    {
+     "symbol": "$v_1$, $v_2$, $v_3$",
+     "meaning": "outputs of the three cells (V)"
+    },
+    {
+     "symbol": "$k$",
+     "meaning": "number of H-bridge cells (2 for five levels)"
+    },
+    {
+     "symbol": "$m_a$",
+     "meaning": "amplitude ratio"
+    },
+    {
+     "symbol": "$V_{sine}$",
+     "meaning": "peak of the reference sine (V)"
+    },
+    {
+     "symbol": "$V_{tri}$",
+     "meaning": "peak of the carrier triangle (V)"
+    },
+    {
+     "symbol": "$m_f$",
+     "meaning": "frequency ratio"
+    },
+    {
+     "symbol": "$f_{carrier}$",
+     "meaning": "carrier frequency (Hz)"
+    },
+    {
+     "symbol": "$f$",
+     "meaning": "output (fundamental) frequency (Hz)"
+    },
+    {
+     "symbol": "$V_1$",
+     "meaning": "peak fundamental output voltage (V)"
+    },
+    {
+     "symbol": "$I_n$",
+     "meaning": "peak current of harmonic $n$ (A)"
+    },
+    {
+     "symbol": "$\\omega$",
+     "meaning": "fundamental angular frequency (rad/s)"
+    },
+    {
+     "symbol": "$L$",
+     "meaning": "load inductance (H)"
+    },
+    {
+     "symbol": "$\\omega_0$",
+     "meaning": "tuned frequency (rad/s)"
+    },
+    {
+     "symbol": "$C$",
+     "meaning": "filter capacitance (F)"
+    },
+    {
+     "symbol": "$X_n$",
+     "meaning": "filter reactance at harmonic $n$ ($\\Omega$)"
+    },
+    {
+     "symbol": "$V_{o,n}$",
+     "meaning": "load voltage at harmonic $n$ (V)"
+    },
+    {
+     "symbol": "$R$",
+     "meaning": "load resistance ($\\Omega$)"
+    },
+    {
+     "symbol": "$V_{C,max}$",
+     "meaning": "peak capacitor voltage (V)"
+    },
+    {
+     "symbol": "$I_1$",
+     "meaning": "peak fundamental load current (A)"
+    }
+   ]
+  },
+  {
+   "id": "apps",
+   "title": "Applications",
+   "book": "Rashid Ch. 10, 16; Power Electronics Handbook",
+   "tier": "Must know",
+   "symbols": []
+  }
+ ],
+ "questions": [
+  {
+   "id": "2020-21-1(a)",
+   "label": "20-21 1(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "power",
+   "subtopic": "Distortion",
+   "type": "derivation",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=11",
+   "text": "Define distortion factor (DF) and total harmonic distortion (THD). Derive that $DF = \\sqrt{\\dfrac{1}{1+(THD)^2}}$",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "Write $i(t)$ as a Fourier series; show $I_{rms}^2 = \\sum I_n^2$ (cross terms average to 0); put the harmonics $I_{rms}^2 - I_1^2$ in the THD; square; add 1; use $DF = I_1/I_{rms}$.",
+   "draws": [
+    "Waveform: a distorted wave as fundamental plus harmonics"
+   ]
+  },
+  {
+   "id": "2020-21-1(d)",
+   "label": "20-21 1(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "power",
+   "subtopic": "Distortion",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=16",
+   "text": "A sinusoidal current of 10A rms at a 60 Hz fundamental frequency is contaminated with a ninth harmonic current. The current is expressed as $i(t) = 10\\sqrt{2}\\sin(2\\pi 60t)$ $+\\, I_9\\sqrt{2}\\sin(18\\pi 60t)$ A. Determine the value of the ninth harmonic rms current I9 if the THD is -i) 5 percent ii) 20 percent.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$THD = I_9/I_1$ with only one harmonic; $I_9 = THD \\times I_1$.",
+   "answer": "0.5 A rms (5 %); 2 A rms (20 %)"
+  },
+  {
+   "id": "2020-21-1(b)",
+   "label": "20-21 1(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "devices",
+   "subtopic": "Diodes",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=14",
+   "text": "Define reverse recovery current and reverse recovery time for diode switching. What is the importance of these parameters?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "$t_{rr} = t_a + t_b$: from the current zero crossing until the reverse current dies; $I_{RR}$: the peak reverse current, set by $di/dt$ and the stored charge. They limit the switching frequency and add current stress, switching loss and voltage spikes; soft and abrupt recovery.",
+   "draws": [
+    "Waveform: reverse recovery current, abrupt and soft"
+   ]
+  },
+  {
+   "id": "2020-21-1(c)",
+   "label": "20-21 1(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "devices",
+   "subtopic": "Diodes",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=15",
+   "text": "The manufacturer of a selected diode gives the rate of fall of the diode current di/dt=20 A/$\\mu$s, and its reserve *[sic: should be reverse]* recovery time t$_{rr}$=5 $\\mu$s. What value of peak reverse current and the storage charge do you expect?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$Q_{RR} = \\tfrac12 t_{rr}^2\\,di/dt$ (triangle area, abrupt recovery); $I_{RR} = t_{rr}\\,di/dt$.",
+   "answer": "$I_{RR} = 100$ A; $Q_{RR} = 250~\\mu$C"
+  },
+  {
+   "id": "2020-21-7(a)",
+   "label": "20-21 TT1 7(a)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "devices",
+   "subtopic": "Diodes",
+   "type": "theory",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=64",
+   "text": "Explain the reverse recovery time of diode with diagram.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "A conducting diode stores minority carriers; when the current reverses they must be removed, so a reverse current flows for $t_{rr} = t_a + t_b$; $t_a$ removes the charge near the junction, $t_b$ the rest; $I_{RR} = t_a\\,di/dt$; abrupt and soft recovery.",
+   "draws": [
+    "Diagram: stored carriers in a conducting diode",
+    "Waveform: reverse recovery current, abrupt and soft"
+   ]
+  },
+  {
+   "id": "2021-22-1(a)",
+   "label": "21-22 1(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "devices",
+   "subtopic": "Thyristors",
+   "type": "derivation",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=11",
+   "text": "With a two-transistor model explain the characteristics of a Silicon Controlled Rectifier (SCR).",
+   "repeat_of": "2020-21 2(a)",
+   "times": 2,
+   "asked_in": [
+    "21-22 1(a)",
+    "20-21 2(a)"
+   ],
+   "outline": "Split p-n-p-n into $Q_1$ (p-n-p) and $Q_2$ (n-p-n); $I_{C1} = \\alpha_1I_A + I_{CBO1}$, $I_{C2} = \\alpha_2I_K + I_{CBO2}$; $I_A = I_{C1} + I_{C2}$, $I_K = I_A + I_G$; solve: $I_A = (\\alpha_2I_G + I_{CBO1} + I_{CBO2})/[1 - (\\alpha_1 + \\alpha_2)]$; blocking when $\\alpha_1 + \\alpha_2 \\ll 1$, latching when it reaches 1, holding current, reverse blocking.",
+   "draws": [
+    "Diagram: two-transistor model of the SCR",
+    "Graph: SCR static V-I characteristic"
+   ]
+  },
+  {
+   "id": "2021-22-1(b)",
+   "label": "21-22 1(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "devices",
+   "subtopic": "Thyristors",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=14",
+   "text": "Explain how natural commutation and forced commutation occur, giving one static power semiconductor device example for each.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Commutation = turning a thyristor off. Natural (line): the ac supply reverses and the current falls to zero by itself (SCR in a controlled rectifier). Forced: a capacitor-inductor circuit forces the current to zero and reverse-biases the SCR in a dc circuit (fast SCR in a chopper or inverter).",
+   "draws": [
+    "Diagram: natural and forced commutation"
+   ],
+   "compare": [
+    "Natural vs forced commutation: ac supply reverses the current vs external circuit forces it to zero in dc"
+   ]
+  },
+  {
+   "id": "2021-22-1(c)",
+   "label": "21-22 1(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "devices",
+   "subtopic": "Thyristors",
+   "type": "numerical",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=15",
+   "text": "The holding current of the thyristors in the single-phase full converter is $I_H = 500~mA$ and the delay time is $t_d = 1.5~\\mu s$. The converter is supplied from a 120 $V$, 60 $Hz$ supply and has a load of $L = 10~mH$ and $R = 10~\\Omega$. The converter is operated with a delay angle of $\\alpha = 30°$. Determine the minimum value of gate pulse width, $t_g$.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Voltage at firing $V_m\\sin\\alpha$; R-L step $i = (V/R)(1 - e^{-tR/L})$; solve $i(t_1) = I_H$; $t_G = t_1 + t_d$.",
+   "answer": "$t_1 = 60.7$ μs; $t_G \\approx 62.2$ μs",
+   "draws": [
+    "Graph: anode current rising to the holding current"
+   ]
+  },
+  {
+   "id": "2020-21-2(a)",
+   "label": "20-21 2(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "devices",
+   "subtopic": "Thyristors",
+   "type": "derivation",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=19",
+   "text": "Draw the two transistors model of a thyristor and explain the turn-on condition of a thyristor with equations from this model.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "21-22 1(a)",
+    "20-21 2(a)"
+   ],
+   "outline": "Split p-n-p-n into $Q_1$ and $Q_2$; $I_C = \\alpha I_E + I_{CBO}$ for each; $I_A = I_{C1} + I_{C2}$ and $I_K = I_A + I_G$; solve for $I_A$; it grows without limit as $\\alpha_1 + \\alpha_2 \\to 1$.",
+   "draws": [
+    "Diagram: thyristor layers split into two transistors",
+    "Circuit: two-transistor model"
+   ]
+  },
+  {
+   "id": "2020-21-7(b)",
+   "label": "20-21 TT1 7(b)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "devices",
+   "subtopic": "Thyristors",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=66",
+   "text": "Draw the I-V curve of thyristor. Define Holding current and Latching current for thyristor",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "I-V curve: reverse blocking, forward blocking up to $V_{BO}$, then on with a small drop. Latching current $I_L$: the minimum anode current just after triggering, with the gate removed, to stay on. Holding current $I_H$: the minimum current to remain on; below it the thyristor turns off. $I_L > I_H$.",
+   "draws": [
+    "Graph: thyristor I-V curve"
+   ],
+   "compare": [
+    "Latching vs holding current: the least current to stay on just after firing vs the least current to remain on; $I_L > I_H$"
+   ]
+  },
+  {
+   "id": "2021-22-4(b)",
+   "label": "21-22 4(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "rectifiers",
+   "subtopic": "Half-wave",
+   "type": "numerical",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=35",
+   "text": "For the circuit of Fig. 2, $R = 2~\\Omega$, $L = 20~mH$, and $V_{dc} = 100~V$. The AC source is 120 $V$ $rms$ at 60 $Hz$. Determine (i) an expression for the current in the circuit, (ii) the power absorbed by the resistor, (iii) the power absorbed by the DC source, and (iv) the power supplied by the AC source and the power factor of the circuit.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$\\alpha = \\sin^{-1}(V_{dc}/V_m)$; $i = (V_m/Z)\\sin(\\omega t - \\theta) - V_{dc}/R + Ae^{-\\omega t/\\omega\\tau}$ with $i(\\alpha) = 0$; $\\beta$ from $i(\\beta) = 0$; $I_{rms}$, $I_o$ by integration; $P_R = I_{rms}^2R$, $P_{dc} = I_oV_{dc}$; pf $= P_{ac}/(V_sI_{rms})$.",
+   "answer": "$i = 21.8\\sin(\\omega t - 1.31) - 50 + 75.3e^{-\\omega t/3.77}$ A, 36.1° to 193°; $P_R$ = 31.7 W; $P_{dc}$ = 225 W; $P_{ac}$ = 257 W; pf = 0.54",
+   "draws": [
+    "Waveform: supply voltage and current of the R-L-E half-wave rectifier"
+   ]
+  },
+  {
+   "id": "2020-21-2(b)",
+   "label": "20-21 2(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "rectifiers",
+   "subtopic": "Half-wave",
+   "type": "numerical",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=21",
+   "text": "For the circuit of Fig. 2(b), the source is 120 V rms at 60 Hz, R=20 Ohm, L=0.04 H, and the delay angle is 45°. Determine (i) an expression for i($\\omega$t) , (ii) the average current, (iii) the power absorbed by the load, and (iv) the power factor.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Forced response $(V_m/Z)\\sin(\\omega t - \\theta)$ plus a decaying exponential fixed by $i(\\alpha) = 0$; find the extinction angle $\\beta$ from $i(\\beta) = 0$; average and rms current by integration; $P = I_{rms}^2R$; $pf = P/(V_sI_{rms})$.",
+   "answer": "$\\beta = 216.9°$; $I_o = 2.04$ A; $P = 213$ W; $pf = 0.544$",
+   "draws": [
+    "Waveform: source, output voltage and current of the half-wave controlled rectifier"
+   ]
+  },
+  {
+   "id": "2021-22-2(a)",
+   "label": "21-22 2(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "rectifiers",
+   "subtopic": "Full-wave",
+   "type": "derivation",
+   "marks": 12.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=19",
+   "text": "A single-phase bridge rectifier that supplies a very high inductive load such as a DC motor. The turns ratio of the transformer are unity. The load is such that the motor draws a ripple-free armature current of $I_a$. Determine (i) the HF of input current and (ii) the input PF of the rectifier.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "Input current is a ±$I_a$ square wave; $I_s = I_a$; Fourier: $b_n = 4I_a/(n\\pi)$ for odd $n$; $I_{s1} = 4I_a/(\\pi\\sqrt2)$; HF $= \\sqrt{(I_s/I_{s1})^2 - 1}$; fundamental in phase, DF = 1; PF $= I_{s1}/I_s$.",
+   "method": "HF from the rms of the square wave and of its fundamental; PF = DF × distortion factor.",
+   "answer": "HF = 48.34 %; PF = 0.90",
+   "draws": [
+    "Waveform: square-wave input current with its fundamental"
+   ]
+  },
+  {
+   "id": "2021-22-4(c)",
+   "label": "21-22 4(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "rectifiers",
+   "subtopic": "Full-wave",
+   "type": "numerical",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=37",
+   "text": "The circuit of Fig. 3 has an AC source with $V_m = 100~V$ at 60 $Hz$ and a series $RL$ load with $R = 10~\\Omega$ and $L = 10~mH$. (i) Determine the average current in the load, (ii) Estimate the peak-to-peak variation in load current based on the first AC term in the Fourier series, (iii) Determine the power absorbed by the load and the power factor of the circuit and (iv) Determine the average and $rms$ currents in the diodes.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$V_o = 2V_m/\\pi$, $I_o = V_o/R$; $V_2 = 4V_m/(3\\pi)$, $Z_2 = |R + j2\\omega L|$, $\\Delta i \\approx 2I_2$; $I_{rms}$ from the terms; $P = I_{rms}^2R$; pf; diode $I_o/2$ and $I_{rms}/\\sqrt2$.",
+   "answer": "$I_o$ = 6.37 A; Δi ≈ 6.78 A; P = 464 W, pf = 0.96; diode 3.18 A avg, 4.82 A rms",
+   "draws": [
+    "Waveform: rectified output voltage and load current"
+   ]
+  },
+  {
+   "id": "2020-21-2(c)",
+   "label": "20-21 2(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "rectifiers",
+   "subtopic": "Full-wave",
+   "type": "numerical",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=24",
+   "text": "A full-wave controlled bridge rectifier has an ac input of 120 V rms at 60 Hz and a 20 $\\Omega$ load resistor. The delay angle is 40°. Determine the average current of the load, the power absorbed by the load, the apparent power of the sourced *[sic: should be source]* and the input pf.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$V_o = (V_m/\\pi)(1 + \\cos\\alpha)$, $I_o = V_o/R$; $I_{rms}$ from the rms of the chopped sine; $P = I_{rms}^2R$; $S = V_sI_{rms}$; $pf = P/S$.",
+   "answer": "$I_o = 4.77$ A; $P = 673$ W; $S = 696$ VA; $pf = 0.967$",
+   "draws": [
+    "Circuit: full-wave controlled bridge",
+    "Waveform: source and output voltage"
+   ]
+  },
+  {
+   "id": "2020-21-7(c)",
+   "label": "20-21 TT1 7(c)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "rectifiers",
+   "subtopic": "Full-wave",
+   "type": "diagram",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=68",
+   "text": "With proper alignment, show the waveshape of output voltage, output current, diode currents and source current for a full wave bridge rectifier with sinusoidal source and R-L load.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "$v_o = |v_s|$; with a large $L$ the current $i_o$ is nearly level; diodes 1-2 conduct in the positive half, 3-4 in the negative; the source current is $\\pm i_o$, nearly a square wave.",
+   "draws": [
+    "Circuit: diode bridge with RL load",
+    "Waveform: output voltage and current, diode and source currents, aligned"
+   ]
+  },
+  {
+   "id": "2021-22-2(b)",
+   "label": "21-22 2(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "rectifiers",
+   "subtopic": "Three-phase",
+   "type": "derivation",
+   "marks": 13.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=21",
+   "text": "For a three-phase full-bridge controlled rectifier derive an expression for the DC output voltage as a function of the firing angle $\\alpha$ by explaining its operation. (Draw the waveforms of gate pulses, input phase currents and output voltage.)",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "Phase voltages; $v_{ab} = \\sqrt3V_m\\sin(\\omega t + 30°)$; $T_1$ fires at $30° + \\alpha$, pairs change every 60°, each conducts 120°; average one segment $\\frac3\\pi\\int_{\\pi/6+\\alpha}^{\\pi/2+\\alpha}$; difference of cosines; $V_{dc} = (3\\sqrt3V_m/\\pi)\\cos\\alpha$.",
+   "draws": [
+    "Diagram: three-phase full converter",
+    "Waveform: gate pulses, output voltage and phase currents of the three-phase full converter"
+   ]
+  },
+  {
+   "id": "2021-22-3(c)",
+   "label": "21-22 3(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "rectifiers",
+   "subtopic": "Three-phase",
+   "type": "numerical",
+   "marks": 12.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=28",
+   "text": "A three-phase full-wave converter in Fig. 1 is operated from a three-phase Y-connected 208 $V$, 60 $Hz$ supply and the load resistance is $R = 10~\\Omega$. If it is required to obtain an average output voltage of 50% of the maximum possible output voltage, calculate (i) the delay angle $\\alpha$, (ii) the rms and average output currents, (iii) the average and rms thyristor currents, (iv) the rectification efficiency, (v) the TUF, and (vi) the input PF.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$V_m = \\sqrt2(208/\\sqrt3)$; $V_{dm} = 3\\sqrt3V_m/\\pi$; $\\cos\\alpha = 0.5$; $V_{rms}$ from Rashid Eq. 10.17; $I = V/R$; thyristor $I_{dc}/3$ and $I_{rms}\\sqrt{2/6}$; line current $I_{rms}\\sqrt{4/6}$; η, TUF, PF.",
+   "answer": "α = 60°; $I_{dc}$ = 14.05 A, $I_{rms}$ = 15.93 A; thyristor 4.68 A avg, 9.20 A rms; η = 77.7 %; TUF = 0.421; PF = 0.542",
+   "draws": [
+    "Waveform: output voltage of the full converter at α = 60°"
+   ]
+  },
+  {
+   "id": "2020-21-3(a)",
+   "label": "20-21 3(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "rectifiers",
+   "subtopic": "Three-phase",
+   "type": "theory",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=28",
+   "text": "Draw the configuration of three phase uncontrolled rectifier. Show the source voltages, output voltage, diode currents and line currents with proper alignment.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Six-diode bridge; the diode with the highest anode (upper group) and lowest cathode (lower group) conduct; each diode conducts 120°, in pairs for 60°; $v_o$ is the largest line-to-line voltage, $V_o = 0.955V_{m,L\\text{-}L}$; line current $i_a = i_{D1} - i_{D4}$.",
+   "draws": [
+    "Circuit: three-phase diode bridge",
+    "Waveform: source voltages, output voltage, diode and line currents, aligned"
+   ]
+  },
+  {
+   "id": "2020-21-3(d)",
+   "label": "20-21 3(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "rectifiers",
+   "subtopic": "Three-phase",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=33",
+   "text": "A three phase controlled rectifier has an input voltage of 480 V rms at 60 Hz. The load of the rectifier is resistor of 10 $\\Omega$ in series with 50 mH inductance. (i) Determine the delay angle required to produce an average current of 50A in the load (ii) Determine the amplitude of the harmonics n=6 and n=12. For harmonics calculation, Fig. 3(d) can be utilized.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$V_o = (3V_{m,L\\text{-}L}/\\pi)\\cos\\alpha = I_oR$ gives $\\alpha$; read the normalized harmonics $V_n/V_o$ at $\\alpha$ from Fig. 3(d); $I_n = V_n/|R + jn\\omega L|$.",
+   "answer": "$\\alpha = 39.5°$; $V_6 \\approx 144$ V, $V_{12} \\approx 70$ V peak; $I_6 = 1.27$ A, $I_{12} = 0.31$ A",
+   "draws": [
+    "Waveform: output of the controlled bridge at the delay angle",
+    "Graph: reading Fig. 3(d) at the delay angle"
+   ]
+  },
+  {
+   "id": "2020-21-8(d)",
+   "label": "20-21 TT2 8(d)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "rectifiers",
+   "subtopic": "Three-phase",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=77",
+   "text": "A three phase rectifier is supplied by 480 V rms line to line 60 Hz source. The RL load is 100 $\\Omega$ resistor in series with 15 mH inductor. Determine the rms load current and rms diode currents.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$V_o = 3V_m/\\pi$, $I_o = V_o/R$; 6th and 12th harmonic currents $V_n/|R + jn\\omega L|$; $I_{rms}$ = root of the sum of squares; each diode conducts one third of the time, $I_{D,rms} = I_{rms}/\\sqrt3$.",
+   "answer": "$I_{rms} = 6.49$ A; $I_{D,rms} = 3.75$ A",
+   "draws": [
+    "Circuit: three-phase diode bridge"
+   ]
+  },
+  {
+   "id": "2020-21-3(b)",
+   "label": "20-21 3(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "devices",
+   "subtopic": "IGBT",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=30",
+   "text": "Draw the cross section of an IGBT showing the layers. Differentiate between punch-through and non-punch through IGBTs.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Layers from the collector: p$^+$ collector, (n$^+$ buffer in PT), n$^-$ drift, p body, n$^+$ emitter, gate over the channel. PT: buffer, thin drift, lower on-voltage, poor reverse blocking. NPT: no buffer, thick drift, symmetric blocking, positive temperature coefficient, easy paralleling, rugged.",
+   "draws": [
+    "Diagram: IGBT cross sections, punch-through and non-punch-through"
+   ],
+   "compare": [
+    "Punch-through vs non-punch-through IGBT: n$^+$ buffer, thin drift, low on-voltage, poor reverse blocking vs no buffer, thick drift, symmetric blocking, easy paralleling"
+   ]
+  },
+  {
+   "id": "2020-21-3(c)",
+   "label": "20-21 3(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "apps",
+   "subtopic": "HVDC",
+   "type": "theory",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=32",
+   "text": "Write down the advantages of DC power transmission.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "No reactive power or charging current, so long lines and cables are cheaper beyond the break-even distance; two conductors, lower losses, no skin effect; no stability limit; links asynchronous systems; fast power control.",
+   "draws": [
+    "Block diagram: HVDC link",
+    "Graph: cost against line length for ac and dc"
+   ],
+   "compare": [
+    "HVDC vs HVAC transmission: converter cost, cheaper lines, no stability limit vs cheap terminals, reactive power, stability limit"
+   ]
+  },
+  {
+   "id": "2020-21-4(a)",
+   "label": "20-21 4(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "supplies",
+   "subtopic": "Linear regulator",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=37",
+   "text": "Draw a typical circuit of a linear dc voltage regulator. What is the drawback of it? How can it be overcome?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "A pass transistor in series with the load, its base driven by an error amplifier comparing a fraction of $V_o$ with a reference. Drawback: the transistor drops $V_s - V_o$ and wastes $(V_s - V_o)I_L$, so $\\eta \\approx V_o/V_s$ and a big heat sink. Cure: a switched-mode converter, where the transistor is fully on or off.",
+   "draws": [
+    "Circuit: linear regulator with pass transistor and error amplifier"
+   ],
+   "compare": [
+    "Linear vs switched-mode regulator: transistor in its active region, $\\eta \\approx V_o/V_s$ vs transistor on or off, high efficiency, ripple"
+   ]
+  },
+  {
+   "id": "2020-21-4(b)",
+   "label": "20-21 4(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "dcdc",
+   "subtopic": "Buck",
+   "type": "derivation",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=39",
+   "text": "Draw the circuit diagram and the waveform of inductor current, diode current and capacitor current for a typical buck converter. Also derive the relation between inductor current and diode current from the waveforms.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "$v_L$ in each interval; straight-line $i_L$ triangle; average capacitor current 0 gives $I_L = I_o$; $i_D = i_L$ only in $(1 - D)T$; trapezoid area gives $I_D = (1 - D)I_L$ (and $I_S = DI_L$).",
+   "draws": [
+    "Circuit: buck converter",
+    "Circuit: buck equivalent circuits, switch on and off",
+    "Waveform: inductor, switch, diode and capacitor currents"
+   ]
+  },
+  {
+   "id": "2020-21-8(b)",
+   "label": "20-21 TT2 8(b)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "dcdc",
+   "subtopic": "Buck",
+   "type": "numerical",
+   "marks": 7.5,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=74",
+   "text": "A buck converter has parameters, Vs=50 V, D=0.4, R=20 $\\Omega$, L=400 $\\mu$H and C=100 $\\mu$F. The switching frequency is 20 kHz. a) Determine the output voltage, b) Determine the average, minimum and maximum inductor current c) The output ripple voltage.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$V_o = DV_s$; $I_L = V_o/R$; $\\Delta i_L = V_o(1 - D)/(Lf)$; $I_{max,min} = I_L \\pm \\Delta i_L/2$; $\\Delta V_o = V_o(1 - D)/(8LCf^2)$.",
+   "answer": "$V_o = 20$ V; $I_L = 1$ A, $I_{max} = 1.75$ A, $I_{min} = 0.25$ A; $\\Delta V_o = 0.094$ V",
+   "draws": [
+    "Waveform: inductor current of this converter"
+   ]
+  },
+  {
+   "id": "2020-21-4(c)",
+   "label": "20-21 4(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "dcdc",
+   "subtopic": "Boost",
+   "type": "design",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=42",
+   "text": "A boost converter has an input of [unclear: 5 V] and an output of 25 W at 15 V. The minimum inductor current must be no less than 50% of the average. The ripple output must be less than 1 percent. The switching frequency is [unclear: 300 kHz]. (i) Determine the duty ratio. (ii) Minimum inductor value (iii) Minimum capacitor value",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "$D = 1 - V_s/V_o$; $I_L = P_o/V_s$ from the power balance; $I_{min} = 0.5I_L$ gives $\\Delta i_L$; $L = V_sDT/\\Delta i_L$; $C = D/(Rf\\,\\Delta V_o/V_o)$.",
+   "draws": [
+    "Circuit: boost converter",
+    "Waveform: inductor current with the minimum inductor"
+   ]
+  },
+  {
+   "id": "2020-21-8(a)",
+   "label": "20-21 TT2 8(a)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "dcdc",
+   "subtopic": "Boost",
+   "type": "diagram",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=72",
+   "text": "Draw the circuit diagram, equivalent circuit for switch on and off condition and the waveforms of the inductor current, diode current and load voltage for a typical boost converter.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Switch closed: inductor charges from $V_s$, diode off, capacitor feeds the load. Switch open: inductor in series with the source drives the load through the diode. $V_o = V_s/(1 - D)$.",
+   "draws": [
+    "Circuit: boost converter",
+    "Circuit: boost equivalent circuits, switch on and off",
+    "Waveform: inductor current, diode current and load voltage"
+   ]
+  },
+  {
+   "id": "2021-22-5(a)",
+   "label": "21-22 5(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "dcdc",
+   "subtopic": "SEPIC and Cuk",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=41",
+   "text": "What makes the SEPIC converter superior over buck-boost converter? Explain.",
+   "repeat_of": "2020-21 4(d)",
+   "times": 2,
+   "asked_in": [
+    "21-22 5(a)",
+    "20-21 4(d)"
+   ],
+   "outline": "",
+   "points": "SEPIC: non-inverted output $V_sD/(1 - D)$, continuous input current through $L_1$, ground-referenced switch, coupling capacitor gives dc isolation and short-circuit protection; the buck-boost inverts, draws pulsed input current, needs a floating switch.",
+   "draws": [
+    "Diagram: SEPIC converter"
+   ],
+   "compare": [
+    "SEPIC vs buck-boost: positive output, smooth input current, grounded switch vs inverted output, pulsed input, floating switch"
+   ]
+  },
+  {
+   "id": "2021-22-6(b)",
+   "label": "21-22 6(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "dcdc",
+   "subtopic": "SEPIC and Cuk",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=51",
+   "text": "What is the advantage of Cuk regulator over Buck-Boost regulator?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Ćuk: inductors at input and output give continuous input and output currents, low ripple, small filters, low EMI; capacitive energy transfer; grounded switch; coupled inductors can give near-zero ripple. The buck-boost has pulsed input and output currents.",
+   "draws": [
+    "Diagram: Ćuk converter"
+   ],
+   "compare": [
+    "Ćuk vs buck-boost: continuous input and output currents vs pulsed input and output currents"
+   ]
+  },
+  {
+   "id": "2020-21-4(d)",
+   "label": "20-21 4(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "dcdc",
+   "subtopic": "SEPIC and Cuk",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=44",
+   "text": "Differentiate between SEPIC converter and $\\acute{\\mathrm{C}}$uk converter.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "21-22 5(a)",
+    "20-21 4(d)"
+   ],
+   "outline": "",
+   "points": "Both have two inductors and a coupling capacitor and give an output above or below the input. SEPIC: positive output, pulsating output current, $V_{C1} = V_s$. Ćuk: inverted output, continuous input and output currents, energy moved through $C_1$, $V_{C1} = V_s + |V_o|$.",
+   "draws": [
+    "Circuit: SEPIC and Ćuk converters"
+   ],
+   "compare": [
+    "SEPIC vs Ćuk converter: positive output, pulsating output current vs inverted output, continuous output current"
+   ]
+  },
+  {
+   "id": "2021-22-6(d)",
+   "label": "21-22 6(d)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "apps",
+   "subtopic": "Solar PV",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=55",
+   "text": "Draw the schematic diagram of stand-alone solar PV system, describe the function of main components used in it.",
+   "repeat_of": "2020-21 5(a)",
+   "times": 2,
+   "asked_in": [
+    "21-22 6(d)",
+    "20-21 5(a)"
+   ],
+   "outline": "",
+   "points": "PV array → dc-dc converter with MPPT (charge controller) → battery bank → dc loads, and inverter → ac loads. Array makes dc; MPPT extracts maximum power and controls charging; battery stores energy for night; inverter supplies 50 Hz ac; protection devices.",
+   "draws": [
+    "Block diagram: stand-alone solar PV system"
+   ]
+  },
+  {
+   "id": "2020-21-5(a)",
+   "label": "20-21 5(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "apps",
+   "subtopic": "Solar PV",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=46",
+   "text": "Briefly explain the types of switch mode DC-DC converters used in a stand-alone solar PV system.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "21-22 6(d)",
+    "20-21 5(a)"
+   ],
+   "outline": "",
+   "points": "The dc-dc converter sits between the array and the battery and sets the array voltage for maximum power point tracking. Buck: array voltage above the battery. Boost: below it. Buck-boost, SEPIC or Ćuk: either way. Each adjusts its duty ratio.",
+   "draws": [
+    "Block diagram: stand-alone PV system",
+    "Graph: panel current and power against voltage"
+   ]
+  },
+  {
+   "id": "2021-22-5(c)",
+   "label": "21-22 5(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "inverters",
+   "subtopic": "Multilevel",
+   "type": "design",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=44",
+   "text": "Design a multilevel inverter circuit for a five level operation and explain the operation of the circuit.",
+   "repeat_of": "2020-21 5(b)",
+   "times": 2,
+   "asked_in": [
+    "21-22 5(c)",
+    "20-21 5(b)"
+   ],
+   "outline": "Levels $2k + 1 = 5$ gives $k = 2$ cascaded H-bridges with separate dc sources; each cell gives $+V_{dc}$, 0, $-V_{dc}$; switching table for 0, ±$V_{dc}$, ±$2V_{dc}$; staircase output; switching angles chosen to cut harmonics.",
+   "draws": [
+    "Diagram: five-level cascaded H-bridge inverter and staircase output"
+   ]
+  },
+  {
+   "id": "2020-21-5(b)",
+   "label": "20-21 5(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "inverters",
+   "subtopic": "Multilevel",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=47",
+   "text": "Draw the circuit of a three-level cascade multi source inverter. Why pattern swapping is important in multi-source inverter circuit?",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "21-22 5(c)",
+    "20-21 5(b)"
+   ],
+   "outline": "",
+   "points": "Three H-bridges, each with its own dc source, outputs in series, giving levels $0, \\pm V, \\pm2V, \\pm3V$; each cell switched at its own angle. Pattern swapping rotates the wide and narrow pulses among the cells each half cycle, so every source delivers the same average power and discharges equally.",
+   "draws": [
+    "Circuit: cascade of three H-bridges",
+    "Waveform: cell outputs and the stepped total",
+    "Waveform: pattern swapping"
+   ]
+  },
+  {
+   "id": "2020-21-5(c)",
+   "label": "20-21 5(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "inverters",
+   "subtopic": "PWM",
+   "type": "design",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=50",
+   "text": "Design a bipolar PWM inverter that will produce a 75-V rms 60-Hz output from a 150 V dc source. The load is a series RL combination with R=12$\\Omega$ and L=60 mH. Select the switching frequency such that the current THD is less than 10%. Assume the impedance at the carrier frequency is entirely inductive.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "$m_a = V_1/V_{dc}$ from the rms target; fundamental current $I_1 = V_1/|Z_1|$; allowed harmonic current from THD < 10 %; harmonic voltages from the table at $m_a$; choose $m_f$ so $V_{m_f}/(m_f\\omega L)$ meets the limit; $f_{carrier} = m_f \\times 60$.",
+   "draws": [
+    "Circuit: full-bridge inverter with RL load",
+    "Waveform: bipolar PWM reference and carrier",
+    "Spectrum: output harmonics"
+   ]
+  },
+  {
+   "id": "2020-21-5(d)",
+   "label": "20-21 5(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "inverters",
+   "subtopic": "Square-wave",
+   "type": "numerical",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=53",
+   "text": "Determine the voltage THD of a square wave inverter.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Fourier series of the $\\pm V_{dc}$ wave, $b_n = 4V_{dc}/n\\pi$; $V_1 = 0.9V_{dc}$ rms; $V_{rms} = V_{dc}$; $THD = \\sqrt{V_{rms}^2 - V_1^2}/V_1$.",
+   "answer": "THD = 48.3 %",
+   "draws": [
+    "Spectrum: square wave and its harmonics"
+   ]
+  },
+  {
+   "id": "2020-21-6(a)",
+   "label": "20-21 6(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "inverters",
+   "subtopic": "Filters",
+   "type": "numerical",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=55",
+   "text": "A 10 Ohm resistive load requires a 1000-Hz, 50-V rms sinusoidal voltage. The THD of the load voltage must be no more than 5 percent. An adjustable dc source is available. (i) Design an inverter for this application. (ii) What is maximum voltage across the capacitor?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Square-wave bridge with a series LC filter tuned to 1 kHz; $V_{dc}$ from $V_1 = 0.9V_{dc}$; choose $L$ so the harmonics through the filter give THD at most 5 %; $C = 1/(\\omega_0^2L)$; capacitor peak from the fundamental current times $X_C$.",
+   "answer": "$V_{dc} = 55.5$ V; $L = 5$ mH; $C = 5.07~\\mu$F; THD 4.26 %; $V_{C,max} \\approx 223$ V",
+   "draws": [
+    "Circuit: inverter with series LC filter",
+    "Spectrum: bridge and load harmonics",
+    "Waveform: bridge, load and capacitor voltages"
+   ]
+  },
+  {
+   "id": "2021-22-4(a)",
+   "label": "21-22 4(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "acvc",
+   "subtopic": "Cycloconverters",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=33",
+   "text": "Explain the working principle of a single-phase cycloconverter.",
+   "repeat_of": "2020-21 6(b)",
+   "times": 2,
+   "asked_in": [
+    "21-22 4(a)",
+    "20-21 6(b)"
+   ],
+   "outline": "",
+   "points": "Two phase-controlled converters P and N in antiparallel; P supplies the positive half and N the negative half of the low-frequency output; delay angle varied cycle by cycle so the output follows a slower sine; $f_o = f_s/k$; the converters never conduct together.",
+   "draws": [
+    "Block diagram: single-phase cycloconverter",
+    "Waveform: cycloconverter input and output"
+   ]
+  },
+  {
+   "id": "2020-21-6(b)",
+   "label": "20-21 6(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "acvc",
+   "subtopic": "Cycloconverters",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=58",
+   "text": "What is cyclo-converter? Mention its applications.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "21-22 4(a)",
+    "20-21 6(b)"
+   ],
+   "outline": "",
+   "points": "A direct ac-to-ac frequency changer with no dc link: two phase-controlled converters (P and N) in anti-parallel, each delay angle varied so the output follows a low-frequency sine. Uses: large low-speed motor drives (mills, kilns), ship propulsion, VSCF aircraft power, traction.",
+   "draws": [
+    "Circuit: single-phase cycloconverter",
+    "Waveform: input and output"
+   ]
+  },
+  {
+   "id": "2020-21-6(c)",
+   "label": "20-21 6(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "devices",
+   "subtopic": "TRIAC and BJT",
+   "type": "theory",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=60",
+   "text": "Explain the structure of TRIAC with diagram. Mention the constructional feature of a Power BJT.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "TRIAC: two anti-parallel p-n-p-n structures in one chip with one gate; terminals MT1, MT2, G; conducts both ways, triggered by either gate polarity. Power BJT: vertical n$^+$-p-n$^-$-n$^+$, thick lightly doped drift region for blocking, interdigitated emitter, low current gain.",
+   "draws": [
+    "Diagram: TRIAC layers and symbol",
+    "Diagram: power BJT vertical structure"
+   ]
+  },
+  {
+   "id": "2021-22-1(d)",
+   "label": "21-22 1(d)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "devices",
+   "subtopic": "Comparison",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=17",
+   "text": "Explain why BJT, SCR cannot be operated in parallel, whereas MOSFET's can operate in parallel.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "BJT and SCR on-state drops fall as they heat (negative temperature coefficient): a hotter device hogs current and runs away. MOSFET $R_{DS(on)}$ rises with temperature (positive coefficient): current shifts to cooler devices, so they share; high input impedance eases driving.",
+   "compare": [
+    "BJT or SCR vs MOSFET in parallel: negative temperature coefficient, current hogging vs positive coefficient, automatic sharing"
+   ]
+  },
+  {
+   "id": "2020-21-6(d)",
+   "label": "20-21 6(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "devices",
+   "subtopic": "Comparison",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=62",
+   "text": "Compare the following device in terms of power capacity and switching speed: BJT, MOSFET, GTO, IGBT, MCT",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Power capacity: GTO > MCT > IGBT > BJT > MOSFET. Switching speed: MOSFET > IGBT > MCT > BJT > GTO.",
+   "draws": [
+    "Graph: power capacity against switching frequency"
+   ],
+   "compare": [
+    "BJT vs MOSFET vs GTO vs IGBT vs MCT: power GTO > MCT > IGBT > BJT > MOSFET vs speed MOSFET > IGBT > MCT > BJT > GTO"
+   ]
+  },
+  {
+   "id": "2020-21-7(d)",
+   "label": "20-21 TT1 7(d)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "power",
+   "subtopic": "Nonlinear loads",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=69",
+   "text": "A sinusoidal voltage source of $v(t) = 240\\sqrt{2}\\sin(2\\pi60t)$ V is applied to a nonlinear load, resulting in a nonsinusoidal current which is expressed in Fourier series form as $i(t) = 8\\sin(2\\pi60t) + 4\\sin(4\\pi60t)$ A. Determine (a) the power absorbed by the load, (b) the power factor of the load, (c) the distortion factor of the load current, (d) the total harmonic distortion of the load current, (e) crest factor of the load current.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Only the fundamental carries power: $P = V_{1,rms}I_{1,rms}\\cos\\theta_1$; $I_{rms} = \\sqrt{\\sum I_{n,rms}^2}$; $pf = P/(V_{rms}I_{rms})$; $DF = I_1/I_{rms}$; $THD = I_2/I_1$; crest factor = peak/rms.",
+   "answer": "$P = 1358$ W; $pf = DF = 0.894$; THD = 50 %; CF = 1.64",
+   "draws": [
+    "Waveform: current with its fundamental and second harmonic"
+   ]
+  },
+  {
+   "id": "2020-21-8(c)",
+   "label": "20-21 TT2 8(c)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "dcdc",
+   "subtopic": "Field chopping",
+   "type": "theory",
+   "marks": 2.5,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=76",
+   "text": "Draw the circuit diagram to control the speed of a separately excited dc motor by chopping field current supply. Explain the operation using required equations.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "A chopper on the field supply sets $I_f = \\delta V_s/R_f$; speed $\\omega = (V_a - I_aR_a)/(K_vI_f)$, so a lower duty ratio weakens the field and raises the speed (field weakening, above base speed).",
+   "draws": [
+    "Circuit: field chopper control of a separately excited motor",
+    "Graph: speed against field current"
+   ]
+  },
+  {
+   "id": "2021-22-3(a)",
+   "label": "21-22 3(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "supplies",
+   "subtopic": "Switching regulators",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=25",
+   "text": "Distinguish between DC-DC converters and switching-mode regulators.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "A dc-dc converter changes a dc voltage level by switching, output set by the duty ratio (open loop). A switching-mode regulator is a dc-dc converter plus an output filter and a feedback PWM loop that holds the output constant against input and load changes.",
+   "compare": [
+    "DC-DC converter vs switching-mode regulator: open loop, output varies vs closed loop, regulated output"
+   ]
+  },
+  {
+   "id": "2021-22-3(b)",
+   "label": "21-22 3(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "devices",
+   "subtopic": "Secondary breakdown",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=27",
+   "text": "What is secondary breakdown? Explain why secondary breakdown occur in BJT and Thyristors but not in MOSFETs.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Secondary breakdown: current crowds into a hot spot, local thermal runaway destroys the device at high voltage and current within its average rating. In BJTs and thyristors (bipolar, negative temperature coefficient, current crowding at turn-off); not in MOSFETs ($R_{DS(on)}$ rises with temperature, majority carriers, no crowding).",
+   "draws": [
+    "Graph: safe operating area of a BJT and a MOSFET"
+   ]
+  },
+  {
+   "id": "2021-22-5(b)",
+   "label": "21-22 5(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "dcdc",
+   "subtopic": "Buck-boost",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=42",
+   "text": "The buck-boost circuit has these parameters: $V_s = 24~V$, $D = 0.4$, $R = 5~\\Omega$, $L = 20~\\mu H$, $C = 80~\\mu F$, $f = 100~kHz$. Determine the output voltage and average inductor current.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$V_o = -V_sD/(1 - D)$; $I_L = V_sD/[R(1 - D)^2]$; check continuous: $\\Delta i_L = V_sD/(Lf)$, $I_{min} > 0$.",
+   "answer": "$V_o$ = −16 V; $I_L$ = 5.33 A",
+   "draws": [
+    "Diagram: buck-boost converter and inductor current"
+   ]
+  },
+  {
+   "id": "2021-22-5(d)",
+   "label": "21-22 5(d)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "acvc",
+   "subtopic": "AC voltage controllers",
+   "type": "derivation",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=46",
+   "text": "Describe the operation of a single-phase voltage controller of Fig. 4 with input voltage, output voltage, input current, output current for $\\alpha = 90°$. Also, deduce an expression for output $rms$ voltage. And find its value when input voltage is 120 $V$ ($rms$).",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "$v_o = v_s$ from α to π and π + α to 2π; $V_o^2 = \\frac{2}{2\\pi}\\int_\\alpha^\\pi 2V_s^2\\sin^2\\omega t$; $\\sin^2 = \\frac12(1 - \\cos2x)$; $V_o = V_s[(\\pi - \\alpha + \\frac12\\sin2\\alpha)/\\pi]^{1/2}$; at 90°, 120 V gives 84.85 V.",
+   "method": "Put α = 90° and $V_s$ = 120 V in the rms formula.",
+   "answer": "$V_o$ = 84.85 V",
+   "draws": [
+    "Waveform: supply, gate pulses, output voltage and current at α = 90°"
+   ]
+  },
+  {
+   "id": "2021-22-6(a)",
+   "label": "21-22 6(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "acvc",
+   "subtopic": "AC voltage controllers",
+   "type": "diagram",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=49",
+   "text": "For a three-phase bidirectional AC voltage controller, draw the circuit diagram. Also draw the waveforms for input phase voltages, Thyristor gate pulses, and output phase voltage (for $\\alpha = 60°$).",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Antiparallel pairs $T_1/T_4$, $T_3/T_6$, $T_5/T_2$ in the three lines, Y load without neutral, fired every 60°; at α = 60° two thyristors conduct at a time, so $v_{an,o}$ is pieces of $v_{ab}/2$ and $v_{ac}/2$.",
+   "draws": [
+    "Diagram: three-phase bidirectional ac voltage controller with Y load",
+    "Waveform: phase voltages, gate pulses and output phase voltage at α = 60°"
+   ]
+  },
+  {
+   "id": "2021-22-6(c)",
+   "label": "21-22 6(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "dcdc",
+   "subtopic": "Resonant",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=52",
+   "text": "A parallel resonant DC-DC converter has $V_S = 100~V$, $L_r = 8~\\mu H$, $C_r = 0.32~\\mu F$, $R_L = 10~\\Omega$ and $f_s = 120~kHz$. Determine the output voltage of the converter. Assume the output filter components $L_o$ and $C_o$ produce a ripple-free output current and voltage.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$\\omega_0 = 1/\\sqrt{L_rC_r}$, $Q = R_L/(\\omega_0L_r)$; $X_L = \\omega_sL_r$, $X_C = 1/(\\omega_sC_r)$, $R_e = (\\pi^2/8)R_L$; $V_o = 4V_s/(\\pi^2\\sqrt{(1 - X_L/X_C)^2 + (X_L/R_e)^2})$.",
+   "answer": "$V_o$ ≈ 60.7 V",
+   "draws": [
+    "Diagram: parallel resonant dc-dc converter"
+   ]
+  }
+ ],
+ "formulas": [
+  {
+   "topic": "power",
+   "subtopic": "Distortion",
+   "title": "Rms of a distorted wave",
+   "eq": "$I_{rms}^2 = \\sum_n I_n^2$",
+   "used": [
+    {
+     "label": "20-21 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=11"
+    }
+   ]
+  },
+  {
+   "topic": "power",
+   "subtopic": "Distortion",
+   "title": "**Distortion factor**",
+   "eq": "$DF = \\dfrac{I_1}{I_{rms}}$",
+   "used": [
+    {
+     "label": "20-21 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=11"
+    }
+   ]
+  },
+  {
+   "topic": "power",
+   "subtopic": "Distortion",
+   "title": "**Total harmonic distortion**",
+   "eq": "$THD = \\dfrac{\\sqrt{I_{rms}^2 - I_1^2}}{I_1}$",
+   "used": [
+    {
+     "label": "20-21 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=11"
+    }
+   ]
+  },
+  {
+   "topic": "power",
+   "subtopic": "Distortion",
+   "title": "**DF and THD**",
+   "eq": "$DF = \\sqrt{\\dfrac{1}{1 + THD^2}}$",
+   "used": [
+    {
+     "label": "20-21 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=11"
+    }
+   ]
+  },
+  {
+   "topic": "power",
+   "subtopic": "Distortion",
+   "title": "Power factor",
+   "eq": "$pf = \\dfrac{P}{S} = DF\\cos\\theta_1$",
+   "used": [
+    {
+     "label": "20-21 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=11"
+    }
+   ]
+  },
+  {
+   "topic": "power",
+   "subtopic": "Distortion",
+   "title": "One harmonic only",
+   "eq": "$I_n = THD\\,I_1$",
+   "used": [
+    {
+     "label": "20-21 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=16"
+    }
+   ]
+  },
+  {
+   "topic": "power",
+   "subtopic": "Nonlinear loads",
+   "title": "Crest factor",
+   "eq": "$CF = \\dfrac{I_{peak}}{I_{rms}}$",
+   "used": [
+    {
+     "label": "20-21 7(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=69"
+    }
+   ]
+  },
+  {
+   "topic": "power",
+   "subtopic": "Nonlinear loads",
+   "title": "Power with a sine source",
+   "eq": "$P = V_1I_1\\cos\\theta_1$",
+   "used": [
+    {
+     "label": "20-21 7(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=69"
+    }
+   ]
+  },
+  {
+   "topic": "devices",
+   "subtopic": "Diodes",
+   "title": "Recovery time",
+   "eq": "$t_{rr} = t_a + t_b$",
+   "used": [
+    {
+     "label": "20-21 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=14"
+    }
+   ]
+  },
+  {
+   "topic": "devices",
+   "subtopic": "Diodes",
+   "title": "Peak reverse current",
+   "eq": "$I_{RR} = t_a\\dfrac{di}{dt}$",
+   "used": [
+    {
+     "label": "20-21 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=14"
+    }
+   ]
+  },
+  {
+   "topic": "devices",
+   "subtopic": "Diodes",
+   "title": "**Storage charge**",
+   "eq": "$Q_{RR} \\approx \\dfrac{1}{2}\\dfrac{di}{dt}t_{rr}^2$",
+   "used": [
+    {
+     "label": "20-21 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=15"
+    }
+   ]
+  },
+  {
+   "topic": "devices",
+   "subtopic": "Diodes",
+   "title": "**Peak from the charge**",
+   "eq": "$I_{RR} = \\sqrt{2Q_{RR}\\dfrac{di}{dt}}$",
+   "used": [
+    {
+     "label": "20-21 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=15"
+    }
+   ]
+  },
+  {
+   "topic": "devices",
+   "subtopic": "Thyristors",
+   "title": "**Two-transistor model**",
+   "eq": "$I_A = \\dfrac{\\alpha_2I_G + I_{CBO1} + I_{CBO2}}{1 - (\\alpha_1 + \\alpha_2)}$",
+   "used": [
+    {
+     "label": "21-22 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=11"
+    },
+    {
+     "label": "20-21 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=19"
+    }
+   ]
+  },
+  {
+   "topic": "devices",
+   "subtopic": "Thyristors",
+   "title": "Turn-on condition",
+   "eq": "$\\alpha_1 + \\alpha_2 \\approx 1$",
+   "used": [
+    {
+     "label": "20-21 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=19"
+    }
+   ]
+  },
+  {
+   "topic": "devices",
+   "subtopic": "Thyristors",
+   "title": "Current after firing",
+   "eq": "$i(t) = \\dfrac{V_m\\sin\\alpha}{R}\\left(1 - e^{-tR/L}\\right)$",
+   "used": [
+    {
+     "label": "21-22 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=15"
+    }
+   ]
+  },
+  {
+   "topic": "devices",
+   "subtopic": "Thyristors",
+   "title": "**Gate pulse width**",
+   "eq": "$t_G = t_1 + t_d$, $\\;t_1 = -\\dfrac{L}{R}\\ln\\!\\left(1 - \\dfrac{I_HR}{V_m\\sin\\alpha}\\right)$",
+   "used": [
+    {
+     "label": "21-22 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=15"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Half-wave",
+   "title": "Impedance and angle",
+   "eq": "$Z = \\sqrt{R^2 + (\\omega L)^2},\\;\\theta = \\tan^{-1}\\dfrac{\\omega L}{R}$",
+   "used": [
+    {
+     "label": "20-21 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=21"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Half-wave",
+   "title": "**RL load current**",
+   "eq": "$i = \\dfrac{V_m}{Z}\\sin(\\omega t - \\theta) + Ae^{-\\omega t/\\omega\\tau}$",
+   "used": [
+    {
+     "label": "20-21 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=21"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Half-wave",
+   "title": "Constant",
+   "eq": "$A = -\\dfrac{V_m}{Z}\\sin(\\alpha - \\theta)e^{\\alpha/\\omega\\tau}$",
+   "used": [
+    {
+     "label": "20-21 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=21"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Half-wave",
+   "title": "Average, half-wave",
+   "eq": "$I_o = \\dfrac{1}{2\\pi}\\displaystyle\\int_\\alpha^\\beta i\\,d(\\omega t)$",
+   "used": [
+    {
+     "label": "20-21 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=21"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Half-wave",
+   "title": "Rms, half-wave",
+   "eq": "$I_{rms}^2 = \\dfrac{1}{2\\pi}\\displaystyle\\int_\\alpha^\\beta i^2\\,d(\\omega t)$",
+   "used": [
+    {
+     "label": "20-21 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=21"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Half-wave",
+   "title": "Load power",
+   "eq": "$P = I_{rms}^2R$",
+   "used": [
+    {
+     "label": "20-21 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=21"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Half-wave",
+   "title": "Half-wave output",
+   "eq": "$V_o = \\dfrac{V_m}{2\\pi}(\\cos\\alpha - \\cos\\beta)$",
+   "used": [
+    {
+     "label": "20-21 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=21"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Full-wave",
+   "title": "**Controlled bridge, R load**",
+   "eq": "$V_o = \\dfrac{V_m}{\\pi}(1 + \\cos\\alpha)$",
+   "used": [
+    {
+     "label": "20-21 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=24"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Full-wave",
+   "title": "Rms, controlled bridge",
+   "eq": "$V_{rms} = \\dfrac{V_m}{\\sqrt2}\\sqrt{1 - \\dfrac{\\alpha}{\\pi} + \\dfrac{\\sin2\\alpha}{2\\pi}}$",
+   "used": [
+    {
+     "label": "20-21 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=24"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Full-wave",
+   "title": "Diode bridge",
+   "eq": "$V_o = \\dfrac{2V_m}{\\pi}$",
+   "used": [
+    {
+     "label": "20-21 7(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=68"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Three-phase",
+   "title": "**Diode bridge**",
+   "eq": "$V_o = \\dfrac{3V_m}{\\pi} = 0.955V_m$",
+   "used": [
+    {
+     "label": "20-21 3(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=28"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Three-phase",
+   "title": "**Controlled bridge**",
+   "eq": "$V_o = \\dfrac{3V_m}{\\pi}\\cos\\alpha$",
+   "used": [
+    {
+     "label": "20-21 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=33"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Three-phase",
+   "title": "Harmonics (controlled)",
+   "eq": "$V_n = \\dfrac{3V_m}{\\pi}\\dfrac{2}{n^2 - 1}\\sqrt{\\cos^2\\alpha + n^2\\sin^2\\alpha}$",
+   "used": [
+    {
+     "label": "20-21 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=33"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Three-phase",
+   "title": "Harmonics (diode)",
+   "eq": "$V_n = \\dfrac{2V_o}{n^2 - 1}$",
+   "used": [
+    {
+     "label": "20-21 8(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=77"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Three-phase",
+   "title": "Harmonic current",
+   "eq": "$I_n = \\dfrac{V_n}{\\sqrt{R^2 + (n\\omega L)^2}}$",
+   "used": [
+    {
+     "label": "20-21 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=33"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Three-phase",
+   "title": "Rms load current",
+   "eq": "$I_{rms}^2 = I_o^2 + \\sum_n\\left(\\dfrac{I_n}{\\sqrt2}\\right)^2$",
+   "used": [
+    {
+     "label": "20-21 8(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=77"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Three-phase",
+   "title": "Rms diode current",
+   "eq": "$I_{D,rms} = \\dfrac{I_{rms}}{\\sqrt3}$",
+   "used": [
+    {
+     "label": "20-21 8(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=77"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Three-phase",
+   "title": "Line current",
+   "eq": "$i_a = i_{D1} - i_{D4}$",
+   "used": [
+    {
+     "label": "20-21 3(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=28"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Full-wave",
+   "title": "Square-wave input current",
+   "eq": "$I_{s1} = \\dfrac{4I_a}{\\pi\\sqrt2} = 0.9003\\,I_a$, $\\;I_s = I_a$",
+   "used": [
+    {
+     "label": "21-22 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=19"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Full-wave",
+   "title": "**Harmonic factor**",
+   "eq": "$\\text{HF} = \\sqrt{(I_s/I_{s1})^2 - 1}$",
+   "used": [
+    {
+     "label": "21-22 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=19"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Full-wave",
+   "title": "**Input power factor**",
+   "eq": "$\\text{PF} = \\dfrac{I_{s1}}{I_s}\\cos\\phi_1$",
+   "used": [
+    {
+     "label": "21-22 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=19"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Three-phase",
+   "title": "**Three-phase full converter**",
+   "eq": "$V_{dc} = \\dfrac{3\\sqrt3V_m}{\\pi}\\cos\\alpha$",
+   "used": [
+    {
+     "label": "21-22 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=21"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Three-phase",
+   "title": "RMS output (continuous)",
+   "eq": "$V_{rms} = \\sqrt3V_m\\left[\\tfrac12 + \\tfrac{3\\sqrt3}{4\\pi}\\cos2\\alpha\\right]^{1/2}$",
+   "used": [
+    {
+     "label": "21-22 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=28"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Three-phase",
+   "title": "Thyristor currents",
+   "eq": "$I_A = \\dfrac{I_{dc}}{3}$, $\\;I_R = I_{rms}\\sqrt{\\tfrac26}$",
+   "used": [
+    {
+     "label": "21-22 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=28"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Three-phase",
+   "title": "Efficiency, TUF, PF",
+   "eq": "$\\eta = \\dfrac{V_{dc}I_{dc}}{V_{rms}I_{rms}}$, $\\;\\text{TUF} = \\dfrac{V_{dc}I_{dc}}{3V_sI_s}$, $\\;\\text{PF} = \\dfrac{I_{rms}^2R}{3V_sI_s}$",
+   "used": [
+    {
+     "label": "21-22 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=28"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Half-wave",
+   "title": "Turn-on angle with dc source",
+   "eq": "$\\alpha = \\sin^{-1}\\dfrac{V_{dc}}{V_m}$",
+   "used": [
+    {
+     "label": "21-22 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=35"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Half-wave",
+   "title": "**Current, R-L-E load**",
+   "eq": "$i = \\dfrac{V_m}{Z}\\sin(\\omega t - \\theta) - \\dfrac{V_{dc}}{R} + Ae^{-\\omega t/\\omega\\tau}$",
+   "used": [
+    {
+     "label": "21-22 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=35"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Half-wave",
+   "title": "Powers",
+   "eq": "$P_R = I_{rms}^2R$, $\\;P_{dc} = I_oV_{dc}$, $\\;\\text{pf} = \\dfrac{P_R + P_{dc}}{V_sI_{rms}}$",
+   "used": [
+    {
+     "label": "21-22 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=35"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Full-wave",
+   "title": "Bridge, dc term",
+   "eq": "$V_o = \\dfrac{2V_m}{\\pi}$, $\\;I_o = \\dfrac{V_o}{R}$",
+   "used": [
+    {
+     "label": "21-22 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=37"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Full-wave",
+   "title": "**Bridge harmonics**",
+   "eq": "$V_n = \\dfrac{2V_m}{\\pi}\\left(\\dfrac{1}{n - 1} - \\dfrac{1}{n + 1}\\right)$, $\\;I_n = \\dfrac{V_n}{|R + jn\\omega L|}$",
+   "used": [
+    {
+     "label": "21-22 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=37"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Full-wave",
+   "title": "Ripple, rms",
+   "eq": "$\\Delta i \\approx 2I_2$, $\\;I_{rms} = \\sqrt{I_o^2 + \\sum (I_n/\\sqrt2)^2}$",
+   "used": [
+    {
+     "label": "21-22 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=37"
+    }
+   ]
+  },
+  {
+   "topic": "rectifiers",
+   "subtopic": "Full-wave",
+   "title": "Diode currents",
+   "eq": "$I_{D,avg} = \\dfrac{I_o}{2}$, $\\;I_{D,rms} = \\dfrac{I_{rms}}{\\sqrt2}$",
+   "used": [
+    {
+     "label": "21-22 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=37"
+    }
+   ]
+  },
+  {
+   "topic": "acvc",
+   "subtopic": "AC voltage controllers",
+   "title": "**Single-phase ac controller**",
+   "eq": "$V_o = V_s\\left[\\dfrac1\\pi\\left(\\pi - \\alpha + \\dfrac{\\sin2\\alpha}{2}\\right)\\right]^{1/2}$",
+   "used": [
+    {
+     "label": "21-22 5(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=46"
+    }
+   ]
+  },
+  {
+   "topic": "acvc",
+   "subtopic": "AC voltage controllers",
+   "title": "Three-phase controller output",
+   "eq": "$v_{an,o} = v_{an}$ (3 on), $\\tfrac12v_{ab}$ ($a$, $b$ on), 0 ($a$ off)",
+   "used": [
+    {
+     "label": "21-22 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=49"
+    }
+   ]
+  },
+  {
+   "topic": "dcdc",
+   "subtopic": "Buck",
+   "title": "**Buck output**",
+   "eq": "$V_o = DV_s$",
+   "used": [
+    {
+     "label": "20-21 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=39"
+    }
+   ]
+  },
+  {
+   "topic": "dcdc",
+   "subtopic": "Buck",
+   "title": "Buck ripple current",
+   "eq": "$\\Delta i_L = \\dfrac{V_o(1 - D)}{Lf}$",
+   "used": [
+    {
+     "label": "20-21 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=39"
+    }
+   ]
+  },
+  {
+   "topic": "dcdc",
+   "subtopic": "Buck",
+   "title": "**Diode current**",
+   "eq": "$I_D = (1 - D)I_L$",
+   "used": [
+    {
+     "label": "20-21 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=39"
+    }
+   ]
+  },
+  {
+   "topic": "dcdc",
+   "subtopic": "Buck",
+   "title": "Switch current",
+   "eq": "$I_S = DI_L$",
+   "used": [
+    {
+     "label": "20-21 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=39"
+    }
+   ]
+  },
+  {
+   "topic": "dcdc",
+   "subtopic": "Buck",
+   "title": "Inductor extremes",
+   "eq": "$I_{max,min} = I_L \\pm \\dfrac{\\Delta i_L}{2}$",
+   "used": [
+    {
+     "label": "20-21 8(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=74"
+    }
+   ]
+  },
+  {
+   "topic": "dcdc",
+   "subtopic": "Buck",
+   "title": "**Buck ripple voltage**",
+   "eq": "$\\dfrac{\\Delta V_o}{V_o} = \\dfrac{1 - D}{8LCf^2}$",
+   "used": [
+    {
+     "label": "20-21 8(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=74"
+    }
+   ]
+  },
+  {
+   "topic": "dcdc",
+   "subtopic": "Boost",
+   "title": "**Boost output**",
+   "eq": "$V_o = \\dfrac{V_s}{1 - D}$",
+   "used": [
+    {
+     "label": "20-21 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=42"
+    }
+   ]
+  },
+  {
+   "topic": "dcdc",
+   "subtopic": "Boost",
+   "title": "Boost inductor current",
+   "eq": "$I_L = \\dfrac{V_o^2}{V_sR}$",
+   "used": [
+    {
+     "label": "20-21 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=42"
+    }
+   ]
+  },
+  {
+   "topic": "dcdc",
+   "subtopic": "Boost",
+   "title": "Boost ripple current",
+   "eq": "$\\Delta i_L = \\dfrac{V_sD}{Lf}$",
+   "used": [
+    {
+     "label": "20-21 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=42"
+    }
+   ]
+  },
+  {
+   "topic": "dcdc",
+   "subtopic": "Boost",
+   "title": "**Boost ripple voltage**",
+   "eq": "$\\dfrac{\\Delta V_o}{V_o} = \\dfrac{D}{RCf}$",
+   "used": [
+    {
+     "label": "20-21 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=42"
+    }
+   ]
+  },
+  {
+   "topic": "dcdc",
+   "subtopic": "SEPIC and Cuk",
+   "title": "SEPIC",
+   "eq": "$V_o = V_s\\dfrac{D}{1 - D}$",
+   "used": [
+    {
+     "label": "20-21 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=44"
+    }
+   ]
+  },
+  {
+   "topic": "dcdc",
+   "subtopic": "SEPIC and Cuk",
+   "title": "Cuk",
+   "eq": "$V_o = -V_s\\dfrac{D}{1 - D}$",
+   "used": [
+    {
+     "label": "21-22 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=42"
+    },
+    {
+     "label": "20-21 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=44"
+    }
+   ]
+  },
+  {
+   "topic": "dcdc",
+   "subtopic": "Field chopping",
+   "title": "Field current",
+   "eq": "$I_f = \\dfrac{\\delta V_s}{R_f}$",
+   "used": [
+    {
+     "label": "20-21 8(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=76"
+    }
+   ]
+  },
+  {
+   "topic": "dcdc",
+   "subtopic": "Field chopping",
+   "title": "Armature equation",
+   "eq": "$V_a = E_b + I_aR_a$",
+   "used": [
+    {
+     "label": "20-21 8(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=76"
+    }
+   ]
+  },
+  {
+   "topic": "dcdc",
+   "subtopic": "Field chopping",
+   "title": "**Speed**",
+   "eq": "$\\omega = \\dfrac{V_a - I_aR_a}{K_vI_f}$",
+   "used": [
+    {
+     "label": "20-21 8(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=76"
+    }
+   ]
+  },
+  {
+   "topic": "dcdc",
+   "subtopic": "Buck-boost",
+   "title": "**Inductor current**",
+   "eq": "$I_L = \\dfrac{V_sD}{R(1 - D)^2}$, $\\;\\Delta i_L = \\dfrac{V_sD}{Lf}$",
+   "used": [
+    {
+     "label": "21-22 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=42"
+    }
+   ]
+  },
+  {
+   "topic": "dcdc",
+   "subtopic": "SEPIC and Cuk",
+   "title": "SEPIC, Ćuk output",
+   "eq": "$V_o = \\pm V_s\\dfrac{D}{1 - D}$",
+   "used": [
+    {
+     "label": "21-22 5(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=41"
+    }
+   ]
+  },
+  {
+   "topic": "dcdc",
+   "subtopic": "Resonant",
+   "title": "Resonant frequency, Q",
+   "eq": "$\\omega_0 = \\dfrac{1}{\\sqrt{L_rC_r}}$, $\\;Q = \\dfrac{R_L}{\\omega_0L_r}$",
+   "used": [
+    {
+     "label": "21-22 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=52"
+    }
+   ]
+  },
+  {
+   "topic": "dcdc",
+   "subtopic": "Resonant",
+   "title": "**Parallel resonant output**",
+   "eq": "$V_o = \\dfrac{4V_s}{\\pi^2\\sqrt{(1 - X_L/X_C)^2 + (X_L/R_e)^2}}$",
+   "used": [
+    {
+     "label": "21-22 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=52"
+    }
+   ]
+  },
+  {
+   "topic": "supplies",
+   "subtopic": "Linear regulator",
+   "title": "Linear regulator",
+   "eq": "$V_o = V_{ref}\\left(1 + \\dfrac{R_1}{R_2}\\right)$",
+   "used": [
+    {
+     "label": "20-21 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=37"
+    }
+   ]
+  },
+  {
+   "topic": "supplies",
+   "subtopic": "Linear regulator",
+   "title": "Regulator loss",
+   "eq": "$P_{loss} = (V_s - V_o)I_L,\\;\\eta \\approx \\dfrac{V_o}{V_s}$",
+   "used": [
+    {
+     "label": "20-21 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=37"
+    }
+   ]
+  },
+  {
+   "topic": "inverters",
+   "subtopic": "Square-wave",
+   "title": "Square-wave harmonics",
+   "eq": "$V_n = \\dfrac{4V_{dc}}{n\\pi}$",
+   "used": [
+    {
+     "label": "20-21 5(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=53"
+    }
+   ]
+  },
+  {
+   "topic": "inverters",
+   "subtopic": "Square-wave",
+   "title": "**Square-wave THD**",
+   "eq": "$THD = 48.3~\\%$",
+   "used": [
+    {
+     "label": "20-21 5(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=53"
+    }
+   ]
+  },
+  {
+   "topic": "inverters",
+   "subtopic": "Multilevel",
+   "title": "Cascade output",
+   "eq": "$v_o = v_1 + v_2 + v_3$",
+   "used": [
+    {
+     "label": "20-21 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=47"
+    }
+   ]
+  },
+  {
+   "topic": "inverters",
+   "subtopic": "PWM",
+   "title": "Modulation ratios",
+   "eq": "$m_a = \\dfrac{V_{sine}}{V_{tri}},\\;m_f = \\dfrac{f_{carrier}}{f}$",
+   "used": [
+    {
+     "label": "20-21 5(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=50"
+    }
+   ]
+  },
+  {
+   "topic": "inverters",
+   "subtopic": "PWM",
+   "title": "**PWM fundamental**",
+   "eq": "$V_1 = m_aV_{dc}$",
+   "used": [
+    {
+     "label": "20-21 5(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=50"
+    }
+   ]
+  },
+  {
+   "topic": "inverters",
+   "subtopic": "PWM",
+   "title": "Harmonic current at the carrier",
+   "eq": "$I_n = \\dfrac{V_n}{n\\omega L}$",
+   "used": [
+    {
+     "label": "20-21 5(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=50"
+    }
+   ]
+  },
+  {
+   "topic": "inverters",
+   "subtopic": "Filters",
+   "title": "Resonance",
+   "eq": "$\\omega_0 = \\dfrac{1}{\\sqrt{LC}}$",
+   "used": [
+    {
+     "label": "20-21 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=55"
+    }
+   ]
+  },
+  {
+   "topic": "inverters",
+   "subtopic": "Filters",
+   "title": "**Series filter reactance**",
+   "eq": "$X_n = \\omega_0L\\left(n - \\dfrac{1}{n}\\right)$",
+   "used": [
+    {
+     "label": "20-21 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=55"
+    }
+   ]
+  },
+  {
+   "topic": "inverters",
+   "subtopic": "Filters",
+   "title": "Load harmonic",
+   "eq": "$\\dfrac{V_{o,n}}{V_1} = \\dfrac{1}{n}\\dfrac{R}{\\sqrt{R^2 + X_n^2}}$",
+   "used": [
+    {
+     "label": "20-21 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=55"
+    }
+   ]
+  },
+  {
+   "topic": "inverters",
+   "subtopic": "Filters",
+   "title": "**Capacitor peak**",
+   "eq": "$V_{C,max} \\approx \\dfrac{I_1}{\\omega_0C}$",
+   "used": [
+    {
+     "label": "20-21 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=55"
+    }
+   ]
+  },
+  {
+   "topic": "inverters",
+   "subtopic": "Multilevel",
+   "title": "Cascaded H-bridge levels",
+   "eq": "levels $= 2k + 1$",
+   "used": [
+    {
+     "label": "21-22 5(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2021-22-pack.pdf#page=44"
+    }
+   ]
+  }
+ ]
+}

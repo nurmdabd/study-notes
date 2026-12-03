@@ -1,0 +1,3002 @@
+{
+ "subject": "EEE443",
+ "title": "Power Plant Engineering",
+ "sessions": [
+  "2020-21",
+  "2019-20",
+  "2018-19"
+ ],
+ "topics": [
+  {
+   "id": "sources",
+   "title": "Energy sources",
+   "book": "Mehta Ch. 1, 2",
+   "tier": "Likely",
+   "symbols": []
+  },
+  {
+   "id": "load",
+   "title": "Load curves and factors",
+   "book": "Mehta Ch. 3",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$E$",
+     "meaning": "energy in the day (MWh); energy generated in a year (kWh); energy in the period (kWh)"
+    },
+    {
+     "symbol": "$P_k$",
+     "meaning": "load in period $k$ (MW)"
+    },
+    {
+     "symbol": "$t_k$",
+     "meaning": "length of period $k$ (h)"
+    },
+    {
+     "symbol": "$P_{av}$",
+     "meaning": "average load (MW)"
+    },
+    {
+     "symbol": "$P_{max}$",
+     "meaning": "maximum demand on the station (kW)"
+    },
+    {
+     "symbol": "$t$",
+     "meaning": "hours in the period (8760 for a year, 24 for a day)"
+    },
+    {
+     "symbol": "$t_{op}$",
+     "meaning": "hours the station works in the year (h); hours in operation in the year (h); hours the plant was in operation"
+    },
+    {
+     "symbol": "$C$",
+     "meaning": "installed capacity (kW); plant capacity (rated)"
+    },
+    {
+     "symbol": "$t_{off}$",
+     "meaning": "hours idle in the year (h)"
+    },
+    {
+     "symbol": "$P_{max,i}$",
+     "meaning": "maximum demand of consumer group $i$"
+    },
+    {
+     "symbol": "$E_{sched}$",
+     "meaning": "energy at full load in the hours the plant ran (kWh)"
+    }
+   ]
+  },
+  {
+   "id": "econ",
+   "title": "Economics of generation",
+   "book": "Mehta Ch. 4",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$D$",
+     "meaning": "depreciation per year (Tk)"
+    },
+    {
+     "symbol": "$P$",
+     "meaning": "initial cost (Tk)"
+    },
+    {
+     "symbol": "$S$",
+     "meaning": "salvage value (Tk)"
+    },
+    {
+     "symbol": "$n$",
+     "meaning": "useful life (years)"
+    },
+    {
+     "symbol": "$A$",
+     "meaning": "fixed cost"
+    },
+    {
+     "symbol": "$B$",
+     "meaning": "semi-fixed cost per kW of maximum demand"
+    },
+    {
+     "symbol": "$C$",
+     "meaning": "running cost per kWh; plant capacity (kW)"
+    },
+    {
+     "symbol": "$E$",
+     "meaning": "energy generated in a year (kWh)"
+    },
+    {
+     "symbol": "$K$",
+     "meaning": "capital cost"
+    },
+    {
+     "symbol": "$i$, $d$",
+     "meaning": "interest and depreciation rates"
+    },
+    {
+     "symbol": "$W$",
+     "meaning": "wages, taxes"
+    },
+    {
+     "symbol": "$r$",
+     "meaning": "fraction of the value left, charged each year"
+    },
+    {
+     "symbol": "$q$",
+     "meaning": "annual deposit"
+    },
+    {
+     "symbol": "$i$",
+     "meaning": "interest rate"
+    }
+   ]
+  },
+  {
+   "id": "tariff",
+   "title": "Tariffs",
+   "book": "Mehta Ch. 5",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$a$",
+     "meaning": "charge per kW of maximum demand per year; Tk per kW connected"
+    },
+    {
+     "symbol": "$b$",
+     "meaning": "charge per kWh; energy charge (Tk per kWh); Tk per kWh"
+    },
+    {
+     "symbol": "$P_{max}$",
+     "meaning": "station maximum demand (kW)"
+    },
+    {
+     "symbol": "$E$",
+     "meaning": "kWh generated per year; energy generated (kWh)"
+    },
+    {
+     "symbol": "$b_1$",
+     "meaning": "cost per kWh sent into a stage"
+    },
+    {
+     "symbol": "$b_2$",
+     "meaning": "cost per kWh coming out"
+    },
+    {
+     "symbol": "$\\eta$",
+     "meaning": "efficiency of the stage"
+    },
+    {
+     "symbol": "$E_{sold}$",
+     "meaning": "kWh reaching consumers"
+    },
+    {
+     "symbol": "$P_{max,i}$",
+     "meaning": "maximum demand of consumer $i$ (kW)"
+    },
+    {
+     "symbol": "$\\phi$",
+     "meaning": "angle between voltage and current"
+    },
+    {
+     "symbol": "$P$",
+     "meaning": "active power (kW)"
+    },
+    {
+     "symbol": "$S$",
+     "meaning": "apparent power (kVA)"
+    },
+    {
+     "symbol": "$Q$",
+     "meaning": "reactive power (kVAR)"
+    },
+    {
+     "symbol": "$A$",
+     "meaning": "demand charge (Tk per kW per year)"
+    },
+    {
+     "symbol": "$B$",
+     "meaning": "energy charge (Tk per kWh)"
+    },
+    {
+     "symbol": "$E_{gen}$",
+     "meaning": "energy generated (kWh)"
+    }
+   ]
+  },
+  {
+   "id": "sharing",
+   "title": "Economic load sharing",
+   "book": "Nag Ch. 1; Mehta Ch. 3",
+   "tier": "Likely",
+   "symbols": [
+    {
+     "symbol": "$P_1$, $P_2$",
+     "meaning": "loads on the two alternators (MW); outputs of units 1 and 2 (MW); load before and after the move (MW)"
+    },
+    {
+     "symbol": "$P$",
+     "meaning": "total load, fixed (MW) (here, not one unit's output); output of the unit (MW)"
+    },
+    {
+     "symbol": "$I_1$, $I_2$",
+     "meaning": "fuel inputs per hour of the two units; heat inputs of units 1 and 2 (kcal/h)"
+    },
+    {
+     "symbol": "$\\lambda$",
+     "meaning": "common incremental rate"
+    },
+    {
+     "symbol": "$I$",
+     "meaning": "heat input (kcal/h)"
+    },
+    {
+     "symbol": "$F$",
+     "meaning": "fuel cost (Tk/h)"
+    },
+    {
+     "symbol": "$P_i$",
+     "meaning": "output of unit $i$ (MW)"
+    },
+    {
+     "symbol": "$P_A$",
+     "meaning": "load on unit A (MW)"
+    },
+    {
+     "symbol": "$a_A$, $b_A$",
+     "meaning": "slope and intercept of unit A's incremental cost"
+    },
+    {
+     "symbol": "$a_B$, $b_B$",
+     "meaning": "the same for unit B"
+    },
+    {
+     "symbol": "$\\Delta F$",
+     "meaning": "change of fuel cost (Tk/h)"
+    },
+    {
+     "symbol": "$a$, $b$",
+     "meaning": "slope and intercept of the incremental-cost line"
+    }
+   ]
+  },
+  {
+   "id": "fuels",
+   "title": "Fuels and handling",
+   "book": "Nag Ch. 4, 5",
+   "tier": "Must know",
+   "symbols": []
+  },
+  {
+   "id": "steam",
+   "title": "Steam power plant",
+   "book": "Nag Ch. 6, 8",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$\\rho_a$",
+     "meaning": "density of outside air (kg/m$^3$)"
+    },
+    {
+     "symbol": "$T_a$",
+     "meaning": "absolute air temperature (K)"
+    },
+    {
+     "symbol": "$\\rho_g$",
+     "meaning": "density of flue gas (kg/m$^3$)"
+    },
+    {
+     "symbol": "$T_g$",
+     "meaning": "mean absolute gas temperature (K)"
+    },
+    {
+     "symbol": "$m$",
+     "meaning": "air supplied per kg of fuel (kg)"
+    },
+    {
+     "symbol": "$h_w$",
+     "meaning": "draught (mm of water)"
+    },
+    {
+     "symbol": "$H$",
+     "meaning": "chimney height (m)"
+    },
+    {
+     "symbol": "$Q_{in}$",
+     "meaning": "heat from the coal (kcal/h)"
+    },
+    {
+     "symbol": "$m_f$",
+     "meaning": "coal burnt (kg/h)"
+    },
+    {
+     "symbol": "$C$",
+     "meaning": "calorific value (kcal/kg)"
+    },
+    {
+     "symbol": "$\\eta_{boiler}$",
+     "meaning": "boiler efficiency"
+    },
+    {
+     "symbol": "$m_w$",
+     "meaning": "steam (water) per hour (kg/h)"
+    },
+    {
+     "symbol": "$h$",
+     "meaning": "enthalpy of the steam (kcal/kg)"
+    },
+    {
+     "symbol": "$h_f$",
+     "meaning": "enthalpy of the water entering the boiler (kcal/kg)"
+    },
+    {
+     "symbol": "$\\eta_{eco}$",
+     "meaning": "economiser efficiency"
+    },
+    {
+     "symbol": "$c_w$",
+     "meaning": "specific heat of water (kcal/kg °C)"
+    },
+    {
+     "symbol": "$t_1$, $t_2$",
+     "meaning": "water temperature in and out (°C)"
+    },
+    {
+     "symbol": "$m_g$, $c_{pg}$",
+     "meaning": "flue-gas mass (kg/h) and specific heat (kcal/kg °C)"
+    },
+    {
+     "symbol": "$t_g$",
+     "meaning": "temperature of the gas entering (°C)"
+    },
+    {
+     "symbol": "$t_a$",
+     "meaning": "atmospheric temperature (°C)"
+    },
+    {
+     "symbol": "$\\eta_{plant}$",
+     "meaning": "efficiency of boiler and economiser together"
+    },
+    {
+     "symbol": "$\\Delta t_g$",
+     "meaning": "fall of the gas temperature (°C)"
+    }
+   ]
+  },
+  {
+   "id": "turbines",
+   "title": "Steam turbines",
+   "book": "Nag Ch. 7",
+   "tier": "Less often",
+   "symbols": []
+  },
+  {
+   "id": "diesel",
+   "title": "Diesel power plants",
+   "book": "Raja Ch. 8; Nag Ch. 11",
+   "tier": "Less often",
+   "symbols": []
+  },
+  {
+   "id": "gasturbine",
+   "title": "Gas turbine plants",
+   "book": "Nag Ch. 11; Raja Ch. 9",
+   "tier": "Less often",
+   "symbols": []
+  },
+  {
+   "id": "combined",
+   "title": "Combined cycle plants",
+   "book": "Nag Ch. 3",
+   "tier": "Likely",
+   "symbols": []
+  },
+  {
+   "id": "hydro",
+   "title": "Hydro plants",
+   "book": "Nag Ch. 10; Mehta Ch. 2",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$V$",
+     "meaning": "water reaching the reservoir per year (m$^3$)"
+    },
+    {
+     "symbol": "$K$",
+     "meaning": "run-off fraction, the yield factor"
+    },
+    {
+     "symbol": "$R$",
+     "meaning": "annual rainfall (m)"
+    },
+    {
+     "symbol": "$A$",
+     "meaning": "catchment area (m$^2$)"
+    },
+    {
+     "symbol": "$P$",
+     "meaning": "electrical power (W); electrical output (W); power of the water (W)"
+    },
+    {
+     "symbol": "$\\rho$",
+     "meaning": "density of water (1000 kg/m$^3$)"
+    },
+    {
+     "symbol": "$g$",
+     "meaning": "gravitational acceleration (9.81 m/s$^2$)"
+    },
+    {
+     "symbol": "$Q$",
+     "meaning": "flow, $V/(8760 \\times 3600)$ (m$^3$/s)"
+    },
+    {
+     "symbol": "$H$",
+     "meaning": "effective head (m)"
+    },
+    {
+     "symbol": "$\\eta$",
+     "meaning": "overall efficiency"
+    },
+    {
+     "symbol": "$C$",
+     "meaning": "capacity, taken equal to the maximum demand (W)"
+    },
+    {
+     "symbol": "$P_{av}$",
+     "meaning": "average power (W)"
+    },
+    {
+     "symbol": "$\\Delta p$",
+     "meaning": "pressure rise on a sudden stop (Pa)"
+    },
+    {
+     "symbol": "$c$",
+     "meaning": "speed of the pressure wave in the pipe (m/s)"
+    },
+    {
+     "symbol": "$\\Delta v$",
+     "meaning": "change of water velocity (m/s)"
+    }
+   ]
+  },
+  {
+   "id": "nuclear",
+   "title": "Nuclear plants",
+   "book": "Nag Ch. 9; Mehta Ch. 2",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$N$",
+     "meaning": "number of U-235 atoms"
+    },
+    {
+     "symbol": "$m$",
+     "meaning": "mass of fuel (kg)"
+    },
+    {
+     "symbol": "$N_A$",
+     "meaning": "Avogadro's number ($6.023 \\times 10^{26}$ per kmol)"
+    },
+    {
+     "symbol": "$E$",
+     "meaning": "energy (J; fission energy (J); energy released (J)"
+    },
+    {
+     "symbol": "$k$",
+     "meaning": "multiplication factor"
+    },
+    {
+     "symbol": "$A$",
+     "meaning": "atomic mass (235 kg/kmol for U-235)"
+    },
+    {
+     "symbol": "$E_f$",
+     "meaning": "energy per fission (200 MeV = $3.204 \\times 10^{-11}$ J)"
+    },
+    {
+     "symbol": "$P$",
+     "meaning": "thermal power (W)"
+    },
+    {
+     "symbol": "$t$",
+     "meaning": "time to use the fuel (s)"
+    },
+    {
+     "symbol": "$\\Delta m$",
+     "meaning": "mass defect (kg)"
+    },
+    {
+     "symbol": "$c$",
+     "meaning": "speed of light ($3 \\times 10^{8}$ m/s)"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "2019-20-5(a)",
+   "label": "19-20 5(a)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "sources",
+   "subtopic": "Conventional and renewable",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=39",
+   "text": "Write a comparison between conventional & non-conventional sources of energy. Also, explain why renewable energy is getting popular nowadays.",
+   "repeat_of": "2018-19 1(a)",
+   "times": 2,
+   "asked_in": [
+    "19-20 5(a)",
+    "18-19 1(a)"
+   ],
+   "outline": "",
+   "points": "Conventional: coal, oil, gas, nuclear, large hydro; non-renewable, polluting, fuel cost, mature, continuous. Non-conventional: solar, wind, biomass, geothermal, tidal; renewable, clean, no fuel cost, costly per kW, intermittent. Renewables grow: fossil fuels running out, climate, falling costs, remote supply, policy, cheaper storage.",
+   "compare": [
+    "Conventional vs non-conventional sources: non-renewable, polluting, continuous vs renewable, clean, intermittent"
+   ]
+  },
+  {
+   "id": "2018-19-1(a)",
+   "label": "18-19 1(a)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "sources",
+   "subtopic": "Conventional and renewable",
+   "type": "theory",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=12",
+   "text": "What are conventional & non-conventional sources of energy? Which non-conventional sources of energy are significant nowadays for power generation also explain why?",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "19-20 5(a)",
+    "18-19 1(a)"
+   ],
+   "outline": "",
+   "points": "Conventional: coal, oil, gas, nuclear, large hydro; long used, mostly non-renewable, polluting. Non-conventional: solar, wind, biomass, geothermal, tidal, small hydro, fuel cells; newer, renewable, clean. Significant now: solar and wind (plus biomass, small hydro) because fossil fuels run out, climate, costs at grid parity, remote supply, policy, cheaper storage.",
+   "compare": [
+    "Conventional vs non-conventional sources: non-renewable, polluting, continuous vs renewable, clean, intermittent"
+   ]
+  },
+  {
+   "id": "2020-21-1(b)",
+   "label": "20-21 1(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "fuels",
+   "subtopic": "Characteristics",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=12",
+   "text": "Briefly discuss the characteristics of fuels.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Calorific value, moisture, volatile matter, fixed carbon, ash, sulphur, ignition temperature, ease of handling and storage, cost and availability."
+  },
+  {
+   "id": "2019-20-1(b)",
+   "label": "19-20 1(b)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "fuels",
+   "subtopic": "Characteristics",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=13",
+   "text": "Write down the advantages of Gaseous fuels over solid fuels.",
+   "repeat_of": "2018-19 1(b)",
+   "times": 2,
+   "asked_in": [
+    "19-20 1(b)",
+    "18-19 1(b)"
+   ],
+   "outline": "",
+   "points": "Gaseous fuels burn completely with little excess air, give higher efficiency, leave no ash or clinker, burn clean and smokeless, are controlled instantly by a valve, travel by pipeline without coal handling or storage, can be preheated, need a smaller furnace.",
+   "compare": [
+    "Gaseous vs solid fuel: mixes with air, complete burning, no ash vs burns on the surface, more excess air, ash and clinker"
+   ]
+  },
+  {
+   "id": "2019-20-2(b)",
+   "label": "19-20 2(b)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "fuels",
+   "subtopic": "Characteristics",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=18",
+   "text": "Discuss the requirements of fuel for electricity generation.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "High calorific value; low moisture, ash and sulphur; moderate volatile matter and ignition temperature; complete burning and easy control; easy transport, handling and storage; low cost and assured supply; little pollution."
+  },
+  {
+   "id": "2018-19-1(b)",
+   "label": "18-19 1(b)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "fuels",
+   "subtopic": "Characteristics",
+   "type": "theory",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=13",
+   "text": "What are the various advantages of liquid fuels and gaseous fuels over solid fuels?",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "19-20 1(b)",
+    "18-19 1(b)"
+   ],
+   "outline": "",
+   "points": "Higher calorific value, complete burning with little excess air, no ash or clinker, instant control, pipeline handling, smokeless, less storage and no deterioration, smaller furnace, preheating.",
+   "compare": [
+    "Liquid and gaseous vs solid fuel: atomised or mixed with air, no ash, valve control vs surface burning, ash, more excess air"
+   ]
+  },
+  {
+   "id": "2018-19-1(c)",
+   "label": "18-19 1(c)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "fuels",
+   "subtopic": "Coal rank and grade",
+   "type": "theory",
+   "marks": 9.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=15",
+   "text": "Write short notes on the ranking and grading of coal. Coal of grade written as 6-10 cm, 500-A8-F24 S1.7. What does it mean?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Rank = degree of coalification: peat, lignite, sub-bituminous, bituminous, anthracite; fixed carbon rises, moisture and volatiles fall. Grade = quality of a supply: size, heating value, ash A, ash fusion temperature F (hundreds of °F), sulphur S. 6-10 cm, 500-A8-F24 S1.7: lumps 6-10 cm, heating value figure 500 (as printed), 8 % ash, 2400 °F, 1.7 % sulphur.",
+   "draws": [
+    "Graph: fixed carbon and moisture of the coal ranks"
+   ],
+   "compare": [
+    "Rank vs grade of coal: kind of coal (age, carbon) vs quality of a supply (size, CV, ash, sulphur)"
+   ]
+  },
+  {
+   "id": "2018-19-2(a)",
+   "label": "18-19 2(a)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "hydro",
+   "subtopic": "Layout",
+   "type": "theory",
+   "marks": 13.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=18",
+   "text": "Draw the schematic arrangement of a hydroelectric power station and explain the working principle briefly.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Dam and reservoir (store water, head), spillway (floods), headworks and valve house (intake, gates), surge tank (water hammer), penstock, turbine and alternator in the power house, draft tube and tail race. Potential energy → kinetic → mechanical → electrical; $P = \\rho g Q H \\eta$.",
+   "draws": [
+    "Diagram: schematic arrangement of a hydroelectric power station"
+   ]
+  },
+  {
+   "id": "2020-21-2(c)",
+   "label": "20-21 2(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "sharing",
+   "subtopic": "Incremental rates",
+   "type": "derivation",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=19",
+   "text": "Show that for the economic load sharing, the incremental heat rates are equal.",
+   "repeat_of": "2018-19 2(b)",
+   "times": 2,
+   "asked_in": [
+    "20-21 2(c)",
+    "18-19 2(b)"
+   ],
+   "outline": "Total input $I = I_1 + I_2$ with $P_1 + P_2$ fixed, so $dP_2 = -dP_1$; minimum: $dI = 0$; gives $dI_1/dP_1 = dI_2/dP_2$; second derivative positive; any pair of $n$ units, so all equal $\\lambda$.",
+   "draws": [
+    "Graph: incremental cost curves meeting at the economic loading"
+   ]
+  },
+  {
+   "id": "2018-19-2(b)",
+   "label": "18-19 2(b)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "sharing",
+   "subtopic": "Incremental rates",
+   "type": "derivation",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=20",
+   "text": "Prove that, for economic load sharing between two alternators of a power station, the incremental rates of the two alternators are equal.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "20-21 2(c)",
+    "18-19 2(b)"
+   ],
+   "outline": "Total input $I = I_1 + I_2$ with $P_1 + P_2 = P$ fixed, so $dP_2 = -dP_1$; minimum: $dI/dP_1 = 0$; chain rule gives $dI_1/dP_1 = dI_2/dP_2$; second derivative positive; any pair of $n$ units, so all equal $\\lambda$.",
+   "draws": [
+    "Graph: incremental rate curves meeting at λ"
+   ]
+  },
+  {
+   "id": "2018-19-2(c)",
+   "label": "18-19 2(c)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "load",
+   "subtopic": "Load curves",
+   "type": "numerical",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=22",
+   "text": "A power station has to supply load as follows: (i) Draw the load curve. (ii) Draw a load-duration curve. (iii) Choose suitable generating units to supply the load. (iv) Calculate load factor. (v) Calculate plant capacity.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Energy = sum of load × hours; sort the loads for the load-duration curve; average = energy/24; LF = average/maximum; choose units whose combinations fit each load level, plus a standby of the largest size.",
+   "answer": "1540 MWh/day; units 50 + 30 + 20 MW + 50 MW standby; LF 64.17 %; plant capacity 150 MW",
+   "draws": [
+    "Graph: daily load curve with the units in service",
+    "Graph: load-duration curve"
+   ]
+  },
+  {
+   "id": "2018-19-3(a)",
+   "label": "18-19 3(a)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "load",
+   "subtopic": "Choice of units",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=25",
+   "text": "Explain how load curves help in the selection of size and number of generating units.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Maximum demand fixes total capacity (+15-20 % for growth); base load fixes a continuously running unit; load levels and durations fix the number and different sizes so each runs near full load; operating schedule; a spare unit; not too many small units.",
+   "draws": [
+    "Graph: units fitted under a load curve"
+   ]
+  },
+  {
+   "id": "2020-21-2(b)",
+   "label": "20-21 2(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "load",
+   "subtopic": "Variable load",
+   "type": "theory",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=18",
+   "text": "Why is the load on a power station variable? What are the effects of variable load on the operation of the power station?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Consumers switch loads at will, by time of day, season and weather. Effects: extra (often idle) capacity, higher cost per kWh, varying efficiency, complex operation, stresses on the plant."
+  },
+  {
+   "id": "2018-19-3(b)",
+   "label": "18-19 3(b)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "load",
+   "subtopic": "Variable load",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=26",
+   "text": "Why is the load on a power station variable? What are the effects of variable load on the operation of the power station?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Consumers switch loads at will (time of day, week, season, weather). Effects: extra equipment to follow load, higher cost per kWh (idle capacity), lower part-load efficiency, complex operation, thermal stress and wear."
+  },
+  {
+   "id": "2020-21-2(a)",
+   "label": "20-21 2(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "load",
+   "subtopic": "Factors",
+   "type": "theory",
+   "marks": 3.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=17",
+   "text": "What is the importance of load factor and diversity factor?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "A high load factor spreads the fixed cost of a plant built for the maximum demand over more kWh; a high diversity factor lets a smaller plant serve the same consumers; both lower the cost per kWh.",
+   "draws": [
+    "Graph: load factor, average against maximum demand",
+    "Graph: three consumers peaking at different times"
+   ],
+   "compare": [
+    "Load factor vs diversity factor: average load / maximum demand, at most 1 vs sum of individual maxima / system maximum, at least 1"
+   ]
+  },
+  {
+   "id": "2020-21-4(a)",
+   "label": "20-21 4(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "load",
+   "subtopic": "Factors",
+   "type": "theory",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=32",
+   "text": "Define plant use factor and plant utility factor.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Plant use factor = energy generated / (plant capacity × hours in operation). Plant utility (utilisation) factor = maximum demand / rated plant capacity.",
+   "compare": [
+    "Plant use factor vs plant utilisation factor: energy over capacity × operating hours vs maximum demand over rated capacity"
+   ]
+  },
+  {
+   "id": "2020-21-4(c)",
+   "label": "20-21 4(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "load",
+   "subtopic": "Factors",
+   "type": "numerical",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=34",
+   "text": "A generating station has a maximum demand of 20 MW, a load factor of 60%, a plant capacity factor of 48% and a plant use factor of 80%. Find: (i) The daily energy produced (ii) The reserve capacity of the plant (iii) The maximum energy that could be produced daily if the plant was running all the time (iv) The maximum energy that could be produced daily if the plant was running fully loaded and operating as per schedule.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Energy = maximum demand × load factor × 24 h; plant capacity = average load / capacity factor; reserve = capacity − maximum demand; hours in use from the use factor.",
+   "answer": "288 MWh/day; reserve 5 MW; 600 MWh/day at full load all day; 360 MWh/day in the 14.4 h scheduled",
+   "draws": [
+    "Diagram: maximum demand, average load and capacity linked by the factors"
+   ]
+  },
+  {
+   "id": "2019-20-1(a)",
+   "label": "19-20 1(a)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "load",
+   "subtopic": "Factors",
+   "type": "numerical",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=10",
+   "text": "A central power station has annual factors as follows: Load Factor = 60%, Capacity Factor = 40% and Use Factor = 45%. The power station has a maximum demand of 15,000 kW. Determine the following:",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Average load = load factor × maximum demand; energy = average × 8760 h; plant capacity = average / capacity factor; reserve = capacity − maximum demand; hours in operation = energy / (use factor × capacity); hours idle = 8760 − hours in operation.",
+   "answer": "78.84 × $10^6$ kWh; reserve 7500 kW; 973.3 h not in service",
+   "draws": [
+    "Graph: plant capacity, maximum demand and average load compared"
+   ]
+  },
+  {
+   "id": "2019-20-6(e)",
+   "label": "19-20 6(e)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "load",
+   "subtopic": "Factors",
+   "type": "numerical",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=52",
+   "text": "A hydropower plant will be used as a peak load plant at an annual load factor of 30%. The electrical energy obtained during the year is $750\\times10^{5}$ kWh. Determine the maximum demand. If the plant capacity factor is 24%, find the reserve capacity of the plant.",
+   "repeat_of": "2018-19 6(b)",
+   "times": 2,
+   "asked_in": [
+    "19-20 6(e)",
+    "18-19 6(b)"
+   ],
+   "outline": "",
+   "method": "Average load = energy / 8760; maximum demand = average / load factor; capacity = average / capacity factor; reserve = capacity − maximum demand.",
+   "answer": "maximum demand 28 539 kW; reserve 7135 kW"
+  },
+  {
+   "id": "2018-19-3(c)",
+   "label": "18-19 3(c)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "load",
+   "subtopic": "Factors",
+   "type": "numerical",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=27",
+   "text": "A base load station with a capacity of 18 MW and a standby station with a capacity of 20 MW share a common load. Find the annual load factors and plant capacity factors of two power stations from the following data:",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Standby: LF = energy/(peak × hours of use), CF = energy/(capacity × 8760); base: maximum demand = capacity and runs all year, so LF = CF = energy/(capacity × 8760).",
+   "answer": "standby LF 28 %, CF 4.2 %; base LF = CF = 64.3 %"
+  },
+  {
+   "id": "2018-19-6(b)",
+   "label": "18-19 6(b)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "load",
+   "subtopic": "Factors",
+   "type": "numerical",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=48",
+   "text": "A hydropower plant will be used as a peak load plant at an annual load factor of 30%. The electrical energy obtained during the year is $750\\times10^{5}$ kWh. Determine the maximum demand. If the plant capacity factor is 24%, find the reserve capacity of the plant.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "19-20 6(e)",
+    "18-19 6(b)"
+   ],
+   "outline": "",
+   "method": "Average = energy/8760; maximum demand = average/LF; capacity = average/CF; reserve = capacity − maximum demand.",
+   "answer": "maximum demand 28 539 kW; reserve 7135 kW"
+  },
+  {
+   "id": "2018-19-3(d)",
+   "label": "18-19 3(d)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "steam",
+   "subtopic": "Chimney and draught",
+   "type": "derivation",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=29",
+   "text": "Name the different types of chimneys used. Derive an expression for the height of the chimney",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "Types: brick, steel (self-supporting, guyed), RCC. $\\rho_a = 353/T_a$; gas: $(m+1)$ kg in the volume of $m$ kg air, $\\rho_g = (353/T_g)(m+1)/m$; $\\Delta p = gH(\\rho_a - \\rho_g)$; in mm of water $h_w = 353H[1/T_a - (m+1)/(mT_g)]$; solve for $H$.",
+   "draws": [
+    "Diagram: hot gas column in the chimney and cold air column outside"
+   ]
+  },
+  {
+   "id": "2019-20-4(b)",
+   "label": "19-20 4(b)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "load",
+   "subtopic": "Plant design",
+   "type": "theory",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=35",
+   "text": "Mention the factors that are considered for designing a power station.",
+   "repeat_of": "2018-19 4(a)",
+   "times": 2,
+   "asked_in": [
+    "19-20 4(b)",
+    "18-19 4(a)"
+   ],
+   "outline": "",
+   "points": "Load (maximum demand, load curve, growth), type of plant, number and size of units with reserve, site, capital and running cost, efficiency and reliability, flexibility, environment and safety, room for extension."
+  },
+  {
+   "id": "2018-19-4(a)",
+   "label": "18-19 4(a)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "load",
+   "subtopic": "Plant design",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=33",
+   "text": "Mention the requirement to design a power station",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "19-20 4(b)",
+    "18-19 4(a)"
+   ],
+   "outline": "",
+   "points": "Knowledge of the load, proper type of plant, number and size of units with a spare, good site, low capital and running cost, efficiency and reliability, flexibility, safety and environment, simple operation and room for extension."
+  },
+  {
+   "id": "2018-19-4(b)",
+   "label": "18-19 4(b)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "diesel",
+   "subtopic": "Cooling",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=34",
+   "text": "What are the different methods of cooling diesel engines? Explain the water-cooling method.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Air cooling (fins, fan) for small engines; liquid cooling: open, natural circulation (thermo-siphon), forced circulation, evaporative. Forced water cooling: pump drives water through the cylinder jackets; thermostat keeps it from the radiator until about 85 °C; radiator and fan or cooling tower cool it.",
+   "draws": [
+    "Diagram: forced-circulation water cooling system"
+   ],
+   "compare": [
+    "Air vs water cooling: fins and fan, small engines vs jackets, pump and radiator, large engines"
+   ]
+  },
+  {
+   "id": "2018-19-4(c)",
+   "label": "18-19 4(c)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "gasturbine",
+   "subtopic": "Open cycle",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=36",
+   "text": "What are the essential components of a simple open-cycle gas turbine plant? How do intercooling and regeneration help improve the plant's thermal efficiency?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Components: compressor, combustion chamber, turbine, generator, starting motor. Intercooling between compressor stages cuts compressor work and raises net work. Regeneration heats the compressed air with the exhaust, saving fuel for the same work; together they raise the thermal efficiency.",
+   "draws": [
+    "Diagram: gas turbine with intercooler and regenerator"
+   ]
+  },
+  {
+   "id": "2018-19-7(c)",
+   "label": "18-19 TT1 7(c)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "gasturbine",
+   "subtopic": "Open cycle",
+   "type": "theory",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=54",
+   "text": "Why hot gas at high pressure and not hot gas at atmospheric pressure is used in gas turbine power plants?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Turbine work comes from expansion from high to low pressure; hot gas at atmospheric pressure has no pressure drop and gives no work; compress first, then heat, so turbine work far exceeds compressor work."
+  },
+  {
+   "id": "2020-21-5(d)",
+   "label": "20-21 5(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "tariff",
+   "subtopic": "Two-part",
+   "type": "numerical",
+   "marks": 9.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=43",
+   "text": "An electric supply company having a maximum load of 50 MW generates $18\\times10^7$ units per annum and the supply consumers have an aggregate demand of 75 MW. The annual expenses including capital charges are: For fuel = Taka 90 lakhs. Fixed charges concerning generation = Taka 28 lakhs. Fixed charges concerning transmission and distribution = Taka 32 lakhs. Assuming 90% of the fuel cost is essential to running charges and the loss in transmission and distribution as 15% of KWh generated, deduce a two part tariff to find the actual cost of supply to the consumers.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Split the costs into running (per kWh) and fixed (per kW); kWh sold after losses; running cost / kWh sold; fixed cost / aggregate demand gives Tk per kW.",
+   "answer": "Tk 92 per kW per year + 5.29 paisa per kWh",
+   "draws": [
+    "Diagram: annual cost split into running and fixed charges"
+   ]
+  },
+  {
+   "id": "2019-20-4(a)",
+   "label": "19-20 4(a)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "tariff",
+   "subtopic": "Two-part",
+   "type": "numerical",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=32",
+   "text": "The annual cost of operating a 15,000 KW thermal power stations are as follows: Cost of Plant = 900 taka per KW, Interest, insurance taxes on plant = 5%, Depreciation = 5%, Cost of primary distribution system = 500,000 taka, Interest, insurance, taxes and depreciation on primary distribution system = 5%, Cost of secondary distribution system = 900,000 taka, Interest, taxes, insurance and depreciation on secondary distribution system = 5%, Maintenance of secondary distribution system = 180,000. Plant Maintenance cost (i) Fixed Cost = 30,000 taka (ii) Variable Cost = 40,000 taka",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Sort the costs into fixed (interest, depreciation, insurance, taxes, fixed maintenance, dividend) and running (fuel, variable maintenance, operating); kWh sold = maximum demand × load factor × 8760 × (1 − loss); aggregate demand = diversity factor × maximum demand; fixed / aggregate demand and running / kWh sold.",
+   "answer": "Tk 125.24 per kW per year + 3.16 paisa per kWh",
+   "draws": [
+    "Diagram: annual costs split into fixed and running charges"
+   ]
+  },
+  {
+   "id": "2018-19-4(d)",
+   "label": "18-19 4(d)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "tariff",
+   "subtopic": "Two-part",
+   "type": "numerical",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=38",
+   "text": "A hydro-electric plant costs taka 3000 per kw of installed capacity. The total annual charges consists of 5% as interest, depreciation at 2%, operation and maintenance at 2% and insurance, rent etc. 1.5%. Determine a suitable two-part tariff if the losses in transmission and distribution are 12.5% and diversity of load is 1.25. Assume that maximum demand on the station is 80% of the capacity and annual load factor is 40%. What is the overall cost of generation per kWh?",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "18-19 4(d)",
+    "18-19 TT2 8(a)"
+   ],
+   "outline": "",
+   "method": "Per 100 kW installed: fixed = (interest + depreciation) × capital, over aggregate demand = 0.8 × 100 × 1.25; running = (O&M + insurance) × capital, over kWh to consumers = 0.8 × 0.4 × 8760 × 100 × 0.875; overall = total / kWh to consumers.",
+   "answer": "Tk 210 per kW per year + 4.28 paisa per kWh; overall 12.84 paisa/kWh"
+  },
+  {
+   "id": "2018-19-8(a)",
+   "label": "18-19 TT2 8(a)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "tariff",
+   "subtopic": "Two-part",
+   "type": "numerical",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=59",
+   "text": "A hydro-electric plant costs Rs 3000 per kW of installed capacity. The total annual charges consist of 5% as interest; depreciation at 2%, operation and maintenance at 2% and insurance, rent etc. 1.5%. Determine a suitable two-part tariff if the losses in transmission and distribution are 12.5% and diversity of load is 1.25. Assume that maximum demand on the station is 80% of the capacity and annual load factor is 40%. What is the overall cost of generation per kWh? What is the importance of interest on capital investment in calculating the cost of electrical energy?",
+   "repeat_of": "2018-19 4(d)",
+   "times": 2,
+   "asked_in": [
+    "18-19 4(d)",
+    "18-19 TT2 8(a)"
+   ],
+   "outline": "",
+   "method": "Per 100 kW: fixed (interest 5 % + depreciation 2 %) over aggregate demand 80 × 1.25; running (O&M 2 % + insurance 1.5 %) over kWh to consumers; interest is the earning the capital gives up, a true fixed cost.",
+   "answer": "210 per kW per year + 4.28 paisa per kWh; overall 12.84 paisa/kWh"
+  },
+  {
+   "id": "2018-19-5(a)",
+   "label": "18-19 5(a)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "tariff",
+   "subtopic": "Types of tariff",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=40",
+   "text": "Define Tariff. What are the objectives of tariff? Discuss the advantage and disadvantages of Simple tariff and flat rate tariff.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Tariff: rate at which energy is supplied. Objectives: recover generation cost, T&D capital cost, operation and maintenance, profit; fair and simple. Simple tariff: one rate per kWh; simple, but ignores maximum demand and gives no incentive. Flat rate: a rate for each class; fairer, but separate meters and only approximate.",
+   "compare": [
+    "Simple vs flat rate tariff: one rate for all vs a rate for each class of consumer"
+   ]
+  },
+  {
+   "id": "2018-19-5(b)",
+   "label": "18-19 5(b)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "tariff",
+   "subtopic": "Cost of supply",
+   "type": "numerical",
+   "marks": 15.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=41",
+   "text": "A generating station has a maximum demand of 75 MW and a yearly load factor of 40%. Generating costs inclusive of station capital costs are Taka 60 per annum per kw demand plus 4 paisa per kwh transmitted. The annual capital charges for transmission system are taka 20,00,000 and for distribution system taka 15,00,000; the respective diversity factors being 1.2 and 1.25. The efficiency of transmission system is 90% and that of the distribution system inclusive of substation losses is 85%. Find the yearly cost per kw demand and cost per kwh supplied: (i) At the substation (ii) At the consumer's premises.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Fixed charges added stage by stage, over the aggregate demand there (× diversity factor of each stage); cost per kWh divided by each stage efficiency.",
+   "answer": "substation Tk 72.22/kW/yr + 4.44 paisa/kWh; consumer Tk 71.11/kW/yr + 5.23 paisa/kWh",
+   "draws": [
+    "Diagram: supply chain with costs, demands and losses"
+   ]
+  },
+  {
+   "id": "2020-21-4(b)",
+   "label": "20-21 4(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "nuclear",
+   "subtopic": "Reactors",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=33",
+   "text": "Mention the types of reactors used in nuclear power plants.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Thermal and fast reactors; in practice PWR, BWR, PHWR (CANDU), gas-cooled (Magnox, AGR, HTGR) and the fast breeder (LMFBR), told apart by fuel, moderator and coolant.",
+   "draws": [
+    "Diagram: pressurised water reactor with its two loops"
+   ],
+   "compare": [
+    "PWR vs BWR: water kept liquid at high pressure, separate steam generator vs water boils in the core, steam straight to the turbine"
+   ]
+  },
+  {
+   "id": "2018-19-5(c)",
+   "label": "18-19 5(c)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "nuclear",
+   "subtopic": "Reactors",
+   "type": "theory",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=44",
+   "text": "Compare Light water reactors (LWR) and Heavy water reactors (HWR).",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "LWR: H2O moderator and coolant, enriched uranium (about 3 %), cheap moderator, compact, simpler. HWR: D2O moderator and coolant, natural uranium, very low neutron absorption, costly heavy water, leak control, larger core.",
+   "compare": [
+    "LWR vs HWR: ordinary water, enriched uranium vs heavy water, natural uranium"
+   ]
+  },
+  {
+   "id": "2019-20-6(a)",
+   "label": "19-20 6(a)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "hydro",
+   "subtopic": "Pumped storage and interconnection",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=44",
+   "text": "Write short notes on: (i) Hydro-steam inter-connected system (ii) Pumped storage plant",
+   "repeat_of": "2018-19 6(a)",
+   "times": 2,
+   "asked_in": [
+    "19-20 6(a)",
+    "18-19 6(a)"
+   ],
+   "outline": "",
+   "points": "Hydro-steam: wet season hydro carries the base and steam the peak; dry season the reverse; saves fuel, uses the water, needs less reserve. Pumped storage: pumps water up with off-peak energy and generates at the peak through a reversible pump-turbine; 70 to 75 % recovered.",
+   "draws": [
+    "Graph: load curve split between hydro and steam in the wet and dry seasons",
+    "Diagram: pumped storage plant with two reservoirs"
+   ],
+   "compare": [
+    "Hydro on base vs hydro on peak: wet season, plenty of water vs dry season, limited water"
+   ]
+  },
+  {
+   "id": "2018-19-6(a)",
+   "label": "18-19 6(a)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "hydro",
+   "subtopic": "Pumped storage and interconnection",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=46",
+   "text": "Write short notes on: (i) Hydro-steam inter-connected system (ii) Pumped storage plant",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "19-20 6(a)",
+    "18-19 6(a)"
+   ],
+   "outline": "",
+   "points": "Hydro-steam: wet season hydro on base and steam on peak; dry season the reverse; saves fuel, uses all water, less reserve. Pumped storage: off-peak energy pumps water up; at the peak it runs back through a reversible pump-turbine; 70-75 % recovered.",
+   "draws": [
+    "Graph: load split between hydro and steam in two seasons",
+    "Diagram: pumped storage plant"
+   ]
+  },
+  {
+   "id": "2018-19-6(c)",
+   "label": "18-19 6(c)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "nuclear",
+   "subtopic": "Reactor control",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=49",
+   "text": "How the reactor power in a nuclear reactor is controlled explain briefly.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Power follows the multiplication factor k (1 steady, >1 rising, <1 falling). Control rods of cadmium or boron: in lowers power, out raises it, held at k = 1; scram drops all rods; soluble boron, moderator level, negative temperature coefficient, burnable poisons.",
+   "draws": [
+    "Diagram: reactor section with control rods"
+   ]
+  },
+  {
+   "id": "2019-20-1(c)",
+   "label": "19-20 1(c)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "nuclear",
+   "subtopic": "Fission energy",
+   "type": "numerical",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=14",
+   "text": "What is the power output of $_{92}U^{235}$ reactors if it takes 30 days to use up 2 Kg of fuel. Given that energy released per fission is 200 MeV and Avogadro's number=$6.023 \\times 10^{26}$ per Kilomole?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Atoms $N = (m/235)N_A$; energy $= N \\times 200$ MeV (1 MeV $= 1.602 \\times 10^{-13}$ J); power = energy / time in seconds.",
+   "answer": "$5.126 \\times 10^{24}$ atoms, $1.642 \\times 10^{14}$ J, about 63.4 MW (thermal)",
+   "draws": [
+    "Diagram: fission of a U-235 nucleus by a slow neutron"
+   ]
+  },
+  {
+   "id": "2018-19-6(d)",
+   "label": "18-19 6(d)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "nuclear",
+   "subtopic": "Fission energy",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=51",
+   "text": "Determine the energy released by the fission of 1.5 gm of U$^{235}$ in kwh assuming that energy released per fission is 200 MeV",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Atoms $N = (m/235)N_A$; energy = $N \\times 200$ MeV × $1.602 \\times 10^{-13}$ J/MeV; divide by $3.6 \\times 10^{6}$ for kWh.",
+   "answer": "$3.845 \\times 10^{21}$ atoms; $1.232 \\times 10^{11}$ J ≈ 34 216 kWh"
+  },
+  {
+   "id": "2018-19-7(a)",
+   "label": "18-19 TT1 7(a)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "steam",
+   "subtopic": "Efficiency",
+   "type": "theory",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=53",
+   "text": "Why is the overall efficiency of a steam power station very low?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "About 50 % of the heat lost in the condenser, 10-15 % in the flue gas; metal limits on steam temperature; boiler, turbine, alternator and auxiliary losses multiply; overall about 30 %.",
+   "draws": [
+    "Graph: where the heat of the coal goes in a steam station"
+   ]
+  },
+  {
+   "id": "2020-21-6(d)",
+   "label": "20-21 6(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "hydro",
+   "subtopic": "Merits",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=51",
+   "text": "Discuss the advantages and disadvantages of a Hydro-electric power plant.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Advantages: no fuel cost, clean, quick start for peak load, reliable, long life, efficient, multipurpose (irrigation, flood control). Disadvantages: high capital cost, long construction, depends on rainfall, remote sites with long lines, environmental, social and dam-safety risks.",
+   "compare": [
+    "Hydro vs thermal plant: no fuel cost, high capital cost, depends on rain vs fuel cost, lower capital cost, near the load"
+   ]
+  },
+  {
+   "id": "2018-19-7(b)",
+   "label": "18-19 TT1 7(b)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "hydro",
+   "subtopic": "Merits",
+   "type": "theory",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=54",
+   "text": "Why hydro-electric stations have high transmission and distribution costs?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Hydro sites are fixed by water and head, in remote hills far from load centres; long high-voltage lines, substations, difficult terrain and line losses raise transmission and distribution costs."
+  },
+  {
+   "id": "2020-21-5(c)",
+   "label": "20-21 5(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "hydro",
+   "subtopic": "Civil works",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=42",
+   "text": "Write short note on- (i) Spillways (ii) Surge tanks (iii) Draft tubes",
+   "repeat_of": "2018-19 7(d)",
+   "times": 2,
+   "asked_in": [
+    "20-21 5(c)",
+    "18-19 TT1 7(d)"
+   ],
+   "outline": "",
+   "points": "Spillway: passes surplus flood water safely past the dam. Surge tank: on the penstock, absorbs water hammer on load drops and supplies water on load rises. Draft tube: widening outlet below a reaction turbine, regains exit energy and lets the turbine sit above the tail race.",
+   "draws": [
+    "Diagram: hydro plant with spillway, surge tank and draft tube"
+   ]
+  },
+  {
+   "id": "2019-20-6(c)",
+   "label": "19-20 6(c)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "hydro",
+   "subtopic": "Civil works",
+   "type": "theory",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=49",
+   "text": "What is the water hammer effect? How could it be minimized?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Water hammer: sudden pressure rise and travelling pressure wave in a penstock when the flow is stopped quickly, $\\Delta p = \\rho c \\Delta v$. Remedies: surge tank, slow gate closing, relief valve or jet deflector, stronger penstock with air valves, shorter pipe.",
+   "draws": [
+    "Diagram: penstock, closing gate and surge tank"
+   ]
+  },
+  {
+   "id": "2018-19-7(d)",
+   "label": "18-19 TT1 7(d)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "hydro",
+   "subtopic": "Civil works",
+   "type": "theory",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=56",
+   "text": "Explain the functions of the following: (*i*) dam (*ii*) spillways (*iii*) surge tank (*iv*) headworks.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "20-21 5(c)",
+    "18-19 TT1 7(d)"
+   ],
+   "outline": "",
+   "points": "Dam: stores water and creates head. Spillways: pass flood water so the dam is not overtopped. Surge tank: absorbs water hammer on closing, supplies water on opening. Headworks: trash racks, gates and valves admit clean water under control.",
+   "draws": [
+    "Diagram: hydro layout with dam, spillway, headworks and surge tank"
+   ]
+  },
+  {
+   "id": "2019-20-2(c)",
+   "label": "19-20 2(c)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "hydro",
+   "subtopic": "Power from rainfall",
+   "type": "numerical",
+   "marks": 15.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=20",
+   "text": "For a hydroelectric power plant the following data is supplied: Annual rainfall = 1000 mm, Catchment area = 120 sq.km., Effective head = 250 m. Load factor = 40%, Yield factor to allow run-off and evaporation loss = 50%, Efficiency of power plant = 70%. Determine the following: (a) Average power produced (b) Capacity of the power plant",
+   "repeat_of": "2018-19 7(e)",
+   "times": 2,
+   "asked_in": [
+    "19-20 2(c)",
+    "18-19 TT1 7(e)"
+   ],
+   "outline": "",
+   "method": "Water per year $V = K R A$; discharge $Q = V/(8760 \\times 3600)$; average power $\\rho g Q H \\eta$; capacity = average power / load factor.",
+   "answer": "Q = 1.903 m³/s; average power 3266 kW; capacity 8166 kW",
+   "draws": [
+    "Diagram: catchment, reservoir, head and power house"
+   ]
+  },
+  {
+   "id": "2018-19-7(e)",
+   "label": "18-19 TT1 7(e)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "hydro",
+   "subtopic": "Power from rainfall",
+   "type": "numerical",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=57",
+   "text": "A hydro-electric plant has a catchment area of 120 square km. The available run off is 50% with annual rainfall of 100 cm. A head of 250 m is available on the average. Efficiency of the power plant is 70%. Find (*i*) average power produced (*ii*) capacity of the power plant. Assume a load factor of 0.6.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "19-20 2(c)",
+    "18-19 TT1 7(e)"
+   ],
+   "outline": "",
+   "method": "Water per year $V = K R A$; $Q = V/(8760 \\times 3600)$; average power $\\rho g Q H \\eta$; capacity = average power / load factor.",
+   "answer": "average power 3266 kW; capacity 5444 kW"
+  },
+  {
+   "id": "2020-21-6(a)",
+   "label": "20-21 6(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "econ",
+   "subtopic": "Depreciation",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=46",
+   "text": "What are the methods of determining depreciation cost in power plants? Briefly explain one of the methods.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Straight line: $(P - S)/n$ each year. Diminishing value: a fixed percentage of the remaining value. Sinking fund: a fixed deposit $q = (P - S)\\,i/[(1 + i)^n - 1]$ at compound interest grows to $P - S$ (derived from the geometric series of the deposits).",
+   "draws": [
+    "Graph: book value over the life by the three methods"
+   ],
+   "compare": [
+    "Straight line vs diminishing value vs sinking fund: equal charges vs large early charges vs equal deposits that earn interest"
+   ]
+  },
+  {
+   "id": "2018-19-8(b)",
+   "label": "18-19 TT2 8(b)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "econ",
+   "subtopic": "Depreciation",
+   "type": "theory",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=61",
+   "text": "What is the significance of depreciation in the economics of power generation?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Depreciation = yearly loss in value from wear, age and obsolescence. It builds a fund to replace the plant, is a real cost in the cost per kWh and tariff, spreads the capital over the life, affects the choice of plant, and is needed for accounts; straight line $(P - S)/n$."
+  },
+  {
+   "id": "2018-19-8(c)",
+   "label": "18-19 TT2 8(c)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "econ",
+   "subtopic": "Cost classification",
+   "type": "theory",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=61",
+   "text": "Why is fixed cost independent of maximum demand and units generated?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Fixed cost (central organisation, interest on land, salaries of high officials) exists because the undertaking exists, so it is the same for any plant size and any output; semi-fixed cost depends on maximum demand, running cost on units.",
+   "compare": [
+    "Fixed vs semi-fixed vs running cost: neither demand nor units vs maximum demand vs units generated"
+   ]
+  },
+  {
+   "id": "2019-20-2(a)",
+   "label": "19-20 2(a)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "steam",
+   "subtopic": "Site",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=17",
+   "text": "What factors should be considered while selecting the site for a steam power plant.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Supply of fuel (near mines or rail or port), plenty of cooling water, transport links, cheap and large land with firm foundations, nearness to the load centre, ash disposal, distance from towns, labour.",
+   "draws": [
+    "Diagram: what a steam plant takes from its site and gives out"
+   ]
+  },
+  {
+   "id": "2020-21-1(a)",
+   "label": "20-21 1(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "steam",
+   "subtopic": "Improvements",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=10",
+   "text": "List the factors that contribute to improving the generating capacity of a thermal power station.",
+   "repeat_of": "2019-20 3(a)",
+   "times": 2,
+   "asked_in": [
+    "20-21 1(a)",
+    "19-20 3(a)"
+   ],
+   "outline": "",
+   "points": "Higher steam pressure and temperature, reheating, lower condenser pressure, regenerative feed heating, economiser and air preheater, good combustion, larger units, a high load factor with good maintenance, combined cycle working.",
+   "draws": [
+    "Diagram: steam loop of a thermal station (Rankine cycle)"
+   ]
+  },
+  {
+   "id": "2019-20-3(a)",
+   "label": "19-20 3(a)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "steam",
+   "subtopic": "Improvements",
+   "type": "theory",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=23",
+   "text": "Mention the factors which can improve the generating capacity of a thermal power station.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "20-21 1(a)",
+    "19-20 3(a)"
+   ],
+   "outline": "",
+   "points": "Higher steam pressure and temperature, reheating, lower condenser pressure, regenerative feed heating, economiser and air preheater, good combustion, larger units with a high load factor and good maintenance, combined cycle.",
+   "draws": [
+    "Diagram: steam loop of a thermal station (Rankine cycle)"
+   ]
+  },
+  {
+   "id": "2020-21-3(b)",
+   "label": "20-21 3(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "steam",
+   "subtopic": "Boilers",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=26",
+   "text": "Differentiate between water tube boiler and fire tube boiler.",
+   "repeat_of": "2019-20 3(c)",
+   "times": 2,
+   "asked_in": [
+    "20-21 3(b)",
+    "19-20 3(c)"
+   ],
+   "outline": "",
+   "points": "Water-tube: water inside the tubes, gas outside; high pressure, large output, quick steaming, safer; power stations. Fire-tube: gas inside the tubes in a water shell; low pressure, small output, slow steaming, cheaper.",
+   "draws": [
+    "Diagram: fire-tube and water-tube boilers"
+   ],
+   "compare": [
+    "Water-tube vs fire-tube boiler: water in the tubes, high pressure, large output vs gas in the tubes, low pressure, small output"
+   ]
+  },
+  {
+   "id": "2019-20-3(b)",
+   "label": "19-20 3(b)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "steam",
+   "subtopic": "Boilers",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=25",
+   "text": "What is a Boiler? Briefly discuss the requirements of a Boiler.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "A boiler is a closed vessel in which water is heated by burning fuel and turned into steam at the required pressure and temperature. Requirements: required steam with minimum fuel, high efficiency, quick starting and response, safety, good circulation, light, compact and cheap, easy access for cleaning, dry steam.",
+   "draws": [
+    "Diagram: furnace, heating surface, water and steam space and mountings of a boiler"
+   ]
+  },
+  {
+   "id": "2019-20-3(c)",
+   "label": "19-20 3(c)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "steam",
+   "subtopic": "Boilers",
+   "type": "theory",
+   "marks": 12.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=27",
+   "text": "Write short notes on Water tube and Fire tube boilers.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "20-21 3(b)",
+    "19-20 3(c)"
+   ],
+   "outline": "",
+   "points": "Fire-tube: hot gas inside tubes in a water shell; up to about 25 bar and 10 t/h, slow steaming, simple and cheap, dangerous on bursting. Water-tube: water inside tubes between steam and mud drums, gas outside; above 160 bar, large output, quick steaming, safer, needs pure water; power stations.",
+   "draws": [
+    "Diagram: fire-tube boiler",
+    "Diagram: water-tube boiler with steam and mud drums"
+   ],
+   "compare": [
+    "Water-tube vs fire-tube boiler: water in the tubes, high pressure, large output vs gas in the tubes, low pressure, small output"
+   ]
+  },
+  {
+   "id": "2020-21-3(d)",
+   "label": "20-21 3(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "steam",
+   "subtopic": "Boiler efficiency",
+   "type": "numerical",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=29",
+   "text": "The following data is supplied for a boiler plant: Boiler: Mass of coal supplied = 220 kg /hr. Calorific value of coal = 7200 kcal /kg. Mass of feed water = 200 kg/hr *[sic: should be 2000 kg/hr]*. Enthalpy of steam produced = 670 kcal/kg. Economizer: Inlet temperature of feed water = 18°C. Outlet temperature of water = 88°C. Atmospheric temperature = 19°C. Temperature of flue gas entering = 350°C. Mass of flue gases = 4150 kg/hr. Determine the following (i) Efficiency of boiler. (ii) Efficiency of economizer. (iii) Efficiency of whole boiler plant.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Boiler efficiency = $m_w(h_s - h_{fw})/(m_cC)$; economiser efficiency = heat to water / heat given by the gas; whole plant with the economiser = heat to steam from the inlet water / heat of the coal.",
+   "answer": "73.48 %; economiser 42.47 %; whole plant 82.32 % (with 2000 kg/h)",
+   "draws": [
+    "Diagram: where the heat of the coal goes"
+   ]
+  },
+  {
+   "id": "2019-20-3(d)",
+   "label": "19-20 3(d)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "steam",
+   "subtopic": "Boiler efficiency",
+   "type": "theory",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=30",
+   "text": "What are the causes of Heat loss in boilers?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Heat lost in the dry flue gas (largest), moisture in the fuel, moisture formed from hydrogen, moisture in the air, incomplete combustion to CO, unburnt carbon in the ash, radiation and unaccounted losses.",
+   "draws": [
+    "Graph: heat balance of a boiler"
+   ]
+  },
+  {
+   "id": "2019-20-4(c)",
+   "label": "19-20 4(c)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "tariff",
+   "subtopic": "Power factor",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=37",
+   "text": "What is Power factor tariff? Discuss some important types of power factor tariff.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "A low power factor needs more kVA for the same kW, so the consumer pays more. Types: kVA maximum demand tariff, sliding scale (average power factor) tariff, kW and kVAR tariff.",
+   "draws": [
+    "Graph: power triangles at three power factors"
+   ]
+  },
+  {
+   "id": "2020-21-5(b)",
+   "label": "20-21 5(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "econ",
+   "subtopic": "Cost per kWh",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=40",
+   "text": "Estimate the generating cost per KWh delivered from a generating station from the following data: Plant capacity = 50 MW. Annual load factor = 40%. Capital cost = 1.2 crores. Annual cost of wages, taxation, etc. = Taka 4 lakhs. Cost of fuel, lubrication, maintenance, etc. = 1.0 paisa/kWh generated. Interest 5% per annum, depreciation 6% per annum of initial value.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Energy = capacity × load factor × 8760 h; fixed charges = interest and depreciation on the capital + wages and taxes; fixed cost per kWh = fixed charges / energy; add the running cost per kWh.",
+   "answer": "about 1.98 paisa/kWh (0.98 fixed + 1.0 running)"
+  },
+  {
+   "id": "2019-20-5(b)",
+   "label": "19-20 5(b)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "econ",
+   "subtopic": "Cost per kWh",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=40",
+   "text": "In a 60 MW steam power station working at 40% load factor, the energy cost is found to be 1.5 paisa/KWh. Calculate the cost of energy if the power station load factor is improved to 50%. Due to increased energy generation the fuel cost increases the annual generation cost by 6%.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Energy = rating × load factor × 8760 at each load factor; annual cost = old cost per kWh × old energy, then × 1.06; new cost per kWh = new annual cost / new energy.",
+   "answer": "1.272 paisa/kWh (was 1.5)"
+  },
+  {
+   "id": "2019-20-5(c)",
+   "label": "19-20 5(c)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "nuclear",
+   "subtopic": "Reactor parts",
+   "type": "theory",
+   "marks": 12.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=41",
+   "text": "What is a nuclear reactor? Briefly describe the various parts of a nuclear reactor with their working functions and appropriate figures.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Controlled fission chain reaction. Core; fuel rods (enriched uranium in cladding); moderator (water, heavy water, graphite) slows neutrons; control rods (cadmium, boron) absorb neutrons to set the power; reflector; coolant (water, CO$_2$, sodium); pressure vessel; biological shield.",
+   "draws": [
+    "Diagram: section of a nuclear reactor with its parts"
+   ]
+  },
+  {
+   "id": "2020-21-4(d)",
+   "label": "20-21 4(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "hydro",
+   "subtopic": "Turbines",
+   "type": "theory",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=36",
+   "text": "With diagram, write short notes on Kaplan and Francis turbine.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Francis: mixed flow (radial in, axial out) reaction turbine, fixed blades, medium heads. Kaplan: axial-flow propeller reaction turbine with adjustable blades, low heads and large flows, efficient over a wide load range.",
+   "draws": [
+    "Diagram: Francis turbine from above and Kaplan turbine in section"
+   ],
+   "compare": [
+    "Francis vs Kaplan turbine: mixed flow, fixed blades, medium head vs axial flow, adjustable blades, low head, large flow"
+   ]
+  },
+  {
+   "id": "2019-20-6(b)",
+   "label": "19-20 6(b)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "hydro",
+   "subtopic": "Turbines",
+   "type": "theory",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=47",
+   "text": "Compare a Pelton wheel and a Francis turbine.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Pelton: impulse, free jet at atmospheric pressure, tangential flow, high head, small discharge, low specific speed, no draft tube, spear valve. Francis: reaction, runs full under pressure, mixed flow, medium head and discharge, medium specific speed, draft tube, guide vanes.",
+   "draws": [
+    "Diagram: Pelton wheel with nozzle and buckets"
+   ],
+   "compare": [
+    "Pelton wheel vs Francis turbine: impulse, high head, free jet vs reaction, medium head, runs full"
+   ]
+  },
+  {
+   "id": "2020-21-1(c)",
+   "label": "20-21 1(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "combined",
+   "subtopic": "Operation",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=13",
+   "text": "What is meant by combined cycle power generation?",
+   "repeat_of": "2019-20 6(d)",
+   "times": 2,
+   "asked_in": [
+    "20-21 1(c)",
+    "19-20 6(d)"
+   ],
+   "outline": "",
+   "points": "A gas turbine burns the fuel; its hot exhaust raises steam in a heat-recovery boiler that drives a steam turbine; one fuel drives two generators at about 55 to 60 % efficiency.",
+   "draws": [
+    "Block diagram: combined cycle plant"
+   ],
+   "compare": [
+    "Combined cycle vs simple steam plant: gas turbine exhaust reused, 55 to 60 % efficient vs one cycle, about 35 to 40 %"
+   ]
+  },
+  {
+   "id": "2019-20-6(d)",
+   "label": "19-20 6(d)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "combined",
+   "subtopic": "Operation",
+   "type": "theory",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=50",
+   "text": "Discuss the combined working of the gas turbine plant and steam power plant.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "20-21 1(c)",
+    "19-20 6(d)"
+   ],
+   "outline": "",
+   "points": "Gas turbine at the top temperature; its 500 to 600 °C exhaust raises steam in a heat-recovery boiler for a steam turbine and a second generator; 55 to 60 % overall efficiency, quick start, low cost per kW.",
+   "draws": [
+    "Block diagram: combined cycle plant"
+   ],
+   "compare": [
+    "Combined cycle vs simple steam plant: gas turbine exhaust reused, 55 to 60 % efficient vs one cycle, about 35 to 40 %"
+   ]
+  },
+  {
+   "id": "2020-21-1(d)",
+   "label": "20-21 1(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "load",
+   "subtopic": "Base and peak load",
+   "type": "theory",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=14",
+   "text": "What are the requirements of a base load and peak load power plant? The annual peak load on a 30 MW power station is 25 MW. The power station supplies loads having a maximum demands of 10MW, 8.5 MW, 5 MW and 4.5 MW. The annual load factor is 45%. Find: (i) Average load, (ii) Energy supplied every year, (iii) Diversity factor, (iv) Demand/factor. *[sic: should be \"Demand factor\"]*",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Base load plant: low running cost, steady, reliable, efficient. Peak load plant: quick starting, low capital cost.",
+   "method": "Average load = load factor × peak load; energy = average × 8760 h; diversity factor = sum of maximum demands / peak load; demand factor = peak load / connected capacity.",
+   "answer": "11.25 MW; 98 550 MWh/year; diversity factor 1.12; demand factor 0.833",
+   "draws": [
+    "Graph: daily load curve split into base, intermediate and peak load"
+   ],
+   "compare": [
+    "Base load vs peak load plant: low running cost, runs all the time vs quick starting, low capital cost, runs a few hours"
+   ]
+  },
+  {
+   "id": "2020-21-2(d)",
+   "label": "20-21 2(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "sharing",
+   "subtopic": "Two units",
+   "type": "numerical",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=22",
+   "text": "The incremental fuel costs for two generating units A and B of a power plant are given by the following equations: $\\dfrac{dF_A}{dP_A} = 0.06P_A + 11.4$, $\\quad \\dfrac{dF_B}{dP_B} = 0.07P_B + 10$, where P is in mega-watts and F is in takas per hour. (i) Find the economic loading of the two units when the total load to be supplied by the power station is 150 MW. (ii) Find the loss in fuel cost per hour if the load is equally shared by the two units.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Set the incremental costs equal, with $P_A + P_B$ = the load; solve the two linear equations; the loss of equal sharing is $\\int$ (incremental cost) $dP$ over the shifted load for each unit.",
+   "answer": "$P_A = 70$ MW, $P_B = 80$ MW at 15.6 Tk/MWh; equal sharing loses Tk 1.625 per hour",
+   "draws": [
+    "Graph: incremental costs of A and B"
+   ]
+  },
+  {
+   "id": "2020-21-3(a)",
+   "label": "20-21 3(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "steam",
+   "subtopic": "Layout",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=24",
+   "text": "Draw the schematics of steam generating part of a coal fire power plant showing all basic components and direction of steam flow.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Coal store, crusher, pulveriser and burners; feed water through the economiser to the drum, water walls, drum, superheater, turbine; flue gas past superheater, economiser, air preheater, dust collector, ID fan, chimney; ash removed below.",
+   "draws": [
+    "Diagram: steam generating part of a coal-fired plant with steam, water and gas flows"
+   ]
+  },
+  {
+   "id": "2020-21-3(c)",
+   "label": "20-21 3(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "steam",
+   "subtopic": "Superheaters and economisers",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=28",
+   "text": "A superheater and an economizer improve the performance of a boiler-How?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Superheater: dries the steam and raises its temperature, so each kg does more work and the turbine blades are protected from droplets. Economiser: recovers flue-gas heat into the feed water, raising boiler efficiency, saving coal and reducing thermal stress.",
+   "draws": [
+    "Graph: flue gas temperature through the heat exchangers"
+   ],
+   "compare": [
+    "Superheater vs economiser: heats the steam above saturation vs preheats the feed water with flue gas"
+   ]
+  },
+  {
+   "id": "2020-21-5(a)",
+   "label": "20-21 5(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "tariff",
+   "subtopic": "Flat and meter rates",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=39",
+   "text": "Write short notes on the following type of tariffs: (i) Flat demand rate (ii) Straight line meter rate",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Flat demand rate: bill = Tk per kW of connected load, independent of the energy; no meter; street lighting; invites waste. Straight line meter rate: bill = Tk per kWh × kWh; simple and fair to use, but ignores the maximum demand and the fixed cost.",
+   "draws": [
+    "Graph: monthly bill against energy for the two tariffs"
+   ],
+   "compare": [
+    "Flat demand rate vs straight line meter rate: charged on connected load, no meter vs charged per kWh, ignores maximum demand"
+   ]
+  },
+  {
+   "id": "2020-21-6(b)",
+   "label": "20-21 6(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "fuels",
+   "subtopic": "Pulverisation",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=48",
+   "text": "Why is pulverization done in a coal fired power plant? Give description of any basic type of pulverizers.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Pulverised coal burns completely, quickly and controllably, suits any coal and very large boilers, raises efficiency. Ball mill: steel balls in a slowly rotating drum crush the coal; hot air carries the fines through a classifier to the burners.",
+   "draws": [
+    "Diagram: ball mill"
+   ]
+  },
+  {
+   "id": "2020-21-6(c)",
+   "label": "20-21 6(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "turbines",
+   "subtopic": "Impulse and reaction",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=49",
+   "text": "Write short notes on: (i) Impulse turbine (ii) Reaction turbines",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Impulse: the whole pressure drop is in the nozzles; the jet pushes symmetrical blades at constant pressure. Reaction: pressure falls in both fixed and moving blades; the moving blades are driven by the reaction of the accelerating steam.",
+   "draws": [
+    "Graph: pressure and velocity through impulse and reaction stages"
+   ],
+   "compare": [
+    "Impulse vs reaction turbine: pressure drop only in the nozzles vs in both fixed and moving blades"
+   ]
+  }
+ ],
+ "formulas": [
+  {
+   "topic": "load",
+   "subtopic": "Load curves",
+   "title": "**Daily energy**",
+   "eq": "$E = \\sum P_k\\,t_k$",
+   "used": [
+    {
+     "label": "18-19 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=22"
+    }
+   ]
+  },
+  {
+   "topic": "load",
+   "subtopic": "Load curves",
+   "title": "**Load factor**",
+   "eq": "$\\text{LF} = \\dfrac{P_{av}}{P_{max}}$, $\\;P_{av} = \\dfrac{E}{t}$",
+   "used": [
+    {
+     "label": "18-19 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=22"
+    }
+   ]
+  },
+  {
+   "topic": "load",
+   "subtopic": "Factors",
+   "title": "Load factor of a part-time station",
+   "eq": "$\\text{LF} = \\dfrac{E}{P_{max}\\,t_{op}}$",
+   "used": [
+    {
+     "label": "18-19 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=27"
+    }
+   ]
+  },
+  {
+   "topic": "load",
+   "subtopic": "Factors",
+   "title": "**Plant capacity factor**",
+   "eq": "$\\text{CF} = \\dfrac{E}{C \\times 8760}$",
+   "used": [
+    {
+     "label": "18-19 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=27"
+    }
+   ]
+  },
+  {
+   "topic": "load",
+   "subtopic": "Factors",
+   "title": "Maximum demand from energy",
+   "eq": "$P_{max} = \\dfrac{E}{\\text{LF} \\times 8760}$",
+   "used": [
+    {
+     "label": "18-19 6(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=48"
+    }
+   ]
+  },
+  {
+   "topic": "load",
+   "subtopic": "Factors",
+   "title": "**Reserve capacity**",
+   "eq": "$C - P_{max}$",
+   "used": [
+    {
+     "label": "20-21 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=34"
+    },
+    {
+     "label": "19-20 6(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=52"
+    },
+    {
+     "label": "18-19 6(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=48"
+    }
+   ]
+  },
+  {
+   "topic": "load",
+   "subtopic": "Factors",
+   "title": "**Average load**",
+   "eq": "$P_{av} = \\dfrac{E}{8760}$",
+   "used": [
+    {
+     "label": "19-20 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=10"
+    }
+   ]
+  },
+  {
+   "topic": "load",
+   "subtopic": "Factors",
+   "title": "**Load factor**",
+   "eq": "$\\text{LF} = \\dfrac{P_{av}}{P_{max}}$",
+   "used": [
+    {
+     "label": "20-21 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=14"
+    },
+    {
+     "label": "19-20 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=10"
+    }
+   ]
+  },
+  {
+   "topic": "load",
+   "subtopic": "Factors",
+   "title": "**Capacity factor**",
+   "eq": "$\\text{CF} = \\dfrac{P_{av}}{C} = \\dfrac{E}{8760\\,C}$",
+   "used": [
+    {
+     "label": "19-20 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=10"
+    }
+   ]
+  },
+  {
+   "topic": "load",
+   "subtopic": "Factors",
+   "title": "**Use factor**",
+   "eq": "$\\text{UF} = \\dfrac{E}{C\\,t_{op}}$",
+   "used": [
+    {
+     "label": "19-20 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=10"
+    }
+   ]
+  },
+  {
+   "topic": "load",
+   "subtopic": "Factors",
+   "title": "Hours not in service",
+   "eq": "$t_{off} = 8760 - t_{op}$",
+   "used": [
+    {
+     "label": "19-20 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=10"
+    }
+   ]
+  },
+  {
+   "topic": "load",
+   "subtopic": "Factors",
+   "title": "Factors linked",
+   "eq": "$\\dfrac{\\text{CF}}{\\text{LF}} = \\dfrac{P_{max}}{C}$",
+   "used": [
+    {
+     "label": "19-20 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=10"
+    }
+   ]
+  },
+  {
+   "topic": "load",
+   "subtopic": "Base and peak load",
+   "title": "**Average load**",
+   "eq": "$P_{av} = \\dfrac{E}{t}$",
+   "used": [
+    {
+     "label": "20-21 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=14"
+    }
+   ]
+  },
+  {
+   "topic": "load",
+   "subtopic": "Base and peak load",
+   "title": "**Diversity factor**",
+   "eq": "$\\text{DF} = \\dfrac{\\sum P_{max,i}}{P_{max}} \\geq 1$",
+   "used": [
+    {
+     "label": "20-21 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=14"
+    }
+   ]
+  },
+  {
+   "topic": "load",
+   "subtopic": "Base and peak load",
+   "title": "**Demand factor**",
+   "eq": "$\\dfrac{P_{max}}{\\text{connected load}} \\leq 1$",
+   "used": [
+    {
+     "label": "20-21 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=14"
+    }
+   ]
+  },
+  {
+   "topic": "load",
+   "subtopic": "Factors",
+   "title": "**Capacity factor**",
+   "eq": "$\\text{CF} = \\dfrac{P_{av}}{C} = \\dfrac{E}{C\\,t}$",
+   "used": [
+    {
+     "label": "20-21 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=34"
+    }
+   ]
+  },
+  {
+   "topic": "load",
+   "subtopic": "Factors",
+   "title": "**Plant use factor**",
+   "eq": "$\\text{UF} = \\dfrac{E}{C \\times t_{op}}$",
+   "used": [
+    {
+     "label": "20-21 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=32"
+    }
+   ]
+  },
+  {
+   "topic": "load",
+   "subtopic": "Factors",
+   "title": "Utility (utilisation) factor",
+   "eq": "$\\dfrac{P_{max}}{C}$",
+   "used": [
+    {
+     "label": "20-21 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=32"
+    }
+   ]
+  },
+  {
+   "topic": "load",
+   "subtopic": "Factors",
+   "title": "Energy at full load as per schedule",
+   "eq": "$E_{sched} = C\\,t_{op} = \\dfrac{E}{\\text{UF}}$",
+   "used": [
+    {
+     "label": "20-21 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=34"
+    }
+   ]
+  },
+  {
+   "topic": "econ",
+   "subtopic": "Depreciation",
+   "title": "Straight-line depreciation",
+   "eq": "$D = \\dfrac{P - S}{n}$",
+   "used": [
+    {
+     "label": "18-19 8(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=61"
+    }
+   ]
+  },
+  {
+   "topic": "econ",
+   "subtopic": "Cost classification",
+   "title": "Annual cost",
+   "eq": "$A + B\\,\\text{kW} + C\\,\\text{kWh}$",
+   "used": [
+    {
+     "label": "18-19 8(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=61"
+    }
+   ]
+  },
+  {
+   "topic": "econ",
+   "subtopic": "Cost per kWh",
+   "title": "**Cost per kWh**",
+   "eq": "$\\dfrac{\\text{annual cost}}{E}$",
+   "used": [
+    {
+     "label": "19-20 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=40"
+    }
+   ]
+  },
+  {
+   "topic": "econ",
+   "subtopic": "Cost per kWh",
+   "title": "Energy in a year",
+   "eq": "$E = C \\times \\text{LF} \\times 8760$",
+   "used": [
+    {
+     "label": "20-21 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=40"
+    }
+   ]
+  },
+  {
+   "topic": "econ",
+   "subtopic": "Cost per kWh",
+   "title": "Annual fixed charges",
+   "eq": "$(i + d)\\,K + W$",
+   "used": [
+    {
+     "label": "20-21 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=40"
+    }
+   ]
+  },
+  {
+   "topic": "econ",
+   "subtopic": "Cost per kWh",
+   "title": "**Cost per kWh**",
+   "eq": "$\\dfrac{\\text{annual fixed charges}}{E} + \\text{running cost per kWh}$",
+   "used": [
+    {
+     "label": "20-21 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=40"
+    }
+   ]
+  },
+  {
+   "topic": "econ",
+   "subtopic": "Depreciation",
+   "title": "Straight line",
+   "eq": "$D = \\dfrac{P - S}{n}$ per year",
+   "used": [
+    {
+     "label": "20-21 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=46"
+    }
+   ]
+  },
+  {
+   "topic": "econ",
+   "subtopic": "Depreciation",
+   "title": "Diminishing value",
+   "eq": "$P(1 - r)^{n} = S \\;\\Rightarrow\\; r = 1 - \\left(\\dfrac{S}{P}\\right)^{1/n}$",
+   "used": [
+    {
+     "label": "20-21 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=46"
+    }
+   ]
+  },
+  {
+   "topic": "econ",
+   "subtopic": "Depreciation",
+   "title": "**Sinking fund**",
+   "eq": "$q = (P - S)\\,\\dfrac{i}{(1 + i)^{n} - 1}$",
+   "used": [
+    {
+     "label": "20-21 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=46"
+    }
+   ]
+  },
+  {
+   "topic": "tariff",
+   "subtopic": "Two-part",
+   "title": "**Two-part tariff**",
+   "eq": "$\\text{bill} = a \\times \\text{kW} + b \\times \\text{kWh}$",
+   "used": [
+    {
+     "label": "19-20 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=32"
+    },
+    {
+     "label": "18-19 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=38"
+    }
+   ]
+  },
+  {
+   "topic": "tariff",
+   "subtopic": "Two-part",
+   "title": "Demand charge",
+   "eq": "$a = \\dfrac{\\text{fixed charges}}{P_{max} \\times \\text{DF}}$",
+   "used": [
+    {
+     "label": "18-19 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=38"
+    }
+   ]
+  },
+  {
+   "topic": "tariff",
+   "subtopic": "Two-part",
+   "title": "Energy charge",
+   "eq": "$b = \\dfrac{\\text{running charges}}{(1 - \\text{loss})\\,E}$",
+   "used": [
+    {
+     "label": "18-19 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=38"
+    }
+   ]
+  },
+  {
+   "topic": "tariff",
+   "subtopic": "Two-part",
+   "title": "Overall cost per kWh",
+   "eq": "$\\dfrac{\\text{fixed} + \\text{running charges}}{(1 - \\text{loss})\\,E}$",
+   "used": [
+    {
+     "label": "18-19 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=38"
+    }
+   ]
+  },
+  {
+   "topic": "tariff",
+   "subtopic": "Cost of supply",
+   "title": "**Cost per kW down the chain**",
+   "eq": "$\\dfrac{\\text{fixed charges up to the point}}{\\text{aggregate maximum demand there}}$",
+   "used": [
+    {
+     "label": "18-19 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=41"
+    }
+   ]
+  },
+  {
+   "topic": "tariff",
+   "subtopic": "Cost of supply",
+   "title": "**Cost per kWh down the chain**",
+   "eq": "$b_2 = \\dfrac{b_1}{\\eta}$",
+   "used": [
+    {
+     "label": "18-19 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=41"
+    }
+   ]
+  },
+  {
+   "topic": "tariff",
+   "subtopic": "Two-part",
+   "title": "Energy in a year",
+   "eq": "$E = P_{max} \\times \\text{LF} \\times 8760$",
+   "used": [
+    {
+     "label": "19-20 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=32"
+    }
+   ]
+  },
+  {
+   "topic": "tariff",
+   "subtopic": "Two-part",
+   "title": "Energy sold",
+   "eq": "$E_{sold} = (1 - \\text{loss})\\,E$",
+   "used": [
+    {
+     "label": "19-20 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=32"
+    }
+   ]
+  },
+  {
+   "topic": "tariff",
+   "subtopic": "Two-part",
+   "title": "Aggregate demand",
+   "eq": "$\\sum P_{max,i} = \\text{DF} \\times P_{max}$",
+   "used": [
+    {
+     "label": "19-20 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=32"
+    }
+   ]
+  },
+  {
+   "topic": "tariff",
+   "subtopic": "Two-part",
+   "title": "Demand charge",
+   "eq": "$a = \\dfrac{\\text{annual fixed charges}}{\\sum P_{max,i}}$",
+   "used": [
+    {
+     "label": "19-20 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=32"
+    }
+   ]
+  },
+  {
+   "topic": "tariff",
+   "subtopic": "Two-part",
+   "title": "Energy charge",
+   "eq": "$b = \\dfrac{\\text{annual running charges}}{E_{sold}}$",
+   "used": [
+    {
+     "label": "19-20 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=32"
+    }
+   ]
+  },
+  {
+   "topic": "tariff",
+   "subtopic": "Power factor",
+   "title": "Power factor",
+   "eq": "$\\cos\\phi = \\dfrac{P}{S}$, $\\;S^{2} = P^{2} + Q^{2}$",
+   "used": [
+    {
+     "label": "19-20 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=37"
+    }
+   ]
+  },
+  {
+   "topic": "tariff",
+   "subtopic": "Flat and meter rates",
+   "title": "Flat demand rate",
+   "eq": "$\\text{bill} = a \\times \\text{kW}$",
+   "used": [
+    {
+     "label": "20-21 5(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=39"
+    }
+   ]
+  },
+  {
+   "topic": "tariff",
+   "subtopic": "Flat and meter rates",
+   "title": "Straight line meter rate",
+   "eq": "$\\text{bill} = b \\times \\text{kWh}$",
+   "used": [
+    {
+     "label": "20-21 5(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=39"
+    }
+   ]
+  },
+  {
+   "topic": "tariff",
+   "subtopic": "Two-part",
+   "title": "**Two-part tariff**",
+   "eq": "$\\text{bill} = A \\times \\text{kW} + B \\times \\text{kWh}$",
+   "used": [
+    {
+     "label": "20-21 5(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=43"
+    }
+   ]
+  },
+  {
+   "topic": "tariff",
+   "subtopic": "Two-part",
+   "title": "Demand charge",
+   "eq": "$A = \\dfrac{\\text{annual fixed charges}}{\\text{aggregate maximum demand of consumers}}$",
+   "used": [
+    {
+     "label": "20-21 5(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=43"
+    }
+   ]
+  },
+  {
+   "topic": "tariff",
+   "subtopic": "Two-part",
+   "title": "Energy charge",
+   "eq": "$B = \\dfrac{\\text{annual running charges}}{(1 - \\text{loss})\\,E_{gen}}$",
+   "used": [
+    {
+     "label": "20-21 5(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=43"
+    }
+   ]
+  },
+  {
+   "topic": "sharing",
+   "subtopic": "Incremental rates",
+   "title": "Fixed total load",
+   "eq": "$P_1 + P_2 = P$, $\\;dP_2 = -dP_1$",
+   "used": [
+    {
+     "label": "18-19 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=20"
+    }
+   ]
+  },
+  {
+   "topic": "sharing",
+   "subtopic": "Incremental rates",
+   "title": "**Equal incremental rates**",
+   "eq": "$\\dfrac{dI_1}{dP_1} = \\dfrac{dI_2}{dP_2} = \\lambda$",
+   "used": [
+    {
+     "label": "18-19 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=20"
+    }
+   ]
+  },
+  {
+   "topic": "sharing",
+   "subtopic": "Incremental rates",
+   "title": "Heat rate",
+   "eq": "$\\dfrac{I}{P}$",
+   "used": [
+    {
+     "label": "20-21 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=19"
+    }
+   ]
+  },
+  {
+   "topic": "sharing",
+   "subtopic": "Incremental rates",
+   "title": "Incremental heat rate",
+   "eq": "$\\dfrac{dI}{dP}$; in money $\\dfrac{dF}{dP}$ (Tk/MWh)",
+   "used": [
+    {
+     "label": "20-21 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=19"
+    }
+   ]
+  },
+  {
+   "topic": "sharing",
+   "subtopic": "Incremental rates",
+   "title": "**Economic sharing**",
+   "eq": "$\\dfrac{dI_1}{dP_1} = \\dfrac{dI_2}{dP_2} = \\cdots = \\lambda$, $\\;\\sum P_i = P$",
+   "used": [
+    {
+     "label": "20-21 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=19"
+    }
+   ]
+  },
+  {
+   "topic": "sharing",
+   "subtopic": "Two units",
+   "title": "Two linear units",
+   "eq": "$P_A = \\dfrac{a_B P + b_B - b_A}{a_A + a_B}$",
+   "used": [
+    {
+     "label": "20-21 2(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=22"
+    }
+   ]
+  },
+  {
+   "topic": "sharing",
+   "subtopic": "Two units",
+   "title": "**Cost of moving load**",
+   "eq": "$\\Delta F = \\displaystyle\\int_{P_1}^{P_2}\\frac{dF}{dP}\\,dP = \\tfrac{a}{2}(P_2^2 - P_1^2) + b(P_2 - P_1)$",
+   "used": [
+    {
+     "label": "20-21 2(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=22"
+    }
+   ]
+  },
+  {
+   "topic": "steam",
+   "subtopic": "Chimney and draught",
+   "title": "Air density",
+   "eq": "$\\rho_a = \\dfrac{353}{T_a}$",
+   "used": [
+    {
+     "label": "18-19 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=29"
+    }
+   ]
+  },
+  {
+   "topic": "steam",
+   "subtopic": "Chimney and draught",
+   "title": "Gas density",
+   "eq": "$\\rho_g = \\dfrac{353}{T_g}\\cdot\\dfrac{m + 1}{m}$",
+   "used": [
+    {
+     "label": "18-19 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=29"
+    }
+   ]
+  },
+  {
+   "topic": "steam",
+   "subtopic": "Chimney and draught",
+   "title": "**Draught**",
+   "eq": "$h_w = 353\\,H\\left(\\dfrac{1}{T_a} - \\dfrac{m + 1}{m\\,T_g}\\right)$",
+   "used": [
+    {
+     "label": "18-19 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=29"
+    }
+   ]
+  },
+  {
+   "topic": "steam",
+   "subtopic": "Chimney and draught",
+   "title": "**Chimney height**",
+   "eq": "$H = \\dfrac{h_w}{353\\left(\\dfrac{1}{T_a} - \\dfrac{m + 1}{m\\,T_g}\\right)}$",
+   "used": [
+    {
+     "label": "18-19 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=29"
+    }
+   ]
+  },
+  {
+   "topic": "steam",
+   "subtopic": "Boiler efficiency",
+   "title": "Heat from the coal",
+   "eq": "$Q_{in} = m_f\\,C$",
+   "used": [
+    {
+     "label": "20-21 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=29"
+    }
+   ]
+  },
+  {
+   "topic": "steam",
+   "subtopic": "Boiler efficiency",
+   "title": "**Boiler efficiency**",
+   "eq": "$\\eta_{boiler} = \\dfrac{m_w(h - h_f)}{m_f\\,C}$",
+   "used": [
+    {
+     "label": "20-21 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=29"
+    }
+   ]
+  },
+  {
+   "topic": "steam",
+   "subtopic": "Boiler efficiency",
+   "title": "**Economiser efficiency**",
+   "eq": "$\\eta_{eco} = \\dfrac{m_w c_w (t_2 - t_1)}{m_g c_{pg}(t_g - t_a)}$",
+   "used": [
+    {
+     "label": "20-21 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=29"
+    }
+   ]
+  },
+  {
+   "topic": "steam",
+   "subtopic": "Boiler efficiency",
+   "title": "**Whole boiler plant**",
+   "eq": "$\\eta_{plant} = \\dfrac{m_w(h - c_w t_1)}{m_f\\,C}$",
+   "used": [
+    {
+     "label": "20-21 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=29"
+    }
+   ]
+  },
+  {
+   "topic": "steam",
+   "subtopic": "Boiler efficiency",
+   "title": "Gas temperature drop",
+   "eq": "$\\Delta t_g = \\dfrac{m_w c_w(t_2 - t_1)}{m_g c_{pg}}$",
+   "used": [
+    {
+     "label": "20-21 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=29"
+    }
+   ]
+  },
+  {
+   "topic": "hydro",
+   "subtopic": "Power from rainfall",
+   "title": "Water available",
+   "eq": "$V = K\\,R\\,A$",
+   "used": [
+    {
+     "label": "19-20 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=20"
+    },
+    {
+     "label": "18-19 7(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=57"
+    }
+   ]
+  },
+  {
+   "topic": "hydro",
+   "subtopic": "Power from rainfall",
+   "title": "**Power**",
+   "eq": "$P = \\rho\\,g\\,Q\\,H\\,\\eta$",
+   "used": [
+    {
+     "label": "19-20 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=20"
+    },
+    {
+     "label": "18-19 7(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=57"
+    }
+   ]
+  },
+  {
+   "topic": "hydro",
+   "subtopic": "Power from rainfall",
+   "title": "Plant capacity",
+   "eq": "$C = \\dfrac{P_{av}}{\\text{LF}}$",
+   "used": [
+    {
+     "label": "19-20 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=20"
+    },
+    {
+     "label": "18-19 7(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=57"
+    }
+   ]
+  },
+  {
+   "topic": "hydro",
+   "subtopic": "Power from rainfall",
+   "title": "Average discharge",
+   "eq": "$Q = \\dfrac{V}{8760 \\times 3600}$",
+   "used": [
+    {
+     "label": "19-20 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=20"
+    }
+   ]
+  },
+  {
+   "topic": "hydro",
+   "subtopic": "Civil works",
+   "title": "Water hammer rise",
+   "eq": "$\\Delta p = \\rho\\,c\\,\\Delta v$",
+   "used": [
+    {
+     "label": "19-20 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=49"
+    }
+   ]
+  },
+  {
+   "topic": "hydro",
+   "subtopic": "Turbines",
+   "title": "**Water power**",
+   "eq": "$P = \\rho g Q H$ (W); output $= \\eta\\,\\rho g Q H$",
+   "used": [
+    {
+     "label": "20-21 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=36"
+    }
+   ]
+  },
+  {
+   "topic": "nuclear",
+   "subtopic": "Fission energy",
+   "title": "**Atoms in a mass**",
+   "eq": "$N = \\dfrac{m}{235}\\,N_A$",
+   "used": [
+    {
+     "label": "18-19 6(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=51"
+    }
+   ]
+  },
+  {
+   "topic": "nuclear",
+   "subtopic": "Fission energy",
+   "title": "**Energy released**",
+   "eq": "$E = N \\times 200~\\text{MeV}$",
+   "used": [
+    {
+     "label": "18-19 6(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=51"
+    }
+   ]
+  },
+  {
+   "topic": "nuclear",
+   "subtopic": "Reactor control",
+   "title": "Multiplication factor",
+   "eq": "$k = \\dfrac{\\text{neutrons in one generation}}{\\text{neutrons in the one before}}$",
+   "used": [
+    {
+     "label": "18-19 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=49"
+    }
+   ]
+  },
+  {
+   "topic": "nuclear",
+   "subtopic": "Fission energy",
+   "title": "**Atoms in a mass**",
+   "eq": "$N = \\dfrac{m}{A}\\,N_A$",
+   "used": [
+    {
+     "label": "19-20 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=14"
+    }
+   ]
+  },
+  {
+   "topic": "nuclear",
+   "subtopic": "Fission energy",
+   "title": "**Energy released**",
+   "eq": "$E = N\\,E_f$",
+   "used": [
+    {
+     "label": "19-20 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=14"
+    }
+   ]
+  },
+  {
+   "topic": "nuclear",
+   "subtopic": "Fission energy",
+   "title": "Reactor power",
+   "eq": "$P = \\dfrac{E}{t}$",
+   "used": [
+    {
+     "label": "19-20 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=14"
+    }
+   ]
+  },
+  {
+   "topic": "nuclear",
+   "subtopic": "Fission energy",
+   "title": "Mass--energy",
+   "eq": "$E = \\Delta m\\,c^{2}$",
+   "used": [
+    {
+     "label": "19-20 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=14"
+    }
+   ]
+  }
+ ]
+}
