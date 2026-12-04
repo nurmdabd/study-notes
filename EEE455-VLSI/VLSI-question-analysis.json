@@ -1065,7 +1065,7 @@
    "subtopic": "Etching",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=12",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=11",
    "text": "Briefly discuss the chemistries involved in in *[sic: should be \"involved in\"]* etching. Also explain the effect of adding $H_2$ and $O_2$ on etching rate.",
    "repeat_of": "",
    "times": 1,
@@ -1177,7 +1177,7 @@
    "subtopic": "VHDL",
    "type": "design",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2018-19-pack.pdf#page=20",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2018-19-pack.pdf#page=21",
    "text": "Write the VHDL code to implement the following Boolean expression: $F = AB +$ $\\overline{A}BC + BC$.",
    "repeat_of": "",
    "times": 1,
@@ -1255,7 +1255,7 @@
    "subtopic": "Scaling rules",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=45",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=43",
    "text": "What is scaling? Explain how different parameters of transistors are scaled?",
    "repeat_of": "2018-19 2(b)",
    "times": 2,
@@ -1332,7 +1332,7 @@
    "subtopic": "DC characteristics",
    "type": "derivation",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=35",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=33",
    "text": "Using I-V characteristics curve of MOSFET, find DC characteristics of CMOS inverter.",
    "repeat_of": "2018-19 2(d)",
    "times": 2,
@@ -1378,7 +1378,7 @@
    "subtopic": "Gate delay",
    "type": "numerical",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=26",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=25",
    "text": "Find propagation and contamination delay (for both rising and falling) of 3-input NAND gate while it is driving 4 identical NAND gates. Consider that the gate has equal pull-up and pull-down resistance.",
    "repeat_of": "",
    "times": 1,
@@ -1460,7 +1460,7 @@
    "subtopic": "Path delay",
    "type": "numerical",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=38",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=36",
    "text": "Find minimum delay for path $A \\rightarrow B$ in the logic circuit of Figure 3.1. Also find the gate size to achieve this delay.",
    "repeat_of": "2018-19 8(d)",
    "times": 2,
@@ -1484,7 +1484,7 @@
    "subtopic": "Path delay",
    "type": "design",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=41",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=39",
    "text": "Figure 3.2 shows a portion of a decoder circuit. The inverter at input drives 8 identical 4-input NAND gate with input capacitance y each. The output of the decoder (NAND gate) is connected to a 32-bit word of register and each register bit presents a load of 3-unit sized transistor. Find best number stages (how many inverters should be added between NAND and load?), stage effort, path delay, NAND gate size.",
    "repeat_of": "",
    "times": 1,
@@ -1609,7 +1609,7 @@
    "subtopic": "Static gates",
    "type": "diagram",
    "marks": 9.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=57",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=55",
    "text": "Design a CMOS logic circuit to compute $F = AB + CD$ using (i) only NAND gates, (ii) compound gate. Choose the transistor width to achieve unit path resistance. If each input can present a maximum of 20 $\\lambda$ of transistor width, output must drive a load equivalent to 100 $\\lambda$ of transistor width, calculate the minimum delay to compute F. Which one is faster? Comment on your answer.",
    "repeat_of": "",
    "times": 1,
@@ -1759,7 +1759,7 @@
    "subtopic": "Dynamic power",
    "type": "numerical",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=48",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=46",
    "text": "You are synthesizing a chip composed of random logic with an average activity factor of 0.1. You are using a standard cell process with an average switching capacitance of 450 $pF/mm^2$. Estimate the dynamic power consumption of your chip if it has an area of 70 $mm^2$ and runs at 450 $MHz$ at $V_{DD}$ = 0.9 V.",
    "repeat_of": "",
    "times": 1,
@@ -1777,7 +1777,7 @@
    "subtopic": "Dynamic power",
    "type": "numerical",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2018-19-pack.pdf#page=51",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2018-19-pack.pdf#page=52",
    "text": "A digital system-on-chip in a 1 V 65 nm process (with 50 nm drawn channel lengths and $\\lambda$ = 25 nm) has 1 billion transistors, of which 50 million are in logic gates and the remainder in memory arrays. The average logic transistor width is 12 $\\lambda$ and the average memory transistor width is 4 $\\lambda$. The memory arrays are divided into banks and only the necessary bank is activated so the memory activity factor is 0.02. The static CMOS logic gates have an average activity factor of 0.1. Assume each transistor contributes 1 fF/Rm *[sic: should be fF/µm]* of gate capacitance and 0.8 fF/µm of diffusion capacitance. Neglect wire capacitance for now (though it could account for a large fraction of total power). **Estimate the switching power when operating at 1 GHz.** If Subthreshold leakage for OFF devices is 100 nA/µm for low-threshold devices and 10 nA/µm for high-threshold devices. Gate leakage is 5 nA/µm. Junction leakage is negligible. Memories use low-leakage devices everywhere. Logic uses low-leakage devices in all but 5% of the paths that are most critical for performance. **Estimate the static power consumption.**",
    "repeat_of": "",
    "times": 1,
@@ -1816,7 +1816,7 @@
    "subtopic": "Stick diagrams",
    "type": "diagram",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=64",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=62",
    "text": "Draw the stick diagram of the following Boolean function: $f = (A + B).(C + D)$ with their symbolic diagram and truth table.",
    "repeat_of": "2018-19 5(a)",
    "times": 2,
@@ -1971,7 +1971,7 @@
    "subtopic": "Dynamic logic",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=63",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=61",
    "text": "Explain the principle of dynamic logic circuit.",
    "repeat_of": "2018-19 6(a)",
    "times": 2,
@@ -2044,7 +2044,7 @@
    "subtopic": "PLA",
    "type": "diagram",
    "marks": 3.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=77",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=78",
    "text": "Sketch a dot diagram for a 2-input XOR using a PLA.",
    "repeat_of": "",
    "times": 1,
@@ -2111,7 +2111,7 @@
    "subtopic": "Lithography",
    "type": "theory",
    "marks": 2.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=67",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=68",
    "text": "Explain the following: (i) positive mask, (ii) negative mask, (iii) positive photoresist and (iv) negative photoresist.",
    "repeat_of": "",
    "times": 1,
@@ -2134,7 +2134,7 @@
    "subtopic": "Lithography",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=68",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=69",
    "text": "Describe the process sequence for patterning SiO$_2$ as illustrated in the figure 5(d).",
    "repeat_of": "",
    "times": 1,
@@ -2154,7 +2154,7 @@
    "subtopic": "Lithography",
    "type": "theory",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=17",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=16",
    "text": "Define photolithography. briefly describe the major steps involved in photolithography.",
    "repeat_of": "2018-19 7(a)",
    "times": 2,
@@ -2220,7 +2220,7 @@
    "subtopic": "Leakage and DIBL",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=20",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=19",
    "text": "Explain the following non-idealities of MOSFET- (i) Drain induced barrier lowering, (ii) subthreshold leakage. What are the effects of temperature on these non-idealities?",
    "repeat_of": "",
    "times": 1,
@@ -2262,7 +2262,7 @@
    "subtopic": "Cleaning",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=15",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=14",
    "text": "What is RCA clean? What are the steps? What contaminants can be removed in this process?",
    "repeat_of": "",
    "times": 1,
@@ -2282,7 +2282,7 @@
    "subtopic": "I-V equations",
    "type": "derivation",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=23",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=22",
    "text": "Find the equations and I-V characteristics curve of MOSFET current using long-channel model.",
    "repeat_of": "",
    "times": 1,
@@ -2302,7 +2302,7 @@
    "subtopic": "Moore's law",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=29",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=28",
    "text": "State Moore's law. Discuss the problems that arise due to MOSFET scaling.",
    "repeat_of": "",
    "times": 1,
@@ -2322,7 +2322,7 @@
    "subtopic": "CVSL",
    "type": "theory",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=31",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=30",
    "text": "Explain the principle of cascode voltage switch logic.",
    "repeat_of": "",
    "times": 1,
@@ -2342,7 +2342,7 @@
    "subtopic": "Input ordering",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=43",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=41",
    "text": "Explain input ordering delay effect.",
    "repeat_of": "",
    "times": 1,
@@ -2362,7 +2362,7 @@
    "subtopic": "Glitches",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=47",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=45",
    "text": "Define glitch? How does it increase power consumption? How it can be reduced?",
    "repeat_of": "",
    "times": 1,
@@ -2382,7 +2382,7 @@
    "subtopic": "Crosstalk",
    "type": "theory",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=49",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=47",
    "text": "Define crosstalk. Show how crosstalk induces noise in different cases. How can crosstalk be reduced?",
    "repeat_of": "",
    "times": 1,
@@ -2402,7 +2402,7 @@
    "subtopic": "Sheet resistance",
    "type": "theory",
    "marks": 3.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=51",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=49",
    "text": "Define sheet resistance. How does interconnect affect the performance of a system?",
    "repeat_of": "",
    "times": 1,
@@ -2422,7 +2422,7 @@
    "subtopic": "Hold time",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=54",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=52",
    "text": "What is min-delay constraint? Find min-delay for a system sequenced with flip-flop. If min-delay occurs, what is the solution?",
    "repeat_of": "",
    "times": 1,
@@ -2442,7 +2442,7 @@
    "subtopic": "Cycle time",
    "type": "numerical",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=55",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=53",
    "text": "The Itanium 2 ALU self-bypass path is shown in Figure 5.1, and delays associated with each element are given in Table 5.1. Calculate the minimum cycle time $T_c$ at which ALU self-bypass path will operate correctly. The earliest input to the late bypass multiplexer is imm value coming from another flip-flop. Will this path experience any hold-time failures?",
    "repeat_of": "",
    "times": 1,
@@ -2463,7 +2463,7 @@
    "subtopic": "Leakage",
    "type": "derivation",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=59",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=57",
    "text": "Define stack effect. Find subthreshold leakage current for two series OFF transistor.",
    "repeat_of": "",
    "times": 1,
@@ -2505,7 +2505,7 @@
    "subtopic": "SRAM",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=66",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=65",
    "text": "Draw logic diagram of a SRAM cell and explain its different modes of operation.",
    "repeat_of": "",
    "times": 1,
@@ -2529,7 +2529,7 @@
    "subtopic": "ROM",
    "type": "diagram",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=69",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=67",
    "text": "Design and implement a pseudo-nMOS ROM to store the data shown in Figure 6.1. Also draw the dot diagram representation.",
    "repeat_of": "",
    "times": 1,
@@ -2657,7 +2657,7 @@
    "subtopic": "Sizing",
    "type": "numerical",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=43",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=44",
    "text": "For the logic function $Y = \\overline{(A + BC) \\cdot D}$, choose transistor widths to achieve equal rise and fall resistance as a unit inverter. Assume, $\\mu_n = 3\\mu_p$",
    "repeat_of": "",
    "times": 1,
@@ -2722,7 +2722,7 @@
    "subtopic": "Flip-flops",
    "type": "theory",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=78",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=79",
    "text": "Fill in the truth table for the flip flop shown in Figure 6(f). Is this a positive edge triggered flip flop?",
    "repeat_of": "",
    "times": 1,
@@ -2785,7 +2785,7 @@
    "subtopic": "Pass transistors",
    "type": "diagram",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=72",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=73",
    "text": "Design a 2-to-1 multiplexer using pass transistor logic. Mention its working procedure.",
    "repeat_of": "",
    "times": 1,
@@ -2805,7 +2805,7 @@
    "subtopic": "Bus architectures",
    "type": "theory",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=65",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=66",
    "text": "A 4-bit datapath consists of register, ALU and a shifter. Show two possible bus architectures of the system such that an addition operation of two operands stored in the register and storing the result back in the register can be computed in at most two clock cycles.",
    "repeat_of": "",
    "times": 1,
@@ -2825,7 +2825,7 @@
    "subtopic": "Verilog",
    "type": "design",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=73",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=74",
    "text": "Design a 7-segment display driver in Verilog.",
    "repeat_of": "",
    "times": 1,
@@ -2844,7 +2844,7 @@
    "subtopic": "Verilog",
    "type": "design",
    "marks": 3.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=76",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=77",
    "text": "Write a Verilog code for the FSM described in Question 6(c).",
    "repeat_of": "",
    "times": 1,
@@ -2860,7 +2860,7 @@
    "subtopic": "FSM",
    "type": "design",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=74",
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=75",
    "text": "You have to design a divide-by-3 counter using FSM. (i) Draw the state transition diagram of the finite state machine described. (ii) Derive the state transition table and equations for the next-state logic. (iii) Draw the complete FSM circuit.",
    "repeat_of": "",
    "times": 1,
@@ -2957,7 +2957,7 @@
     },
     {
      "label": "19-20 2(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=23"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=22"
     }
    ]
   },
@@ -2969,7 +2969,7 @@
    "used": [
     {
      "label": "19-20 2(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=23"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=22"
     }
    ]
   },
@@ -2981,7 +2981,7 @@
    "used": [
     {
      "label": "19-20 2(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=23"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=22"
     }
    ]
   },
@@ -2993,7 +2993,7 @@
    "used": [
     {
      "label": "19-20 2(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=23"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=22"
     }
    ]
   },
@@ -3005,7 +3005,7 @@
    "used": [
     {
      "label": "19-20 1(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=20"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=19"
     }
    ]
   },
@@ -3017,7 +3017,7 @@
    "used": [
     {
      "label": "19-20 1(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=20"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=19"
     }
    ]
   },
@@ -3029,7 +3029,7 @@
    "used": [
     {
      "label": "19-20 1(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=20"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=19"
     }
    ]
   },
@@ -3161,7 +3161,7 @@
    "used": [
     {
      "label": "19-20 3(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=35"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=33"
     }
    ]
   },
@@ -3173,7 +3173,7 @@
    "used": [
     {
      "label": "19-20 3(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=35"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=33"
     }
    ]
   },
@@ -3185,7 +3185,7 @@
    "used": [
     {
      "label": "19-20 3(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=35"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=33"
     }
    ]
   },
@@ -3201,7 +3201,7 @@
     },
     {
      "label": "19-20 3(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=35"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=33"
     }
    ]
   },
@@ -3261,7 +3261,7 @@
    "used": [
     {
      "label": "19-20 1(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=12"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=11"
     },
     {
      "label": "18-19 1(a)",
@@ -3277,7 +3277,7 @@
    "used": [
     {
      "label": "19-20 1(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=12"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=11"
     },
     {
      "label": "18-19 1(a)",
@@ -3293,7 +3293,7 @@
    "used": [
     {
      "label": "19-20 1(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=12"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=11"
     },
     {
      "label": "18-19 1(a)",
@@ -3309,7 +3309,7 @@
    "used": [
     {
      "label": "19-20 1(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=12"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=11"
     },
     {
      "label": "18-19 1(a)",
@@ -3385,7 +3385,7 @@
    "used": [
     {
      "label": "19-20 1(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=17"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=16"
     },
     {
      "label": "18-19 7(a)",
@@ -3413,7 +3413,7 @@
    "used": [
     {
      "label": "19-20 1(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=12"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=11"
     }
    ]
   },
@@ -3425,7 +3425,7 @@
    "used": [
     {
      "label": "19-20 1(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=12"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=11"
     }
    ]
   },
@@ -3437,7 +3437,7 @@
    "used": [
     {
      "label": "19-20 1(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=12"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=11"
     }
    ]
   },
@@ -3449,7 +3449,7 @@
    "used": [
     {
      "label": "19-20 1(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=15"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=14"
     }
    ]
   },
@@ -3489,7 +3489,7 @@
     },
     {
      "label": "19-20 3(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=38"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=36"
     },
     {
      "label": "18-19 3(c)",
@@ -3505,7 +3505,7 @@
    "used": [
     {
      "label": "19-20 3(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=38"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=36"
     },
     {
      "label": "18-19 3(c)",
@@ -3581,7 +3581,7 @@
    "used": [
     {
      "label": "19-20 2(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=26"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=25"
     }
    ]
   },
@@ -3593,7 +3593,7 @@
    "used": [
     {
      "label": "19-20 2(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=26"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=25"
     }
    ]
   },
@@ -3605,7 +3605,7 @@
    "used": [
     {
      "label": "19-20 2(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=26"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=25"
     }
    ]
   },
@@ -3617,7 +3617,7 @@
    "used": [
     {
      "label": "19-20 2(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=26"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=25"
     }
    ]
   },
@@ -3629,7 +3629,7 @@
    "used": [
     {
      "label": "19-20 3(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=38"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=36"
     }
    ]
   },
@@ -3645,7 +3645,7 @@
     },
     {
      "label": "19-20 3(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=38"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=36"
     }
    ]
   },
@@ -3657,7 +3657,7 @@
    "used": [
     {
      "label": "19-20 3(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=38"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=36"
     }
    ]
   },
@@ -3673,7 +3673,7 @@
     },
     {
      "label": "19-20 3(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=38"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=36"
     }
    ]
   },
@@ -3685,7 +3685,7 @@
    "used": [
     {
      "label": "19-20 3(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=41"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=39"
     }
    ]
   },
@@ -3697,7 +3697,7 @@
    "used": [
     {
      "label": "19-20 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=43"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=41"
     }
    ]
   },
@@ -3769,7 +3769,7 @@
    "used": [
     {
      "label": "20-21 3(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=43"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=44"
     }
    ]
   },
@@ -3781,7 +3781,7 @@
    "used": [
     {
      "label": "20-21 3(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=43"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=44"
     }
    ]
   },
@@ -3793,7 +3793,7 @@
    "used": [
     {
      "label": "20-21 3(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=43"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=44"
     }
    ]
   },
@@ -3817,7 +3817,7 @@
    "used": [
     {
      "label": "18-19 4(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2018-19-pack.pdf#page=51"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2018-19-pack.pdf#page=52"
     }
    ]
   },
@@ -3853,7 +3853,7 @@
    "used": [
     {
      "label": "19-20 5(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=59"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=57"
     }
    ]
   },
@@ -3865,7 +3865,7 @@
    "used": [
     {
      "label": "19-20 5(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=59"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=57"
     }
    ]
   },
@@ -3877,7 +3877,7 @@
    "used": [
     {
      "label": "19-20 4(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=48"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=46"
     }
    ]
   },
@@ -3889,7 +3889,7 @@
    "used": [
     {
      "label": "19-20 4(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=48"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=46"
     }
    ]
   },
@@ -3973,7 +3973,7 @@
    "used": [
     {
      "label": "19-20 4(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=49"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=47"
     }
    ]
   },
@@ -3985,7 +3985,7 @@
    "used": [
     {
      "label": "19-20 4(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=49"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=47"
     }
    ]
   },
@@ -3997,7 +3997,7 @@
    "used": [
     {
      "label": "19-20 4(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=49"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=47"
     }
    ]
   },
@@ -4009,7 +4009,7 @@
    "used": [
     {
      "label": "19-20 4(e)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=51"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=49"
     }
    ]
   },
@@ -4057,7 +4057,7 @@
    "used": [
     {
      "label": "19-20 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=45"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=43"
     }
    ]
   },
@@ -4069,7 +4069,7 @@
    "used": [
     {
      "label": "19-20 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=45"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=43"
     }
    ]
   },
@@ -4081,7 +4081,7 @@
    "used": [
     {
      "label": "19-20 5(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=57"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=55"
     }
    ]
   },
@@ -4093,7 +4093,7 @@
    "used": [
     {
      "label": "19-20 5(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=57"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=55"
     }
    ]
   },
@@ -4105,7 +4105,7 @@
    "used": [
     {
      "label": "19-20 6(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=64"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=62"
     }
    ]
   },
@@ -4117,7 +4117,7 @@
    "used": [
     {
      "label": "19-20 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=63"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=61"
     }
    ]
   },
@@ -4129,7 +4129,7 @@
    "used": [
     {
      "label": "19-20 2(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=31"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=30"
     }
    ]
   },
@@ -4225,7 +4225,7 @@
    "used": [
     {
      "label": "20-21 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=72"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=73"
     }
    ]
   },
@@ -4273,7 +4273,7 @@
    "used": [
     {
      "label": "19-20 5(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=55"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=53"
     }
    ]
   },
@@ -4285,7 +4285,7 @@
    "used": [
     {
      "label": "19-20 5(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=54"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=52"
     }
    ]
   },
@@ -4297,7 +4297,7 @@
    "used": [
     {
      "label": "19-20 5(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=54"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=52"
     }
    ]
   },
@@ -4309,7 +4309,7 @@
    "used": [
     {
      "label": "19-20 5(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=55"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=53"
     }
    ]
   },
@@ -4369,7 +4369,7 @@
    "used": [
     {
      "label": "20-21 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=74"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=75"
     }
    ]
   },
@@ -4417,7 +4417,7 @@
    "used": [
     {
      "label": "19-20 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=66"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=65"
     }
    ]
   },
@@ -4429,7 +4429,7 @@
    "used": [
     {
      "label": "19-20 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=69"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=67"
     }
    ]
   },
@@ -4453,7 +4453,7 @@
    "used": [
     {
      "label": "20-21 6(e)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=77"
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=78"
     }
    ]
   }

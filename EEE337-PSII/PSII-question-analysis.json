@@ -745,7 +745,7 @@
    "subtopic": "Bundled conductors",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=73",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=75",
    "text": "A 500 kV line has a bundling arrangement of 2 conductors per phase as shown in the Figure 1. Compute the inductive reactance per phase of this line at 50 Hz. Each conductor carries 50% of the phase current.",
    "repeat_of": "",
    "times": 1,
@@ -787,7 +787,7 @@
    "subtopic": "Unsymmetrical spacing",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=54",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=56",
    "text": "A three phase 50 Hz transmission line has flat horizontal spacing with 3.5 m between adjacent conductors. The conductors are No. 2/0 hard/drawn seven strand copper (outside conductor diameter= 1.05 cm). The voltage of the line is 110 kV. Find the capacitance to neutral and the charging current per kilometre of line.",
    "repeat_of": "",
    "times": 1,
@@ -808,7 +808,7 @@
    "subtopic": "Unsymmetrical spacing",
    "type": "derivation",
    "marks": 10.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=58",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=60",
    "text": "Derive the expression of capacitance of a three phase line with unsymmetrical spacing.",
    "repeat_of": "2020-21 1(c)",
    "times": 3,
@@ -832,7 +832,7 @@
    "subtopic": "Unsymmetrical spacing",
    "type": "derivation",
    "marks": 0.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=75",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=77",
    "text": "Derive the expression for the capacitance of a three-phase line with unsymmetrical spacing.",
    "repeat_of": "2021-22 5(d)",
    "times": 3,
@@ -880,7 +880,7 @@
    "subtopic": "Mutual inductance",
    "type": "numerical",
    "marks": 10.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=22",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=23",
    "text": "A single-phase 50 Hz power line is supported on a horizontal cross-arm. The spacing between the conductors is 3 m. A telephone line is supported symmetrically below the power line as shown in Fig. 1. Find the mutual inductance between the two circuits and the voltage induced per kilometer in the telephone line if the current in the power line is 100 A. Assume the telephone line current to be zero.",
    "repeat_of": "",
    "times": 1,
@@ -901,7 +901,7 @@
    "subtopic": "Mutual inductance",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=84",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=86",
    "text": "A single phase 50Hz power line is supported on a horizontal cross-arm. The spacing between conductors is 2.5m. A telephone line is also supported on a horizontal cross-arm in the same horizontal plane as the power line. The conductors of the telephone line are of solid copper spaced 0.6m between centers. The distance between the nearest conductors of the two lines is 20m. Find the mutual inductance between the circuits and the voltage per km induced in the telephone line for 150A current flowing over the power line.",
    "repeat_of": "2020-21 1(d)",
    "times": 2,
@@ -925,7 +925,7 @@
    "subtopic": "Mutual inductance",
    "type": "numerical",
    "marks": 10.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=19",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=20",
    "text": "A single phase 50Hz power line is supported on a horizontal cross-arm. The spacing between conductors is 2.5m. A telephone line is also supported on a horizontal cross-arm in the same horizontal plane as the power line. The conductors of the telephone line are of solid copper spaced 0.6m between centers. The distance between the nearest conductors of the two lines is 20m. Find the mutual inductance between the circuits and the voltage per km induced in the telephone line for 150A current flowing over the power line.",
    "repeat_of": "",
    "times": 2,
@@ -972,7 +972,7 @@
    "subtopic": "Transposition",
    "type": "derivation",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=18",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=19",
    "text": "Define transpose transmission line. Derive the expression for the inductance of three phase transmission lines with unsymmetrical spacing.",
    "repeat_of": "",
    "times": 1,
@@ -1012,7 +1012,7 @@
    "subtopic": "Composite conductors",
    "type": "derivation",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=46",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=47",
    "text": "Derive the expression of inductance of composite conductor lines.",
    "repeat_of": "2020-21 2(c)",
    "times": 2,
@@ -1056,7 +1056,7 @@
    "subtopic": "Dielectric stress",
    "type": "numerical",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=29",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=30",
    "text": "A single core cable for use on 11 kV, 50 Hz system has conductor area of 0.645 cm$^2$ and internal diameter of sheath is 2.18 cm. The permittivity of the dielectric used in the cable is 3.5. Find: (i) the maximum electrostatic stress in the cable, (ii) minimum electrostatic stress in the cable, (iii) capacitance of the cable per km length, and (iv) charging current.",
    "repeat_of": "",
    "times": 2,
@@ -1080,7 +1080,7 @@
    "subtopic": "Dielectric stress",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=81",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=83",
    "text": "A single core cable for use on 11 kV, 50 Hz system has a conductor area of 0.645 cm$^2$ and internal diameter of sheath is 2.18 cm. The permittivity of the dielectric used in the cable is 3.5. Find (i) the maximum electrostatic stress in the cable (ii) the minimum electrostatic stress in the cable (iii) the capacitance of the cable per km length (iv) the charging current.",
    "repeat_of": "2021-22 2(c)",
    "times": 2,
@@ -1144,7 +1144,7 @@
    "subtopic": "Dielectric stress",
    "type": "numerical",
    "marks": 10.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=46",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=47",
    "text": "The maximum and minimum stresses in the dielectric of a single core cable are 40 kV/cm (r.m.s.) and 10 kV/cm (r.m.s.) respectively. If the conductor diameter is 2 cm, find : (i) thickness of insulation (ii) operating voltage",
    "repeat_of": "",
    "times": 1,
@@ -1185,7 +1185,7 @@
    "subtopic": "FACTS",
    "type": "theory",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=33",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=34",
    "text": "Describe different FACTS devices and applications.",
    "repeat_of": "",
    "times": 1,
@@ -1208,7 +1208,7 @@
    "subtopic": "Capacitance",
    "type": "numerical",
    "marks": 10.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=38",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=39",
    "text": "The capacitances of a 3-phase belted cable are 12·6 μF between the three cores bunched together and the lead sheath and 7·4 μF between one core and the other two connected to sheath. Find the charging current drawn by the cable when connected to 66 kV, 50 Hz supply.",
    "repeat_of": "",
    "times": 1,
@@ -1253,7 +1253,7 @@
    "subtopic": "Critical disruptive voltage",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=42",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=43",
    "text": "Define critical disruptive voltage. Write down its significance.",
    "repeat_of": "",
    "times": 2,
@@ -1276,7 +1276,7 @@
    "subtopic": "String efficiency",
    "type": "numerical",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=38",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=39",
    "text": "In a 33 kV overhead line, there are three units in the string of insulators. If the capacitance between each insulator pin and earth is 11% of self capacitance of each insulator, find (i) the distribution of voltage over 3 insulators and (ii) String efficiency.",
    "repeat_of": "",
    "times": 1,
@@ -1297,7 +1297,7 @@
    "subtopic": "String efficiency",
    "type": "derivation",
    "marks": 10.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=40",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=41",
    "text": "Derive the mathematical expression of String efficiency with proper diagram. What will happen if: (i) $K = 0.2$ ($K = \\frac{shunt~capacitance}{self~capacitance}$) (ii) $K = 0.8$ (iii) the number of disc increases in the string.",
    "repeat_of": "",
    "times": 1,
@@ -1317,7 +1317,7 @@
    "subtopic": "String efficiency",
    "type": "numerical",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=55",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=57",
    "text": "A 3-phase transmission line is being supported by three-disc insulators. The potentials across top unit (near to the tower) and middle unit are 8 kV and 11 kV, respectively. (i) Draw the equivalent circuit (ii) Calculate the ratio of capacitance between pin and earth to the self-capacitance of each unit (iii) Calculate the line voltage and (iv) Calculate string efficiency.",
    "repeat_of": "",
    "times": 1,
@@ -1338,7 +1338,7 @@
    "subtopic": "String efficiency",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=79",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=81",
    "text": "A string of 5 insulators is connected across a 100 kV line. If the capacitance of each disc to earth is 0.1 of the capacitance of the insulator, calculate (i) the distribution of voltage on the insulator discs and (ii) the string efficiency.",
    "repeat_of": "",
    "times": 1,
@@ -1359,7 +1359,7 @@
    "subtopic": "String efficiency",
    "type": "theory",
    "marks": 10.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=43",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=44",
    "text": "What is String Efficiency? Discuss the methods of improving String Efficiency.",
    "repeat_of": "",
    "times": 1,
@@ -1381,7 +1381,7 @@
    "subtopic": "Failure",
    "type": "theory",
    "marks": 2.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=35",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=36",
    "text": "How electrical breakdown happen in a pin-type insulator?",
    "repeat_of": "",
    "times": 1,
@@ -1404,7 +1404,7 @@
    "subtopic": "Failure",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=49",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=50",
    "text": "What are the causes of insulation failure?",
    "repeat_of": "",
    "times": 1,
@@ -1451,7 +1451,7 @@
    "subtopic": "Loop tests",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=83",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=85",
    "text": "In a test for a fault to earth on a 500 m length of cable having a resistance of 1 Ω per 1000 m, the faulty cable is looped with a sound cable of the same length but having a resistance of 2.25 Ω per 1000 m. The resistance of the other two arms of the testing network at balance are in the ratio 2.75 : 1. Calculate the distance of the fault from the testing end of the cable.",
    "repeat_of": "2021-22 1(b)",
    "times": 2,
@@ -1475,7 +1475,7 @@
    "subtopic": "Loop tests",
    "type": "numerical",
    "marks": 10.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=50",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=51",
    "text": "Varley loop test is performed to locate an earth fault on a 20 km long cable. The resistance per km of the single conductor is 20 ohm. The loop is completed with a similar healthy conductor. At balance, the variable resistance connected to the faulty conductor is 200 ohm. The fixed resistors have equal values. Calculate the distance of the fault from the test end.",
    "repeat_of": "",
    "times": 1,
@@ -1499,7 +1499,7 @@
    "subtopic": "Sag",
    "type": "theory",
    "marks": 2.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=43",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=44",
    "text": "What is Stringing charts?",
    "repeat_of": "",
    "times": 1,
@@ -1519,7 +1519,7 @@
    "subtopic": "Sag",
    "type": "numerical",
    "marks": 10.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=53",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=55",
    "text": "A 132 KV transmission line has the following data: Weight of the conductor= 680 kg/km, Length of span= 260 m, Ultimate strength= 3100 kg, Safety Factor= 2. Calculate the height above ground at which the conductor should be supported. Ground clearance required is 10 meters.",
    "repeat_of": "",
    "times": 1,
@@ -1540,7 +1540,7 @@
    "subtopic": "Equal area criterion",
    "type": "theory",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=66",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=68",
    "text": "Explain what happens for sudden increase in mechanical input to generator using $Pe - \\delta$ diagram.",
    "repeat_of": "2020-21 6(b)",
    "times": 2,
@@ -1564,7 +1564,7 @@
    "subtopic": "Equal area criterion",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=57",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=59",
    "text": "Define Power Angle. Briefly explain Equal Area Criterion.",
    "repeat_of": "",
    "times": 1,
@@ -1585,7 +1585,7 @@
    "subtopic": "Equal area criterion",
    "type": "theory",
    "marks": 10.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=59",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=61",
    "text": "Explain what happens for sudden increase in mechanical input to generator using Pe-δ diagram.",
    "repeat_of": "",
    "times": 2,
@@ -1609,7 +1609,7 @@
    "subtopic": "Transient EMF",
    "type": "numerical",
    "marks": 10.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=68",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=70",
    "text": "The generator of Fig. 2 is delivering 1.0 pu power to the infinite bus ($|V| = 1.0~pu$), with the generator terminal voltage ($|V_t| = 1.0~pu$). Calculate the generator emf behind transient reactance. Find the maximum power that can be transferred under the following conditions: (i) System healthy, (ii) One line shorted (3 phase) in the middle and (iii) One line open. Plot all the three power angle curves.",
    "repeat_of": "2020-21 6(c)",
    "times": 2,
@@ -1634,7 +1634,7 @@
    "subtopic": "Transient EMF",
    "type": "numerical",
    "marks": 10.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=61",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=64",
    "text": "The generator of Fig. 2 is delivering 1.0 pu power to the infinite bus (|V|=1.0 pu), with the generator terminal voltage (|Vt|=1.0 pu). Calculate the generator emf behind transient reactance. Find the maximum power that can be transferred under the following conditions: (a) System healthy (b) One line shorted (3 phase) in the middle.",
    "repeat_of": "",
    "times": 2,
@@ -1659,7 +1659,7 @@
    "subtopic": "HVDC",
    "type": "theory",
    "marks": 2.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=26",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=27",
    "text": "What is monopolar link?",
    "repeat_of": "",
    "times": 1,
@@ -1682,7 +1682,7 @@
    "subtopic": "HVDC",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=64",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=66",
    "text": "Define HVDC. Discuss the Economics of Power transmission.",
    "repeat_of": "",
    "times": 1,
@@ -1706,7 +1706,7 @@
    "subtopic": "Construction",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=27",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=28",
    "text": "Write down the general construction of a 3-conductor cable with required figure.",
    "repeat_of": "",
    "times": 1,
@@ -1726,7 +1726,7 @@
    "subtopic": "Grading",
    "type": "derivation",
    "marks": 10.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=31",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=32",
    "text": "Define grading of cables. Why is unequal stress distribution in a cable undesirable? Consider three dielectric layers for capacitance grading and derive the expression of potential difference between core and earthed sheath.",
    "repeat_of": "",
    "times": 1,
@@ -1748,7 +1748,7 @@
    "subtopic": "Grading",
    "type": "numerical",
    "marks": 10.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=49",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=51",
    "text": "A 66 kV single-core lead sheathed cable is graded by using two dielectrics of relative permittivity 5 and 3 respectively; thickness of each being 1 cm. The core diameter is 2 cm. Determine the maximum stress in the two dielectrics.",
    "repeat_of": "",
    "times": 1,
@@ -1769,7 +1769,7 @@
    "subtopic": "Supports",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=36",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=37",
    "text": "What kind of line supports are used for distribution purposes at low voltages (upto 11 kV)?",
    "repeat_of": "",
    "times": 1,
@@ -1789,7 +1789,7 @@
    "subtopic": "Insulation resistance",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=45",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=46",
    "text": "The insulation resistance of a single-core cable is 495 MΩ per km. If the core diameter is 2.5 cm and the resistivity of insulation is $4.5\\times10^{14}~\\Omega-cm$, find the insulation thickness.",
    "repeat_of": "",
    "times": 1,
@@ -1810,7 +1810,7 @@
    "subtopic": "Effect of earth",
    "type": "theory",
    "marks": 2.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=52",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=54",
    "text": "How Earth affect on transmission line capacitance?",
    "repeat_of": "",
    "times": 1,
@@ -1830,7 +1830,7 @@
    "subtopic": "Economical size",
    "type": "numerical",
    "marks": 2.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=62",
+   "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=64",
    "text": "Find the most economical size of a single-core cable working on a 132 kV, 3- phase system, if a dielectric stress of 60 kV/cm can be allowed.",
    "repeat_of": "",
    "times": 1,
@@ -1876,7 +1876,7 @@
    "used": [
     {
      "label": "21-22 1(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=18"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=19"
     },
     {
      "label": "20-21 1(b)",
@@ -1964,7 +1964,7 @@
    "used": [
     {
      "label": "21-22 7(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=73"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=75"
     },
     {
      "label": "20-21 1(b)",
@@ -1980,7 +1980,7 @@
    "used": [
     {
      "label": "21-22 4(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=46"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=47"
     },
     {
      "label": "20-21 2(c)",
@@ -1996,7 +1996,7 @@
    "used": [
     {
      "label": "21-22 4(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=46"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=47"
     },
     {
      "label": "20-21 2(c)",
@@ -2012,7 +2012,7 @@
    "used": [
     {
      "label": "21-22 4(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=46"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=47"
     },
     {
      "label": "20-21 2(c)",
@@ -2040,7 +2040,7 @@
    "used": [
     {
      "label": "21-22 4(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=46"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=47"
     },
     {
      "label": "20-21 2(c)",
@@ -2056,11 +2056,11 @@
    "used": [
     {
      "label": "21-22 1(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=22"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=23"
     },
     {
      "label": "20-21 1(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=19"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=20"
     }
    ]
   },
@@ -2072,11 +2072,11 @@
    "used": [
     {
      "label": "21-22 1(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=22"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=23"
     },
     {
      "label": "20-21 1(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=19"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=20"
     }
    ]
   },
@@ -2100,7 +2100,7 @@
    "used": [
     {
      "label": "21-22 1(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=18"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=19"
     }
    ]
   },
@@ -2112,7 +2112,7 @@
    "used": [
     {
      "label": "21-22 1(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=18"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=19"
     }
    ]
   },
@@ -2124,7 +2124,7 @@
    "used": [
     {
      "label": "21-22 1(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=18"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=19"
     }
    ]
   },
@@ -2136,7 +2136,7 @@
    "used": [
     {
      "label": "21-22 1(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=18"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=19"
     }
    ]
   },
@@ -2148,7 +2148,7 @@
    "used": [
     {
      "label": "21-22 1(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=18"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=19"
     }
    ]
   },
@@ -2160,7 +2160,7 @@
    "used": [
     {
      "label": "21-22 1(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=18"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=19"
     }
    ]
   },
@@ -2172,7 +2172,7 @@
    "used": [
     {
      "label": "21-22 7(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=73"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=75"
     }
    ]
   },
@@ -2184,7 +2184,7 @@
    "used": [
     {
      "label": "21-22 1(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=22"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=23"
     }
    ]
   },
@@ -2220,7 +2220,7 @@
    "used": [
     {
      "label": "21-22 5(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=58"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=60"
     },
     {
      "label": "20-21 1(c)",
@@ -2260,7 +2260,7 @@
    "used": [
     {
      "label": "21-22 5(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=54"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=56"
     },
     {
      "label": "20-21 1(c)",
@@ -2276,7 +2276,7 @@
    "used": [
     {
      "label": "21-22 5(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=58"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=60"
     }
    ]
   },
@@ -2288,7 +2288,7 @@
    "used": [
     {
      "label": "21-22 5(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=52"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=54"
     }
    ]
   },
@@ -2300,7 +2300,7 @@
    "used": [
     {
      "label": "21-22 5(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=52"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=54"
     }
    ]
   },
@@ -2312,7 +2312,7 @@
    "used": [
     {
      "label": "21-22 5(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=58"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=60"
     }
    ]
   },
@@ -2360,7 +2360,7 @@
     },
     {
      "label": "20-21 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=42"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=43"
     }
    ]
   },
@@ -2376,7 +2376,7 @@
     },
     {
      "label": "20-21 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=42"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=43"
     }
    ]
   },
@@ -2392,7 +2392,7 @@
     },
     {
      "label": "20-21 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=42"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=43"
     }
    ]
   },
@@ -2404,7 +2404,7 @@
    "used": [
     {
      "label": "20-21 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=42"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=43"
     }
    ]
   },
@@ -2416,11 +2416,11 @@
    "used": [
     {
      "label": "21-22 3(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=38"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=39"
     },
     {
      "label": "20-21 4(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=43"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=44"
     }
    ]
   },
@@ -2432,7 +2432,7 @@
    "used": [
     {
      "label": "20-21 4(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=43"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=44"
     }
    ]
   },
@@ -2444,11 +2444,11 @@
    "used": [
     {
      "label": "21-22 8(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=79"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=81"
     },
     {
      "label": "20-21 4(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=43"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=44"
     }
    ]
   },
@@ -2460,11 +2460,11 @@
    "used": [
     {
      "label": "21-22 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=40"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=41"
     },
     {
      "label": "20-21 4(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=43"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=44"
     }
    ]
   },
@@ -2476,11 +2476,11 @@
    "used": [
     {
      "label": "21-22 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=40"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=41"
     },
     {
      "label": "20-21 4(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=43"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=44"
     }
    ]
   },
@@ -2492,7 +2492,7 @@
    "used": [
     {
      "label": "20-21 4(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=43"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=44"
     }
    ]
   },
@@ -2504,11 +2504,11 @@
    "used": [
     {
      "label": "21-22 3(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=35"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=36"
     },
     {
      "label": "20-21 5(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=49"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=50"
     }
    ]
   },
@@ -2520,7 +2520,7 @@
    "used": [
     {
      "label": "21-22 3(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=38"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=39"
     }
    ]
   },
@@ -2532,7 +2532,7 @@
    "used": [
     {
      "label": "21-22 3(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=38"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=39"
     }
    ]
   },
@@ -2544,7 +2544,7 @@
    "used": [
     {
      "label": "21-22 5(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=55"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=57"
     }
    ]
   },
@@ -2556,7 +2556,7 @@
    "used": [
     {
      "label": "20-21 5(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=53"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=55"
     }
    ]
   },
@@ -2568,11 +2568,11 @@
    "used": [
     {
      "label": "21-22 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=43"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=44"
     },
     {
      "label": "20-21 5(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=53"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=55"
     }
    ]
   },
@@ -2584,7 +2584,7 @@
    "used": [
     {
      "label": "20-21 5(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=53"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=55"
     }
    ]
   },
@@ -2596,7 +2596,7 @@
    "used": [
     {
      "label": "20-21 5(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=53"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=55"
     }
    ]
   },
@@ -2656,7 +2656,7 @@
    "used": [
     {
      "label": "21-22 2(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=29"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=30"
     },
     {
      "label": "20-21 2(d)",
@@ -2672,7 +2672,7 @@
    "used": [
     {
      "label": "20-21 4(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=46"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=47"
     }
    ]
   },
@@ -2684,7 +2684,7 @@
    "used": [
     {
      "label": "20-21 4(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=46"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=47"
     }
    ]
   },
@@ -2696,7 +2696,7 @@
    "used": [
     {
      "label": "20-21 4(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=46"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=47"
     }
    ]
   },
@@ -2708,7 +2708,7 @@
    "used": [
     {
      "label": "21-22 2(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=29"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=30"
     },
     {
      "label": "20-21 3(c)",
@@ -2724,7 +2724,7 @@
    "used": [
     {
      "label": "20-21 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=38"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=39"
     }
    ]
   },
@@ -2736,7 +2736,7 @@
    "used": [
     {
      "label": "20-21 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=38"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=39"
     }
    ]
   },
@@ -2748,7 +2748,7 @@
    "used": [
     {
      "label": "20-21 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=38"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=39"
     }
    ]
   },
@@ -2760,7 +2760,7 @@
    "used": [
     {
      "label": "21-22 2(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=29"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=30"
     }
    ]
   },
@@ -2772,7 +2772,7 @@
    "used": [
     {
      "label": "21-22 2(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=29"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=30"
     }
    ]
   },
@@ -2784,7 +2784,7 @@
    "used": [
     {
      "label": "21-22 4(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=45"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=46"
     }
    ]
   },
@@ -2796,7 +2796,7 @@
    "used": [
     {
      "label": "21-22 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=62"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=64"
     }
    ]
   },
@@ -2808,7 +2808,7 @@
    "used": [
     {
      "label": "21-22 4(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=49"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=51"
     }
    ]
   },
@@ -2820,7 +2820,7 @@
    "used": [
     {
      "label": "21-22 4(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=49"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=51"
     }
    ]
   },
@@ -2832,7 +2832,7 @@
    "used": [
     {
      "label": "21-22 4(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=49"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=51"
     }
    ]
   },
@@ -2844,7 +2844,7 @@
    "used": [
     {
      "label": "21-22 2(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=31"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=32"
     }
    ]
   },
@@ -2856,7 +2856,7 @@
    "used": [
     {
      "label": "21-22 2(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=31"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=32"
     }
    ]
   },
@@ -2868,7 +2868,7 @@
    "used": [
     {
      "label": "21-22 2(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=31"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=32"
     }
    ]
   },
@@ -2880,7 +2880,7 @@
    "used": [
     {
      "label": "20-21 5(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=50"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=51"
     }
    ]
   },
@@ -2892,7 +2892,7 @@
    "used": [
     {
      "label": "20-21 5(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=50"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=51"
     }
    ]
   },
@@ -2916,7 +2916,7 @@
    "used": [
     {
      "label": "20-21 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=57"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=59"
     }
    ]
   },
@@ -2928,11 +2928,11 @@
    "used": [
     {
      "label": "21-22 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=66"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=68"
     },
     {
      "label": "20-21 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=57"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=59"
     }
    ]
   },
@@ -2944,7 +2944,7 @@
    "used": [
     {
      "label": "20-21 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=57"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=59"
     }
    ]
   },
@@ -2956,7 +2956,7 @@
    "used": [
     {
      "label": "20-21 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=57"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=59"
     }
    ]
   },
@@ -2968,7 +2968,7 @@
    "used": [
     {
      "label": "20-21 6(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=59"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=61"
     }
    ]
   },
@@ -2980,7 +2980,7 @@
    "used": [
     {
      "label": "20-21 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=61"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=64"
     }
    ]
   },
@@ -2992,7 +2992,7 @@
    "used": [
     {
      "label": "20-21 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=61"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=64"
     }
    ]
   },
@@ -3004,11 +3004,11 @@
    "used": [
     {
      "label": "21-22 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=68"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=70"
     },
     {
      "label": "20-21 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=61"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=64"
     }
    ]
   },
@@ -3020,7 +3020,7 @@
    "used": [
     {
      "label": "20-21 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=61"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=64"
     }
    ]
   },
@@ -3032,11 +3032,11 @@
    "used": [
     {
      "label": "21-22 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=68"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=70"
     },
     {
      "label": "20-21 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=61"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=64"
     }
    ]
   },
@@ -3048,7 +3048,7 @@
    "used": [
     {
      "label": "21-22 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=68"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=70"
     }
    ]
   },
@@ -3060,7 +3060,7 @@
    "used": [
     {
      "label": "21-22 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=66"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=68"
     }
    ]
   },
@@ -3072,7 +3072,7 @@
    "used": [
     {
      "label": "20-21 3(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=33"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2020-21-pack.pdf#page=34"
     }
    ]
   },
@@ -3084,7 +3084,7 @@
    "used": [
     {
      "label": "21-22 6(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=64"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=66"
     }
    ]
   },
@@ -3096,7 +3096,7 @@
    "used": [
     {
      "label": "21-22 6(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=64"
+     "link": "https://nurmdabd.github.io/study-notes/EEE337-PSII/PSII-2021-22-pack.pdf#page=66"
     }
    ]
   }

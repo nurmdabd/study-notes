@@ -1467,7 +1467,7 @@
    "subtopic": "Carrier concentrations",
    "type": "derivation",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=46",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=47",
    "text": "Starting from charge neutrality condition $n_0 + N_a^- = p_0 + N_d^+$, derive the expressions for $n_0$ and $p_0$ in terms of $N_a$, $N_d$, and $n_i$.",
    "repeat_of": "2019-20 7(a)",
    "times": 6,
@@ -1634,7 +1634,7 @@
    "subtopic": "Carrier concentrations",
    "type": "derivation",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=87",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=89",
    "text": "Starting from charge neutrality condition, derive expressions for $n_0$ and $p_0$ in terms of $N_a$, $N_d$, and $n_i$.",
    "repeat_of": "2019-20 2(a)",
    "times": 6,
@@ -1660,7 +1660,7 @@
    "subtopic": "Carrier concentrations",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=93",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=95",
    "text": "A special semiconductor material is to be \"designed\". The semiconductor is to be n-type and doped with $1\\times10^{15}cm^{-3}$ donor atoms. Assume complete ionization and assume $N_a = 0$. The effective density of states functions are given by $N_c = N_v = 1.5\\times10^{19}cm^{-3}$ and are independent of temperature. A particular semiconductor device fabricated with this material requires the electron concentration to be no greater than $1.01\\times10^{15}cm^{-3}$ at $T = 400~K$. What is the minimum value of the bandgap energy?",
    "repeat_of": "",
    "times": 1,
@@ -1872,7 +1872,7 @@
    "subtopic": "Fermi probability",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=95",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=98",
    "text": "(i) Calculate the probability of an electron to be occupied at the lowest energy state of the conduction band of silicon when the Fermi energy is $0.3~eV$ below the conduction band at room temperature. (ii) Calculate the thermal electron concentration $n_0$. (iii) What is the thermal hole concentration $p_0$? (Room temperature $N_c$ is $2.8\\times10^{19}~cm^{-3}$, $n_i$ is $1.5\\times10^{10}~cm^{-3}$)",
    "repeat_of": "",
    "times": 1,
@@ -1914,7 +1914,7 @@
    "subtopic": "Fermi probability",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=25",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=26",
    "text": "What is Fermi energy? $kT$ is equal to how many $eV$ at $300k$?",
    "repeat_of": "",
    "times": 1,
@@ -2525,7 +2525,7 @@
    "subtopic": "Steady state",
    "type": "derivation",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=98",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=101",
    "text": "Consider a p-type semiconductor that is homogeneous and infinite in extent. Assume a zero applied electric field. For a one-dimensional crystal, assume that excess carriers are being generated at $x = 0$ only. The excess carriers being generated at $x = 0$ will begin diffusing in both the $-x$ and $+x$ directions. Calculate the steady-state excess carrier concentration as a function of $x$.",
    "repeat_of": "2019-20 5(a)",
    "times": 2,
@@ -2605,7 +2605,7 @@
    "subtopic": "Emitter efficiency",
    "type": "theory",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=83",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=84",
    "text": "Does the doping level in the base of a BJT affect the emitter efficiency $\\gamma_E$? If so, why?",
    "repeat_of": "",
    "times": 1,
@@ -2668,7 +2668,7 @@
    "subtopic": "Density of states",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=21",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=22",
    "text": "Determine the number of quantum states(cm$^{-3}$) in silicon between $E_c$ and $E_c$+$kT$ at $T = 300$ K.",
    "repeat_of": "",
    "times": 1,
@@ -2712,7 +2712,7 @@
    "subtopic": "Effective mass",
    "type": "theory",
    "marks": 3.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=81",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=82",
    "text": "What is electron-effective mass? Two possible conduction bands in the E versus k diagram are given in Figure 1. State which band will result in the heavier electron effective mass;state why.",
    "repeat_of": "",
    "times": 1,
@@ -2736,7 +2736,7 @@
    "subtopic": "Energy bands",
    "type": "theory",
    "marks": 3.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=83",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=84",
    "text": "Using the necessary theorem explains how band structure is formed of a particular solid-state material.",
    "repeat_of": "",
    "times": 1,
@@ -2823,7 +2823,7 @@
    "subtopic": "Depletion width",
    "type": "numerical",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=72",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=73",
    "text": "An abrupt silicon pn junction has dopant concentrations of $N_a = 2\\times10^{16}$ cm$^{-3}$ and $N_d = 2\\times10^{15}$ cm$^{-3}$ at $T = 300$ K. Calculate: (i) $V_{bi}$ (ii) $W$ at $V_R = 0$ and $V_R = 8$ V and (iii) the maximum electric field in the space charge region at $V_R = 0$ and $V_R = 8$ V",
    "repeat_of": "",
    "times": 1,
@@ -2844,7 +2844,7 @@
    "subtopic": "Depletion width",
    "type": "numerical",
    "marks": 3.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=87",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=88",
    "text": "A silicon pn junction at T = 300 K with zero applied bias has doping concentrations of $N_d = 5\\times10^{16}$ cm$^{-3}$ and $N_a = 5\\times10^{20}$ *[sic: should be $5\\times10^{15}$]* cm$^{-3}$. Determine $x_n$, $x_p$ and $W$.",
    "repeat_of": "",
    "times": 2,
@@ -2912,7 +2912,7 @@
    "subtopic": "Fermi level",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=90",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=92",
    "text": "With proper equation and graph, explain variation of Fermi energy level in extrinsic semiconductor.",
    "repeat_of": "",
    "times": 1,
@@ -2933,7 +2933,7 @@
    "subtopic": "Fermi level",
    "type": "numerical",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=90",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=91",
    "text": "Determine the position of the Fermi level with respect to the valence band energy in p type GaAs at T = 300 K. The doping concentrations are [unclear: $N_a$] $= 5\\times10^{19}$ *[sic: should be $5\\times10^{16}$]* cm$^{-3}$ and $N_d = 10^{15}$ *[sic: should be $4\\times10^{15}$]* cm$^{-3}$.",
    "repeat_of": "",
    "times": 1,
@@ -3049,7 +3049,7 @@
    "subtopic": "Mobility",
    "type": "numerical",
    "marks": 3.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=93",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=94",
    "text": "Silicon at T = 300 K is doped with impurity concentrations of Nd = 5 × 1016 *[sic: should be $10^{16}$]* /cm3 and Na = 2 × 1016 *[sic: should be $10^{16}$]* /cm3. (a) What are the electron and hole mobilities? (b) Determine the conductivity and resistivity of the [unclear: material].",
    "repeat_of": "",
    "times": 1,
@@ -3271,7 +3271,7 @@
    "subtopic": "Dielectric relaxation",
    "type": "derivation",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=42",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=43",
    "text": "Explain dielectric relaxation time. Find the equation for dielectric relaxation.",
    "repeat_of": "",
    "times": 1,
@@ -3313,7 +3313,7 @@
    "subtopic": "Ambipolar transport",
    "type": "derivation",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=101",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=104",
    "text": "Define ambipolar transport. Find ambipolar transport equation. Hence show that diffuse and drift behavior of excess majority carrier is determined by excess minority carrier.",
    "repeat_of": "2019-20 4(b)",
    "times": 2,
@@ -3437,7 +3437,7 @@
    "subtopic": "Generation and recombination",
    "type": "theory",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=105",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=108",
    "text": "Briefly describe different types of generation and recombination processes. Use appropriate diagram if necessary.",
    "repeat_of": "",
    "times": 1,
@@ -3840,7 +3840,7 @@
    "used": [
     {
      "label": "18-19 7(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=83"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=84"
     }
    ]
   },
@@ -3852,7 +3852,7 @@
    "used": [
     {
      "label": "18-19 7(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=83"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=84"
     }
    ]
   },
@@ -3864,7 +3864,7 @@
    "used": [
     {
      "label": "18-19 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=81"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=82"
     }
    ]
   },
@@ -3884,7 +3884,7 @@
     },
     {
      "label": "19-20 7(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=95"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=98"
     },
     {
      "label": "18-19 1(c)",
@@ -3892,7 +3892,7 @@
     },
     {
      "label": "18-19 2(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=25"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=26"
     }
    ]
   },
@@ -3916,7 +3916,7 @@
    "used": [
     {
      "label": "18-19 2(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=25"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=26"
     }
    ]
   },
@@ -3956,7 +3956,7 @@
     },
     {
      "label": "19-20 7(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=95"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=98"
     }
    ]
   },
@@ -3968,7 +3968,7 @@
    "used": [
     {
      "label": "19-20 7(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=95"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=98"
     }
    ]
   },
@@ -4000,7 +4000,7 @@
    "used": [
     {
      "label": "20-21 1(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=21"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=22"
     }
    ]
   },
@@ -4012,7 +4012,7 @@
    "used": [
     {
      "label": "20-21 1(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=21"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=22"
     }
    ]
   },
@@ -4088,7 +4088,7 @@
     },
     {
      "label": "18-19 8(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=90"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=91"
     }
    ]
   },
@@ -4136,7 +4136,7 @@
     },
     {
      "label": "18-19 8(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=90"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=91"
     }
    ]
   },
@@ -4176,7 +4176,7 @@
    "used": [
     {
      "label": "18-19 8(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=90"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=91"
     }
    ]
   },
@@ -4188,7 +4188,7 @@
    "used": [
     {
      "label": "18-19 8(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=90"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=91"
     }
    ]
   },
@@ -4288,7 +4288,7 @@
     },
     {
      "label": "19-20 7(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=87"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=89"
     }
    ]
   },
@@ -4300,7 +4300,7 @@
    "used": [
     {
      "label": "19-20 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=93"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=95"
     }
    ]
   },
@@ -4312,7 +4312,7 @@
    "used": [
     {
      "label": "19-20 7(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=90"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=92"
     }
    ]
   },
@@ -4324,7 +4324,7 @@
    "used": [
     {
      "label": "19-20 7(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=90"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=92"
     }
    ]
   },
@@ -4352,7 +4352,7 @@
     },
     {
      "label": "20-21 3(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=46"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=47"
     },
     {
      "label": "20-21 8(f)",
@@ -4364,7 +4364,7 @@
     },
     {
      "label": "19-20 7(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=87"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=89"
     }
    ]
   },
@@ -4376,7 +4376,7 @@
    "used": [
     {
      "label": "20-21 3(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=46"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=47"
     },
     {
      "label": "20-21 7(g)",
@@ -4392,7 +4392,7 @@
     },
     {
      "label": "19-20 7(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=87"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=89"
     }
    ]
   },
@@ -4408,7 +4408,7 @@
     },
     {
      "label": "20-21 3(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=46"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=47"
     },
     {
      "label": "20-21 8(f)",
@@ -4420,7 +4420,7 @@
     },
     {
      "label": "19-20 7(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=87"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=89"
     }
    ]
   },
@@ -4712,7 +4712,7 @@
    "used": [
     {
      "label": "18-19 8(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=93"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=94"
     }
    ]
   },
@@ -4724,7 +4724,7 @@
    "used": [
     {
      "label": "18-19 8(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=93"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=94"
     }
    ]
   },
@@ -4988,7 +4988,7 @@
    "used": [
     {
      "label": "19-20 3(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=42"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=43"
     }
    ]
   },
@@ -5028,7 +5028,7 @@
     },
     {
      "label": "19-20 8(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=101"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=104"
     }
    ]
   },
@@ -5044,7 +5044,7 @@
     },
     {
      "label": "19-20 8(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=101"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=104"
     }
    ]
   },
@@ -5060,7 +5060,7 @@
     },
     {
      "label": "19-20 8(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=101"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=104"
     }
    ]
   },
@@ -5088,7 +5088,7 @@
     },
     {
      "label": "19-20 8(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=98"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=101"
     },
     {
      "label": "19-20 4(d)",
@@ -5128,7 +5128,7 @@
    "used": [
     {
      "label": "19-20 8(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=105"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=108"
     }
    ]
   },
@@ -5140,7 +5140,7 @@
    "used": [
     {
      "label": "19-20 8(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=105"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=108"
     }
    ]
   },
@@ -5244,7 +5244,7 @@
     },
     {
      "label": "19-20 5(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=72"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=73"
     },
     {
      "label": "18-19 2(d)",
@@ -5252,7 +5252,7 @@
     },
     {
      "label": "18-19 8(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=87"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=88"
     }
    ]
   },
@@ -5268,7 +5268,7 @@
     },
     {
      "label": "18-19 8(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=87"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=88"
     }
    ]
   },
@@ -5280,7 +5280,7 @@
    "used": [
     {
      "label": "18-19 8(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=87"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=88"
     }
    ]
   },
@@ -5296,7 +5296,7 @@
     },
     {
      "label": "19-20 5(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=72"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=73"
     },
     {
      "label": "18-19 2(d)",
@@ -5304,7 +5304,7 @@
     },
     {
      "label": "18-19 8(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=87"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=88"
     }
    ]
   },
@@ -5404,7 +5404,7 @@
     },
     {
      "label": "19-20 5(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=72"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=73"
     }
    ]
   },
@@ -5420,7 +5420,7 @@
     },
     {
      "label": "19-20 5(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=72"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=73"
     }
    ]
   },
@@ -5788,7 +5788,7 @@
    "used": [
     {
      "label": "19-20 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=83"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=84"
     }
    ]
   },

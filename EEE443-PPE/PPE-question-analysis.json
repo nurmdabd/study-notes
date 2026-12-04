@@ -689,7 +689,7 @@
    "subtopic": "Incremental rates",
    "type": "derivation",
    "marks": 10.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=19",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=20",
    "text": "Show that for the economic load sharing, the incremental heat rates are equal.",
    "repeat_of": "2018-19 2(b)",
    "times": 2,
@@ -792,7 +792,7 @@
    "subtopic": "Variable load",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=26",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=27",
    "text": "Why is the load on a power station variable? What are the effects of variable load on the operation of the power station?",
    "repeat_of": "",
    "times": 1,
@@ -833,7 +833,7 @@
    "subtopic": "Factors",
    "type": "theory",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=32",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=33",
    "text": "Define plant use factor and plant utility factor.",
    "repeat_of": "",
    "times": 1,
@@ -853,7 +853,7 @@
    "subtopic": "Factors",
    "type": "numerical",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=34",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=35",
    "text": "A generating station has a maximum demand of 20 MW, a load factor of 60%, a plant capacity factor of 48% and a plant use factor of 80%. Find: (i) The daily energy produced (ii) The reserve capacity of the plant (iii) The maximum energy that could be produced daily if the plant was running all the time (iv) The maximum energy that could be produced daily if the plant was running fully loaded and operating as per schedule.",
    "repeat_of": "",
    "times": 1,
@@ -895,7 +895,7 @@
    "subtopic": "Factors",
    "type": "numerical",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=52",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=53",
    "text": "A hydropower plant will be used as a peak load plant at an annual load factor of 30%. The electrical energy obtained during the year is $750\\times10^{5}$ kWh. Determine the maximum demand. If the plant capacity factor is 24%, find the reserve capacity of the plant.",
    "repeat_of": "2018-19 6(b)",
    "times": 2,
@@ -916,7 +916,7 @@
    "subtopic": "Factors",
    "type": "numerical",
    "marks": 0.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=27",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=28",
    "text": "A base load station with a capacity of 18 MW and a standby station with a capacity of 20 MW share a common load. Find the annual load factors and plant capacity factors of two power stations from the following data:",
    "repeat_of": "",
    "times": 1,
@@ -934,7 +934,7 @@
    "subtopic": "Factors",
    "type": "numerical",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=48",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=49",
    "text": "A hydropower plant will be used as a peak load plant at an annual load factor of 30%. The electrical energy obtained during the year is $750\\times10^{5}$ kWh. Determine the maximum demand. If the plant capacity factor is 24%, find the reserve capacity of the plant.",
    "repeat_of": "",
    "times": 2,
@@ -955,7 +955,7 @@
    "subtopic": "Chimney and draught",
    "type": "derivation",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=29",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=30",
    "text": "Name the different types of chimneys used. Derive an expression for the height of the chimney",
    "repeat_of": "",
    "times": 1,
@@ -974,7 +974,7 @@
    "subtopic": "Plant design",
    "type": "theory",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=35",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=36",
    "text": "Mention the factors that are considered for designing a power station.",
    "repeat_of": "2018-19 4(a)",
    "times": 2,
@@ -994,7 +994,7 @@
    "subtopic": "Plant design",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=33",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=34",
    "text": "Mention the requirement to design a power station",
    "repeat_of": "",
    "times": 2,
@@ -1014,7 +1014,7 @@
    "subtopic": "Cooling",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=34",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=35",
    "text": "What are the different methods of cooling diesel engines? Explain the water-cooling method.",
    "repeat_of": "",
    "times": 1,
@@ -1037,7 +1037,7 @@
    "subtopic": "Open cycle",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=36",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=37",
    "text": "What are the essential components of a simple open-cycle gas turbine plant? How do intercooling and regeneration help improve the plant's thermal efficiency?",
    "repeat_of": "",
    "times": 1,
@@ -1057,7 +1057,7 @@
    "subtopic": "Open cycle",
    "type": "theory",
    "marks": 0.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=54",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=56",
    "text": "Why hot gas at high pressure and not hot gas at atmospheric pressure is used in gas turbine power plants?",
    "repeat_of": "",
    "times": 1,
@@ -1074,7 +1074,7 @@
    "subtopic": "Two-part",
    "type": "numerical",
    "marks": 9.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=43",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=44",
    "text": "An electric supply company having a maximum load of 50 MW generates $18\\times10^7$ units per annum and the supply consumers have an aggregate demand of 75 MW. The annual expenses including capital charges are: For fuel = Taka 90 lakhs. Fixed charges concerning generation = Taka 28 lakhs. Fixed charges concerning transmission and distribution = Taka 32 lakhs. Assuming 90% of the fuel cost is essential to running charges and the loss in transmission and distribution as 15% of KWh generated, deduce a two part tariff to find the actual cost of supply to the consumers.",
    "repeat_of": "",
    "times": 1,
@@ -1095,7 +1095,7 @@
    "subtopic": "Two-part",
    "type": "numerical",
    "marks": 0.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=32",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=33",
    "text": "The annual cost of operating a 15,000 KW thermal power stations are as follows: Cost of Plant = 900 taka per KW, Interest, insurance taxes on plant = 5%, Depreciation = 5%, Cost of primary distribution system = 500,000 taka, Interest, insurance, taxes and depreciation on primary distribution system = 5%, Cost of secondary distribution system = 900,000 taka, Interest, taxes, insurance and depreciation on secondary distribution system = 5%, Maintenance of secondary distribution system = 180,000. Plant Maintenance cost (i) Fixed Cost = 30,000 taka (ii) Variable Cost = 40,000 taka",
    "repeat_of": "",
    "times": 1,
@@ -1116,7 +1116,7 @@
    "subtopic": "Two-part",
    "type": "numerical",
    "marks": 10.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=38",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=39",
    "text": "A hydro-electric plant costs taka 3000 per kw of installed capacity. The total annual charges consists of 5% as interest, depreciation at 2%, operation and maintenance at 2% and insurance, rent etc. 1.5%. Determine a suitable two-part tariff if the losses in transmission and distribution are 12.5% and diversity of load is 1.25. Assume that maximum demand on the station is 80% of the capacity and annual load factor is 40%. What is the overall cost of generation per kWh?",
    "repeat_of": "",
    "times": 2,
@@ -1137,7 +1137,7 @@
    "subtopic": "Two-part",
    "type": "numerical",
    "marks": 0.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=59",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=60",
    "text": "A hydro-electric plant costs Rs 3000 per kW of installed capacity. The total annual charges consist of 5% as interest; depreciation at 2%, operation and maintenance at 2% and insurance, rent etc. 1.5%. Determine a suitable two-part tariff if the losses in transmission and distribution are 12.5% and diversity of load is 1.25. Assume that maximum demand on the station is 80% of the capacity and annual load factor is 40%. What is the overall cost of generation per kWh? What is the importance of interest on capital investment in calculating the cost of electrical energy?",
    "repeat_of": "2018-19 4(d)",
    "times": 2,
@@ -1158,7 +1158,7 @@
    "subtopic": "Types of tariff",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=40",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=41",
    "text": "Define Tariff. What are the objectives of tariff? Discuss the advantage and disadvantages of Simple tariff and flat rate tariff.",
    "repeat_of": "",
    "times": 1,
@@ -1178,7 +1178,7 @@
    "subtopic": "Cost of supply",
    "type": "numerical",
    "marks": 15.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=41",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=43",
    "text": "A generating station has a maximum demand of 75 MW and a yearly load factor of 40%. Generating costs inclusive of station capital costs are Taka 60 per annum per kw demand plus 4 paisa per kwh transmitted. The annual capital charges for transmission system are taka 20,00,000 and for distribution system taka 15,00,000; the respective diversity factors being 1.2 and 1.25. The efficiency of transmission system is 90% and that of the distribution system inclusive of substation losses is 85%. Find the yearly cost per kw demand and cost per kwh supplied: (i) At the substation (ii) At the consumer's premises.",
    "repeat_of": "",
    "times": 1,
@@ -1199,7 +1199,7 @@
    "subtopic": "Reactors",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=33",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=34",
    "text": "Mention the types of reactors used in nuclear power plants.",
    "repeat_of": "",
    "times": 1,
@@ -1222,7 +1222,7 @@
    "subtopic": "Reactors",
    "type": "theory",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=44",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=45",
    "text": "Compare Light water reactors (LWR) and Heavy water reactors (HWR).",
    "repeat_of": "",
    "times": 1,
@@ -1269,7 +1269,7 @@
    "subtopic": "Pumped storage and interconnection",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=46",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=47",
    "text": "Write short notes on: (i) Hydro-steam inter-connected system (ii) Pumped storage plant",
    "repeat_of": "",
    "times": 2,
@@ -1293,7 +1293,7 @@
    "subtopic": "Reactor control",
    "type": "theory",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=49",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=51",
    "text": "How the reactor power in a nuclear reactor is controlled explain briefly.",
    "repeat_of": "",
    "times": 1,
@@ -1313,7 +1313,7 @@
    "subtopic": "Fission energy",
    "type": "numerical",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=14",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=15",
    "text": "What is the power output of $_{92}U^{235}$ reactors if it takes 30 days to use up 2 Kg of fuel. Given that energy released per fission is 200 MeV and Avogadro's number=$6.023 \\times 10^{26}$ per Kilomole?",
    "repeat_of": "",
    "times": 1,
@@ -1334,7 +1334,7 @@
    "subtopic": "Fission energy",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=51",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=52",
    "text": "Determine the energy released by the fission of 1.5 gm of U$^{235}$ in kwh assuming that energy released per fission is 200 MeV",
    "repeat_of": "",
    "times": 1,
@@ -1352,7 +1352,7 @@
    "subtopic": "Efficiency",
    "type": "theory",
    "marks": 0.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=53",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=54",
    "text": "Why is the overall efficiency of a steam power station very low?",
    "repeat_of": "",
    "times": 1,
@@ -1372,7 +1372,7 @@
    "subtopic": "Merits",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=51",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=52",
    "text": "Discuss the advantages and disadvantages of a Hydro-electric power plant.",
    "repeat_of": "",
    "times": 1,
@@ -1392,7 +1392,7 @@
    "subtopic": "Merits",
    "type": "theory",
    "marks": 0.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=54",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=55",
    "text": "Why hydro-electric stations have high transmission and distribution costs?",
    "repeat_of": "",
    "times": 1,
@@ -1409,7 +1409,7 @@
    "subtopic": "Civil works",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=42",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=43",
    "text": "Write short note on- (i) Spillways (ii) Surge tanks (iii) Draft tubes",
    "repeat_of": "2018-19 7(d)",
    "times": 2,
@@ -1452,7 +1452,7 @@
    "subtopic": "Civil works",
    "type": "theory",
    "marks": 0.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=56",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=57",
    "text": "Explain the functions of the following: (*i*) dam (*ii*) spillways (*iii*) surge tank (*iv*) headworks.",
    "repeat_of": "",
    "times": 2,
@@ -1499,7 +1499,7 @@
    "subtopic": "Power from rainfall",
    "type": "numerical",
    "marks": 0.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=57",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=58",
    "text": "A hydro-electric plant has a catchment area of 120 square km. The available run off is 50% with annual rainfall of 100 cm. A head of 250 m is available on the average. Efficiency of the power plant is 70%. Find (*i*) average power produced (*ii*) capacity of the power plant. Assume a load factor of 0.6.",
    "repeat_of": "",
    "times": 2,
@@ -1520,7 +1520,7 @@
    "subtopic": "Depreciation",
    "type": "theory",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=46",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=47",
    "text": "What are the methods of determining depreciation cost in power plants? Briefly explain one of the methods.",
    "repeat_of": "",
    "times": 1,
@@ -1543,7 +1543,7 @@
    "subtopic": "Depreciation",
    "type": "theory",
    "marks": 0.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=61",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=62",
    "text": "What is the significance of depreciation in the economics of power generation?",
    "repeat_of": "",
    "times": 1,
@@ -1560,7 +1560,7 @@
    "subtopic": "Cost classification",
    "type": "theory",
    "marks": 0.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=61",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=62",
    "text": "Why is fixed cost independent of maximum demand and units generated?",
    "repeat_of": "",
    "times": 1,
@@ -1646,7 +1646,7 @@
    "subtopic": "Boilers",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=26",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=27",
    "text": "Differentiate between water tube boiler and fire tube boiler.",
    "repeat_of": "2019-20 3(c)",
    "times": 2,
@@ -1719,7 +1719,7 @@
    "subtopic": "Boiler efficiency",
    "type": "numerical",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=29",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=30",
    "text": "The following data is supplied for a boiler plant: Boiler: Mass of coal supplied = 220 kg /hr. Calorific value of coal = 7200 kcal /kg. Mass of feed water = 200 kg/hr *[sic: should be 2000 kg/hr]*. Enthalpy of steam produced = 670 kcal/kg. Economizer: Inlet temperature of feed water = 18°C. Outlet temperature of water = 88°C. Atmospheric temperature = 19°C. Temperature of flue gas entering = 350°C. Mass of flue gases = 4150 kg/hr. Determine the following (i) Efficiency of boiler. (ii) Efficiency of economizer. (iii) Efficiency of whole boiler plant.",
    "repeat_of": "",
    "times": 1,
@@ -1780,7 +1780,7 @@
    "subtopic": "Cost per kWh",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=40",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=41",
    "text": "Estimate the generating cost per KWh delivered from a generating station from the following data: Plant capacity = 50 MW. Annual load factor = 40%. Capital cost = 1.2 crores. Annual cost of wages, taxation, etc. = Taka 4 lakhs. Cost of fuel, lubrication, maintenance, etc. = 1.0 paisa/kWh generated. Interest 5% per annum, depreciation 6% per annum of initial value.",
    "repeat_of": "",
    "times": 1,
@@ -1836,7 +1836,7 @@
    "subtopic": "Turbines",
    "type": "theory",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=36",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=37",
    "text": "With diagram, write short notes on Kaplan and Francis turbine.",
    "repeat_of": "",
    "times": 1,
@@ -1908,7 +1908,7 @@
    "subtopic": "Operation",
    "type": "theory",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=50",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=51",
    "text": "Discuss the combined working of the gas turbine plant and steam power plant.",
    "repeat_of": "",
    "times": 2,
@@ -1980,7 +1980,7 @@
    "subtopic": "Layout",
    "type": "theory",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=24",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=25",
    "text": "Draw the schematics of steam generating part of a coal fire power plant showing all basic components and direction of steam flow.",
    "repeat_of": "",
    "times": 1,
@@ -2000,7 +2000,7 @@
    "subtopic": "Superheaters and economisers",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=28",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=29",
    "text": "A superheater and an economizer improve the performance of a boiler-How?",
    "repeat_of": "",
    "times": 1,
@@ -2023,7 +2023,7 @@
    "subtopic": "Flat and meter rates",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=39",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=40",
    "text": "Write short notes on the following type of tariffs: (i) Flat demand rate (ii) Straight line meter rate",
    "repeat_of": "",
    "times": 1,
@@ -2046,7 +2046,7 @@
    "subtopic": "Pulverisation",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=48",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=49",
    "text": "Why is pulverization done in a coal fired power plant? Give description of any basic type of pulverizers.",
    "repeat_of": "",
    "times": 1,
@@ -2066,7 +2066,7 @@
    "subtopic": "Impulse and reaction",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=49",
+   "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=50",
    "text": "Write short notes on: (i) Impulse turbine (ii) Reaction turbines",
    "repeat_of": "",
    "times": 1,
@@ -2114,7 +2114,7 @@
    "used": [
     {
      "label": "18-19 3(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=27"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=28"
     }
    ]
   },
@@ -2126,7 +2126,7 @@
    "used": [
     {
      "label": "18-19 3(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=27"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=28"
     }
    ]
   },
@@ -2138,7 +2138,7 @@
    "used": [
     {
      "label": "18-19 6(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=48"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=49"
     }
    ]
   },
@@ -2150,15 +2150,15 @@
    "used": [
     {
      "label": "20-21 4(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=34"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=35"
     },
     {
      "label": "19-20 6(e)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=52"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=53"
     },
     {
      "label": "18-19 6(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=48"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=49"
     }
    ]
   },
@@ -2282,7 +2282,7 @@
    "used": [
     {
      "label": "20-21 4(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=34"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=35"
     }
    ]
   },
@@ -2294,7 +2294,7 @@
    "used": [
     {
      "label": "20-21 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=32"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=33"
     }
    ]
   },
@@ -2306,7 +2306,7 @@
    "used": [
     {
      "label": "20-21 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=32"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=33"
     }
    ]
   },
@@ -2318,7 +2318,7 @@
    "used": [
     {
      "label": "20-21 4(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=34"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=35"
     }
    ]
   },
@@ -2330,7 +2330,7 @@
    "used": [
     {
      "label": "18-19 8(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=61"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=62"
     }
    ]
   },
@@ -2342,7 +2342,7 @@
    "used": [
     {
      "label": "18-19 8(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=61"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=62"
     }
    ]
   },
@@ -2366,7 +2366,7 @@
    "used": [
     {
      "label": "20-21 5(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=40"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=41"
     }
    ]
   },
@@ -2378,7 +2378,7 @@
    "used": [
     {
      "label": "20-21 5(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=40"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=41"
     }
    ]
   },
@@ -2390,7 +2390,7 @@
    "used": [
     {
      "label": "20-21 5(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=40"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=41"
     }
    ]
   },
@@ -2402,7 +2402,7 @@
    "used": [
     {
      "label": "20-21 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=46"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=47"
     }
    ]
   },
@@ -2414,7 +2414,7 @@
    "used": [
     {
      "label": "20-21 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=46"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=47"
     }
    ]
   },
@@ -2426,7 +2426,7 @@
    "used": [
     {
      "label": "20-21 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=46"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=47"
     }
    ]
   },
@@ -2438,11 +2438,11 @@
    "used": [
     {
      "label": "19-20 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=32"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=33"
     },
     {
      "label": "18-19 4(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=38"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=39"
     }
    ]
   },
@@ -2454,7 +2454,7 @@
    "used": [
     {
      "label": "18-19 4(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=38"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=39"
     }
    ]
   },
@@ -2466,7 +2466,7 @@
    "used": [
     {
      "label": "18-19 4(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=38"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=39"
     }
    ]
   },
@@ -2478,7 +2478,7 @@
    "used": [
     {
      "label": "18-19 4(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=38"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=39"
     }
    ]
   },
@@ -2490,7 +2490,7 @@
    "used": [
     {
      "label": "18-19 5(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=41"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=43"
     }
    ]
   },
@@ -2502,7 +2502,7 @@
    "used": [
     {
      "label": "18-19 5(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=41"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=43"
     }
    ]
   },
@@ -2514,7 +2514,7 @@
    "used": [
     {
      "label": "19-20 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=32"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=33"
     }
    ]
   },
@@ -2526,7 +2526,7 @@
    "used": [
     {
      "label": "19-20 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=32"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=33"
     }
    ]
   },
@@ -2538,7 +2538,7 @@
    "used": [
     {
      "label": "19-20 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=32"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=33"
     }
    ]
   },
@@ -2550,7 +2550,7 @@
    "used": [
     {
      "label": "19-20 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=32"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=33"
     }
    ]
   },
@@ -2562,7 +2562,7 @@
    "used": [
     {
      "label": "19-20 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=32"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=33"
     }
    ]
   },
@@ -2586,7 +2586,7 @@
    "used": [
     {
      "label": "20-21 5(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=39"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=40"
     }
    ]
   },
@@ -2598,7 +2598,7 @@
    "used": [
     {
      "label": "20-21 5(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=39"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=40"
     }
    ]
   },
@@ -2610,7 +2610,7 @@
    "used": [
     {
      "label": "20-21 5(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=43"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=44"
     }
    ]
   },
@@ -2622,7 +2622,7 @@
    "used": [
     {
      "label": "20-21 5(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=43"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=44"
     }
    ]
   },
@@ -2634,7 +2634,7 @@
    "used": [
     {
      "label": "20-21 5(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=43"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=44"
     }
    ]
   },
@@ -2670,7 +2670,7 @@
    "used": [
     {
      "label": "20-21 2(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=19"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=20"
     }
    ]
   },
@@ -2682,7 +2682,7 @@
    "used": [
     {
      "label": "20-21 2(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=19"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=20"
     }
    ]
   },
@@ -2694,7 +2694,7 @@
    "used": [
     {
      "label": "20-21 2(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=19"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=20"
     }
    ]
   },
@@ -2730,7 +2730,7 @@
    "used": [
     {
      "label": "18-19 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=29"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=30"
     }
    ]
   },
@@ -2742,7 +2742,7 @@
    "used": [
     {
      "label": "18-19 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=29"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=30"
     }
    ]
   },
@@ -2754,7 +2754,7 @@
    "used": [
     {
      "label": "18-19 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=29"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=30"
     }
    ]
   },
@@ -2766,7 +2766,7 @@
    "used": [
     {
      "label": "18-19 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=29"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=30"
     }
    ]
   },
@@ -2778,7 +2778,7 @@
    "used": [
     {
      "label": "20-21 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=29"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=30"
     }
    ]
   },
@@ -2790,7 +2790,7 @@
    "used": [
     {
      "label": "20-21 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=29"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=30"
     }
    ]
   },
@@ -2802,7 +2802,7 @@
    "used": [
     {
      "label": "20-21 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=29"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=30"
     }
    ]
   },
@@ -2814,7 +2814,7 @@
    "used": [
     {
      "label": "20-21 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=29"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=30"
     }
    ]
   },
@@ -2826,7 +2826,7 @@
    "used": [
     {
      "label": "20-21 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=29"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=30"
     }
    ]
   },
@@ -2842,7 +2842,7 @@
     },
     {
      "label": "18-19 7(e)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=57"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=58"
     }
    ]
   },
@@ -2858,7 +2858,7 @@
     },
     {
      "label": "18-19 7(e)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=57"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=58"
     }
    ]
   },
@@ -2874,7 +2874,7 @@
     },
     {
      "label": "18-19 7(e)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=57"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=58"
     }
    ]
   },
@@ -2910,7 +2910,7 @@
    "used": [
     {
      "label": "20-21 4(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=36"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2020-21-pack.pdf#page=37"
     }
    ]
   },
@@ -2922,7 +2922,7 @@
    "used": [
     {
      "label": "18-19 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=51"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=52"
     }
    ]
   },
@@ -2934,7 +2934,7 @@
    "used": [
     {
      "label": "18-19 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=51"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=52"
     }
    ]
   },
@@ -2946,7 +2946,7 @@
    "used": [
     {
      "label": "18-19 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=49"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2018-19-pack.pdf#page=51"
     }
    ]
   },
@@ -2958,7 +2958,7 @@
    "used": [
     {
      "label": "19-20 1(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=14"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=15"
     }
    ]
   },
@@ -2970,7 +2970,7 @@
    "used": [
     {
      "label": "19-20 1(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=14"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=15"
     }
    ]
   },
@@ -2982,7 +2982,7 @@
    "used": [
     {
      "label": "19-20 1(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=14"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=15"
     }
    ]
   },
@@ -2994,7 +2994,7 @@
    "used": [
     {
      "label": "19-20 1(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=14"
+     "link": "https://nurmdabd.github.io/study-notes/EEE443-PPE/PPE-2019-20-pack.pdf#page=15"
     }
    ]
   }

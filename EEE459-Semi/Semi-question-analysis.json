@@ -1525,7 +1525,7 @@
    "subtopic": "Band diagrams",
    "type": "derivation",
    "marks": 10.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=109",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=111",
    "text": "For a GaAs-$Al_xGa_{(1-x)}As$ heterojunction, determine the following: (a) Energy-Band Diagram: (i) before contact (ii) After contact (b) Show that the built-in potential (using hole concentration) $\\displaystyle eV_{bi} = -\\Delta E_v + kT\\ln\\left(\\frac{P_p\\,N_{VN}}{P_N\\,N_{VP}}\\right)$. Given, GaAs is doped p type, $Al_xGa_{(1-x)}As$ is doped N+ type. Assume: x=0.25 & $\\Delta E_c = \\frac{1}{2}\\Delta E_g$. $P_p$ = Hole concentration in P type region, $P_N$ = hole concentration in N type region, $N_{VN}$ and $N_{VP}$ are density of states of electron and hole, respectively. $\\displaystyle Hole~concentration, P = N_V\\exp\\left(\\frac{-(E_F - E_V)}{kT}\\right)$",
    "repeat_of": "2020-21 1(d)",
    "times": 2,
@@ -1658,7 +1658,7 @@
    "subtopic": "Schottky junction",
    "type": "numerical",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=50",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=51",
    "text": "Consider a contact between tungsten and n-type silicon doped to $N_d = 1\\times10^{16}~\\text{cm}^{-3}$ at $T = 300~\\text{K}$. Determine the (i) theoretical barrier height (ii) built-in potential barrier (iii) maximum electric field in the metal-semiconductor diode for zero applied bias, and (iv) the junction capacitance. Given that, the metal work function for tungsten (W) is 4.55 V and the electron affinity for silicon is 4.01 V. Assume $N_c = 2.8\\times10^{19}~\\text{cm}^{-3}$.",
    "repeat_of": "",
    "times": 1,
@@ -1705,7 +1705,7 @@
    "subtopic": "Schottky junction",
    "type": "numerical",
    "marks": 0.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=37",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=39",
    "text": "Draw energy-band diagram of the following metal semiconductor junctions and mention whether it is Ohmic or Schottky then also find the ideal Schottky barrier height. (i) Al on top of n-GaAs (ii) Cu on top of n-GaAs (iii) Ag on top of p-GaAs (iv) Au on top of p-GaAs",
    "repeat_of": "",
    "times": 1,
@@ -1726,7 +1726,7 @@
    "subtopic": "Schottky junction",
    "type": "numerical",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=73",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=74",
    "text": "Determine the theoretical barrier height, built-in potential barrier, and maximum electric field in a metal–semiconductor diode for zero applied bias. Consider a contact between gold (5.1 V) and n-type germanium (4.13 V) doped to $N_d = 10^{16}$ cm$^{-3}$ at T = 300 K. $N_C = 1.04 \\times 10^{19}$ and $\\varepsilon_r = 16$.",
    "repeat_of": "2018-19 1(c)",
    "times": 2,
@@ -1771,7 +1771,7 @@
    "subtopic": "Schottky junction",
    "type": "diagram",
    "marks": 9.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=26",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=27",
    "text": "Write the conditions necessary to form rectifying contacts in metal-semiconductor junctions. Draw the energy band diagrams of metal-semiconductor rectifying junctions under ideal conditions at thermal equilibrium. Draw diagrams for both n-type and p-type semiconductors.",
    "repeat_of": "",
    "times": 1,
@@ -1818,7 +1818,7 @@
    "subtopic": "Lattice matching",
    "type": "theory",
    "marks": 9.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=28",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=29",
    "text": "Discuss the significance of critical thickness in epitaxial growth. Draw enegy  *[sic: should be energy]* band structure of Si and GaAs and show optical transitions in such semiconductors.",
    "repeat_of": "",
    "times": 1,
@@ -1842,7 +1842,7 @@
    "subtopic": "Lattice matching",
    "type": "numerical",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=59",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=60",
    "text": "If $In_xGa_{1-x}As$ alloy is grown on GaAs substrate with critical thickness of 50Å, calculate the alloy composition. Lattice constants of InAs and GaAs is 6.058Å and 5.653Å respectively.",
    "repeat_of": "",
    "times": 1,
@@ -1860,7 +1860,7 @@
    "subtopic": "Ohmic contacts",
    "type": "theory",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=83",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=85",
    "text": "Sketch the ideal energy band diagram of a metal semiconductor junction in which $\\Phi_m < \\Phi_s$. Explain why this is an ohmic contact.",
    "repeat_of": "",
    "times": 1,
@@ -1884,7 +1884,7 @@
    "subtopic": "Ohmic contacts",
    "type": "theory",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=32",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=33",
    "text": "Define specific resistance. Explain which parameters affect specific resistance.",
    "repeat_of": "",
    "times": 1,
@@ -1904,7 +1904,7 @@
    "subtopic": "Ohmic contacts",
    "type": "theory",
    "marks": 3.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=36",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=37",
    "text": "Briefly explain the types of ohmic contacts?",
    "repeat_of": "2018-19 7(a)",
    "times": 2,
@@ -1927,7 +1927,7 @@
    "subtopic": "Ohmic contacts",
    "type": "theory",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=72",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=73",
    "text": "What is ohmic contact? Briefly explain the types of ohmic contacts.",
    "repeat_of": "",
    "times": 2,
@@ -1953,7 +1953,7 @@
    "subtopic": "Ohmic contacts",
    "type": "theory",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=31",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=32",
    "text": "Sketch the energy-band diagram of a tunneling junction. Why is this an ohmic contact?",
    "repeat_of": "",
    "times": 1,
@@ -1973,7 +1973,7 @@
    "subtopic": "Ebers-Moll",
    "type": "derivation",
    "marks": 9.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=88",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=90",
    "text": "Draw the equivalent circuit for basic Ebers-Moll model as used in BJT. Also derive the expression of $V_{CE}(sat)$ from this model.",
    "repeat_of": "",
    "times": 1,
@@ -1994,7 +1994,7 @@
    "subtopic": "Ebers-Moll",
    "type": "diagram",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=66",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=67",
    "text": "Sketch the equivalent circuit for Ebers-Moll model as used in BJT.",
    "repeat_of": "2017-18 4(a)",
    "times": 2,
@@ -2016,7 +2016,7 @@
    "subtopic": "Ebers-Moll",
    "type": "theory",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=33",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=34",
    "text": "From the Ebers-Moll equivalent circuit describe how a bipolar transistor operates.",
    "repeat_of": "",
    "times": 2,
@@ -2040,7 +2040,7 @@
    "subtopic": "Bandgap narrowing",
    "type": "theory",
    "marks": 3.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=35",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=36",
    "text": "What is bandgap narrowing?",
    "repeat_of": "",
    "times": 1,
@@ -2057,7 +2057,7 @@
    "subtopic": "Bandgap narrowing",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=38",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=39",
    "text": "Consider a silicon emitter at T = 300 K. Assume the emitter doping increases from $10^{18}$ to $10^{19}$ $cm^{-3}$. Determine the new value of $p'_{E0}$ and determine the ratio $p'_{E0}/p_{E0}$.",
    "repeat_of": "",
    "times": 1,
@@ -2078,7 +2078,7 @@
    "subtopic": "Breakdown",
    "type": "derivation",
    "marks": 9.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=36",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=37",
    "text": "Show that \"The breakdown voltage in the open-base configuration is smaller, by the factor $\\sqrt[n]{\\beta}$ than the actual avalanche junction breakdown voltage.\"",
    "repeat_of": "",
    "times": 1,
@@ -2097,7 +2097,7 @@
    "subtopic": "TEBT",
    "type": "theory",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=41",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=42",
    "text": "With neat sketch, describe basic operation mechanism of TEBT.",
    "repeat_of": "",
    "times": 1,
@@ -2117,7 +2117,7 @@
    "subtopic": "HEMT",
    "type": "theory",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=63",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=64",
    "text": "What are the advantages of High Electron Mobility Transistor (HEMT)?",
    "repeat_of": "",
    "times": 1,
@@ -2134,7 +2134,7 @@
    "subtopic": "HEMT",
    "type": "theory",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=64",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=65",
    "text": "With proper band diagram explain how High Electron Mobility Transistor (HEMT) operates.",
    "repeat_of": "2017-18 5(b)",
    "times": 2,
@@ -2161,7 +2161,7 @@
    "subtopic": "HEMT",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=43",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=44",
    "text": "What is 2DEG? With quantum well structure describe the operation of HEMT.",
    "repeat_of": "",
    "times": 2,
@@ -2185,7 +2185,7 @@
    "subtopic": "HEMT",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=48",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=49",
    "text": "Determine the two-dimensional electron concentration for an N AlGaAs – intrinsic GaAs heterojunction. Consider an $N - Al_{0.3}Ga_{0.7}As$ layer doped to $10^{18}$ $cm^{-3}$ and having a thickness of 500 Å. Assume an undoped spacer layer of 20 Å. Let $\\phi_B = 0.85$ V and $\\Delta E_c/q = 0.22$ V. The relative dielectric constant of $Al_{0.3}Ga_{0.7}As$ is 12.2.",
    "repeat_of": "",
    "times": 1,
@@ -2203,7 +2203,7 @@
    "subtopic": "HBT",
    "type": "diagram",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=41",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=42",
    "text": "Draw the typical structure of a Double Hetero-junction Bipolar Transistor Structure and their doping profile",
    "repeat_of": "",
    "times": 1,
@@ -2226,7 +2226,7 @@
    "subtopic": "HBT",
    "type": "derivation",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=43",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=45",
    "text": "Describe the advantages of HBT over BJT. Show that for an HBT, the ratio of $J_{nE}$ and $J_{pE}$ can be expressed as $\\displaystyle \\frac{J_{nE}}{J_{pE}} = \\frac{N_{DE}}{N_{AB}} \\cdot \\frac{W_E}{W_B} \\cdot \\frac{D_{nE}}{D_{pE}} \\exp\\left(\\frac{\\Delta E_g}{kT}\\right)$  *[sic: should be $D_{nB}$]*.",
    "repeat_of": "",
    "times": 1,
@@ -2248,7 +2248,7 @@
    "subtopic": "HBT",
    "type": "theory",
    "marks": 11.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=45",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=46",
    "text": "With the help of energy-band diagram and electric field profile, explain Kirk effect in BJT. How Kirk effect is minimized in HBT? Compare abrupt and graded junction HBTs in terms of performance parameters.",
    "repeat_of": "",
    "times": 1,
@@ -2273,7 +2273,7 @@
    "subtopic": "Channel profiles",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=73",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=75",
    "text": "Draw the channel space charge region profiles of a single gate n-channel JFET for the following operating regions: (where $V_p$, $V_g$, and $V_d$ are pinch-off, gate, and drain voltage respectively) (i) $V_g > V_p$ and $V_d < V_{d,sat}$ (ii) $V_g > V_p$ and $V_d = V_{d,sat}$ (iii) $V_g > V_p$ and $V_d > V_{d,sat}$",
    "repeat_of": "2017-18 6(a)",
    "times": 2,
@@ -2297,7 +2297,7 @@
    "subtopic": "Channel profiles",
    "type": "diagram",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=51",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=52",
    "text": "Draw the channel space charge region profiles of a single gate n-channel JFET for the following operating regions: (where $V_p$, $V_g$, and $V_d$ are pinch-off, gate, and drain voltages respectively) (i) $V_g > V_p$ and $V_d = 0V$ (ii) $V_g > V_p$ and $V_d < V_{d,sat}$ (iii) $V_g > V_p$ and $V_d \\approx V_{d,sat}$ (iv) $V_g > V_p$ and $V_d > V_{d,sat}$",
    "repeat_of": "",
    "times": 2,
@@ -2319,7 +2319,7 @@
    "subtopic": "Pinch-off",
    "type": "derivation",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=77",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=79",
    "text": "Derive the formula of internal pinch-off voltage in an n-channel JFET.",
    "repeat_of": "2017-18 6(b)",
    "times": 2,
@@ -2342,7 +2342,7 @@
    "subtopic": "Pinch-off",
    "type": "numerical",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=81",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=83",
    "text": "Consider a GaAs n-channel pn JFET at $T = 300~\\text{K}$ with $N_a = 1\\times10^{18}~\\text{cm}^{-3}$, $N_d = 3\\times10^{15}~\\text{cm}^{-3}$, $\\epsilon_s = 13.1$, and $a = 0.70~\\mu\\text{m}$. Determine the forward-bias gate voltage required to open a channel region that is $0.10~\\mu\\text{m}$ thick with zero drain voltage.",
    "repeat_of": "",
    "times": 1,
@@ -2363,7 +2363,7 @@
    "subtopic": "Pinch-off",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=70",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=71",
    "text": "Determine the channel thickness of a GaAs MESFET to achieve threshold voltage $V_T = 0.1$ V. Consider an n-channel GaAs MESFET at T = 300 K with a gold Schottky barrier contact. Assume the barrier height is $\\varphi_{Bn} = 0.89$ V. The n-channel doping is $N_d = 2 \\times 10^{15}$ cm$^{-3}$.",
    "repeat_of": "",
    "times": 1,
@@ -2381,7 +2381,7 @@
    "subtopic": "Pinch-off",
    "type": "derivation",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=53",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=54",
    "text": "In an n-channel MESFET, (where the symbols have their usual meaning) show that, $\\displaystyle V_{po} = \\frac{ea^2N_d}{2\\epsilon_s}$",
    "repeat_of": "",
    "times": 2,
@@ -2403,7 +2403,7 @@
    "subtopic": "Pinch-off",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=55",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=56",
    "text": "The $n^+p$ junction of a uniformly doped silicon p-channel JFET at T = 300 K has doping concentrations of $N_d = 10^{18}$ $cm^{-3}$ and $N_a = 10^{16}$ $cm^{-3}$. The metallurgical channel thickness is $a = 0.40$ $\\mu m$. Determine the internal pinchoff voltage and the pinchoff voltage of the JFET.",
    "repeat_of": "",
    "times": 1,
@@ -2421,7 +2421,7 @@
    "subtopic": "Transconductance",
    "type": "numerical",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=98",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=100",
    "text": "Consider a silicon n-channel JFET at $T = 300~\\text{K}$ with the following parameters: $N_a = 1\\times10^{18}~\\text{cm}^{-3}$, $N_d = 1\\times10^{16}~\\text{cm}^{-3}$, $a = 0.75~\\mu\\text{m}$, $L = 10~\\mu\\text{m}$, $W = 30~\\mu\\text{m}$, and $\\mu_n = 1000~\\text{cm}^2/(\\text{V s})$ (i) Calculate the maximum current in an n-channel JFET. (ii) Determine the maximum transconductance of an n-channel depletion mode JFET biased in the saturation region. $I_{P1} = 0.522~\\text{mA}$, $V_{bi} = 0.814~\\text{V}$, and $V_{po} = 4.35~\\text{V}$.",
    "repeat_of": "",
    "times": 1,
@@ -2442,7 +2442,7 @@
    "subtopic": "Transconductance",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=56",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=57",
    "text": "Define transconductance for a JFET. Draw the small signal equivalent circuit of a JFET.",
    "repeat_of": "",
    "times": 1,
@@ -2490,7 +2490,7 @@
    "subtopic": "Mobility",
    "type": "theory",
    "marks": 3.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=102",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=104",
    "text": "Why is the electron mobility of Si less than GaAs?",
    "repeat_of": "2020-21 1(a)",
    "times": 3,
@@ -2517,7 +2517,7 @@
    "subtopic": "Mobility",
    "type": "theory",
    "marks": 12.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=60",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=61",
    "text": "Why the effective mass of electrons in GaAs is different to that in Si? Which semiconductor has higher electron mobility? Discuss the variation of electron mobility in these semiconductors with electric field.",
    "repeat_of": "",
    "times": 3,
@@ -2587,7 +2587,7 @@
    "subtopic": "Fields and potentials",
    "type": "derivation",
    "marks": 12.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=58",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=60",
    "text": "A narrow bandgap N-type and a wide bandgap P-type material are used to form a heterojunction. If they are straddling type, then draw the energy band diagram of the heterojunction before contact and after contact at thermal equilibrium. With necessary assumption, derive expression for electric field and electrostatic potential in both regions.",
    "repeat_of": "",
    "times": 1,
@@ -2648,7 +2648,7 @@
    "subtopic": "Base minority carriers",
    "type": "derivation",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=26",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=27",
    "text": "For forward active mode derive the excess minority carrier concentration equation at base of a bipolar junction transistor",
    "repeat_of": "",
    "times": 1,
@@ -2668,7 +2668,7 @@
    "subtopic": "Resonant tunnelling",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=34",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=35",
    "text": "With proper band diagram explain multiple negative differential resistance in a Resonant Tunneling Diode.",
    "repeat_of": "",
    "times": 1,
@@ -2689,7 +2689,7 @@
    "subtopic": "MOS capacitor",
    "type": "diagram",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=45",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=47",
    "text": "For an ideal Metal Oxide Semiconductor capacitor draw charge distribution, electric field distribution, potential distribution and capacitance versus voltage curve.",
    "repeat_of": "",
    "times": 1,
@@ -2713,7 +2713,7 @@
    "subtopic": "MOS capacitor",
    "type": "diagram",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=76",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=77",
    "text": "Sketch the energy band diagram of the MOS capacitor under various bias conditions for both a p-type and s-type  *[sic: should be n-type]* substrate.",
    "repeat_of": "",
    "times": 1,
@@ -2732,7 +2732,7 @@
    "subtopic": "Threshold voltage",
    "type": "derivation",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=49",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=50",
    "text": "Show the relation between Flat band voltage and threshold voltage of a MOS device.",
    "repeat_of": "",
    "times": 1,
@@ -2751,7 +2751,7 @@
    "subtopic": "Threshold voltage",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=78",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=79",
    "text": "A p-type Si substrate at T = 300 K was doped at $N_a = 10^{14}$ $cm^{-3}$ It has $Q'_{ss} = 10^{10}$ $cm^{-2}$ and $t_{ox} = 30$ $nm$ Determine the threshold voltage of an MOS system with a gold gate. Consider at T = 300 K, p-type Si electron affinity 4.01, $N_v = 1.04 \\times 10^{19}$ cm$^{-3}$, $N_c = 2.8 \\times 10^{19}$ cm$^{-3}$, $n_i = 1.5 \\times 10^{10}$ cm$^{-3}$ and $\\varepsilon_r = 11.7$ and gold p-Si work function $\\varphi_{ms} = 0.07$ V.",
    "repeat_of": "",
    "times": 1,
@@ -2769,7 +2769,7 @@
    "subtopic": "Injection efficiency",
    "type": "derivation",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=52",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=53",
    "text": "Derive the equation for emitter injection factor of a bipolar junction transistor.",
    "repeat_of": "",
    "times": 1,
@@ -2788,7 +2788,7 @@
    "subtopic": "Injection efficiency",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=60",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=61",
    "text": "Consider a uniformly doped silicon npn bipolar transistor at T = 300 K with the following parameters: $D_B = 23$ cm$^2$/s, $D_E = 8$ cm$^2$/s, $\\tau_{B0} = 2 \\times 10^{-7}$ s, $\\tau_{E0} = 8 \\times 10^{-8}$ s, $N_B = 2 \\times 10^{16}$ cm$^{-3}$, and $x_E = 0.35$ µm. The recombination factor has been determined to be $\\delta = 0.9975$. The required common-emitter current gain is $\\beta = 150$. A minimum neutral base width of $x_B = 0.80$ µm can be fabricated. (a) Determine an appropriate neutral base width and the minimum emitter doping concentration, $N_E$, to meet this specification. (b) Using the results of part (a), what are the values of $\\alpha_T$ and $\\gamma$?",
    "repeat_of": "",
    "times": 1,
@@ -2806,7 +2806,7 @@
    "subtopic": "Non-ideal effects",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=55",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=56",
    "text": "Briefly explain the following non-ideal effects of a bipolar junction transistor. (i) Early effect (ii) Current Crowding",
    "repeat_of": "",
    "times": 1,
@@ -2830,7 +2830,7 @@
    "subtopic": "Gummel-Poon",
    "type": "theory",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=58",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=59",
    "text": "Describe the Gummel-Poon model of a bipolar junction transistor.",
    "repeat_of": "",
    "times": 1,
@@ -2854,7 +2854,7 @@
    "subtopic": "Cut-off frequency",
    "type": "derivation",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=68",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=69",
    "text": "Show that maximum cut off frequency of a MESFET is related to doping concentration.",
    "repeat_of": "",
    "times": 1,
@@ -2901,7 +2901,7 @@
    "subtopic": "Gunn effect",
    "type": "theory",
    "marks": 3.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=104",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=106",
    "text": "What is Gunn effect?",
    "repeat_of": "2020-21 1(b)",
    "times": 2,
@@ -2947,7 +2947,7 @@
    "subtopic": "Hole bands",
    "type": "derivation",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=106",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=108",
    "text": "Prove that along the [100] and [111] direction in k-space, for Si, the variation of electron energy with respect to wave number is higher for light holes than that of heavy holes.",
    "repeat_of": "2020-21 1(c)",
    "times": 2,
@@ -3063,7 +3063,7 @@
    "subtopic": "Barrier lowering",
    "type": "numerical",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=54",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=55",
    "text": "Consider a gallium arsenide metal-semiconductor contact in which the electric field in the semiconductor is assumed to be $E = 6.8\\times10^{4}~\\text{V cm}^{-1}$. Calculate the Schottky barrier lowering (due to image force induced lowering) and the position of the maximum barrier height.",
    "repeat_of": "",
    "times": 1,
@@ -3084,7 +3084,7 @@
    "subtopic": "Barrier lowering",
    "type": "theory",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=65",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=67",
    "text": "Discuss the following non-ideal effects on barrier height of a metal-semiconductor heterojunction: (i) Image-force-induced lowering (ii) Interface states",
    "repeat_of": "",
    "times": 1,
@@ -3109,7 +3109,7 @@
    "subtopic": "Graded junction",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=68",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=71",
    "text": "Describe how a linearly graded junction is formed.",
    "repeat_of": "",
    "times": 1,
@@ -3134,7 +3134,7 @@
    "subtopic": "High-level injection",
    "type": "theory",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=93",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=95",
    "text": "Explain high level injection and current crowding effects in a BJT with necessary figures. How can the problem of current crowding be solved?",
    "repeat_of": "",
    "times": 1,
@@ -3248,7 +3248,7 @@
     },
     {
      "label": "20-21 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=106"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=108"
     }
    ]
   },
@@ -3264,7 +3264,7 @@
     },
     {
      "label": "20-21 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=106"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=108"
     }
    ]
   },
@@ -3280,7 +3280,7 @@
     },
     {
      "label": "20-21 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=106"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=108"
     }
    ]
   },
@@ -3436,7 +3436,7 @@
    "used": [
     {
      "label": "17-18 7(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=60"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=61"
     }
    ]
   },
@@ -3448,7 +3448,7 @@
    "used": [
     {
      "label": "17-18 7(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=60"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=61"
     }
    ]
   },
@@ -3460,7 +3460,7 @@
    "used": [
     {
      "label": "17-18 7(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=60"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=61"
     }
    ]
   },
@@ -3472,7 +3472,7 @@
    "used": [
     {
      "label": "17-18 7(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=60"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=61"
     }
    ]
   },
@@ -3488,7 +3488,7 @@
     },
     {
      "label": "20-21 7(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=102"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=104"
     }
    ]
   },
@@ -3504,7 +3504,7 @@
     },
     {
      "label": "20-21 7(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=104"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=106"
     }
    ]
   },
@@ -3532,7 +3532,7 @@
     },
     {
      "label": "20-21 7(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=104"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=106"
     }
    ]
   },
@@ -3568,7 +3568,7 @@
    "used": [
     {
      "label": "17-18 7(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=59"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=60"
     }
    ]
   },
@@ -3596,11 +3596,11 @@
     },
     {
      "label": "17-18 3(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=28"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=29"
     },
     {
      "label": "17-18 7(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=59"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=60"
     }
    ]
   },
@@ -3616,11 +3616,11 @@
     },
     {
      "label": "17-18 3(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=28"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=29"
     },
     {
      "label": "17-18 7(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=59"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=60"
     }
    ]
   },
@@ -3632,7 +3632,7 @@
    "used": [
     {
      "label": "17-18 7(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=59"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=60"
     }
    ]
   },
@@ -3764,7 +3764,7 @@
    "used": [
     {
      "label": "20-21 4(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=68"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=71"
     }
    ]
   },
@@ -3776,7 +3776,7 @@
    "used": [
     {
      "label": "20-21 4(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=68"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=71"
     }
    ]
   },
@@ -3788,7 +3788,7 @@
    "used": [
     {
      "label": "20-21 4(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=68"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=71"
     }
    ]
   },
@@ -3804,7 +3804,7 @@
     },
     {
      "label": "17-18 3(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=26"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=27"
     }
    ]
   },
@@ -3832,7 +3832,7 @@
     },
     {
      "label": "18-19 7(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=73"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=74"
     },
     {
      "label": "17-18 2(c)",
@@ -3848,7 +3848,7 @@
    "used": [
     {
      "label": "20-21 3(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=50"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=51"
     },
     {
      "label": "17-18 2(c)",
@@ -3856,7 +3856,7 @@
     },
     {
      "label": "17-18 3(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=31"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=32"
     }
    ]
   },
@@ -3884,7 +3884,7 @@
    "used": [
     {
      "label": "17-18 3(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=31"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=32"
     }
    ]
   },
@@ -3900,7 +3900,7 @@
     },
     {
      "label": "20-21 3(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=50"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=51"
     },
     {
      "label": "18-19 1(c)",
@@ -3908,11 +3908,11 @@
     },
     {
      "label": "18-19 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=37"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=39"
     },
     {
      "label": "18-19 7(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=73"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=74"
     }
    ]
   },
@@ -3924,7 +3924,7 @@
    "used": [
     {
      "label": "18-19 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=37"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=39"
     }
    ]
   },
@@ -3940,7 +3940,7 @@
     },
     {
      "label": "18-19 7(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=73"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=74"
     }
    ]
   },
@@ -3980,7 +3980,7 @@
    "used": [
     {
      "label": "18-19 3(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=32"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=33"
     }
    ]
   },
@@ -3992,7 +3992,7 @@
    "used": [
     {
      "label": "18-19 3(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=32"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=33"
     }
    ]
   },
@@ -4004,11 +4004,11 @@
    "used": [
     {
      "label": "18-19 3(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=32"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=33"
     },
     {
      "label": "18-19 7(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=72"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=73"
     }
    ]
   },
@@ -4020,7 +4020,7 @@
    "used": [
     {
      "label": "20-21 3(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=50"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=51"
     }
    ]
   },
@@ -4032,7 +4032,7 @@
    "used": [
     {
      "label": "20-21 3(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=50"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=51"
     }
    ]
   },
@@ -4044,7 +4044,7 @@
    "used": [
     {
      "label": "20-21 3(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=50"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=51"
     }
    ]
   },
@@ -4056,7 +4056,7 @@
    "used": [
     {
      "label": "20-21 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=54"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=55"
     }
    ]
   },
@@ -4068,7 +4068,7 @@
    "used": [
     {
      "label": "20-21 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=54"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=55"
     }
    ]
   },
@@ -4080,7 +4080,7 @@
    "used": [
     {
      "label": "20-21 4(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=65"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=67"
     }
    ]
   },
@@ -4092,7 +4092,7 @@
    "used": [
     {
      "label": "20-21 5(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=83"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=85"
     }
    ]
   },
@@ -4236,7 +4236,7 @@
    "used": [
     {
      "label": "17-18 5(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=43"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=44"
     }
    ]
   },
@@ -4248,15 +4248,15 @@
    "used": [
     {
      "label": "18-19 6(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=64"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=65"
     },
     {
      "label": "17-18 5(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=43"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=44"
     },
     {
      "label": "17-18 5(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=48"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=49"
     }
    ]
   },
@@ -4268,7 +4268,7 @@
    "used": [
     {
      "label": "17-18 5(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=48"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=49"
     }
    ]
   },
@@ -4280,7 +4280,7 @@
    "used": [
     {
      "label": "17-18 5(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=43"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=44"
     }
    ]
   },
@@ -4292,7 +4292,7 @@
    "used": [
     {
      "label": "18-19 3(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=34"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=35"
     }
    ]
   },
@@ -4368,7 +4368,7 @@
    "used": [
     {
      "label": "18-19 6(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=64"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=65"
     }
    ]
   },
@@ -4384,7 +4384,7 @@
     },
     {
      "label": "20-21 7(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=109"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=111"
     }
    ]
   },
@@ -4400,7 +4400,7 @@
     },
     {
      "label": "20-21 7(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=109"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=111"
     }
    ]
   },
@@ -4416,7 +4416,7 @@
     },
     {
      "label": "20-21 7(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=109"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=111"
     }
    ]
   },
@@ -4432,7 +4432,7 @@
     },
     {
      "label": "20-21 7(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=109"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=111"
     }
    ]
   },
@@ -4444,7 +4444,7 @@
    "used": [
     {
      "label": "20-21 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=58"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=60"
     }
    ]
   },
@@ -4456,7 +4456,7 @@
    "used": [
     {
      "label": "20-21 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=58"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=60"
     }
    ]
   },
@@ -4468,7 +4468,7 @@
    "used": [
     {
      "label": "20-21 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=58"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=60"
     }
    ]
   },
@@ -4480,7 +4480,7 @@
    "used": [
     {
      "label": "20-21 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=58"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=60"
     }
    ]
   },
@@ -4492,7 +4492,7 @@
    "used": [
     {
      "label": "20-21 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=58"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=60"
     }
    ]
   },
@@ -4504,11 +4504,11 @@
    "used": [
     {
      "label": "18-19 4(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=45"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=47"
     },
     {
      "label": "18-19 8(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=78"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=79"
     }
    ]
   },
@@ -4520,11 +4520,11 @@
    "used": [
     {
      "label": "18-19 4(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=45"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=47"
     },
     {
      "label": "18-19 8(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=78"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=79"
     }
    ]
   },
@@ -4536,7 +4536,7 @@
    "used": [
     {
      "label": "18-19 4(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=45"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=47"
     }
    ]
   },
@@ -4548,7 +4548,7 @@
    "used": [
     {
      "label": "18-19 4(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=45"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=47"
     }
    ]
   },
@@ -4560,7 +4560,7 @@
    "used": [
     {
      "label": "18-19 4(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=45"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=47"
     }
    ]
   },
@@ -4572,7 +4572,7 @@
    "used": [
     {
      "label": "18-19 4(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=49"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=50"
     }
    ]
   },
@@ -4584,11 +4584,11 @@
    "used": [
     {
      "label": "18-19 4(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=49"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=50"
     },
     {
      "label": "18-19 8(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=78"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=79"
     }
    ]
   },
@@ -4600,7 +4600,7 @@
    "used": [
     {
      "label": "17-18 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=33"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=34"
     }
    ]
   },
@@ -4612,11 +4612,11 @@
    "used": [
     {
      "label": "20-21 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=88"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=90"
     },
     {
      "label": "17-18 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=33"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=34"
     }
    ]
   },
@@ -4628,7 +4628,7 @@
    "used": [
     {
      "label": "17-18 4(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=36"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=37"
     }
    ]
   },
@@ -4640,7 +4640,7 @@
    "used": [
     {
      "label": "17-18 4(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=36"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=37"
     }
    ]
   },
@@ -4652,7 +4652,7 @@
    "used": [
     {
      "label": "17-18 4(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=38"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=39"
     }
    ]
   },
@@ -4664,11 +4664,11 @@
    "used": [
     {
      "label": "17-18 4(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=35"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=36"
     },
     {
      "label": "17-18 4(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=38"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=39"
     }
    ]
   },
@@ -4680,7 +4680,7 @@
    "used": [
     {
      "label": "17-18 5(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=41"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=42"
     }
    ]
   },
@@ -4692,7 +4692,7 @@
    "used": [
     {
      "label": "17-18 5(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=41"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=42"
     }
    ]
   },
@@ -4704,7 +4704,7 @@
    "used": [
     {
      "label": "17-18 5(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=45"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=46"
     }
    ]
   },
@@ -4716,7 +4716,7 @@
    "used": [
     {
      "label": "17-18 5(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=45"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=46"
     }
    ]
   },
@@ -4728,7 +4728,7 @@
    "used": [
     {
      "label": "18-19 2(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=26"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=27"
     }
    ]
   },
@@ -4740,11 +4740,11 @@
    "used": [
     {
      "label": "18-19 5(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=52"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=53"
     },
     {
      "label": "18-19 5(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=60"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=61"
     }
    ]
   },
@@ -4756,7 +4756,7 @@
    "used": [
     {
      "label": "18-19 5(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=60"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=61"
     }
    ]
   },
@@ -4768,7 +4768,7 @@
    "used": [
     {
      "label": "18-19 5(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=60"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=61"
     }
    ]
   },
@@ -4780,7 +4780,7 @@
    "used": [
     {
      "label": "18-19 4(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=43"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=45"
     }
    ]
   },
@@ -4792,7 +4792,7 @@
    "used": [
     {
      "label": "18-19 5(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=55"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=56"
     }
    ]
   },
@@ -4804,7 +4804,7 @@
    "used": [
     {
      "label": "18-19 5(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=58"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=59"
     }
    ]
   },
@@ -4816,7 +4816,7 @@
    "used": [
     {
      "label": "18-19 5(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=58"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=59"
     }
    ]
   },
@@ -4828,7 +4828,7 @@
    "used": [
     {
      "label": "18-19 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=66"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=67"
     }
    ]
   },
@@ -4840,7 +4840,7 @@
    "used": [
     {
      "label": "20-21 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=88"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=90"
     }
    ]
   },
@@ -4852,7 +4852,7 @@
    "used": [
     {
      "label": "20-21 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=88"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=90"
     }
    ]
   },
@@ -4864,7 +4864,7 @@
    "used": [
     {
      "label": "20-21 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=88"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=90"
     }
    ]
   },
@@ -4876,11 +4876,11 @@
    "used": [
     {
      "label": "17-18 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=51"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=52"
     },
     {
      "label": "17-18 6(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=53"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=54"
     }
    ]
   },
@@ -4892,11 +4892,11 @@
    "used": [
     {
      "label": "17-18 6(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=53"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=54"
     },
     {
      "label": "17-18 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=55"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=56"
     }
    ]
   },
@@ -4908,7 +4908,7 @@
    "used": [
     {
      "label": "17-18 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=55"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=56"
     }
    ]
   },
@@ -4920,7 +4920,7 @@
    "used": [
     {
      "label": "17-18 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=55"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=56"
     }
    ]
   },
@@ -4932,7 +4932,7 @@
    "used": [
     {
      "label": "17-18 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=51"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=52"
     }
    ]
   },
@@ -4944,7 +4944,7 @@
    "used": [
     {
      "label": "17-18 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=56"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=57"
     }
    ]
   },
@@ -4956,7 +4956,7 @@
    "used": [
     {
      "label": "17-18 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=56"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=57"
     }
    ]
   },
@@ -4968,7 +4968,7 @@
    "used": [
     {
      "label": "17-18 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=56"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=57"
     }
    ]
   },
@@ -4980,7 +4980,7 @@
    "used": [
     {
      "label": "18-19 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=68"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=69"
     }
    ]
   },
@@ -4992,15 +4992,15 @@
    "used": [
     {
      "label": "20-21 5(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=77"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=79"
     },
     {
      "label": "18-19 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=68"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=69"
     },
     {
      "label": "18-19 6(e)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=70"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=71"
     }
    ]
   },
@@ -5012,7 +5012,7 @@
    "used": [
     {
      "label": "18-19 6(e)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=70"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=71"
     }
    ]
   },
@@ -5024,7 +5024,7 @@
    "used": [
     {
      "label": "20-21 5(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=81"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=83"
     }
    ]
   },
@@ -5036,7 +5036,7 @@
    "used": [
     {
      "label": "20-21 5(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=77"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=79"
     }
    ]
   },
@@ -5048,7 +5048,7 @@
    "used": [
     {
      "label": "20-21 5(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=77"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=79"
     }
    ]
   },
@@ -5060,7 +5060,7 @@
    "used": [
     {
      "label": "20-21 5(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=73"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=75"
     }
    ]
   },
@@ -5072,7 +5072,7 @@
    "used": [
     {
      "label": "20-21 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=98"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=100"
     }
    ]
   },
@@ -5084,7 +5084,7 @@
    "used": [
     {
      "label": "20-21 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=98"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=100"
     }
    ]
   },
@@ -5096,7 +5096,7 @@
    "used": [
     {
      "label": "20-21 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=98"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=100"
     }
    ]
   }
