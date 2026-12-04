@@ -253,6 +253,26 @@
           "syllabus": "new"
         }
       ]
+    },
+    {
+      "folder": "EEE481-OFC",
+      "code": "EEE481",
+      "short": "OFC",
+      "title": "Optical Fiber Communication",
+      "offerings": [
+        {
+          "dept": "EEE",
+          "semester": "4-2",
+          "code": "EEE 481",
+          "syllabus": "old"
+        },
+        {
+          "dept": "EEE",
+          "semester": "4-2",
+          "code": "EEE 0714 4281",
+          "syllabus": "new"
+        }
+      ]
     }
   ],
   "items": [
@@ -1313,6 +1333,78 @@
       "source": "5fcfc75f1de2cb80"
     },
     {
+      "id": "EEE481-2019-20-pack",
+      "subject": "EEE481",
+      "session": "2019-20",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 74,
+      "file": "EEE481-OFC/OFC-2019-20-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-04T13:35+06:00",
+      "source": "1def1b45f3b954c6"
+    },
+    {
+      "id": "EEE481-2019-20-answers-pack",
+      "subject": "EEE481",
+      "session": "2019-20",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 54,
+      "file": "EEE481-OFC/OFC-2019-20-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-04T13:35+06:00",
+      "source": "bf7bbbcd2f725245"
+    },
+    {
+      "id": "EEE481-2019-20-question-paper",
+      "subject": "EEE481",
+      "session": "2019-20",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 3,
+      "file": "EEE481-OFC/OFC-2019-20-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-04T13:35+06:00",
+      "source": "3abcb21adfbbcebd"
+    },
+    {
+      "id": "EEE481-2020-21-pack",
+      "subject": "EEE481",
+      "session": "2020-21",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 90,
+      "file": "EEE481-OFC/OFC-2020-21-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-04T13:35+06:00",
+      "source": "87e23b1113a757ec"
+    },
+    {
+      "id": "EEE481-2020-21-answers-pack",
+      "subject": "EEE481",
+      "session": "2020-21",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 66,
+      "file": "EEE481-OFC/OFC-2020-21-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-04T13:35+06:00",
+      "source": "a6006d94ee7bc4f9"
+    },
+    {
+      "id": "EEE481-2020-21-question-paper",
+      "subject": "EEE481",
+      "session": "2020-21",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 3,
+      "file": "EEE481-OFC/OFC-2020-21-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-04T13:35+06:00",
+      "source": "5edefe4bff05e0d0"
+    },
+    {
       "id": "EEE329-question-analysis",
       "subject": "EEE329",
       "session": "All papers",
@@ -1561,6 +1653,31 @@
       "printable": true,
       "updated": "2026-12-02T22:28+06:00",
       "source": "03df74fdb03ff2a4"
+    },
+    {
+      "id": "EEE481-question-analysis",
+      "subject": "EEE481",
+      "session": "All papers",
+      "document": "Question analysis",
+      "detail": "Topics, marks and formulas across the papers",
+      "pages": 28,
+      "file": "EEE481-OFC/OFC-question-analysis.pdf",
+      "page": "analysis.html?subject=EEE481",
+      "printable": true,
+      "updated": "2026-12-04T13:35+06:00",
+      "source": "cdb2822554be3ed4"
+    },
+    {
+      "id": "EEE481-formulas",
+      "subject": "EEE481",
+      "session": "All papers",
+      "document": "Formula summary",
+      "detail": "Every formula across the papers, by topic, with its symbols",
+      "pages": 12,
+      "file": "EEE481-OFC/OFC-formulas.pdf",
+      "printable": true,
+      "updated": "2026-12-04T13:35+06:00",
+      "source": "fe420d96af91fc04"
     }
   ]
 }
