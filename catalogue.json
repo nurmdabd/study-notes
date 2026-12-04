@@ -1110,11 +1110,11 @@
       "session": "2021-22",
       "document": "Exam pack",
       "detail": "Past-paper solution + formula sheet",
-      "pages": 28,
+      "pages": 102,
       "file": "EEE459-Semi/Semi-2021-22-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "3780aed89f9316a6"
+      "updated": "2026-12-05T01:17+06:00",
+      "source": "eae2738ccb516dbd"
     },
     {
       "id": "EEE459-2021-22-answers-pack",
@@ -1122,11 +1122,11 @@
       "session": "2021-22",
       "document": "Answers pack",
       "detail": "Question paper + the answers alone (no Theory) + formula sheet",
-      "pages": 22,
+      "pages": 66,
       "file": "EEE459-Semi/Semi-2021-22-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "f3e91031011c8c64"
+      "updated": "2026-12-05T01:17+06:00",
+      "source": "e76735a9342f0324"
     },
     {
       "id": "EEE459-2021-22-question-paper",
@@ -1134,11 +1134,11 @@
       "session": "2021-22",
       "document": "Question paper",
       "detail": "The paper alone, without solutions",
-      "pages": 1,
+      "pages": 3,
       "file": "EEE459-Semi/Semi-2021-22-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "1503033119fc02f3"
+      "updated": "2026-12-05T01:17+06:00",
+      "source": "65c57740eebd53ad"
     },
     {
       "id": "EEE465-2019-20-pack",
@@ -1585,12 +1585,12 @@
       "session": "All papers",
       "document": "Question analysis",
       "detail": "Topics, marks and formulas across the papers",
-      "pages": 40,
+      "pages": 46,
       "file": "EEE459-Semi/Semi-question-analysis.pdf",
       "page": "analysis.html?subject=EEE459",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "c3a34ebc2e04cc1f"
+      "updated": "2026-12-05T01:17+06:00",
+      "source": "454288d5b89ae46e"
     },
     {
       "id": "EEE459-formulas",
@@ -1598,11 +1598,11 @@
       "session": "All papers",
       "document": "Formula summary",
       "detail": "Every formula across the papers, by topic, with its symbols",
-      "pages": 18,
+      "pages": 22,
       "file": "EEE459-Semi/Semi-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "d59dcca9d4cee531"
+      "updated": "2026-12-05T01:17+06:00",
+      "source": "fc2dcf2c74278276"
     },
     {
       "id": "EEE465-question-analysis",

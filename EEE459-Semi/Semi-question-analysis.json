@@ -209,6 +209,18 @@
     {
      "symbol": "$L$",
      "meaning": "length of the GaAs sample (cm)"
+    },
+    {
+     "symbol": "$\\mu_n$",
+     "meaning": "electron mobility (cm$^2$/V·s)"
+    },
+    {
+     "symbol": "$\\tau_m$",
+     "meaning": "mean time between collisions (s)"
+    },
+    {
+     "symbol": "$m_n^*$",
+     "meaning": "electron effective mass (kg)"
     }
    ]
   },
@@ -260,7 +272,7 @@
     },
     {
      "symbol": "$y$",
-     "meaning": "fraction of C on its sublattice; As fraction on the group V sublattice"
+     "meaning": "fraction of C on its sublattice; As fraction on the group V sublattice; As fraction in In$_x$Ga$_{1-x}$As$_y$Sb$_{1-y}$"
     },
     {
      "symbol": "$Q_1$, $Q_2$, $Q_3$, $Q_4$",
@@ -272,7 +284,7 @@
     },
     {
      "symbol": "$a_L$",
-     "meaning": "lattice constant of the layer (Å)"
+     "meaning": "natural lattice constant of the layer (Å)"
     },
     {
      "symbol": "$a_s$",
@@ -280,11 +292,11 @@
     },
     {
      "symbol": "$h_c$",
-     "meaning": "critical thickness (Å)"
+     "meaning": "critical thickness (Å); largest thickness of a strained, defect-free layer (Å)"
     },
     {
      "symbol": "$b$",
-     "meaning": "length of the Burgers vector, $a/\\sqrt2$ (Å)"
+     "meaning": "length of the Burgers vector, $a/\\sqrt2$ (Å); bowing parameter (eV)"
     },
     {
      "symbol": "$\\nu$",
@@ -312,15 +324,87 @@
     },
     {
      "symbol": "$x_c$",
-     "meaning": "P fraction where the two gaps are equal"
+     "meaning": "crossover composition; P fraction where the two gaps are equal"
+    },
+    {
+     "symbol": "$a_S$",
+     "meaning": "lattice constant of the substrate (Å)"
+    },
+    {
+     "symbol": "$\\varepsilon_\\parallel$",
+     "meaning": "strain in the plane of the interface"
+    },
+    {
+     "symbol": "$\\varepsilon_\\perp$",
+     "meaning": "strain in the growth direction"
+    },
+    {
+     "symbol": "$C_{11}$, $C_{12}$",
+     "meaning": "elastic constants (Pa)"
+    },
+    {
+     "symbol": "$T_{12}$",
+     "meaning": "lattice constant of InGaSb (Å)"
+    },
+    {
+     "symbol": "$T_{43}$",
+     "meaning": "lattice constant of InGaAs (Å)"
+    },
+    {
+     "symbol": "$T_{14}$",
+     "meaning": "lattice constant of GaAsSb (Å)"
+    },
+    {
+     "symbol": "$T_{23}$",
+     "meaning": "lattice constant of InAsSb (Å)"
+    }
+   ]
+  },
+  {
+   "id": "optical",
+   "title": "Recombination and light emission",
+   "book": "Neamen Ch. 6, 14",
+   "tier": "Less often",
+   "symbols": [
+    {
+     "symbol": "$R$",
+     "meaning": "recombination rate (cm$^{-3}$s$^{-1}$)"
+    },
+    {
+     "symbol": "$\\delta n$",
+     "meaning": "excess carrier concentration (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$\\tau$",
+     "meaning": "lifetime (s)"
+    },
+    {
+     "symbol": "$\\tau_r$",
+     "meaning": "radiative lifetime (s)"
+    },
+    {
+     "symbol": "$\\tau_{nr}$",
+     "meaning": "non-radiative lifetime (s)"
+    },
+    {
+     "symbol": "$\\eta_r$",
+     "meaning": "fraction of recombinations giving a photon"
+    },
+    {
+     "symbol": "$R_r$",
+     "meaning": "radiative rate (cm$^{-3}$s$^{-1}$)"
+    },
+    {
+     "symbol": "$R_{nr}$",
+     "meaning": "non-radiative rate (cm$^{-3}$s$^{-1}$)"
     }
    ]
   },
   {
    "id": "pn",
    "title": "PN junction",
-   "book": "Neamen Ch. 7",
-   "tier": "Less often",
+   "book": "Neamen Ch. 7, 8",
+   "tier": "Likely",
    "symbols": [
     {
      "symbol": "$N_d$, $N_a$",
@@ -336,7 +420,7 @@
     },
     {
      "symbol": "$W$",
-     "meaning": "total depletion width (cm)"
+     "meaning": "total depletion width (cm); space-charge width (cm)"
     },
     {
      "symbol": "$\\epsilon_s$",
@@ -357,6 +441,82 @@
     {
      "symbol": "$C'$",
      "meaning": "capacitance per unit area (F/cm$^2$)"
+    },
+    {
+     "symbol": "$J$",
+     "meaning": "current density (A/cm$^2$)"
+    },
+    {
+     "symbol": "$J_s$",
+     "meaning": "reverse-saturation current density (A/cm$^2$)"
+    },
+    {
+     "symbol": "$V_a$",
+     "meaning": "forward bias (V)"
+    },
+    {
+     "symbol": "$k$",
+     "meaning": "Boltzmann constant (J/K)"
+    },
+    {
+     "symbol": "$T$",
+     "meaning": "temperature (K)"
+    },
+    {
+     "symbol": "$E_g$",
+     "meaning": "band gap (eV)"
+    },
+    {
+     "symbol": "$V_{a1}$",
+     "meaning": "forward voltage at $T_1$ (V)"
+    },
+    {
+     "symbol": "$V_{a2}$",
+     "meaning": "forward voltage at $T_2$ (V)"
+    },
+    {
+     "symbol": "$T_1$",
+     "meaning": "initial temperature (K)"
+    },
+    {
+     "symbol": "$T_2$",
+     "meaning": "final temperature (K)"
+    },
+    {
+     "symbol": "$n_{p0}$",
+     "meaning": "electrons in the p region (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$p_{n0}$",
+     "meaning": "holes in the n region (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$n_i$",
+     "meaning": "intrinsic concentration (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$N_a$",
+     "meaning": "acceptor concentration (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$N_d$",
+     "meaning": "donor concentration (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$n_p$",
+     "meaning": "electron concentration in the p region (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$p_n$",
+     "meaning": "hole concentration in the n region (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$x_p$",
+     "meaning": "edge of the space-charge region on the p side (cm)"
+    },
+    {
+     "symbol": "$x_n$",
+     "meaning": "edge on the n side (cm)"
     }
    ]
   },
@@ -408,7 +568,7 @@
     },
     {
      "symbol": "$V_{bi}$",
-     "meaning": "built-in potential, the band bending at zero bias (V)"
+     "meaning": "built-in potential, the band bending at zero bias (V); barrier seen from the semiconductor (V)"
     },
     {
      "symbol": "$x_n$",
@@ -440,11 +600,11 @@
     },
     {
      "symbol": "$\\phi_{Bn}$",
-     "meaning": "barrier height for electrons (V)"
+     "meaning": "barrier height for electrons (V); actual barrier height (V)"
     },
     {
      "symbol": "$\\gamma$",
-     "meaning": "weight of the metal work function in the barrier: 1 without interface states, 0 when the Fermi level is pinned"
+     "meaning": "weight of the metal work function in the barrier: 1 without interface states, 0 when the Fermi level is pinned; pinning factor (0 to 1)"
     },
     {
      "symbol": "$\\phi_0$",
@@ -496,19 +656,55 @@
     },
     {
      "symbol": "$\\Delta\\phi$",
-     "meaning": "barrier lowering (V)"
+     "meaning": "Schottky barrier lowering (V)"
     },
     {
      "symbol": "$E$",
-     "meaning": "field at the interface (V/cm); electric field (V/cm)"
+     "meaning": "field at the interface (V/cm); constant field (V/cm); electric field (V/cm)"
     },
     {
      "symbol": "$x_m$",
-     "meaning": "distance of the barrier maximum from the metal (cm)"
+     "meaning": "distance of the barrier maximum from the metal (cm); distance of the barrier top from the metal (cm)"
+    },
+    {
+     "symbol": "$J_{sT}$",
+     "meaning": "reverse-saturation current density (A/cm$^2$)"
+    },
+    {
+     "symbol": "$V_a$",
+     "meaning": "forward bias (V)"
+    },
+    {
+     "symbol": "$T_t$",
+     "meaning": "transmission through a barrier"
+    },
+    {
+     "symbol": "$\\kappa$",
+     "meaning": "decay constant inside the barrier (m$^{-1}$)"
+    },
+    {
+     "symbol": "$d$",
+     "meaning": "barrier thickness (m)"
+    },
+    {
+     "symbol": "$V_0 - E$",
+     "meaning": "barrier height above the electron (J)"
+    },
+    {
+     "symbol": "$e\\phi_0$",
+     "meaning": "neutral level of the interface states (eV)"
+    },
+    {
+     "symbol": "$F$",
+     "meaning": "force on the electron (N)"
     },
     {
      "symbol": "$x$",
      "meaning": "distance from the metal (cm)"
+    },
+    {
+     "symbol": "$U$",
+     "meaning": "electron energy from the ideal barrier top (J)"
     },
     {
      "symbol": "$\\rho$",
@@ -524,7 +720,7 @@
    "id": "hetero",
    "title": "Heterojunctions",
    "book": "Neamen Ch. 9",
-   "tier": "Likely",
+   "tier": "Must know",
    "symbols": [
     {
      "symbol": "$\\Delta E_c$",
@@ -636,11 +832,11 @@
     },
     {
      "symbol": "$\\epsilon_N$",
-     "meaning": "permittivity of the AlGaAs (F/cm)"
+     "meaning": "permittivity of the AlGaAs (F/cm); permittivity of N-AlGaAs (F/cm)"
     },
     {
      "symbol": "$d$",
-     "meaning": "AlGaAs thickness, $d_d + d_i$ (cm)"
+     "meaning": "doped plus undoped AlGaAs thickness (cm)"
     },
     {
      "symbol": "$d_d$",
@@ -652,7 +848,7 @@
     },
     {
      "symbol": "$\\Delta d$",
-     "meaning": "distance of the 2DEG from the interface (about 80 Å)"
+     "meaning": "distance of the 2DEG from the interface (about 80 Å); correction, about 80 Å"
     },
     {
      "symbol": "$V_g$",
@@ -660,7 +856,7 @@
     },
     {
      "symbol": "$V_{off}$",
-     "meaning": "off voltage (V)"
+     "meaning": "off voltage (V); threshold voltage (V)"
     },
     {
      "symbol": "$\\phi_B$",
@@ -736,7 +932,7 @@
     },
     {
      "symbol": "$E_F$",
-     "meaning": "Fermi level (eV)"
+     "meaning": "semiconductor Fermi level (eV)"
     },
     {
      "symbol": "$E_v$",
@@ -785,6 +981,14 @@
     {
      "symbol": "$V_{bi1}$, $V_{bi2}$",
      "meaning": "parts of $V_{bi}$ dropped on each side (V)"
+    },
+    {
+     "symbol": "$V_G$",
+     "meaning": "gate voltage (V)"
+    },
+    {
+     "symbol": "$E_{Fm}$",
+     "meaning": "metal Fermi level (eV)"
     }
    ]
   },
@@ -876,7 +1080,7 @@
    "id": "bjt",
    "title": "Bipolar transistors",
    "book": "Neamen Ch. 12; Sze Ch. 5",
-   "tier": "Likely",
+   "tier": "Must know",
    "symbols": [
     {
      "symbol": "$I_C$, $I_E$",
@@ -1092,11 +1296,11 @@
     },
     {
      "symbol": "$N_{DE}$",
-     "meaning": "emitter donor concentration (cm$^{-3}$)"
+     "meaning": "emitter donor concentration (cm$^{-3}$); emitter doping (cm$^{-3}$)"
     },
     {
      "symbol": "$N_{AB}$",
-     "meaning": "base acceptor concentration (cm$^{-3}$)"
+     "meaning": "base acceptor concentration (cm$^{-3}$); base doping (cm$^{-3}$)"
     },
     {
      "symbol": "$W_E$, $W_B$",
@@ -1177,6 +1381,22 @@
     {
      "symbol": "$V_{CE}(sat)$",
      "meaning": "collector–emitter saturation voltage (V)"
+    },
+    {
+     "symbol": "$n_{iB}$",
+     "meaning": "intrinsic concentration of the base (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$W_B$",
+     "meaning": "base width (cm)"
+    },
+    {
+     "symbol": "$n_{iE}$",
+     "meaning": "intrinsic concentration of the emitter (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$W_E$",
+     "meaning": "emitter width (cm)"
     }
    ]
   },
@@ -1184,11 +1404,11 @@
    "id": "jfet",
    "title": "JFETs",
    "book": "Neamen Ch. 13; Sze Ch. 7",
-   "tier": "Likely",
+   "tier": "Must know",
    "symbols": [
     {
      "symbol": "$h$",
-     "meaning": "depletion thickness under the gate (cm); depletion width into the channel (cm)"
+     "meaning": "depletion thickness under the gate (cm); depletion width into the channel (cm); gate depletion width (cm)"
     },
     {
      "symbol": "$\\epsilon_s$",
@@ -1204,7 +1424,7 @@
     },
     {
      "symbol": "$V(x)$",
-     "meaning": "channel voltage at $x$ (V)"
+     "meaning": "channel voltage at $x$ (V); channel potential (V)"
     },
     {
      "symbol": "$x$",
@@ -1216,7 +1436,7 @@
     },
     {
      "symbol": "$N_d$",
-     "meaning": "donor concentration in the channel (cm$^{-3}$); channel donors (cm$^{-3}$)"
+     "meaning": "donor concentration in the channel (cm$^{-3}$); channel doping (cm$^{-3}$); channel donors (cm$^{-3}$)"
     },
     {
      "symbol": "$V_{p0}$",
@@ -1232,7 +1452,7 @@
     },
     {
      "symbol": "$V_p$",
-     "meaning": "pinch-off voltage: the gate voltage that just closes the channel at zero drain bias (V)"
+     "meaning": "pinch-off voltage: the gate voltage that just closes the channel at zero drain bias (V); gate–source voltage for pinch-off (V)"
     },
     {
      "symbol": "$V_t$",
@@ -1268,7 +1488,7 @@
     },
     {
      "symbol": "$g_m$",
-     "meaning": "transconductance (S)"
+     "meaning": "intrinsic transconductance (S)"
     },
     {
      "symbol": "$V_{DS}$",
@@ -1312,7 +1532,7 @@
     },
     {
      "symbol": "$V_{DS}(sat)$",
-     "meaning": "drain–source voltage at saturation (V)"
+     "meaning": "drain–source voltage at saturation (V); drain voltage at pinch-off of the drain end (V)"
     },
     {
      "symbol": "$I_{P1}$",
@@ -1325,8 +1545,55 @@
     {
      "symbol": "$I_{D1}(sat)$",
      "meaning": "saturated drain current (A)"
+    },
+    {
+     "symbol": "$I_{D1}$",
+     "meaning": "drain current of the one-sided JFET (A)"
+    },
+    {
+     "symbol": "$g'_m$",
+     "meaning": "effective transconductance (S)"
+    },
+    {
+     "symbol": "$k$",
+     "meaning": "Boltzmann constant (J/K)"
+    },
+    {
+     "symbol": "$T$",
+     "meaning": "temperature (K)"
+    },
+    {
+     "symbol": "$N_c$",
+     "meaning": "effective density of states (cm$^{-3}$), GaAs $4.7\\times10^{17}$"
+    },
+    {
+     "symbol": "$\\Delta L$",
+     "meaning": "length of the drain depletion region (cm)"
+    },
+    {
+     "symbol": "$I'_{D1}$",
+     "meaning": "drain current with channel-length modulation (A)"
+    },
+    {
+     "symbol": "$r_{ds}$",
+     "meaning": "small-signal drain resistance (Ω)"
+    },
+    {
+     "symbol": "$\\Delta V_{DS}$",
+     "meaning": "change of drain voltage (V)"
+    },
+    {
+     "symbol": "$\\Delta I'_{D1}$",
+     "meaning": "change of drain current (A)"
     }
    ]
+  },
+  {
+   "id": "tfet",
+   "title": "Tunnel FETs",
+   "book": "Ionescu and Riel (2011)",
+   "tier": "Less often",
+   "symbols": []
   }
  ],
  "questions": [
@@ -1406,7 +1673,7 @@
    "subtopic": "GaAsP band gaps",
    "type": "theory",
    "marks": 3.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=7",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=71",
    "text": "Show the compositional dependence of direct-energy gap $\\Gamma$ and indirect energy gap X for GaPAs. Which one is more stepper  *[sic: should be steeper]* and why?",
    "repeat_of": "2017-18 1(c)",
    "times": 2,
@@ -1448,6 +1715,27 @@
    ]
   },
   {
+   "id": "2021-22-3(c)",
+   "label": "21-22 3(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "alloys",
+   "subtopic": "Quaternary alloys",
+   "type": "numerical",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=43",
+   "text": "Assume that a quaternary compound In$_x$Ga$_{(1-x)}$As$_y$Sb$_{(1-y)}$ is grown in InP substrate. Find the composition, x and y if the bandgap is 1 eV and lattice parameters is 5.93 Å for the associated ternary compounds. Form  *[sic: should be From]* the composition, find the resulting lattice parameter of the quaternary compound. Givne  *[sic: should be Given]*, $a_{InSb} = 6.48$ Å, $a_{GaSb} = 6.11$ Å, $a_{InAs} = 6.06$ Å and $a_{GaAs} = 5.63$ Å are the lattice constant of the relevenat  *[sic: should be relevant]* binary compounds.",
+   "repeat_of": "2020-21 2(d)",
+   "times": 2,
+   "asked_in": [
+    "21-22 3(c)",
+    "20-21 2(d)"
+   ],
+   "outline": "",
+   "method": "$x$ from In$_x$Ga$_{1-x}$As with $E_g = 1$ eV (Vegard), $y$ from GaAs$_y$Sb$_{1-y}$ with $a = 5.93$ Å; ternaries $T_{12}$, $T_{43}$, $T_{14}$, $T_{23}$; virtual-crystal formula.",
+   "answer": "$x = 0.396$, $y = 0.375$, $a = 6.09$ Å"
+  },
+  {
    "id": "2020-21-2(d)",
    "label": "20-21 2(d)",
    "session": "2020-21",
@@ -1459,8 +1747,11 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=38",
    "text": "Fig. 1 shows the Bandgap Vs. lattice constant for different binary compounds. Assume that a quaternary compound $In_xGa_{1-x}As_ySb_{1-y}$ is grown on InP substrate. Find the composition if the bandgap is 1 eV and lattice parameter is 5.93 Å.",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 3(c)",
+    "20-21 2(d)"
+   ],
    "outline": "",
    "method": "Read the corner binaries from Fig. 1; Vegard's law (bilinear interpolation) for $a(x, y)$ and $E_g(x, y)$ of In$_x$Ga$_{1-x}$As$_y$Sb$_{1-y}$; set $a = 5.93$ Å and $E_g = 1$ eV; solve the two equations.",
    "answer": "$x \\approx 0.24$, $y \\approx 0.60$ (straight-line interpolation; with the bowing printed in Fig. 1 no alloy has both values)",
@@ -1607,6 +1898,27 @@
    ]
   },
   {
+   "id": "2021-22-2(a)",
+   "label": "21-22 2(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "ms",
+   "subtopic": "Schottky junction",
+   "type": "theory",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=23",
+   "text": "With proper diagram explain the metal semiconductor junction.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Metal on n-type: $\\phi_m > \\phi_s$ gives a rectifying Schottky junction (electrons move to the metal, depletion, bands bend up, $e\\phi_{B0} = e(\\phi_m - \\chi)$, $eV_{bi} = e\\phi_{B0} - e\\phi_n$, thermionic current $J_{sT}(e^{eV_a/kT} - 1)$); $\\phi_m < \\phi_s$ gives an ohmic contact (accumulation, no barrier); heavy doping gives tunnelling ohmic contacts.",
+   "draws": [
+    "Diagram: metal and n-semiconductor bands before and after contact",
+    "Diagram: ohmic contact band diagrams"
+   ]
+  },
+  {
    "id": "2021-22-7(c)",
    "label": "21-22 TT1 7(c)",
    "session": "2021-22",
@@ -1615,7 +1927,7 @@
    "subtopic": "Schottky junction",
    "type": "derivation",
    "marks": 9.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=14",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=78",
    "text": "A metal-semiconductor (n-type) junction is formed where the work function of metal is greater than that of the semiconductor. With necessary assumptions, derive expression for electric field in both regions. Also sketch the electric field profile for the both regions.",
    "repeat_of": "",
    "times": 1,
@@ -1786,6 +2098,32 @@
    ]
   },
   {
+   "id": "2021-22-1(c)",
+   "label": "21-22 1(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "alloys",
+   "subtopic": "Lattice matching",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=17",
+   "text": "Discuss Compressibe  *[sic: should be Compressive]* strain, Tensile strain and critical thickness of epitaxial layer.",
+   "repeat_of": "2020-21 2(b)",
+   "times": 2,
+   "asked_in": [
+    "21-22 1(c)",
+    "20-21 2(b)"
+   ],
+   "outline": "",
+   "points": "Misfit $f = (a_L - a_S)/a_S$; a thin layer takes $a_S$ in the plane. Compressive ($a_L > a_S$): squeezed in-plane, taller vertically (InGaAs on GaAs). Tensile ($a_L < a_S$): stretched in-plane, shorter (GaAsP on GaAs). Below the critical thickness $h_c \\approx a_S/2|f|$ the layer stays pseudomorphic; above it misfit dislocations relax it.",
+   "draws": [
+    "Diagram: compressive and tensile strained layers on a substrate"
+   ],
+   "compare": [
+    "Compressive vs tensile strain: $a_L > a_S$, taller cell vs $a_L < a_S$, flatter cell"
+   ]
+  },
+  {
    "id": "2020-21-2(b)",
    "label": "20-21 2(b)",
    "session": "2020-21",
@@ -1797,8 +2135,11 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=33",
    "text": "Why is lattice matching of semiconductor important for hetero-structured devices? Discuss the effect of strain and critical thickness in epitaxial growth.",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 1(c)",
+    "20-21 2(b)"
+   ],
    "outline": "",
    "points": "Matching ($f = (a_L - a_S)/a_S \\approx 0$) avoids misfit and threading dislocations, which are non-radiative recombination and scattering centres. A thin mismatched layer grows strained (pseudomorphic, tetragonal distortion) up to a critical thickness $h_c$ (Matthews–Blakeslee), beyond which dislocations relax it; strain also shifts band edges and can be used on purpose.",
    "draws": [
@@ -1850,6 +2191,29 @@
    "outline": "",
    "method": "$h_c = a_s/(2f)$ gives $f$; $a_L = a_s(1 + f)$; Vegard $x = (a_L - a_{GaAs})/(a_{InAs} - a_{GaAs})$.",
    "answer": "$f = 5.65$ %, $a_L = 5.973$ Å, $x = 0.79$"
+  },
+  {
+   "id": "2021-22-3(a)",
+   "label": "21-22 3(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "ms",
+   "subtopic": "Ohmic contacts",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=37",
+   "text": "What is tunneling barrier? Discuss the comparison between Schottky Barrier diode and pn junction diode.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "A tunnelling barrier is thin enough (few nm) for carriers to pass through it, $T \\approx e^{-2\\kappa d}$; heavy doping thins a metal–semiconductor barrier ($x_n \\propto 1/\\sqrt{N_d}$) and makes the contact ohmic. Schottky diode: majority carriers, thermionic emission, large $J_{sT}$, turn-on ≈ 0.3 V, no stored charge (fast), more leakage. pn diode: minority diffusion, small $J_s$, ≈ 0.7 V, stored charge.",
+   "draws": [
+    "Graph: forward I–V of a Schottky diode and a pn diode"
+   ],
+   "compare": [
+    "Schottky vs pn diode: majority thermionic, $J_{sT} \\approx 6\\times10^{-5}$ A/cm$^2$, 0.31 V, fast vs minority diffusion, $J_s \\approx 4\\times10^{-11}$ A/cm$^2$, 0.68 V, stored charge"
+   ]
   },
   {
    "id": "2020-21-5(d)",
@@ -2109,6 +2473,58 @@
    ]
   },
   {
+   "id": "2021-22-4(a)",
+   "label": "21-22 4(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "hetero",
+   "subtopic": "HEMT",
+   "type": "theory",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=46",
+   "text": "How is two-dimensional electron gas (2DEG) formed? Discuss the advantages of \"Graded Heterojunction\".",
+   "repeat_of": "2018-19 6(b)",
+   "times": 3,
+   "asked_in": [
+    "21-22 4(a)",
+    "18-19 6(b)",
+    "17-18 5(b)"
+   ],
+   "outline": "",
+   "points": "2DEG: modulation doping; electrons fall from N-AlGaAs into undoped GaAs (lower by $\\Delta E_c$); the separated charges bend $E_c$ into a triangular well; quantised across, free along; high mobility (spacer). Graded heterojunction: removes the spike and notch, better injection, lower turn-on and resistance, keeps the hole barrier, built-in field, less trapping.",
+   "draws": [
+    "Diagram: conduction band with the 2DEG in the triangular well",
+    "Diagram: abrupt and graded heterojunction bands"
+   ],
+   "compare": [
+    "Abrupt vs graded heterojunction: $\\Delta E_c$ spike, thermionic/tunnelling vs smooth $E_c$, drift-diffusion"
+   ]
+  },
+  {
+   "id": "2021-22-5(b)",
+   "label": "21-22 5(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "hetero",
+   "subtopic": "HEMT",
+   "type": "diagram",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=58",
+   "text": "Draw the energy band diagrams for a depletion mode and enhancement mode HEMT showing the movement of Fermi level with the application of gate voltage.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "$E_{Fm} = E_F - eV_G$. Depletion mode: at $V_G = 0$ the well is below $E_F$ (2DEG, ON); $V_G < 0$ raises $E_{Fm}$, the well rises above $E_F$ (OFF). Enhancement mode: thin AlGaAs fully depleted at $V_G = 0$ (OFF); $V_G > 0$ lowers $E_{Fm}$, the well dips below $E_F$ (ON). $n_s = \\epsilon_N(V_G - V_{off})/e(d + \\Delta d)$.",
+   "draws": [
+    "Diagram: depletion-mode HEMT bands at $V_G = 0$ and $V_G < 0$",
+    "Diagram: enhancement-mode HEMT bands at $V_G = 0$ and $V_G > 0$"
+   ],
+   "compare": [
+    "Depletion vs enhancement HEMT: thick doped AlGaAs, $V_{off} < 0$, normally on vs thin, $V_{off} > 0$, normally off"
+   ]
+  },
+  {
    "id": "2018-19-6(a)",
    "label": "18-19 6(a)",
    "session": "2018-19",
@@ -2137,8 +2553,9 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=65",
    "text": "With proper band diagram explain how High Electron Mobility Transistor (HEMT) operates.",
    "repeat_of": "2017-18 5(b)",
-   "times": 2,
+   "times": 3,
    "asked_in": [
+    "21-22 4(a)",
     "18-19 6(b)",
     "17-18 5(b)"
    ],
@@ -2164,8 +2581,9 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=44",
    "text": "What is 2DEG? With quantum well structure describe the operation of HEMT.",
    "repeat_of": "",
-   "times": 2,
+   "times": 3,
    "asked_in": [
+    "21-22 4(a)",
     "18-19 6(b)",
     "17-18 5(b)"
    ],
@@ -2193,6 +2611,29 @@
    "outline": "",
    "method": "$V_{p2} = eN_dd_d^2/(2\\epsilon_N)$; $V_{off} = \\phi_B - \\Delta E_c/e - V_{p2}$; $n_s = \\epsilon_N(V_g - V_{off})/[e(d_d + d_i + \\Delta d)]$ with $\\Delta d = 80$ Å.",
    "answer": "$V_{p2} = 1.85$ V; $V_{off} = -1.22$ V; $n_s = 1.37\\times10^{12}$ cm$^{-2}$"
+  },
+  {
+   "id": "2021-22-5(c)",
+   "label": "21-22 5(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "bjt",
+   "subtopic": "HBT",
+   "type": "derivation",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=60",
+   "text": "Describe the advantages of HBT over BJT. Show that for an HBT, the ratio of $J_{nE}$ and $J_{pE}$ can be expressed as $\\displaystyle \\frac{J_{nE}}{J_{pE}} = \\frac{N_{DE}W_ED_{nB}}{N_{AB}W_BD_{pE}}\\exp\\left(\\frac{\\Delta E_g}{kT}\\right)$",
+   "repeat_of": "2018-19 4(b)",
+   "times": 2,
+   "asked_in": [
+    "21-22 5(c)",
+    "18-19 4(b)"
+   ],
+   "outline": "Short-base $J_{nE} = eD_{nB}n_{iB}^2(e^{eV_{BE}/kT} - 1)/(N_{AB}W_B)$; short-emitter $J_{pE} = eD_{pE}n_{iE}^2(e^{eV_{BE}/kT} - 1)/(N_{DE}W_E)$; ratio; $n_{iB}^2/n_{iE}^2 = e^{\\Delta E_g/kT}$.",
+   "points": "HBT advantages: wide-gap emitter blocks hole injection by $e^{\\Delta E_g/kT}$, so high gain with a heavily doped base and lightly doped emitter; low $r_b$, small $C_{je}$, thin base, high $f_T$ and $f_{max}$; graded base and DHBT options.",
+   "compare": [
+    "BJT vs HBT: gain needs $N_E \\gg N_B$ vs wide-gap emitter, heavily doped base"
+   ]
   },
   {
    "id": "2018-19-4(a)",
@@ -2229,8 +2670,11 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=45",
    "text": "Describe the advantages of HBT over BJT. Show that for an HBT, the ratio of $J_{nE}$ and $J_{pE}$ can be expressed as $\\displaystyle \\frac{J_{nE}}{J_{pE}} = \\frac{N_{DE}}{N_{AB}} \\cdot \\frac{W_E}{W_B} \\cdot \\frac{D_{nE}}{D_{pE}} \\exp\\left(\\frac{\\Delta E_g}{kT}\\right)$  *[sic: should be $D_{nB}$]*.",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 5(c)",
+    "18-19 4(b)"
+   ],
    "outline": "Short-base $J_{nE} = eD_{nB}n_{iB}^2e^{eV_{BE}/kT}/(N_{AB}W_B)$; short-emitter $J_{pE} = eD_{pE}n_{iE}^2e^{eV_{BE}/kT}/(N_{DE}W_E)$; ratio; $n_{iB}^2/n_{iE}^2 = e^{\\Delta E_g/kT}$.",
    "draws": [
     "Diagram: HBT band diagram in forward-active mode"
@@ -2311,6 +2755,48 @@
    ]
   },
   {
+   "id": "2021-22-4(c)",
+   "label": "21-22 4(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "jfet",
+   "subtopic": "Pinch-off",
+   "type": "numerical",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=54",
+   "text": "Assume that the $P^+n$ junction of a uniformly doped silicon n-channel JFET at $T = 300$ K has doping concentrations of $N_a = 10^{18}$ cm$^{-3}$ and $N_d = 10^{16}$ cm$^{-3}$. Assume that metallurgical channel thickness, a, is 0.75 µm. Calculate the interanl  *[sic: should be internal]* pinchoff voltage and pinchoff voltage of the n-channel JFET.",
+   "repeat_of": "2017-18 6(c)",
+   "times": 2,
+   "asked_in": [
+    "21-22 4(c)",
+    "17-18 6(c)"
+   ],
+   "outline": "",
+   "method": "$V_{p0} = ea^2N_d/2\\epsilon_s$; $V_{bi} = V_t\\ln(N_aN_d/n_i^2)$; $V_p = V_{bi} - V_{p0}$.",
+   "answer": "$V_{p0} = 4.35$ V, $V_{bi} = 0.814$ V, $V_p = -3.54$ V"
+  },
+  {
+   "id": "2021-22-6(c)",
+   "label": "21-22 6(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "jfet",
+   "subtopic": "Pinch-off",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=67",
+   "text": "Consider an n-channel GaAs MESFET at $T = 300$ K with a gold Schottky barrier contact. Assume the barrier height is $\\phi_{Bn} = 0.89$ V. The n-channel doping is $N_d = 2 \\times 10^{15}$ cm$^{-3}$. Design the channel thickness such that $V_T = 0.25$ V.",
+   "repeat_of": "2018-19 6(e)",
+   "times": 2,
+   "asked_in": [
+    "21-22 6(c)",
+    "18-19 6(e)"
+   ],
+   "outline": "",
+   "method": "$\\phi_n = V_t\\ln(N_c/N_d)$; $V_{bi} = \\phi_{Bn} - \\phi_n$; $V_{p0} = V_{bi} - V_T$; $a = (2\\epsilon_sV_{p0}/eN_d)^{1/2}$.",
+   "answer": "$V_{bi} = 0.749$ V, $V_{p0} = 0.499$ V, $a = 0.60$ µm"
+  },
+  {
    "id": "2020-21-5(b)",
    "label": "20-21 5(b)",
    "session": "2020-21",
@@ -2366,8 +2852,11 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=71",
    "text": "Determine the channel thickness of a GaAs MESFET to achieve threshold voltage $V_T = 0.1$ V. Consider an n-channel GaAs MESFET at T = 300 K with a gold Schottky barrier contact. Assume the barrier height is $\\varphi_{Bn} = 0.89$ V. The n-channel doping is $N_d = 2 \\times 10^{15}$ cm$^{-3}$.",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 6(c)",
+    "18-19 6(e)"
+   ],
    "outline": "",
    "method": "$\\phi_n = V_t\\ln(N_c/N_d)$; $V_{bi} = \\phi_{Bn} - \\phi_n$; $V_{p0} = V_{bi} - V_T$; $a = (2\\epsilon_sV_{p0}/eN_d)^{1/2}$.",
    "answer": "$V_{bi} = 0.749$ V, $V_{p0} = 0.649$ V, $a = 0.686$ µm"
@@ -2406,11 +2895,38 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=56",
    "text": "The $n^+p$ junction of a uniformly doped silicon p-channel JFET at T = 300 K has doping concentrations of $N_d = 10^{18}$ $cm^{-3}$ and $N_a = 10^{16}$ $cm^{-3}$. The metallurgical channel thickness is $a = 0.40$ $\\mu m$. Determine the internal pinchoff voltage and the pinchoff voltage of the JFET.",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 4(c)",
+    "17-18 6(c)"
+   ],
    "outline": "",
    "method": "$V_{p0} = ea^2N_a/(2\\epsilon_s)$; $V_{bi} = V_t\\ln(N_aN_d/n_i^2)$; p-channel: $V_p = V_{p0} - V_{bi}$.",
    "answer": "$V_{p0} = 1.236$ V; $V_{bi} = 0.814$ V; $V_p = 0.422$ V"
+  },
+  {
+   "id": "2021-22-5(a)",
+   "label": "21-22 5(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "jfet",
+   "subtopic": "Transconductance",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=56",
+   "text": "Draw the small signal equivalent circuit of JFET and describe the effect of source series resistance.",
+   "repeat_of": "2017-18 6(d)",
+   "times": 2,
+   "asked_in": [
+    "21-22 5(a)",
+    "17-18 6(d)"
+   ],
+   "outline": "",
+   "points": "Small-signal circuit: $C_{gs}$, $r_{gs}$, $C_{gd}$, $r_{gd}$, $g_mv\\prime_{gs}$ with $r_{ds}$, $C_{ds}$, series $r_s$, $r_d$. Source resistance: $v_{gs} = (1 + g_mr_s)v\\prime_{gs}$, $g\\prime_m = g_m/(1 + g_mr_s)$: less gain and $f_T$.",
+   "draws": [
+    "Circuit: JFET small-signal equivalent circuit",
+    "Circuit: low-frequency circuit with source resistance"
+   ]
   },
   {
    "id": "2020-21-6(c)",
@@ -2445,12 +2961,40 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=57",
    "text": "Define transconductance for a JFET. Draw the small signal equivalent circuit of a JFET.",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 5(a)",
+    "17-18 6(d)"
+   ],
    "outline": "",
    "points": "$g_m = \\partial I_D/\\partial V_{GS}$ at constant $V_{DS}$; saturation $g_{ms} = -(2I_{DSS}/V_p)(1 - V_{GS}/V_p)$. Small-signal circuit: $C_{gs} \\parallel r_{gs}$, $C_{gd} \\parallel r_{gd}$, $g_mv_{gs}'$ with $r_{ds}$, $C_{ds}$, series $r_s$, $r_d$; with $r_s$: $g_m' = g_m/(1 + g_mr_s)$.",
    "draws": [
     "Circuit: JFET small-signal equivalent circuit"
+   ]
+  },
+  {
+   "id": "2021-22-1(a)",
+   "label": "21-22 1(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "hifield",
+   "subtopic": "Mobility",
+   "type": "theory",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=12",
+   "text": "Explain why we need compound semiconductors. Between Si and GaAs, which has higer  *[sic: should be higher]* electron mobility and why?",
+   "repeat_of": "2020-21 1(a)",
+   "times": 4,
+   "asked_in": [
+    "21-22 1(a)",
+    "20-21 1(a)",
+    "20-21 TT1 7(a)",
+    "17-18 TT1 7(b)"
+   ],
+   "outline": "",
+   "points": "Compound (III–V) semiconductors give direct gaps (LEDs, lasers), high mobility and saturation velocity (MESFET, HEMT, HBT), band-gap engineering and heterojunctions, wide gaps (GaN, SiC) and semi-insulating substrates. GaAs has the higher electron mobility (≈ 8500 against ≈ 1350 cm$^2$/V·s): $\\mu = e\\tau_m/m^*$, with $m^* = 0.067m_0$ in the single sharp $\\Gamma$ valley against $0.26m_0$ for the six flat X valleys of Si, and no intervalley scattering at low field.",
+   "compare": [
+    "Si vs GaAs electrons: indirect, $m^* = 0.26m_0$, 1350 cm$^2$/V·s vs direct, $0.067m_0$, 8500 cm$^2$/V·s"
    ]
   },
   {
@@ -2465,8 +3009,9 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=12",
    "text": "Between Si and GaAs, which has higher electron mobility and why?",
    "repeat_of": "2017-18 7(b)",
-   "times": 3,
+   "times": 4,
    "asked_in": [
+    "21-22 1(a)",
     "20-21 1(a)",
     "20-21 TT1 7(a)",
     "17-18 TT1 7(b)"
@@ -2493,8 +3038,9 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=104",
    "text": "Why is the electron mobility of Si less than GaAs?",
    "repeat_of": "2020-21 1(a)",
-   "times": 3,
+   "times": 4,
    "asked_in": [
+    "21-22 1(a)",
     "20-21 1(a)",
     "20-21 TT1 7(a)",
     "17-18 TT1 7(b)"
@@ -2520,8 +3066,9 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=61",
    "text": "Why the effective mass of electrons in GaAs is different to that in Si? Which semiconductor has higher electron mobility? Discuss the variation of electron mobility in these semiconductors with electric field.",
    "repeat_of": "",
-   "times": 3,
+   "times": 4,
    "asked_in": [
+    "21-22 1(a)",
     "20-21 1(a)",
     "20-21 TT1 7(a)",
     "17-18 TT1 7(b)"
@@ -3001,6 +3548,31 @@
    ]
   },
   {
+   "id": "2021-22-2(c)",
+   "label": "21-22 2(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "bands",
+   "subtopic": "Density of states",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=29",
+   "text": "Define quantum well, quantum wire and quantum dot. Sketch the density of states for 3D, 2D, 1D and 0D systems.",
+   "repeat_of": "2021-22 7(b)",
+   "times": 3,
+   "asked_in": [
+    "21-22 2(c)",
+    "21-22 TT1 7(b)",
+    "20-21 3(b)"
+   ],
+   "outline": "",
+   "points": "Quantum well: confined in 1 direction (2D); wire: 2 (1D); dot: 3 (0D), with levels $E_n = \\hbar^2\\pi^2n^2/2m^*L^2$. DOS: 3D $\\propto \\sqrt{E - E_c}$; 2D staircase $m^*/\\pi\\hbar^2$ per subband; 1D spikes $\\propto 1/\\sqrt{E - E_n}$; 0D delta functions.",
+   "draws": [
+    "Diagram: bulk, quantum well, wire and dot",
+    "Graph: density of states against energy in 3D, 2D, 1D and 0D"
+   ]
+  },
+  {
    "id": "2021-22-7(b)",
    "label": "21-22 TT1 7(b)",
    "session": "2021-22",
@@ -3009,11 +3581,12 @@
    "subtopic": "Density of states",
    "type": "theory",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=9",
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=73",
    "text": "Explain how the density of states changes qualitatively as the dimensionality reduces from 3D $\\rightarrow$ 2D $\\rightarrow$ 1D $\\rightarrow$ 0D. Sketch $D(E)$ vs $E$ for each case.",
    "repeat_of": "2020-21 3(b)",
-   "times": 2,
+   "times": 3,
    "asked_in": [
+    "21-22 2(c)",
     "21-22 TT1 7(b)",
     "20-21 3(b)"
    ],
@@ -3039,8 +3612,9 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=46",
    "text": "Explain how the density of states changes qualitatively as the dimensionality reduces from $3D \\rightarrow 2D \\rightarrow 1D$. Sketch $D(E)$ vs $E$ for each case.",
    "repeat_of": "",
-   "times": 2,
+   "times": 3,
    "asked_in": [
+    "21-22 2(c)",
     "21-22 TT1 7(b)",
     "20-21 3(b)"
    ],
@@ -3055,6 +3629,48 @@
    ]
   },
   {
+   "id": "2021-22-2(b)",
+   "label": "21-22 2(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "ms",
+   "subtopic": "Barrier lowering",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=26",
+   "text": "Explain the factors that affects the metal semiconductor barrier height.",
+   "repeat_of": "2020-21 4(b)",
+   "times": 2,
+   "asked_in": [
+    "21-22 2(b)",
+    "20-21 4(b)"
+   ],
+   "outline": "",
+   "points": "Ideal $e\\phi_{B0} = e(\\phi_m - \\chi)$. Factors: image-force lowering $\\Delta\\phi = \\sqrt{eE/4\\pi\\epsilon_s}$ (grows with field and reverse bias); interface states pin $E_F$ near $e\\phi_0$, $e\\phi_{B0} = \\gamma(e\\phi_m - e\\chi) + (1 - \\gamma)(E_g - e\\phi_0)$ (GaAs ≈ 0.8 eV); interfacial layer; doping (tunnelling), type, temperature, processing."
+  },
+  {
+   "id": "2021-22-3(b)",
+   "label": "21-22 3(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "ms",
+   "subtopic": "Barrier lowering",
+   "type": "derivation",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=39",
+   "text": "Fig. 1 shows the distortion of the pontential  *[sic: should be potential]* barrier at a metal-dilectric  *[sic: should be dielectric]* interface due to image forces with a constant electric field **E**. Prove that the Schottky barrier lowering, $\\Delta\\phi$, and the position of the maximum barrier, $x_m$ are $x_m = \\sqrt{\\frac{e}{16\\pi\\epsilon_s E}}$ and $\\Delta\\phi = \\sqrt{\\frac{eE}{4\\pi\\epsilon_s}}$",
+   "repeat_of": "2020-21 3(d)",
+   "times": 2,
+   "asked_in": [
+    "21-22 3(b)",
+    "20-21 3(d)"
+   ],
+   "outline": "Image force $F = -e^2/16\\pi\\epsilon_sx^2$; energy $U_{im} = \\int_x^\\infty F\\,dx\\prime = -e^2/16\\pi\\epsilon_sx$; add $-eEx$; $dU/dx = 0$: $x_m = \\sqrt{e/16\\pi\\epsilon_sE}$; at $x_m$ the two terms are equal, $\\Delta\\phi = 2Ex_m = \\sqrt{eE/4\\pi\\epsilon_s}$.",
+   "draws": [
+    "Diagram: Fig. 1, barrier with image-force lowering"
+   ]
+  },
+  {
    "id": "2020-21-3(d)",
    "label": "20-21 3(d)",
    "session": "2020-21",
@@ -3066,8 +3682,11 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=55",
    "text": "Consider a gallium arsenide metal-semiconductor contact in which the electric field in the semiconductor is assumed to be $E = 6.8\\times10^{4}~\\text{V cm}^{-1}$. Calculate the Schottky barrier lowering (due to image force induced lowering) and the position of the maximum barrier height.",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 3(b)",
+    "20-21 3(d)"
+   ],
    "outline": "",
    "method": "Image-force lowering $\\Delta\\phi = \\sqrt{eE/(4\\pi\\epsilon_s)}$; position $x_m = \\sqrt{e/(16\\pi\\epsilon_sE)}$ with $\\epsilon_s$ of GaAs.",
    "answer": "$\\Delta\\phi = 27.3$ mV at $x_m = 2.01$ nm",
@@ -3087,8 +3706,11 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=67",
    "text": "Discuss the following non-ideal effects on barrier height of a metal-semiconductor heterojunction: (i) Image-force-induced lowering (ii) Interface states",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 2(b)",
+    "20-21 4(b)"
+   ],
    "outline": "",
    "points": "(i) The image charge of an electron lowers the barrier by $\\Delta\\phi = \\sqrt{eE/4\\pi\\epsilon_s}$ at $x_m = \\sqrt{e/16\\pi\\epsilon_sE}$; $E$ grows with reverse bias, so the reverse current rises with $V_R$. (ii) Interface states with a neutral level $e\\phi_0$ pin the surface Fermi level, so the barrier depends only weakly on the metal work function (Bardeen limit).",
    "draws": [
@@ -3149,6 +3771,166 @@
    "compare": [
     "High-level injection vs current crowding: base charge rises, $\\beta$ falls vs lateral IR drop, current concentrates at emitter edges"
    ]
+  },
+  {
+   "id": "2021-22-1(b)",
+   "label": "21-22 1(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "alloys",
+   "subtopic": "Ternary band gaps",
+   "type": "diagram",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=14",
+   "text": "With free hand sketch, show the compositional dependency of bandgap energy for the following ternary compound semoconductors  *[sic: should be semiconductors]*: (i) GaP$_x$As$_{1-x}$, (ii) Al$_x$Ga$_{1-x}$As, (iii) Ga$_x$In$_{1-x}$As, and (iv) Al$_x$In$_{1-x}$As",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Gaps rise with $x$ with a slight bow, $E_g = E_0(1 - x) + E_1x - bx(1 - x)$. GaAsP: $E_\\Gamma$ 1.42 → 2.75, $E_X$ 1.90 → 2.26 eV, indirect above $x_c = 0.48$; AlGaAs: $E_\\Gamma = 1.424 + 1.247x$, indirect above 0.45; GaInAs: direct throughout, 0.354 → 1.42 eV (0.74 eV matched to InP); AlInAs: 0.354 → 3.0 eV, indirect above about 0.64.",
+   "draws": [
+    "Graph: direct and indirect gaps of GaP$_x$As$_{1-x}$, Al$_x$Ga$_{1-x}$As, Ga$_x$In$_{1-x}$As and Al$_x$In$_{1-x}$As against x"
+   ],
+   "drill": [
+    "Ternary band gap against x: end values and crossover of the four alloys"
+   ]
+  },
+  {
+   "id": "2021-22-1(d)",
+   "label": "21-22 1(d)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "optical",
+   "subtopic": "Radiative efficiency",
+   "type": "derivation",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=20",
+   "text": "Prove that Radiative efficiency, $\\eta_r = \\frac{1}{1+\\frac{\\tau_r}{\\tau_{nr}}}$, where $\\tau_r$ and $\\tau_{nr}$ are radiative and non-radiative lifetime of the excess carriers, respectively.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "$\\eta_r = R_r/(R_r + R_{nr})$; $R_r = \\delta n/\\tau_r$, $R_{nr} = \\delta n/\\tau_{nr}$; cancel $\\delta n$; multiply by $\\tau_r$: $\\eta_r = 1/(1 + \\tau_r/\\tau_{nr})$."
+  },
+  {
+   "id": "2021-22-2(d)",
+   "label": "21-22 2(d)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "pn",
+   "subtopic": "Temperature dependence",
+   "type": "numerical",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=31",
+   "text": "Consider a silicon PN junction initially biased at 0.60 V at $T = 300$ K. Assume the temperature increases to $T = 310$ K. Calculate the chnage  *[sic: should be change]* in the forward-bias voltage required to maintain a constant current through the junction. Here, $E_g = 1.12$ eV",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$J \\propto e^{-E_g/kT}e^{eV_a/kT}$; constant $J$: $(E_g - eV_{a2})/kT_2 = (E_g - eV_{a1})/kT_1$.",
+   "answer": "$V_{a2} = 0.5827$ V, $\\Delta V_a = -17.3$ mV"
+  },
+  {
+   "id": "2021-22-2(e)",
+   "label": "21-22 2(e)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "pn",
+   "subtopic": "Minority carrier injection",
+   "type": "numerical",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=32",
+   "text": "Calculate the minority carrier concentrations at the edge of the space charge regions in a forward biased pn juction  *[sic: should be junction]*. Consider a silicon pn junction at $T = 300$ K with doping concentraitons  *[sic: should be concentrations]* in the n region $N_d = 2 \\times 10^{16}$ cm$^{-3}$ and in the p region $N_a = 6 \\times 10^{15}$ cm$^{-3}$. Assume that a forward bias of 0.60 V is applied to the pn juction  *[sic: should be junction]*. Here $\\epsilon_r = 11.7$, $n_i = 1.5 \\times 10^{10}$ cm$^{-3}$.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$n_{p0} = n_i^2/N_a$, $p_{n0} = n_i^2/N_d$; $n_p(-x_p) = n_{p0}e^{eV_a/kT}$, $p_n(x_n) = p_{n0}e^{eV_a/kT}$; $W$ from $V_{bi} - V_a$.",
+   "answer": "$n_p(-x_p) = 4.31\\times10^{14}$, $p_n(x_n) = 1.29\\times10^{14}$ cm$^{-3}$ ($W = 0.167$ µm)"
+  },
+  {
+   "id": "2021-22-4(b)",
+   "label": "21-22 4(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "jfet",
+   "subtopic": "I–V characteristics",
+   "type": "derivation",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=50",
+   "text": "For a n-channel Depletion mode JFET, derive the ideal current-voltage relationship given by: $\\displaystyle I_{D1} = I_{P1}\\left[3\\left(\\frac{V_{DS}}{V_{p0}}\\right) - 2\\left(\\frac{V_{DS} + V_{bi} - V_{GS}}{V_{p0}}\\right)^{\\frac{3}{2}} + 2\\left(\\frac{V_{bi} - V_{GS}}{V_{p0}}\\right)^{\\frac{3}{2}}\\right]$ Where symbols have their usual meanings.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "$dR = dx/(e\\mu_nN_dW(a - h))$; $I_{D1}dx = e\\mu_nN_dW(a - h)dV$; $h = [2\\epsilon_s(V + V_{bi} - V_{GS})/eN_d]^{1/2}$, $dV = (eN_d/\\epsilon_s)h\\,dh$; integrate $ah - h^2$ from $h_1$ to $h_2$; $h/a$ with $V_{p0}$; $I_{P1} = \\mu_n(eN_d)^2Wa^3/6\\epsilon_sL$.",
+   "draws": [
+    "Diagram: one-sided JFET geometry",
+    "Graph: ideal JFET I–V curves"
+   ]
+  },
+  {
+   "id": "2021-22-6(a)",
+   "label": "21-22 6(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "tfet",
+   "subtopic": "Tunnel FET",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=64",
+   "text": "Briefly descrie  *[sic: should be describe]* the Tunnel FET. Draw the band diagrams in the OFF and ON states of an n-channel TFET.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "TFET: gated reverse-biased p$^+$–i–n$^+$ diode; current by band-to-band tunnelling at the source–channel junction. OFF: channel $E_c$ above source $E_v$, no states, wide barrier. ON: gate pulls the channel bands down below the source $E_v$, window $\\Delta\\Phi$, thin barrier. Swing below 60 mV/dec; low ON current, ambipolar.",
+   "draws": [
+    "Diagram: n-channel TFET structure",
+    "Diagram: TFET band diagrams in the OFF and ON states"
+   ],
+   "compare": [
+    "MOSFET vs TFET: thermionic over a barrier, SS ≥ 60 mV/dec vs band-to-band tunnelling, SS < 60 mV/dec"
+   ]
+  },
+  {
+   "id": "2021-22-6(b)",
+   "label": "21-22 6(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "jfet",
+   "subtopic": "MESFET",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=66",
+   "text": "Discuss the basic operation principle of MESFET.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "n-GaAs channel (thickness $a$) on semi-insulating GaAs, ohmic S and D, Schottky gate; depletion $h = [2\\epsilon_s(V_{bi} - V_{GS} + V)/eN_d]^{1/2}$ narrows the channel; pinch-off at $V_T = V_{bi} - V_{p0}$; saturation at $V_{DS}(sat) = V_{p0} - (V_{bi} - V_{GS})$ (or velocity saturation); depletion or enhancement mode; fast.",
+   "draws": [
+    "Diagram: GaAs MESFET cross-section"
+   ],
+   "compare": [
+    "JFET vs MESFET: p$^+$n gate vs Schottky gate on semi-insulating GaAs"
+   ]
+  },
+  {
+   "id": "2021-22-6(d)",
+   "label": "21-22 6(d)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "jfet",
+   "subtopic": "Channel-length modulation",
+   "type": "numerical",
+   "marks": 9.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=69",
+   "text": "Consider an n-channel depletion mode silicon JFET with a channel doping of $N_d = 3 \\times 10^{15}$ cm$^{-3}$. Calculate $r_{ds}$ for the case when $V_{DS}$ changes from $V_{DS}(1) = V_{DS}(sat) + 2$ to $V_{DS}(2) = V_{DS}(sat) + 2.5$. Assume $L = 10$ µm and $I_{D1} = 4$ mA.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$\\Delta L = [2\\epsilon_s(V_{DS} - V_{DS}(sat))/eN_d]^{1/2}$; $I\\prime_{D1} = I_{D1}L/(L - \\Delta L/2)$; $r_{ds} = \\Delta V_{DS}/\\Delta I\\prime_{D1}$.",
+   "answer": "$\\Delta L = 0.928$, 1.038 µm; $I\\prime = 4.195$, 4.219 mA; $r_{ds} \\approx 20.6$ kΩ"
   }
  ],
  "formulas": [
@@ -3340,7 +4122,7 @@
    "used": [
     {
      "label": "21-22 7(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=9"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=73"
     }
    ]
   },
@@ -3352,7 +4134,7 @@
    "used": [
     {
      "label": "21-22 7(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=9"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=73"
     }
    ]
   },
@@ -3364,7 +4146,7 @@
    "used": [
     {
      "label": "21-22 7(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=9"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=73"
     }
    ]
   },
@@ -3376,7 +4158,7 @@
    "used": [
     {
      "label": "21-22 7(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=9"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=73"
     }
    ]
   },
@@ -3388,7 +4170,7 @@
    "used": [
     {
      "label": "21-22 7(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=9"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=73"
     }
    ]
   },
@@ -3400,7 +4182,7 @@
    "used": [
     {
      "label": "21-22 7(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=9"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=73"
     }
    ]
   },
@@ -3412,7 +4194,7 @@
    "used": [
     {
      "label": "21-22 7(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=9"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=73"
     }
    ]
   },
@@ -3424,7 +4206,7 @@
    "used": [
     {
      "label": "21-22 7(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=9"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=73"
     }
    ]
   },
@@ -3537,6 +4319,30 @@
    ]
   },
   {
+   "topic": "hifield",
+   "subtopic": "Mobility",
+   "title": "**Mobility**",
+   "eq": "$\\mu_n = \\dfrac{e\\tau_m}{m_n^*}$",
+   "used": [
+    {
+     "label": "21-22 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=12"
+    }
+   ]
+  },
+  {
+   "topic": "hifield",
+   "subtopic": "Mobility",
+   "title": "Drift velocity",
+   "eq": "$v_d = \\mu_nE$",
+   "used": [
+    {
+     "label": "21-22 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=12"
+    }
+   ]
+  },
+  {
    "topic": "alloys",
    "subtopic": "Quaternary alloys",
    "title": "Photon energy",
@@ -3566,6 +4372,10 @@
    "title": "**Vegard (ternary)**",
    "eq": "$a(x) = x\\,a_{AC} + (1 - x)\\,a_{BC}$",
    "used": [
+    {
+     "label": "21-22 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=43"
+    },
     {
      "label": "17-18 7(a)",
      "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=60"
@@ -3710,13 +4520,133 @@
   },
   {
    "topic": "alloys",
+   "subtopic": "Ternary band gaps",
+   "title": "**Ternary band gap**",
+   "eq": "$E_g(x) = E_g(0)(1 - x) + E_g(1)\\,x - b\\,x(1 - x)$",
+   "used": [
+    {
+     "label": "21-22 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=14"
+    }
+   ]
+  },
+  {
+   "topic": "alloys",
+   "subtopic": "Ternary band gaps",
+   "title": "AlGaAs direct gap",
+   "eq": "$E_\\Gamma = 1.424 + 1.247x$",
+   "used": [
+    {
+     "label": "21-22 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=14"
+    }
+   ]
+  },
+  {
+   "topic": "alloys",
+   "subtopic": "Ternary band gaps",
+   "title": "AlGaAs indirect gap",
+   "eq": "$E_X = 1.900 + 0.125x + 0.143x^2$",
+   "used": [
+    {
+     "label": "21-22 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=14"
+    }
+   ]
+  },
+  {
+   "topic": "alloys",
+   "subtopic": "Ternary band gaps",
+   "title": "GaInAs gap",
+   "eq": "$E_g = 0.354(1 - x) + 1.422x - 0.477x(1 - x)$",
+   "used": [
+    {
+     "label": "21-22 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=14"
+    }
+   ]
+  },
+  {
+   "topic": "alloys",
+   "subtopic": "Ternary band gaps",
+   "title": "AlInAs gaps",
+   "eq": "$E_\\Gamma = 0.354(1 - x) + 3.003x - 0.70x(1 - x)$, $E_X = 1.370(1 - x) + 2.164x$",
+   "used": [
+    {
+     "label": "21-22 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=14"
+    }
+   ]
+  },
+  {
+   "topic": "alloys",
+   "subtopic": "Lattice matching",
+   "title": "**Misfit**",
+   "eq": "$f = \\dfrac{a_L - a_S}{a_S}$",
+   "used": [
+    {
+     "label": "21-22 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=17"
+    }
+   ]
+  },
+  {
+   "topic": "alloys",
+   "subtopic": "Lattice matching",
+   "title": "In-plane strain",
+   "eq": "$\\varepsilon_\\parallel = \\dfrac{a_S - a_L}{a_L} \\approx -f$",
+   "used": [
+    {
+     "label": "21-22 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=17"
+    }
+   ]
+  },
+  {
+   "topic": "alloys",
+   "subtopic": "Lattice matching",
+   "title": "Out-of-plane strain",
+   "eq": "$\\varepsilon_\\perp = -\\dfrac{2C_{12}}{C_{11}}\\varepsilon_\\parallel$",
+   "used": [
+    {
+     "label": "21-22 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=17"
+    }
+   ]
+  },
+  {
+   "topic": "alloys",
+   "subtopic": "Lattice matching",
+   "title": "**Critical thickness**",
+   "eq": "$h_c \\approx \\dfrac{a_S}{2\\lvert f\\rvert}$",
+   "used": [
+    {
+     "label": "21-22 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=17"
+    }
+   ]
+  },
+  {
+   "topic": "alloys",
+   "subtopic": "Quaternary alloys",
+   "title": "**Quaternary (virtual crystal)**",
+   "eq": "$a = \\dfrac{x(1-x)[(1-y)T_{12} + yT_{43}] + y(1-y)[(1-x)T_{14} + xT_{23}]}{x(1-x) + y(1-y)}$",
+   "used": [
+    {
+     "label": "21-22 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=43"
+    }
+   ]
+  },
+  {
+   "topic": "alloys",
    "subtopic": "GaAsP band gaps",
    "title": "**Direct gap of GaAsP**",
    "eq": "$E_\\Gamma(x) = 1.424 + 1.150x + 0.176x^2$",
    "used": [
     {
      "label": "21-22 7(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=7"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=71"
     }
    ]
   },
@@ -3728,7 +4658,7 @@
    "used": [
     {
      "label": "21-22 7(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=7"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=71"
     }
    ]
   },
@@ -3740,7 +4670,7 @@
    "used": [
     {
      "label": "21-22 7(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=7"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=71"
     }
    ]
   },
@@ -3752,7 +4682,43 @@
    "used": [
     {
      "label": "21-22 7(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=7"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=71"
+    }
+   ]
+  },
+  {
+   "topic": "optical",
+   "subtopic": "Radiative efficiency",
+   "title": "Recombination rate",
+   "eq": "$R = \\dfrac{\\delta n}{\\tau}$",
+   "used": [
+    {
+     "label": "21-22 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=20"
+    }
+   ]
+  },
+  {
+   "topic": "optical",
+   "subtopic": "Radiative efficiency",
+   "title": "Total lifetime",
+   "eq": "$\\dfrac{1}{\\tau} = \\dfrac{1}{\\tau_r} + \\dfrac{1}{\\tau_{nr}}$",
+   "used": [
+    {
+     "label": "21-22 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=20"
+    }
+   ]
+  },
+  {
+   "topic": "optical",
+   "subtopic": "Radiative efficiency",
+   "title": "**Radiative efficiency**",
+   "eq": "$\\eta_r = \\dfrac{R_r}{R_r + R_{nr}} = \\dfrac{1}{1 + \\tau_r/\\tau_{nr}}$",
+   "used": [
+    {
+     "label": "21-22 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=20"
     }
    ]
   },
@@ -3793,6 +4759,90 @@
    ]
   },
   {
+   "topic": "pn",
+   "subtopic": "Temperature dependence",
+   "title": "Diode current",
+   "eq": "$J = J_s\\left[\\exp\\left(\\dfrac{eV_a}{kT}\\right) - 1\\right]$",
+   "used": [
+    {
+     "label": "21-22 2(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=31"
+    }
+   ]
+  },
+  {
+   "topic": "pn",
+   "subtopic": "Temperature dependence",
+   "title": "Temperature dependence",
+   "eq": "$J \\propto \\exp\\left(-\\dfrac{E_g - eV_a}{kT}\\right)$",
+   "used": [
+    {
+     "label": "21-22 2(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=31"
+    }
+   ]
+  },
+  {
+   "topic": "pn",
+   "subtopic": "Temperature dependence",
+   "title": "**Constant current**",
+   "eq": "$\\dfrac{E_g - eV_{a2}}{kT_2} = \\dfrac{E_g - eV_{a1}}{kT_1}$",
+   "used": [
+    {
+     "label": "21-22 2(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=31"
+    }
+   ]
+  },
+  {
+   "topic": "pn",
+   "subtopic": "Minority carrier injection",
+   "title": "Minority carriers in equilibrium",
+   "eq": "$n_{p0} = \\dfrac{n_i^2}{N_a}$, $p_{n0} = \\dfrac{n_i^2}{N_d}$",
+   "used": [
+    {
+     "label": "21-22 2(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=32"
+    }
+   ]
+  },
+  {
+   "topic": "pn",
+   "subtopic": "Minority carrier injection",
+   "title": "**Injection at the edges**",
+   "eq": "$n_p(-x_p) = n_{p0}e^{eV_a/kT}$, $p_n(x_n) = p_{n0}e^{eV_a/kT}$",
+   "used": [
+    {
+     "label": "21-22 2(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=32"
+    }
+   ]
+  },
+  {
+   "topic": "pn",
+   "subtopic": "Minority carrier injection",
+   "title": "Built-in potential",
+   "eq": "$V_{bi} = \\dfrac{kT}{e}\\ln\\dfrac{N_aN_d}{n_i^2}$",
+   "used": [
+    {
+     "label": "21-22 2(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=32"
+    }
+   ]
+  },
+  {
+   "topic": "pn",
+   "subtopic": "Minority carrier injection",
+   "title": "Space-charge width",
+   "eq": "$W = \\left[\\dfrac{2\\epsilon_s(V_{bi} - V_a)}{e}\\dfrac{N_a + N_d}{N_aN_d}\\right]^{1/2}$",
+   "used": [
+    {
+     "label": "21-22 2(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=32"
+    }
+   ]
+  },
+  {
    "topic": "ms",
    "subtopic": "Schottky junction",
    "title": "**Schottky barrier**",
@@ -3826,6 +4876,10 @@
    "title": "**Built-in potential**",
    "eq": "$V_{bi} = \\phi_{B0} - \\phi_n$",
    "used": [
+    {
+     "label": "21-22 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=23"
+    },
     {
      "label": "18-19 1(c)",
      "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2018-19-pack.pdf#page=16"
@@ -3896,7 +4950,7 @@
    "used": [
     {
      "label": "21-22 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=14"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=78"
     },
     {
      "label": "20-21 3(c)",
@@ -3952,7 +5006,7 @@
    "used": [
     {
      "label": "21-22 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=14"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=78"
     },
     {
      "label": "18-19 1(c)",
@@ -4067,6 +5121,10 @@
    "eq": "$x_m = \\sqrt{\\dfrac{e}{16\\pi\\epsilon_sE}}$",
    "used": [
     {
+     "label": "21-22 3(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=39"
+    },
+    {
      "label": "20-21 3(d)",
      "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=55"
     }
@@ -4099,12 +5157,108 @@
   {
    "topic": "ms",
    "subtopic": "Schottky junction",
+   "title": "**Ideal barrier**",
+   "eq": "$e\\phi_{B0} = e(\\phi_m - \\chi)$",
+   "used": [
+    {
+     "label": "21-22 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=23"
+    }
+   ]
+  },
+  {
+   "topic": "ms",
+   "subtopic": "Ohmic contacts",
+   "title": "Thermionic current",
+   "eq": "$J = J_{sT}\\left[e^{eV_a/kT} - 1\\right]$, $J_{sT} = A^*T^2e^{-e\\phi_{Bn}/kT}$",
+   "used": [
+    {
+     "label": "21-22 3(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=37"
+    }
+   ]
+  },
+  {
+   "topic": "ms",
+   "subtopic": "Ohmic contacts",
+   "title": "Forward voltage",
+   "eq": "$V_a = \\dfrac{kT}{e}\\ln\\dfrac{J}{J_{sT}}$",
+   "used": [
+    {
+     "label": "21-22 3(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=37"
+    }
+   ]
+  },
+  {
+   "topic": "ms",
+   "subtopic": "Ohmic contacts",
+   "title": "Tunnelling probability",
+   "eq": "$T_t \\approx \\exp(-2\\kappa d)$, $\\kappa = \\dfrac{\\sqrt{2m^*(V_0 - E)}}{\\hbar}$",
+   "used": [
+    {
+     "label": "21-22 3(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=37"
+    }
+   ]
+  },
+  {
+   "topic": "ms",
+   "subtopic": "Barrier lowering",
+   "title": "Pinned barrier",
+   "eq": "$e\\phi_{B0} = \\gamma(e\\phi_m - e\\chi) + (1 - \\gamma)(E_g - e\\phi_0)$",
+   "used": [
+    {
+     "label": "21-22 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=26"
+    }
+   ]
+  },
+  {
+   "topic": "ms",
+   "subtopic": "Barrier lowering",
+   "title": "Image force",
+   "eq": "$F = \\dfrac{-e^2}{16\\pi\\epsilon_sx^2}$",
+   "used": [
+    {
+     "label": "21-22 3(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=39"
+    }
+   ]
+  },
+  {
+   "topic": "ms",
+   "subtopic": "Barrier lowering",
+   "title": "Image energy",
+   "eq": "$U(x) = -\\dfrac{e^2}{16\\pi\\epsilon_sx} - eEx$",
+   "used": [
+    {
+     "label": "21-22 3(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=39"
+    }
+   ]
+  },
+  {
+   "topic": "ms",
+   "subtopic": "Barrier lowering",
+   "title": "**Barrier lowering**",
+   "eq": "$\\Delta\\phi = \\sqrt{\\dfrac{eE}{4\\pi\\epsilon_s}} = 2Ex_m$",
+   "used": [
+    {
+     "label": "21-22 3(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=39"
+    }
+   ]
+  },
+  {
+   "topic": "ms",
+   "subtopic": "Schottky junction",
    "title": "$E_c - E_F$ in n-type",
    "eq": "$\\phi_n = \\dfrac{kT}{e}\\ln\\dfrac{N_c}{N_d}$",
    "used": [
     {
      "label": "21-22 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=14"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=78"
     }
    ]
   },
@@ -4116,7 +5270,7 @@
    "used": [
     {
      "label": "21-22 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=14"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=78"
     }
    ]
   },
@@ -4128,7 +5282,7 @@
    "used": [
     {
      "label": "21-22 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=14"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=78"
     }
    ]
   },
@@ -4140,7 +5294,7 @@
    "used": [
     {
      "label": "21-22 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=14"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=78"
     }
    ]
   },
@@ -4152,7 +5306,7 @@
    "used": [
     {
      "label": "21-22 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=14"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=78"
     }
    ]
   },
@@ -4164,7 +5318,7 @@
    "used": [
     {
      "label": "21-22 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=14"
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=78"
     }
    ]
   },
@@ -4266,6 +5420,10 @@
    "title": "**HEMT off voltage**",
    "eq": "$V_{off} = \\phi_B - \\dfrac{\\Delta E_c}{e} - V_{p2}$, $V_{p2} = \\dfrac{eN_dd_d^2}{2\\epsilon_N}$",
    "used": [
+    {
+     "label": "21-22 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=58"
+    },
     {
      "label": "17-18 5(d)",
      "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=49"
@@ -4497,6 +5655,30 @@
    ]
   },
   {
+   "topic": "hetero",
+   "subtopic": "HEMT",
+   "title": "**2DEG density**",
+   "eq": "$n_s = \\dfrac{\\epsilon_N}{e(d + \\Delta d)}(V_G - V_{off})$",
+   "used": [
+    {
+     "label": "21-22 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=58"
+    }
+   ]
+  },
+  {
+   "topic": "hetero",
+   "subtopic": "HEMT",
+   "title": "Gate and Fermi level",
+   "eq": "$E_{Fm} = E_F - eV_G$",
+   "used": [
+    {
+     "label": "21-22 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=58"
+    }
+   ]
+  },
+  {
    "topic": "mos",
    "subtopic": "MOS capacitor",
    "title": "Fermi potential",
@@ -4678,6 +5860,10 @@
    "title": "Injection efficiency",
    "eq": "$\\gamma = \\dfrac{J_{nE}}{J_{nE} + J_{pE}}$",
    "used": [
+    {
+     "label": "21-22 5(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=60"
+    },
     {
      "label": "17-18 5(a)",
      "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2017-18-pack.pdf#page=42"
@@ -4869,6 +6055,54 @@
    ]
   },
   {
+   "topic": "bjt",
+   "subtopic": "HBT",
+   "title": "Electron current (short base)",
+   "eq": "$J_{nE} = \\dfrac{eD_{nB}n_{iB}^2}{N_{AB}W_B}\\left(e^{eV_{BE}/kT} - 1\\right)$",
+   "used": [
+    {
+     "label": "21-22 5(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=60"
+    }
+   ]
+  },
+  {
+   "topic": "bjt",
+   "subtopic": "HBT",
+   "title": "Hole current (short emitter)",
+   "eq": "$J_{pE} = \\dfrac{eD_{pE}n_{iE}^2}{N_{DE}W_E}\\left(e^{eV_{BE}/kT} - 1\\right)$",
+   "used": [
+    {
+     "label": "21-22 5(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=60"
+    }
+   ]
+  },
+  {
+   "topic": "bjt",
+   "subtopic": "HBT",
+   "title": "Intrinsic ratio",
+   "eq": "$\\dfrac{n_{iB}^2}{n_{iE}^2} = \\exp\\left(\\dfrac{\\Delta E_g}{kT}\\right)$",
+   "used": [
+    {
+     "label": "21-22 5(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=60"
+    }
+   ]
+  },
+  {
+   "topic": "bjt",
+   "subtopic": "HBT",
+   "title": "**HBT injection ratio**",
+   "eq": "$\\dfrac{J_{nE}}{J_{pE}} = \\dfrac{N_{DE}W_ED_{nB}}{N_{AB}W_BD_{pE}}\\exp\\left(\\dfrac{\\Delta E_g}{kT}\\right)$",
+   "used": [
+    {
+     "label": "21-22 5(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=60"
+    }
+   ]
+  },
+  {
    "topic": "jfet",
    "subtopic": "Channel profiles",
    "title": "Depletion thickness",
@@ -4991,6 +6225,10 @@
    "eq": "$V_{p0} = \\dfrac{ea^2N_d}{2\\epsilon_s}$",
    "used": [
     {
+     "label": "21-22 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=54"
+    },
+    {
      "label": "20-21 5(b)",
      "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=79"
     },
@@ -5047,6 +6285,10 @@
    "eq": "$V_p = V_{bi} - V_{p0}$",
    "used": [
     {
+     "label": "21-22 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=54"
+    },
+    {
      "label": "20-21 5(b)",
      "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=79"
     }
@@ -5059,6 +6301,10 @@
    "eq": "$V_{DS}(sat) = V_{p0} - (V_{bi} - V_{GS})$",
    "used": [
     {
+     "label": "21-22 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=50"
+    },
+    {
      "label": "20-21 5(a)",
      "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=75"
     }
@@ -5070,6 +6316,10 @@
    "title": "**Pinch-off current**",
    "eq": "$I_{P1} = \\dfrac{\\mu_n(eN_d)^2Wa^3}{6\\epsilon_sL}$",
    "used": [
+    {
+     "label": "21-22 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=50"
+    },
     {
      "label": "20-21 6(c)",
      "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=100"
@@ -5097,6 +6347,126 @@
     {
      "label": "20-21 6(c)",
      "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2020-21-pack.pdf#page=100"
+    }
+   ]
+  },
+  {
+   "topic": "jfet",
+   "subtopic": "I–V characteristics",
+   "title": "Depletion width at $x$",
+   "eq": "$h(x) = \\left[\\dfrac{2\\epsilon_s(V(x) + V_{bi} - V_{GS})}{eN_d}\\right]^{1/2}$",
+   "used": [
+    {
+     "label": "21-22 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=50"
+    }
+   ]
+  },
+  {
+   "topic": "jfet",
+   "subtopic": "I–V characteristics",
+   "title": "Channel slice",
+   "eq": "$I_{D1}\\,dx = e\\mu_nN_dW[a - h(x)]\\,dV$",
+   "used": [
+    {
+     "label": "21-22 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=50"
+    }
+   ]
+  },
+  {
+   "topic": "jfet",
+   "subtopic": "I–V characteristics",
+   "title": "**JFET I–V**",
+   "eq": "$I_{D1} = I_{P1}\\left[3\\dfrac{V_{DS}}{V_{p0}} - 2\\left(\\dfrac{V_{DS} + V_{bi} - V_{GS}}{V_{p0}}\\right)^{3/2} + 2\\left(\\dfrac{V_{bi} - V_{GS}}{V_{p0}}\\right)^{3/2}\\right]$",
+   "used": [
+    {
+     "label": "21-22 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=50"
+    }
+   ]
+  },
+  {
+   "topic": "jfet",
+   "subtopic": "Transconductance",
+   "title": "**Source resistance**",
+   "eq": "$g'_m = \\dfrac{g_m}{1 + g_mr_s}$",
+   "used": [
+    {
+     "label": "21-22 5(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=56"
+    }
+   ]
+  },
+  {
+   "topic": "jfet",
+   "subtopic": "Pinch-off",
+   "title": "Fermi level in the channel",
+   "eq": "$\\phi_n = \\dfrac{kT}{e}\\ln\\dfrac{N_c}{N_d}$",
+   "used": [
+    {
+     "label": "21-22 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=67"
+    }
+   ]
+  },
+  {
+   "topic": "jfet",
+   "subtopic": "Pinch-off",
+   "title": "MESFET built-in potential",
+   "eq": "$V_{bi} = \\phi_{Bn} - \\phi_n$",
+   "used": [
+    {
+     "label": "21-22 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=67"
+    }
+   ]
+  },
+  {
+   "topic": "jfet",
+   "subtopic": "Pinch-off",
+   "title": "**MESFET threshold**",
+   "eq": "$V_T = V_{bi} - V_{p0}$",
+   "used": [
+    {
+     "label": "21-22 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=67"
+    }
+   ]
+  },
+  {
+   "topic": "jfet",
+   "subtopic": "Channel-length modulation",
+   "title": "Pinched-off length",
+   "eq": "$\\Delta L = \\left[\\dfrac{2\\epsilon_s(V_{DS} - V_{DS}(sat))}{eN_d}\\right]^{1/2}$",
+   "used": [
+    {
+     "label": "21-22 6(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=69"
+    }
+   ]
+  },
+  {
+   "topic": "jfet",
+   "subtopic": "Channel-length modulation",
+   "title": "Modulated current",
+   "eq": "$I'_{D1} = I_{D1}\\dfrac{L}{L - \\frac{1}{2}\\Delta L}$",
+   "used": [
+    {
+     "label": "21-22 6(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=69"
+    }
+   ]
+  },
+  {
+   "topic": "jfet",
+   "subtopic": "Channel-length modulation",
+   "title": "**Output resistance**",
+   "eq": "$r_{ds} = \\dfrac{\\Delta V_{DS}}{\\Delta I'_{D1}}$",
+   "used": [
+    {
+     "label": "21-22 6(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE459-Semi/Semi-2021-22-pack.pdf#page=69"
     }
    ]
   }
