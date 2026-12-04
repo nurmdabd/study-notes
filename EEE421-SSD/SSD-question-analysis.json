@@ -384,7 +384,7 @@
    "id": "transport",
    "title": "Carrier transport",
    "book": "Neamen Ch. 5",
-   "tier": "Likely",
+   "tier": "Must know",
    "symbols": [
     {
      "symbol": "$\\sigma$",
@@ -392,7 +392,7 @@
     },
     {
      "symbol": "$\\rho$",
-     "meaning": "resistivity, $1/\\sigma$ (Ω cm)"
+     "meaning": "resistivity, $1/\\sigma$ (Ω cm); net charge density (C/cm$^3$)"
     },
     {
      "symbol": "$e$",
@@ -476,7 +476,7 @@
     },
     {
      "symbol": "$d$",
-     "meaning": "sample thickness, along $B_z$ (cm)"
+     "meaning": "thickness along $B_z$ (m in the SI form)"
     },
     {
      "symbol": "$L$",
@@ -488,7 +488,7 @@
     },
     {
      "symbol": "$W$",
-     "meaning": "sample width, across the Hall field (cm); width along $y$ (cm)"
+     "meaning": "sample width, across the Hall field (cm); width along $y$ (cm); width across which $V_H$ is measured (cm)"
     },
     {
      "symbol": "$f(v)$",
@@ -545,6 +545,38 @@
     {
      "symbol": "$E_H$",
      "meaning": "Hall field (V/cm)"
+    },
+    {
+     "symbol": "$N_d$",
+     "meaning": "donor concentration (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$N_a$",
+     "meaning": "acceptor concentration (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$p$, $n$",
+     "meaning": "hole and electron concentrations (m$^{-3}$ in the SI form)"
+    },
+    {
+     "symbol": "$J_n$",
+     "meaning": "electron current density (A/cm$^2$)"
+    },
+    {
+     "symbol": "$E_x$",
+     "meaning": "induced electric field (V/cm)"
+    },
+    {
+     "symbol": "$t$",
+     "meaning": "time (s)"
+    },
+    {
+     "symbol": "$\\tau_d$",
+     "meaning": "dielectric relaxation time (s)"
+    },
+    {
+     "symbol": "$\\epsilon$",
+     "meaning": "permittivity of the semiconductor (F/cm)"
     }
    ]
   },
@@ -552,7 +584,7 @@
    "id": "excess",
    "title": "Excess carriers",
    "book": "Neamen Ch. 6",
-   "tier": "Likely",
+   "tier": "Must know",
    "symbols": [
     {
      "symbol": "$L_p$",
@@ -644,7 +676,7 @@
     },
     {
      "symbol": "$R$",
-     "meaning": "recombination rate (cm$^{-3}$s$^{-1}$)"
+     "meaning": "net recombination rate (cm$^{-3}$s$^{-1}$)"
     },
     {
      "symbol": "$\\mu_n$",
@@ -657,6 +689,18 @@
     {
      "symbol": "$n$",
      "meaning": "total electron concentration (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$D_n$, $D_p$",
+     "meaning": "electron and hole diffusion coefficients (cm$^2$/s)"
+    },
+    {
+     "symbol": "$\\mu_n$, $\\mu_p$",
+     "meaning": "electron and hole mobilities (cm$^2$/V s)"
+    },
+    {
+     "symbol": "$n$, $p$",
+     "meaning": "electron and hole concentrations (cm$^{-3}$)"
     },
     {
      "symbol": "$\\delta p$",
@@ -724,7 +768,7 @@
     },
     {
      "symbol": "$N_t$",
-     "meaning": "trap density (cm$^{-3}$)"
+     "meaning": "trap density (cm$^{-3}$); trap concentration (cm$^{-3}$)"
     },
     {
      "symbol": "$n'$",
@@ -733,6 +777,14 @@
     {
      "symbol": "$p'$",
      "meaning": "hole concentration if $E_F$ were at $E_t$ (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$C_n$, $C_p$",
+     "meaning": "capture constants for electrons and holes (cm$^3$/s)"
+    },
+    {
+     "symbol": "$n'$, $p'$",
+     "meaning": "values of $n$, $p$ with $E_F$ at the trap level (cm$^{-3}$)"
     },
     {
      "symbol": "$J_n$",
@@ -757,6 +809,10 @@
     {
      "symbol": "$N_0$",
      "meaning": "pairs created per unit area at $x = 0$, $t = 0$ (cm$^{-2}$)"
+    },
+    {
+     "symbol": "$g'\\tau_{p0}$",
+     "meaning": "steady-state excess (cm$^{-3}$)"
     }
    ]
   },
@@ -764,7 +820,7 @@
    "id": "pn",
    "title": "PN junction",
    "book": "Neamen Ch. 7, 8",
-   "tier": "Likely",
+   "tier": "Must know",
    "symbols": [
     {
      "symbol": "$V_{bi}$",
@@ -925,6 +981,18 @@
     {
      "symbol": "$\\delta p_n$",
      "meaning": "excess holes injected there (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$E$",
+     "meaning": "electric field (V/cm)"
+    },
+    {
+     "symbol": "$\\rho(x)$",
+     "meaning": "charge density, $-eN_a$ or $+eN_d$ (C/cm$^3$)"
+    },
+    {
+     "symbol": "$\\phi$",
+     "meaning": "electric potential (V)"
     }
    ]
   },
@@ -1007,7 +1075,7 @@
    "id": "mos",
    "title": "MOS structure",
    "book": "Neamen Ch. 10",
-   "tier": "Likely",
+   "tier": "Must know",
    "symbols": [
     {
      "symbol": "$\\phi_{fp}$",
@@ -1123,7 +1191,7 @@
    "id": "bjt",
    "title": "Bipolar transistor",
    "book": "Neamen Ch. 12",
-   "tier": "Likely",
+   "tier": "Must know",
    "symbols": [
     {
      "symbol": "$i_C$",
@@ -1292,6 +1360,50 @@
     {
      "symbol": "$V_{CB}$",
      "meaning": "collector-base voltage (V)"
+    },
+    {
+     "symbol": "$n_B(0)$, $n_B(x_B)$",
+     "meaning": "base electron concentration at the emitter and collector edges (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$p_E(0)$, $p_C(0)$",
+     "meaning": "hole concentration at the edges of the emitter and collector (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$n_{E0}$",
+     "meaning": "equilibrium electron concentration in the emitter (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$p_{B0}$",
+     "meaning": "equilibrium hole concentration in the base (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$n_{C0}$",
+     "meaning": "equilibrium electron concentration in the collector (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$N_E$, $N_B$, $N_C$",
+     "meaning": "emitter, base and collector doping (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$p_B(0)$",
+     "meaning": "hole concentration at the emitter edge of the base (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$n_E(0)$",
+     "meaning": "electron concentration at the edge of the emitter (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$V_{EB}$",
+     "meaning": "emitter-base voltage (V)"
+    },
+    {
+     "symbol": "$i_B$",
+     "meaning": "base current (A)"
+    },
+    {
+     "symbol": "$\\alpha$",
+     "meaning": "common-base current gain, $i_C/i_E$"
     }
    ]
   },
@@ -1405,6 +1517,55 @@
    ]
   },
   {
+   "id": "2021-22-1(b)",
+   "label": "21-22 1(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "equilibrium",
+   "subtopic": "Carrier concentrations",
+   "type": "derivation",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=16",
+   "text": "Derive the equations of the equilibrium distribution of electrons and holes for an extrinsic semiconductor material.",
+   "repeat_of": "2021-22 7(c)",
+   "times": 7,
+   "asked_in": [
+    "21-22 1(b)",
+    "21-22 7(c)",
+    "20-21 3(a)",
+    "20-21 TT1 7(f)",
+    "20-21 TT2 8(f)",
+    "19-20 2(a)",
+    "19-20 TT1 7(a)"
+   ],
+   "outline": "$n(E) = g_cf_F$; integrate from $E_c$; Boltzmann $f_F$; put in $g_c \\propto \\sqrt{E - E_c}$; $\\eta = (E - E_c)/kT$; $\\int\\eta^{1/2}e^{-\\eta} = \\sqrt\\pi/2$; $n_0 = N_ce^{-(E_c - E_F)/kT}$; same for holes; add and subtract $E_{Fi}$: $n_0 = n_ie^{(E_F - E_{Fi})/kT}$, $p_0 = n_ie^{-(E_F - E_{Fi})/kT}$; product $n_0p_0 = n_i^2$.",
+   "draws": [
+    "Graph: density of states, Fermi function and electron and hole distributions for n-type and p-type"
+   ]
+  },
+  {
+   "id": "2021-22-2(c)",
+   "label": "21-22 2(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "equilibrium",
+   "subtopic": "Carrier concentrations",
+   "type": "derivation",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=38",
+   "text": "What do you mean by intrinsic and extrinsic carrier concentration? Prove that $np = n_i^2$.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "Intrinsic: pure, pairs only, $n_0 = p_0 = n_i$; extrinsic: doped, $n_0 \\approx N_d$ or $p_0 \\approx N_a$. Proof: $n_0 = N_ce^{-(E_c - E_F)/kT}$, $p_0 = N_ve^{-(E_F - E_v)/kT}$; multiply, $E_F$ cancels: $N_cN_ve^{-E_g/kT}$; same expression is $n_i^2$ for intrinsic material; so $n_0p_0 = n_i^2$.",
+   "draws": [
+    "Graph: density of states, Fermi function and electron and hole distributions for n-type and p-type"
+   ],
+   "compare": [
+    "Intrinsic vs extrinsic: $n_0 = p_0 = n_i$, set by $E_g$ and $T$ vs set by doping, $n_0 \\ne p_0$"
+   ]
+  },
+  {
    "id": "2021-22-7(c)",
    "label": "21-22 7(c)",
    "session": "2021-22",
@@ -1413,11 +1574,12 @@
    "subtopic": "Carrier concentrations",
    "type": "derivation",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=13",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=117",
    "text": "Derive the equations of equilibrium distribution of electron and holes for extrinsic semiconductor material.",
    "repeat_of": "2020-21 7(f)",
-   "times": 6,
+   "times": 7,
    "asked_in": [
+    "21-22 1(b)",
     "21-22 7(c)",
     "20-21 3(a)",
     "20-21 TT1 7(f)",
@@ -1439,7 +1601,7 @@
    "subtopic": "Carrier concentrations",
    "type": "numerical",
    "marks": 0.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=20",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=124",
    "text": "Find the electron concentration ($n_o$) for Si at room temperature if Fermi level is 0.5 eV below the conduction band. (at room temperature $N_c$ =2.8 $\\times$ 10$^{19}$ cm$^{-3}$)",
    "repeat_of": "2020-21 2(d)",
    "times": 6,
@@ -1470,8 +1632,9 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=47",
    "text": "Starting from charge neutrality condition $n_0 + N_a^- = p_0 + N_d^+$, derive the expressions for $n_0$ and $p_0$ in terms of $N_a$, $N_d$, and $n_i$.",
    "repeat_of": "2019-20 7(a)",
-   "times": 6,
+   "times": 7,
    "asked_in": [
+    "21-22 1(b)",
     "21-22 7(c)",
     "20-21 3(a)",
     "20-21 TT1 7(f)",
@@ -1516,8 +1679,9 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=123",
    "text": "Derive the equations of equilibrium distribution of electron and holes for extrinsic semiconductor material.",
    "repeat_of": "2020-21 3(a)",
-   "times": 6,
+   "times": 7,
    "asked_in": [
+    "21-22 1(b)",
     "21-22 7(c)",
     "20-21 3(a)",
     "20-21 TT1 7(f)",
@@ -1585,8 +1749,9 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=138",
    "text": "Starting from charge neutrality condition $n_o + N^{a-}$ *[sic: should be $N_a^-$]* $= p_o + N_d^+$, derive expressions for $n_o$ and $p_o$ in terms of $N_a$, $N_d$, and $n_i$.",
    "repeat_of": "2020-21 3(a)",
-   "times": 6,
+   "times": 7,
    "asked_in": [
+    "21-22 1(b)",
     "21-22 7(c)",
     "20-21 3(a)",
     "20-21 TT1 7(f)",
@@ -1611,8 +1776,9 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=25",
    "text": "Starting from charge neutrality condition, Find thermal equilibrium carrier concentration at compensated semiconductor in terms of $N_a$, $N_d$ and $n_i$",
    "repeat_of": "",
-   "times": 6,
+   "times": 7,
    "asked_in": [
+    "21-22 1(b)",
     "21-22 7(c)",
     "20-21 3(a)",
     "20-21 TT1 7(f)",
@@ -1637,8 +1803,9 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=89",
    "text": "Starting from charge neutrality condition, derive expressions for $n_0$ and $p_0$ in terms of $N_a$, $N_d$, and $n_i$.",
    "repeat_of": "2019-20 2(a)",
-   "times": 6,
+   "times": 7,
    "asked_in": [
+    "21-22 1(b)",
     "21-22 7(c)",
     "20-21 3(a)",
     "20-21 TT1 7(f)",
@@ -1719,7 +1886,7 @@
    "subtopic": "Fermi probability",
    "type": "theory",
    "marks": 3.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=7",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=111",
    "text": "What is Fermi Dirac distribution?",
    "repeat_of": "",
    "times": 1,
@@ -1743,7 +1910,7 @@
    "subtopic": "Fermi probability",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=19",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=123",
    "text": "At what energy level above Fermi level (in unit of kT) the probability of finding an electron is 10%?",
    "repeat_of": "2020-21 2(d)",
    "times": 6,
@@ -1926,6 +2093,53 @@
    ]
   },
   {
+   "id": "2021-22-2(a)",
+   "label": "21-22 2(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "transport",
+   "subtopic": "Hall effect",
+   "type": "derivation",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=29",
+   "text": "How can we determine the type and concentration of a carrier inside a semiconductor? Explain its mechanism.",
+   "repeat_of": "2018-19 1(d)",
+   "times": 2,
+   "asked_in": [
+    "21-22 2(a)",
+    "18-19 1(d)"
+   ],
+   "outline": "Current $I_x$ in field $B_z$: Lorentz force pushes holes and electrons to the same face; steady state $eE_H = ev_xB_z$; $V_H = E_HW$; $v_x = I_x/(epWd)$; $V_H = I_xB_z/(epd)$, so $p = I_xB_z/(edV_H)$; electrons: $n = -I_xB_z/(edV_H)$; sign of $V_H$ gives the type; then $\\mu = I_xL/(epV_xWd)$.",
+   "draws": [
+    "Diagram: Hall bar with the force balance",
+    "Diagram: carriers piling up in p-type and n-type bars"
+   ]
+  },
+  {
+   "id": "2021-22-6(b)",
+   "label": "21-22 6(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "transport",
+   "subtopic": "Hall effect",
+   "type": "numerical",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=101",
+   "text": "Consider silicon at $T$ = 300 K. A hall effect device is fabricated with the following geometry: $d = 5 \\times 10^{-3}$ cm, $W = 5 \\times 10^{-2}$ cm, and $L = 0.5$ cm. The electrical parameters measured are: $I_x$ = 0.5 mA, $V_x$ = 1.25 V, and $B_z$ = 650 gauss = 6.5 $\\times$ 10$^{-2}$ tesla. The Hall field is $E_H$ = $-16.5$ mV/cm. Determine: (i) the hall voltage (ii) the conductivity type (iii) the majority carrier concentration (iv) the majority carrier mobility.",
+   "repeat_of": "2019-20 2(b)",
+   "times": 2,
+   "asked_in": [
+    "21-22 6(b)",
+    "19-20 2(b)"
+   ],
+   "outline": "",
+   "method": "$V_H = E_HW$; sign gives the type; $n = -I_xB_z/(edV_H)$ in SI units; $\\mu_n = I_xL/(enV_xWd)$.",
+   "answer": "$V_H = -0.825$ mV; n-type; $n = 4.92\\times10^{15}$ cm$^{-3}$; $\\mu_n = 1015$ cm$^2$/V s",
+   "draws": [
+    "Diagram: Hall bar with its dimensions and measured values"
+   ]
+  },
+  {
    "id": "2020-21-5(d)",
    "label": "20-21 5(d)",
    "session": "2020-21",
@@ -1959,8 +2173,11 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=29",
    "text": "Consider silicon at $T = 300$ K. A Hall effect device is fabricated with the following geometry: $d = 5\\times10^{-3}$ cm, $W = 5\\times10^{-2}$ cm and $L = 0.50$ cm. The electrical parameters measured are: $I_x = 0.50$ mA, $V_x = 1.25$ V, and $B_z = 650$ *gauss* $= 6.5\\times10^{-2}$ *tesla*. The Hall field is $E_H = -16.5$ mV cm$^{-1}$. Determine: (i) the Hall voltage (ii) the conductivity type (iii) the majority carrier concentration and (iv) the majority carrier mobility",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 6(b)",
+    "19-20 2(b)"
+   ],
    "outline": "",
    "method": "$V_H = E_HW$; its sign gives the carrier type; $n = -I_xB_z/(edV_H)$ with $d$ in metres; $\\mu_n = I_xL/(enV_xWd)$.",
    "answer": "$V_H = -0.825$ mV; n-type; $n = 4.92\\times10^{15}$ cm$^{-3}$; $\\mu_n = 1015$ cm$^2$/V s",
@@ -1980,8 +2197,11 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=19",
    "text": "What is the Hall effect? Derive the expression for finding the carrier concentration of a semiconductor from Hall voltage.",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 2(a)",
+    "18-19 1(d)"
+   ],
    "outline": "Current $I_x$ in field $B_z$: Lorentz force $q\\mathbf{v}\\times\\mathbf{B}$ pushes carriers to $y = 0$; charge builds a Hall field until $eE_H = ev_xB_z$; $V_H = E_HW = v_xWB_z$; $v_x = I_x/(epWd)$; $V_H = I_xB_z/(epd)$, so $p = I_xB_z/(edV_H)$; electrons: $n = -I_xB_z/(edV_H)$; sign of $V_H$ gives the type; mobility $\\mu = I_xL/(epV_xWd)$.",
    "draws": [
     "Diagram: Hall bar with current, magnetic field, Hall field and Hall voltage"
@@ -2012,6 +2232,33 @@
    ]
   },
   {
+   "id": "2021-22-3(c)",
+   "label": "21-22 3(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "transport",
+   "subtopic": "Einstein relation",
+   "type": "derivation",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=54",
+   "text": "Define dielectric relaxation time. Derive the Einstein relation relating the mobility and diffusion constant.",
+   "repeat_of": "2020-21 2(b)",
+   "times": 3,
+   "asked_in": [
+    "21-22 3(c)",
+    "20-21 2(b)",
+    "18-19 2(c)"
+   ],
+   "outline": "Dielectric relaxation: $\\nabla\\cdot J = -\\partial\\rho/\\partial t$, $J = \\sigma E$, $\\nabla\\cdot E = \\rho/\\epsilon$ give $\\rho = \\rho(0)e^{-t/\\tau_d}$, $\\tau_d = \\epsilon/\\sigma$. Einstein: graded sample in equilibrium, $J_n = 0$; $n = N_ce^{-(E_c - E_F)/kT}$, $E_F$ flat; $dn/dx = -(n/kT)dE_c/dx$, $dE_c/dx = eE$; so $D_n/\\mu_n = kT/e$; same for holes.",
+   "draws": [
+    "Graph: net charge decaying with the dielectric relaxation time",
+    "Diagram: graded doping profile and its equilibrium band diagram"
+   ],
+   "compare": [
+    "Dielectric relaxation time vs minority carrier lifetime: charge neutralized by majority carriers in ps vs excess carriers recombine in µs"
+   ]
+  },
+  {
    "id": "2020-21-2(b)",
    "label": "20-21 2(b)",
    "session": "2020-21",
@@ -2023,8 +2270,9 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=33",
    "text": "Derive the Einstein relation relating the mobility and diffusion constant. Also, discuss the significance of the Einstein relation.",
    "repeat_of": "2018-19 2(c)",
-   "times": 2,
+   "times": 3,
    "asked_in": [
+    "21-22 3(c)",
     "20-21 2(b)",
     "18-19 2(c)"
    ],
@@ -2048,14 +2296,39 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=27",
    "text": "What is Einstein Relation? Derive the expression.",
    "repeat_of": "",
-   "times": 2,
+   "times": 3,
    "asked_in": [
+    "21-22 3(c)",
     "20-21 2(b)",
     "18-19 2(c)"
    ],
    "outline": "Non-uniformly doped n-type in equilibrium: $J_n = en\\mu_nE_x + eD_n\\,dn/dx = 0$; $E_x = (1/e)dE_c/dx$; $n = N_ce^{-(E_c - E_F)/kT}$ with flat $E_F$ gives $dn/dx = -(en/kT)E_x$; substitute: $\\mu_n = eD_n/kT$, so $D_n/\\mu_n = kT/e$; same for holes.",
    "draws": [
     "Diagram: band diagram of a graded n-type semiconductor with drift and diffusion"
+   ]
+  },
+  {
+   "id": "2021-22-5(c)",
+   "label": "21-22 5(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "pn",
+   "subtopic": "Junction capacitance",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=88",
+   "text": "What is junction capacitance? What is junction capacitance depended on?",
+   "repeat_of": "2018-19 2(d)",
+   "times": 2,
+   "asked_in": [
+    "21-22 5(c)",
+    "18-19 2(d)"
+   ],
+   "outline": "",
+   "points": "Junction (depletion) capacitance $C' = dQ'/dV_R = \\epsilon_s/W = \\{e\\epsilon_sN_aN_d/[2(V_{bi} + V_R)(N_a + N_d)]\\}^{1/2}$. Depends on: reverse voltage ($\\propto (V_{bi} + V_R)^{-1/2}$), doping (mainly the lighter side), junction area, permittivity, $V_{bi}$ (temperature) and doping profile (graded: $V^{-1/3}$).",
+   "draws": [
+    "Diagram: extra charge uncovered at the edges of the space charge region",
+    "Graph: junction capacitance against reverse voltage"
    ]
   },
   {
@@ -2070,14 +2343,46 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=30",
    "text": "Wat *[sic: should be \"What\"]* is the depletion capacitance of a $PN$ junction? Explain its variation with reverse bias voltage.",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 5(c)",
+    "18-19 2(d)"
+   ],
    "outline": "",
    "points": "Reverse bias widens the space charge region; a change $dV_R$ uncovers charge $dQ'$ at its edges, so $C' = dQ'/dV_R = \\epsilon_s/W = \\{e\\epsilon_sN_aN_d/[2(V_{bi} + V_R)(N_a + N_d)]\\}^{1/2}$. It falls as $1/\\sqrt{V_{bi} + V_R}$; $(1/C')^2$ is linear in $V_R$ (intercept $-V_{bi}$, slope gives $N_d$). Varactor use.",
    "draws": [
     "Diagram: charge added at the edges of the space charge region for a change in reverse bias",
     "Graph: junction capacitance against reverse voltage",
     "Graph: $(1/C)^2$ against reverse voltage"
+   ]
+  },
+  {
+   "id": "2021-22-5(a)",
+   "label": "21-22 5(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "mos",
+   "subtopic": "Band diagrams",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=79",
+   "text": "Draw the energy band diagram of a Metal-Oxide-Semiconductor structure for the three modes of operation of MOSFET and thus explain how the channel is formed.",
+   "repeat_of": "2020-21 4(b)",
+   "times": 3,
+   "asked_in": [
+    "21-22 5(a)",
+    "20-21 4(b)",
+    "18-19 3(a)"
+   ],
+   "outline": "",
+   "points": "MOS on p-type Si. Accumulation ($V_G < 0$): bands bend up, holes gather at the surface. Depletion ($0 < V_G < V_T$): bands bend down, acceptor ions uncovered over $x_d$. Inversion ($V_G > V_T$): $E_{Fi}$ at the surface falls below $E_F$, electrons form an n-type channel, $\\phi_s = 2\\phi_{fp}$ at threshold.",
+   "draws": [
+    "Diagram: MOS capacitor and n-channel MOSFET cross sections",
+    "Diagram: charges in accumulation, depletion and inversion",
+    "Diagram: band diagrams in the three modes"
+   ],
+   "compare": [
+    "Accumulation vs depletion vs inversion: majority carriers gather vs carriers pushed away, ions uncovered vs minority carriers form a channel"
    ]
   },
   {
@@ -2092,8 +2397,9 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=67",
    "text": "Draw the energy band diagram of a Metal-Oxide-Semiconductor structure for the three modes of operation of MOSFET and thus explain how the channel is formed.",
    "repeat_of": "2018-19 3(a)",
-   "times": 2,
+   "times": 3,
    "asked_in": [
+    "21-22 5(a)",
     "20-21 4(b)",
     "18-19 3(a)"
    ],
@@ -2120,8 +2426,9 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=34",
    "text": "With brief description sketch the energy band diagram of a MOS structure at different bias voltage. (Use no bias condition, positive bias voltage and negative bias voltage).",
    "repeat_of": "",
-   "times": 2,
+   "times": 3,
    "asked_in": [
+    "21-22 5(a)",
     "20-21 4(b)",
     "18-19 3(a)"
    ],
@@ -2750,6 +3057,73 @@
    ]
   },
   {
+   "id": "2021-22-3(a)",
+   "label": "21-22 3(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "pn",
+   "subtopic": "Depletion width",
+   "type": "derivation",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=46",
+   "text": "Calculate the space-charge width of a PN junction.",
+   "repeat_of": "2020-21 2(c)",
+   "times": 2,
+   "asked_in": [
+    "21-22 3(a)",
+    "20-21 2(c)"
+   ],
+   "outline": "Charge density $-eN_a$, $+eN_d$; integrate Poisson once with $E = 0$ at both edges; continuity gives $N_ax_p = N_dx_n$; integrate again for the potential; $V_{bi} = \\phi(x_n)$; substitute $x_p = N_dx_n/N_a$; solve for $x_n$, $x_p$; add: $W = \\{(2\\epsilon_sV_{bi}/e)(N_a + N_d)/(N_aN_d)\\}^{1/2}$.",
+   "draws": [
+    "Diagram: PN junction with its space charge region",
+    "Graph: charge density, field and potential across an abrupt junction"
+   ]
+  },
+  {
+   "id": "2021-22-4(d)",
+   "label": "21-22 4(d)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "pn",
+   "subtopic": "Depletion width",
+   "type": "numerical",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=74",
+   "text": "A silicon PN junction at $T$ = 300 K with zero applied bias has doping concentrations of $N_d$ = 6 $\\times$ 10$^{16}$ cm$^{-3}$ and $N_a$ = 6 $\\times$ 10$^{15}$ cm$^{-3}$. Determine the built-in-potential, space charge width, and electric field at the metallurgical region ($\\epsilon_r$ = 11.7). Assume $n_i$ = 2.5 $\\times$ 10$^{10}$ cm$^{-3}$",
+   "repeat_of": "2020-21 6(d)",
+   "times": 3,
+   "asked_in": [
+    "21-22 4(d)",
+    "20-21 6(d)",
+    "18-19 TT2 8(a)"
+   ],
+   "outline": "",
+   "method": "$V_{bi} = V_t\\ln(N_aN_d/n_i^2)$ with the given $n_i = 2.5\\times10^{10}$; $W = \\{(2\\epsilon_sV_{bi}/e)[(N_a + N_d)/(N_aN_d)]\\}^{1/2}$; $x_n = WN_a/(N_a + N_d)$; $E_{max} = -eN_dx_n/\\epsilon_s = -2V_{bi}/W$.",
+   "answer": "$V_{bi} = 0.701$ V; $W = 0.408$ μm ($x_n = 0.0371$, $x_p = 0.371$ μm); $E_{max} = -3.44\\times10^4$ V/cm",
+   "draws": [
+    "Graph: space charge density and electric field across the junction"
+   ]
+  },
+  {
+   "id": "2021-22-5(b)",
+   "label": "21-22 5(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "pn",
+   "subtopic": "Depletion width",
+   "type": "derivation",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=84",
+   "text": "Show that the maximum electric field present in the depletion region is given by $-2V_{bi}/W$.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "Poisson on each side with $E = 0$ at the edges: triangular field, peak at $x = 0$, $E_{max} = -eN_dx_n/\\epsilon_s = -eN_ax_p/\\epsilon_s$; $V_{bi} = -\\int E\\,dx = eN_ax_p^2/2\\epsilon_s + eN_dx_n^2/2\\epsilon_s = \\frac12|E_{max}|W$ (area of the triangle); so $E_{max} = -2V_{bi}/W$.",
+   "draws": [
+    "Graph: charge density, triangular field and potential across the junction"
+   ]
+  },
+  {
    "id": "2020-21-2(c)",
    "label": "20-21 2(c)",
    "session": "2020-21",
@@ -2761,8 +3135,11 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=37",
    "text": "Using the expression for $V_{bi}$, find the width of the depletion region.\\",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 3(a)",
+    "20-21 2(c)"
+   ],
    "outline": "Charge density $-eN_a$, $+eN_d$; integrate Poisson once with $E = 0$ at both edges; continuity gives $N_ax_p = N_dx_n$; integrate again for the potential; $V_{bi} = \\phi(x_n)$; substitute $x_p = N_dx_n/N_a$; solve for $x_n$, $x_p$; add for $W$.",
    "draws": [
     "Diagram: PN junction with its space charge region",
@@ -2781,8 +3158,9 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=109",
    "text": "A silicon PN junction at $T = 300$ K with zero applied bias has doping concentration of $N_d = 5\\times10^{16}$ cm$^{-3}$ and $N_a = 5\\times10^{15}$ cm$^{-3}$. Determine built-in potential, space charge width and electric field at metallurgical region ($\\epsilon_t = 11.7$ *[sic: should be $\\epsilon_r = 11.7$]*)",
    "repeat_of": "2018-19 8(a)",
-   "times": 2,
+   "times": 3,
    "asked_in": [
+    "21-22 4(d)",
     "20-21 6(d)",
     "18-19 TT2 8(a)"
    ],
@@ -2847,8 +3225,9 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=88",
    "text": "A silicon pn junction at T = 300 K with zero applied bias has doping concentrations of $N_d = 5\\times10^{16}$ cm$^{-3}$ and $N_a = 5\\times10^{20}$ *[sic: should be $5\\times10^{15}$]* cm$^{-3}$. Determine $x_n$, $x_p$ and $W$.",
    "repeat_of": "",
-   "times": 2,
+   "times": 3,
    "asked_in": [
+    "21-22 4(d)",
     "20-21 6(d)",
     "18-19 TT2 8(a)"
    ],
@@ -2946,6 +3325,57 @@
    ]
   },
   {
+   "id": "2021-22-1(c)",
+   "label": "21-22 1(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "transport",
+   "subtopic": "Mobility",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=21",
+   "text": "Define drift mobility. Explain the mechanism of carrier scattering in semiconductor materials.",
+   "repeat_of": "2020-21 3(c)",
+   "times": 2,
+   "asked_in": [
+    "21-22 1(c)",
+    "20-21 3(c)"
+   ],
+   "outline": "",
+   "points": "Drift mobility $\\mu = |v_d|/E = e\\tau/m^*$ (cm$^2$/V s; Si 1350 and 480). Scattering by lattice vibrations (phonons, $\\mu_L \\propto T^{-3/2}$) and ionized impurities (Coulomb deflection, $\\mu_I \\propto T^{3/2}/N_I$), combined by $1/\\mu = 1/\\mu_L + 1/\\mu_I$.",
+   "draws": [
+    "Diagram: electron path with and without a field",
+    "Diagram: lattice and ionized impurity scattering"
+   ],
+   "compare": [
+    "Lattice vs ionized impurity scattering: grows with temperature, $\\mu_L \\propto T^{-3/2}$ vs weakens with temperature, $\\mu_I \\propto T^{3/2}/N_I$"
+   ]
+  },
+  {
+   "id": "2021-22-6(c)",
+   "label": "21-22 6(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "transport",
+   "subtopic": "Mobility",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=105",
+   "text": "Consider a compensated n-type silicon at $T$ = 300 K with a conductivity of $\\rho$  *[sic: should be $\\sigma$]* = 16 $\\Omega^{-1}$ cm$^{-1}$ and an acceptor doping concentration of 10$^{17}$ cm$^{-3}$. Determine the doner  *[sic: should be donor]* concentration and the electron mobility.",
+   "repeat_of": "2019-20 3(d)",
+   "times": 2,
+   "asked_in": [
+    "21-22 6(c)",
+    "19-20 3(d)"
+   ],
+   "outline": "",
+   "method": "$\\sigma \\approx e\\mu_n(N_d - N_a)$ with $\\mu_n$ read at $N_I = N_d + N_a$ from Neamen Fig. 5.3; trial and error until $\\sigma = 16$ S/cm.",
+   "answer": "$N_d \\approx 3.5\\times10^{17}$ cm$^{-3}$, $\\mu_n \\approx 400$ cm$^2$/V s",
+   "draws": [
+    "Graph: electron mobility against total impurity with the trial points"
+   ]
+  },
+  {
    "id": "2020-21-3(c)",
    "label": "20-21 3(c)",
    "session": "2020-21",
@@ -2957,8 +3387,11 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=54",
    "text": "Define drift mobility. Explain the mechanism of carrier scattering in semiconductor materials and significance of $\\tau$.",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 1(c)",
+    "20-21 3(c)"
+   ],
    "outline": "",
    "points": "Drift mobility $\\mu = |v_d|/E = e\\tau/m^*$. Scattering by lattice vibrations ($\\mu_L \\propto T^{-3/2}$) and ionized impurities ($\\mu_I \\propto T^{3/2}/N_I$), combined by $1/\\mu = 1/\\mu_L + 1/\\mu_I$. The mean free time $\\tau$ (about $10^{-13}$ s) sets the mobility and so the conductivity.",
    "draws": [
@@ -3004,8 +3437,11 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=45",
    "text": "Consider a compensated n-type silicon at $T = 300$ K with a conductivity of $\\rho$ *[sic: should be $\\sigma$]* $= 16~(\\Omega-\\text{cm})^{-1}$ and an acceptor doping concentration of $10^{17}$ cm$^{-3}$. Determine the doner *[sic: should be donor]* concentration and the electron mobility.",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 6(c)",
+    "19-20 3(d)"
+   ],
    "outline": "",
    "method": "$\\sigma = e\\mu_n(N_d - N_a)$ with $\\mu_n$ read at $N_I = N_d + N_a$ from the mobility curve; trial and error ($\\rho$ printed for $\\sigma$).",
    "answer": "$N_d \\approx 3.5\\times10^{17}$ cm$^{-3}$, $\\mu_n \\approx 400$ cm$^2$/V s",
@@ -3130,6 +3566,107 @@
    ]
   },
   {
+   "id": "2021-22-1(a)",
+   "label": "21-22 1(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "equilibrium",
+   "subtopic": "Compensation",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=12",
+   "text": "What is compensated semiconductor? Also draw the energy band diagram of a compensated semiconductor.",
+   "repeat_of": "2020-21 2(a)",
+   "times": 4,
+   "asked_in": [
+    "21-22 1(a)",
+    "21-22 6(a)",
+    "20-21 2(a)",
+    "19-20 2(d)"
+   ],
+   "outline": "",
+   "points": "Both donors and acceptors in one region; donor electrons fall from $E_d$ into the acceptor states at $E_a$, so only the net doping $|N_d - N_a|$ gives free carriers. $N_d > N_a$: compensated n-type, $n_0 \\approx N_d - N_a$, $E_F$ above $E_{Fi}$; $N_a > N_d$: compensated p-type; $N_d = N_a$: fully compensated, $n_0 = p_0 = n_i$, $E_F = E_{Fi}$.",
+   "draws": [
+    "Diagram: band diagrams of a compensated semiconductor for three cases",
+    "Graph: Fermi level against acceptor concentration"
+   ]
+  },
+  {
+   "id": "2021-22-1(d)",
+   "label": "21-22 1(d)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "equilibrium",
+   "subtopic": "Compensation",
+   "type": "numerical",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=24",
+   "text": "Silicon atoms, at a concentration of 6 $\\times$ 10$^{15}$ cm$^{-3}$, are added to gallium arsenide. Assume the silicon atoms act as fully ionized dopant atoms and that 5 percent of the concentration added replances  *[sic: should be replaces]* gallium atoms and 90% replaces arsenic atoms. Let T = 300 K, and GaAs has an intrinsic concentration of 2.8 $\\times$ 10$^{6}$ cm$^{-3}$. (i) Determine the donor and acceptor concentration. (ii) Is the material n-type or p-type. (iii) Calculate the electron and hole concentrations. (iv) Determine the position of the Fermi level with respect to $E_{Fi}$.",
+   "repeat_of": "2021-22 7(f)",
+   "times": 2,
+   "asked_in": [
+    "21-22 1(d)",
+    "21-22 7(f)"
+   ],
+   "outline": "",
+   "method": "Si on Ga sites are donors, on As sites acceptors: $N_d = 0.05N$, $N_a = 0.90N$ (as printed); $N_a > N_d$ so p-type; $p_0 = (N_a - N_d)/2 + \\sqrt{((N_a - N_d)/2)^2 + n_i^2}$, $n_0 = n_i^2/p_0$; $E_{Fi} - E_F = kT\\ln(p_0/n_i)$.",
+   "answer": "$N_d = 3.0\\times10^{14}$, $N_a = 5.4\\times10^{15}$ cm$^{-3}$; p-type; $p_0 = 5.1\\times10^{15}$, $n_0 = 1.54\\times10^{-3}$ cm$^{-3}$; $E_F$ 0.552 eV below $E_{Fi}$",
+   "draws": [
+    "Diagram: Si on Ga and As sites in GaAs",
+    "Diagram: GaAs band diagram with $E_F$ below $E_{Fi}$"
+   ],
+   "compare": [
+    "Si on a Ga site vs Si on an As site: donor (+) vs acceptor (−)"
+   ]
+  },
+  {
+   "id": "2021-22-3(d)",
+   "label": "21-22 3(d)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "equilibrium",
+   "subtopic": "Compensation",
+   "type": "numerical",
+   "marks": 9.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=60",
+   "text": "Solve the following: (i) What will be the majority carrier concentration of a silicon semiconductor at 300 K with $N_a$ = 2 $\\times$ 10$^{16}$ cm$^{-3}$ and $N_d$ = 3 $\\times$ 10$^{15}$ cm$^{-3}$ with carrier concentration of $n_i$ = 10$^{10}$ cm$^{-3}$ (ii) What will be the minority carrier concentration? (iii) Calculate the minority carrier concentration considering this as a compensated semiconductor and compare with the previous result. $\\left[n_0 = \\frac{N_d - N_a}{2} + \\sqrt{\\left(\\frac{N_d - N_a}{2}\\right)^2 + n_i^2}\\,\\right]$",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "(i)–(ii) simple: $p_0 \\approx N_a$, $n_0 = n_i^2/N_a$; (iii) compensated: $p_0 = (N_a - N_d)/2 + \\sqrt{((N_a - N_d)/2)^2 + n_i^2} = N_a - N_d$, $n_0 = n_i^2/p_0$; compare the two minority values.",
+   "answer": "(i) $2\\times10^{16}$; (ii) $5.0\\times10^3$; (iii) $p_0 = 1.7\\times10^{16}$, $n_0 = 5.88\\times10^3$ cm$^{-3}$, 18 % more minority carriers",
+   "compare": [
+    "Simple vs compensated estimate: $p_0 = N_a$ vs $p_0 = N_a - N_d$, minority carriers 18 % higher"
+   ]
+  },
+  {
+   "id": "2021-22-6(a)",
+   "label": "21-22 6(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "equilibrium",
+   "subtopic": "Compensation",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=96",
+   "text": "Sketch and briefly describe energy band diagram of compensated semiconductor.",
+   "repeat_of": "2021-22 1(a)",
+   "times": 4,
+   "asked_in": [
+    "21-22 1(a)",
+    "21-22 6(a)",
+    "20-21 2(a)",
+    "19-20 2(d)"
+   ],
+   "outline": "",
+   "points": "Both donors and acceptors in one region; donor electrons fall into acceptor states, so donors are ionized (+) and acceptors filled (−); only $|N_d - N_a|$ gives carriers. $N_d > N_a$: n-type, $E_F$ above $E_{Fi}$; $N_a > N_d$: p-type, $E_F$ below $E_{Fi}$; $N_a = N_d$: intrinsic-like, $E_F = E_{Fi}$, but lower mobility.",
+   "draws": [
+    "Diagram: band diagrams of a compensated semiconductor for three cases",
+    "Graph: Fermi level against acceptor concentration"
+   ]
+  },
+  {
    "id": "2021-22-7(f)",
    "label": "21-22 7(f)",
    "session": "2021-22",
@@ -3138,11 +3675,14 @@
    "subtopic": "Compensation",
    "type": "numerical",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=22",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=126",
    "text": "Silicon atoms, at a concentration of 7 $\\times$ 10$^{15}$ cm$^{-3}$, are added to gallium arsenide. Assume that the silicon atoms act as fully ionized dopant atoms and that 5 percent of the concentration added replaces gallium atoms and 95 percent replaces arsenic atoms. Let T = 300 K and GaAs has an intrinsic concentration of 1.8x10$^{6}$ cm $^{-3}$. (i) Determine the donor and acceptor concentration. (ii) Is the material n-type or p-type? (iii) Calculate the electron and hole concentration. (iv) Determine the position of the Fermi level with respect to $E_{Fi}$.",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 1(d)",
+    "21-22 7(f)"
+   ],
    "outline": "",
    "method": "Si on Ga sites are donors, on As sites acceptors: $N_d = 0.05N$, $N_a = 0.95N$; $N_a > N_d$ so p-type; $p_0 = (N_a - N_d)/2 + \\sqrt{((N_a - N_d)/2)^2 + n_i^2}$, $n_0 = n_i^2/p_0$; $E_{Fi} - E_F = kT\\ln(p_0/n_i)$.",
    "answer": "$N_d = 3.5\\times10^{14}$, $N_a = 6.65\\times10^{15}$ cm$^{-3}$; p-type; $p_0 = 6.3\\times10^{15}$, $n_0 = 5.14\\times10^{-4}$ cm$^{-3}$; $E_F$ 0.569 eV below $E_{Fi}$",
@@ -3166,8 +3706,10 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=30",
    "text": "Draw energy band diagram of a compensated semiconductor.",
    "repeat_of": "2019-20 2(d)",
-   "times": 2,
+   "times": 4,
    "asked_in": [
+    "21-22 1(a)",
+    "21-22 6(a)",
     "20-21 2(a)",
     "19-20 2(d)"
    ],
@@ -3210,8 +3752,10 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=34",
    "text": "Sketch and briefly describe energy band diagram of compensated semiconductor.",
    "repeat_of": "",
-   "times": 2,
+   "times": 4,
    "asked_in": [
+    "21-22 1(a)",
+    "21-22 6(a)",
     "20-21 2(a)",
     "19-20 2(d)"
    ],
@@ -3239,6 +3783,28 @@
    "points": "$g_c \\propto \\sqrt{E - E_c}$, $g_v \\propto \\sqrt{E_v - E}$, zero in the gap; $f_F$ with $E_F$ above $E_{Fi}$ for n-type; $n(E) = g_cf_F$ and $p(E) = g_v(1 - f_F)$ peak $kT/2$ inside each band; areas $n_0 \\gg p_0$.",
    "draws": [
     "Graph: density of states, Fermi function and carrier distributions of n-type on one energy axis"
+   ]
+  },
+  {
+   "id": "2021-22-4(b)",
+   "label": "21-22 4(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "pn",
+   "subtopic": "Built-in potential",
+   "type": "derivation",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=67",
+   "text": "Explain the formation of the depletion region in a PN junction. Also, expressions for $V_{bi}$",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "Formation: holes diffuse p to n and electrons n to p, uncovering fixed negative acceptor and positive donor ions; their field (n to p) drives drift that balances diffusion; $N_ax_p = N_dx_n$. $V_{bi}$: $\\phi_{Fp} = V_t\\ln(N_a/n_i)$, $|\\phi_{Fn}| = V_t\\ln(N_d/n_i)$; flat $E_F$ makes the band step their sum: $V_{bi} = V_t\\ln(N_aN_d/n_i^2)$; check by $n_{p0} = n_{n0}e^{-V_{bi}/V_t}$.",
+   "draws": [
+    "Diagram: PN junction with its space charge region and field"
+   ],
+   "compare": [
+    "Diffusion vs drift at the junction: carriers spread down the gradient vs field pushes them back; equal in equilibrium"
    ]
   },
   {
@@ -3283,6 +3849,29 @@
    ]
   },
   {
+   "id": "2021-22-2(b)",
+   "label": "21-22 2(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "excess",
+   "subtopic": "Ambipolar transport",
+   "type": "derivation",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=34",
+   "text": "Show that the am-bipolar diffusion constant for an extrinsic p-type semiconductor is given by the minority carrier.",
+   "repeat_of": "2019-20 4(b)",
+   "times": 3,
+   "asked_in": [
+    "21-22 2(b)",
+    "19-20 4(b)",
+    "19-20 TT2 8(b)"
+   ],
+   "outline": "Continuity for p and n; drift and diffusion fluxes; time-dependent diffusion equations; excess form with $\\delta n = \\delta p$, $g_n = g_p$, $R_n = R_p$; multiply by $\\mu_nn$ and $\\mu_pp$ and add so $\\partial E/\\partial x$ cancels; $D' = D_nD_p(n + p)/(D_nn + D_pp)$; p-type low injection $p \\gg n$: $D' = D_n$ (minority), $\\mu' = \\mu_n$.",
+   "draws": [
+    "Diagram: excess electrons and holes held together by their field"
+   ]
+  },
+  {
    "id": "2019-20-4(b)",
    "label": "19-20 4(b)",
    "session": "2019-20",
@@ -3294,8 +3883,9 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=52",
    "text": "Define ambipolar transport. Find ambipolar transport equation. Hence show that diffuse and drift behavior of excess majority carrier is determined by excess minority carrier.",
    "repeat_of": "",
-   "times": 2,
+   "times": 3,
    "asked_in": [
+    "21-22 2(b)",
     "19-20 4(b)",
     "19-20 TT2 8(b)"
    ],
@@ -3316,14 +3906,36 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=104",
    "text": "Define ambipolar transport. Find ambipolar transport equation. Hence show that diffuse and drift behavior of excess majority carrier is determined by excess minority carrier.",
    "repeat_of": "2019-20 4(b)",
-   "times": 2,
+   "times": 3,
    "asked_in": [
+    "21-22 2(b)",
     "19-20 4(b)",
     "19-20 TT2 8(b)"
    ],
    "outline": "Continuity for holes and electrons; drift-diffusion fluxes; time-dependent diffusion equations; excess form with $\\delta n = \\delta p$, $g_n = g_p$, $R_n = R_p$; multiply by $\\mu_nn$ and $\\mu_pp$ and add so $\\partial E/\\partial x$ cancels; divide: $D'$, $\\mu'$; low injection: $D' = D_n$, $\\mu' = \\mu_n$ in p-type ($D_p$, $-\\mu_p$ in n-type), so the majority carriers follow the minority carriers.",
    "draws": [
     "Diagram: excess electrons and holes held together by their internal field"
+   ]
+  },
+  {
+   "id": "2021-22-2(d)",
+   "label": "21-22 2(d)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "excess",
+   "subtopic": "Time and space dependence",
+   "type": "numerical",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=41",
+   "text": "Solve the following: (i) Write the ambipolar equation for an n-type semiconductor with a zero electric field and uniform generation. (ii) What will be the solution for ambipolar equation. (iii) If $N_d = 3 \\times 10^{16}$ cm$^{-3}$, $g = 5 \\times 10^{21}$ cm$^{-3}$ s$^{-1}$ and time constant $\\tau_{po} = 9 \\times 10^{-7}$ s, what will be $\\delta p(t)$. (iv) Plot $\\delta p(t)$ as a function of time.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "n-type ambipolar equation with $E = 0$ (no drift) and uniform generation (no diffusion): $d\\delta p/dt = g' - \\delta p/\\tau_{p0}$; separate and integrate with $\\delta p(0) = 0$: $\\delta p = g'\\tau_{p0}(1 - e^{-t/\\tau_{p0}})$; $g'\\tau_{p0} = 4.5\\times10^{15}$ cm$^{-3}$.",
+   "answer": "$\\delta p(t) = 4.5\\times10^{15}(1 - e^{-t/0.9~\\mu\\text{s}})$ cm$^{-3}$; 63 % at 0.9 µs",
+   "draws": [
+    "Graph: $\\delta p(t)$ rising to $g\\tau_{p0}$ with the 63 % and 95 % points"
    ]
   },
   {
@@ -3370,6 +3982,54 @@
    ]
   },
   {
+   "id": "2021-22-4(c)",
+   "label": "21-22 4(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "bjt",
+   "subtopic": "Operating modes",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=71",
+   "text": "For an NPN transistor, plot the minority carrier concentration for Emitter, Base, and Collector for the four different Forward active, Cutoff, Inverse active and Saturation region.",
+   "repeat_of": "2020-21 4(c)",
+   "times": 2,
+   "asked_in": [
+    "21-22 4(c)",
+    "20-21 4(c)"
+   ],
+   "outline": "",
+   "points": "Minority $p_E$, $n_B$, $p_C$; a forward junction raises its edge values by $e^{V/V_t}$, a reverse one takes them to 0. Forward active: $n_B$ linear from $n_{B0}e^{V_{BE}/V_t}$ to 0; cutoff: all edges 0; saturation: both base edges high; inverse active: $n_B$ from 0 to $n_{B0}e^{V_{BC}/V_t}$.",
+   "draws": [
+    "Graph: minority carrier distributions in the four modes"
+   ]
+  },
+  {
+   "id": "2021-22-6(d)",
+   "label": "21-22 6(d)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "bjt",
+   "subtopic": "Operating modes",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=107",
+   "text": "Briefly explain different modes of operation of BJT with proper diagram.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Two junctions, four modes (NPN): forward active (B–E forward, B–C reverse): amplifier, $i_C = \\beta i_B$; cutoff (both reverse): OFF, $i_C \\approx 0$; saturation (both forward): ON, $V_{CE(sat)} \\approx 0.2$ V; inverse active (B–E reverse, B–C forward): emitter and collector swapped, low gain. Forward junction: low barrier, injects; reverse: high barrier, collects.",
+   "draws": [
+    "Diagram: NPN structure and the four modes on the $V_{BE}$–$V_{CB}$ plane",
+    "Diagram: NPN band diagrams in the four modes"
+   ],
+   "compare": [
+    "Forward active vs inverse active: B–E injects, B–C collects, high gain vs swapped, low gain",
+    "Cutoff vs saturation: both junctions reverse, OFF vs both forward, ON"
+   ]
+  },
+  {
    "id": "2020-21-4(c)",
    "label": "20-21 4(c)",
    "session": "2020-21",
@@ -3381,8 +4041,11 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=71",
    "text": "Show the four operating modes of a bipolar transistor as a function of $V_{BE}$ and $V_{CB}$. Draw the minority carrier distribution of the four modes of a NPN transistor with proper labelling of all the quantities.",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 4(c)",
+    "20-21 4(c)"
+   ],
    "outline": "",
    "points": "Forward active ($V_{BE} > 0$, $V_{CB} > 0$), saturation (both junctions forward), cutoff (both reverse), inverse active; a forward junction raises the minority edge value by $e^{V/V_t}$, a reverse one takes it to 0; draw the base, emitter and collector minority profiles for each mode with the edge values.",
    "draws": [
@@ -3429,6 +4092,32 @@
    "points": "Insulated gate: very high input impedance, voltage control, almost no drive power; CMOS draws almost no static power; small, simple, dense; majority carrier, no storage delay; mobility falls with temperature, no thermal runaway, easy paralleling; good bidirectional switch."
   },
   {
+   "id": "2021-22-3(b)",
+   "label": "21-22 3(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "excess",
+   "subtopic": "Generation and recombination",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=51",
+   "text": "Briefly describe different types of generation and recombination process. Use appropriate diagram if necessary.",
+   "repeat_of": "2019-20 8(c)",
+   "times": 2,
+   "asked_in": [
+    "21-22 3(b)",
+    "19-20 TT2 8(c)"
+   ],
+   "outline": "",
+   "points": "Band to band: photon or heat lifts an electron across the gap; radiative recombination, rate $\\alpha_r(np - n_i^2)$, GaAs. SRH through traps $E_t$: electron capture and emission, hole capture and emission; non-radiative, main path in Si. Auger: energy to a third carrier (heavy doping); impact ionization is its reverse; surface recombination at dangling bonds.",
+   "draws": [
+    "Diagram: band-to-band, trap (SRH) and Auger processes"
+   ],
+   "compare": [
+    "Direct vs SRH recombination: across the gap, gives light, direct-gap GaAs vs through a trap, gives heat, indirect-gap Si"
+   ]
+  },
+  {
    "id": "2019-20-8(c)",
    "label": "19-20 TT2 8(c)",
    "session": "2019-20",
@@ -3440,8 +4129,11 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=108",
    "text": "Briefly describe different types of generation and recombination processes. Use appropriate diagram if necessary.",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 3(b)",
+    "19-20 TT2 8(c)"
+   ],
    "outline": "",
    "points": "Band to band: $h\\nu \\ge E_g$ or heat makes a pair, an electron falling into a hole emits a photon, rate $\\alpha_r(np - n_i^2)$, GaAs. SRH: traps in the gap capture and emit electrons and holes (four processes), $R = C_nC_pN_t(np - n_i^2)/[C_n(n + n') + C_p(p + p')]$, non-radiative, dominant in Si. Auger: energy to a third carrier, heavy doping; inverse is impact ionization. Surface recombination through dangling-bond traps.",
    "draws": [
@@ -3484,7 +4176,7 @@
    "subtopic": "Ionization",
    "type": "theory",
    "marks": 0.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=10",
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=114",
    "text": "Explain Ionization Energy.",
    "repeat_of": "",
    "times": 1,
@@ -3585,6 +4277,30 @@
    ]
   },
   {
+   "id": "2021-22-4(a)",
+   "label": "21-22 4(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "pn",
+   "subtopic": "Band diagram",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=64",
+   "text": "Sketch the energy-band diagram of a PN junction in thermal equilibrium and show p-region, n-region, $E_c$, $E_v$, $E_{Fi}$, $e\\phi_{Fn}$, $e\\phi_{Fp}$ and $eV_{bi}$.",
+   "repeat_of": "2020-21 3(b)",
+   "times": 2,
+   "asked_in": [
+    "21-22 4(a)",
+    "20-21 3(b)"
+   ],
+   "outline": "",
+   "points": "$E_F$ flat through the device; on the p side $E_F$ is $e\\phi_{Fp} = kT\\ln(N_a/n_i)$ below $E_{Fi}$, on the n side $e|\\phi_{Fn}| = kT\\ln(N_d/n_i)$ above it; the bands are higher on the p side by $eV_{bi}$ and bend only inside the space charge region; $V_{bi} = |\\phi_{Fp}| + |\\phi_{Fn}|$.",
+   "draws": [
+    "Diagram: p and n band diagrams before contact",
+    "Diagram: equilibrium band diagram of a PN junction with all labels"
+   ]
+  },
+  {
    "id": "2020-21-3(b)",
    "label": "20-21 3(b)",
    "session": "2020-21",
@@ -3596,8 +4312,11 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=50",
    "text": "Sketch Energy-band diagram of a PN junction in thermal equilibrium and show P region, N region, $E_C$, $E_V$, $E_F$, $E_{Fi}$, $e\\phi_{Fn}$, $e\\phi_{Fp}$ and $eV_{bi}$.",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 4(a)",
+    "20-21 3(b)"
+   ],
    "outline": "",
    "points": "$E_F$ flat through the device; on the P side $E_F$ is $e\\phi_{Fp} = kT\\ln(N_a/n_i)$ below $E_{Fi}$, on the N side $e|\\phi_{Fn}| = kT\\ln(N_d/n_i)$ above it; the bands are higher on the P side by $eV_{bi}$ and bend only inside the space charge region; $V_{bi} = |\\phi_{Fp}| + |\\phi_{Fn}|$.",
    "draws": [
@@ -3646,6 +4365,28 @@
    "draws": [
     "Diagram: excess electrons and holes held together by their field",
     "Graph: excess carrier pulse at three times, with and without a field"
+   ]
+  },
+  {
+   "id": "2021-22-5(d)",
+   "label": "21-22 5(d)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "bjt",
+   "subtopic": "Minority distribution",
+   "type": "numerical",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=91",
+   "text": "(i) A uniformly doped silicon PNP transistor is biased in the forward-active mode. The doping concentration are $N_E = 10^{18}$ cm$^{-3}$, $N_B = 5 \\times 10^{16}$ cm$^{-3}$, and $N_C = 10^{15}$ cm$^{-3}$. Calculate the values of $n_{EO}$, $P_{BO}$, $n_{CO}$. For $V_{EB}$ = 0.650 V, determine $P_B$ at $x = 0$ and $n_e$ at $x' = 0$. Sketch the minority carrier concentrations through the device and label each curve. (ii) Draw the energy band diagram of a NPN bipolar transistor operating in the inverse active mode.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "PNP: $n_{E0} = n_i^2/N_E$, $p_{B0} = n_i^2/N_B$, $n_{C0} = n_i^2/N_C$; law of the junction $p_B(0) = p_{B0}e^{V_{EB}/V_t}$, $n_E(0) = n_{E0}e^{V_{EB}/V_t}$; sketch: $n_E$ decays to $n_{E0}$, $p_B$ linear to 0, $n_C$ rises from 0 to $n_{C0}$. Inverse active NPN: B–C barrier lowered, B–E barrier raised.",
+   "answer": "$n_{E0} = 225$, $p_{B0} = 4.5\\times10^3$, $n_{C0} = 2.25\\times10^5$ cm$^{-3}$; $p_B(0) = 3.57\\times10^{14}$, $n_E(0) = 1.78\\times10^{13}$ cm$^{-3}$",
+   "draws": [
+    "Graph: minority carrier concentrations through a PNP transistor in forward active",
+    "Diagram: NPN energy band diagram in equilibrium and in inverse active mode"
    ]
   },
   {
@@ -3876,7 +4617,7 @@
    "used": [
     {
      "label": "21-22 7(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=7"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=111"
     },
     {
      "label": "20-21 8(a)",
@@ -3980,7 +4721,7 @@
    "used": [
     {
      "label": "21-22 7(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=19"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=123"
     },
     {
      "label": "20-21 2(d)",
@@ -4024,7 +4765,7 @@
    "used": [
     {
      "label": "21-22 7(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=7"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=111"
     }
    ]
   },
@@ -4036,7 +4777,7 @@
    "used": [
     {
      "label": "21-22 7(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=7"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=111"
     }
    ]
   },
@@ -4048,7 +4789,7 @@
    "used": [
     {
      "label": "21-22 7(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=7"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=111"
     }
    ]
   },
@@ -4072,7 +4813,15 @@
    "used": [
     {
      "label": "21-22 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=13"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=117"
+    },
+    {
+     "label": "21-22 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=16"
+    },
+    {
+     "label": "21-22 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=38"
     },
     {
      "label": "20-21 1(a)",
@@ -4216,7 +4965,7 @@
    "used": [
     {
      "label": "21-22 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=13"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=117"
     },
     {
      "label": "19-20 3(a)",
@@ -4232,7 +4981,7 @@
    "used": [
     {
      "label": "21-22 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=13"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=117"
     },
     {
      "label": "19-20 3(a)",
@@ -4248,11 +4997,19 @@
    "used": [
     {
      "label": "21-22 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=13"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=117"
     },
     {
      "label": "21-22 7(e)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=20"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=124"
+    },
+    {
+     "label": "21-22 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=16"
+    },
+    {
+     "label": "21-22 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=38"
     },
     {
      "label": "20-21 7(f)",
@@ -4272,7 +5029,15 @@
    "used": [
     {
      "label": "21-22 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=13"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=117"
+    },
+    {
+     "label": "21-22 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=16"
+    },
+    {
+     "label": "21-22 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=38"
     },
     {
      "label": "20-21 1(a)",
@@ -4348,7 +5113,15 @@
    "used": [
     {
      "label": "21-22 7(f)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=22"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=126"
+    },
+    {
+     "label": "21-22 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=24"
+    },
+    {
+     "label": "21-22 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=60"
     },
     {
      "label": "20-21 3(a)",
@@ -4374,6 +5147,18 @@
    "title": "**Electrons**",
    "eq": "$n_0 = \\dfrac{N_d - N_a}{2} + \\sqrt{\\left(\\dfrac{N_d - N_a}{2}\\right)^2 + n_i^2}$",
    "used": [
+    {
+     "label": "21-22 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=12"
+    },
+    {
+     "label": "21-22 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=60"
+    },
+    {
+     "label": "21-22 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=96"
+    },
     {
      "label": "20-21 3(a)",
      "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=47"
@@ -4404,7 +5189,15 @@
    "used": [
     {
      "label": "21-22 7(f)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=22"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=126"
+    },
+    {
+     "label": "21-22 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=24"
+    },
+    {
+     "label": "21-22 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=60"
     },
     {
      "label": "20-21 3(a)",
@@ -4584,7 +5377,7 @@
    "used": [
     {
      "label": "21-22 7(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=10"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=114"
     }
    ]
   },
@@ -4596,7 +5389,7 @@
    "used": [
     {
      "label": "21-22 7(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=10"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=114"
     }
    ]
   },
@@ -4608,7 +5401,7 @@
    "used": [
     {
      "label": "21-22 7(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=10"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=114"
     }
    ]
   },
@@ -4620,11 +5413,11 @@
    "used": [
     {
      "label": "21-22 7(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=10"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=114"
     },
     {
      "label": "21-22 7(f)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=22"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=126"
     }
    ]
   },
@@ -4636,7 +5429,7 @@
    "used": [
     {
      "label": "21-22 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=13"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=117"
     }
    ]
   },
@@ -4648,7 +5441,11 @@
    "used": [
     {
      "label": "21-22 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=13"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=117"
+    },
+    {
+     "label": "21-22 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=16"
     }
    ]
   },
@@ -4660,7 +5457,7 @@
    "used": [
     {
      "label": "21-22 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=13"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=117"
     }
    ]
   },
@@ -4672,11 +5469,15 @@
    "used": [
     {
      "label": "21-22 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=13"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=117"
     },
     {
      "label": "21-22 7(f)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=22"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=126"
+    },
+    {
+     "label": "21-22 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=24"
     }
    ]
   },
@@ -4688,7 +5489,11 @@
    "used": [
     {
      "label": "21-22 7(f)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=22"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=126"
+    },
+    {
+     "label": "21-22 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=24"
     }
    ]
   },
@@ -4700,7 +5505,27 @@
    "used": [
     {
      "label": "21-22 7(f)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=22"
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=126"
+    },
+    {
+     "label": "21-22 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=24"
+    },
+    {
+     "label": "21-22 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=60"
+    }
+   ]
+  },
+  {
+   "topic": "equilibrium",
+   "subtopic": "Compensation",
+   "title": "Majority carriers, one dopant",
+   "eq": "$p_0 \\approx N_a$ ($N_a \\gg n_i$)",
+   "used": [
+    {
+     "label": "21-22 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=60"
     }
    ]
   },
@@ -4758,6 +5583,10 @@
    "title": "**Einstein relation**",
    "eq": "$\\dfrac{D_n}{\\mu_n} = \\dfrac{D_p}{\\mu_p} = \\dfrac{kT}{e}$",
    "used": [
+    {
+     "label": "21-22 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=54"
+    },
     {
      "label": "20-21 2(b)",
      "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=33"
@@ -4903,6 +5732,10 @@
    "eq": "$v_d = \\mu E$",
    "used": [
     {
+     "label": "21-22 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=21"
+    },
+    {
      "label": "20-21 3(c)",
      "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=54"
     }
@@ -4915,6 +5748,10 @@
    "eq": "$\\mu = \\dfrac{e\\tau}{m^*}$",
    "used": [
     {
+     "label": "21-22 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=21"
+    },
+    {
      "label": "20-21 3(c)",
      "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=54"
     }
@@ -4926,6 +5763,14 @@
    "title": "Conductivity",
    "eq": "$\\sigma = e(n\\mu_n + p\\mu_p)$",
    "used": [
+    {
+     "label": "21-22 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=21"
+    },
+    {
+     "label": "21-22 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=105"
+    },
     {
      "label": "20-21 3(c)",
      "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=54"
@@ -4963,8 +5808,100 @@
    "eq": "$\\mu_n = \\dfrac{I_xL}{enV_xWd}$",
    "used": [
     {
+     "label": "21-22 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=29"
+    },
+    {
+     "label": "21-22 6(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=101"
+    },
+    {
      "label": "20-21 5(d)",
      "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=92"
+    }
+   ]
+  },
+  {
+   "topic": "transport",
+   "subtopic": "Mobility",
+   "title": "**Matthiessen's rule**",
+   "eq": "$\\dfrac{1}{\\mu} = \\dfrac{1}{\\mu_L} + \\dfrac{1}{\\mu_I}$, $\\mu_L \\propto T^{-3/2}$, $\\mu_I \\propto \\dfrac{T^{3/2}}{N_I}$",
+   "used": [
+    {
+     "label": "21-22 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=21"
+    },
+    {
+     "label": "21-22 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=105"
+    }
+   ]
+  },
+  {
+   "topic": "transport",
+   "subtopic": "Mobility",
+   "title": "**Compensated n-type**",
+   "eq": "$\\sigma \\approx e\\mu_n(N_I)\\,(N_d - N_a)$",
+   "used": [
+    {
+     "label": "21-22 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=105"
+    }
+   ]
+  },
+  {
+   "topic": "transport",
+   "subtopic": "Hall effect",
+   "title": "**Hall voltage**",
+   "eq": "$V_H = E_HW = \\dfrac{I_xB_z}{epd}$ (p-type), $V_H = -\\dfrac{I_xB_z}{end}$ (n-type)",
+   "used": [
+    {
+     "label": "21-22 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=29"
+    },
+    {
+     "label": "21-22 6(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=101"
+    }
+   ]
+  },
+  {
+   "topic": "transport",
+   "subtopic": "Hall effect",
+   "title": "**Carrier density, Hall**",
+   "eq": "$p = \\dfrac{I_xB_z}{edV_H}$, $n = -\\dfrac{I_xB_z}{edV_H}$",
+   "used": [
+    {
+     "label": "21-22 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=29"
+    },
+    {
+     "label": "21-22 6(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=101"
+    }
+   ]
+  },
+  {
+   "topic": "transport",
+   "subtopic": "Einstein relation",
+   "title": "Zero current in equilibrium",
+   "eq": "$J_n = en\\mu_nE_x + eD_n\\dfrac{dn}{dx} = 0$",
+   "used": [
+    {
+     "label": "21-22 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=54"
+    }
+   ]
+  },
+  {
+   "topic": "transport",
+   "subtopic": "Einstein relation",
+   "title": "**Dielectric relaxation**",
+   "eq": "$\\rho(t) = \\rho(0)e^{-t/\\tau_d}$, $\\tau_d = \\dfrac{\\epsilon}{\\sigma}$",
+   "used": [
+    {
+     "label": "21-22 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=54"
     }
    ]
   },
@@ -5039,6 +5976,14 @@
    "eq": "$D'\\dfrac{\\partial^2(\\delta n)}{\\partial x^2} + \\mu'E\\dfrac{\\partial(\\delta n)}{\\partial x} + g - R = \\dfrac{\\partial(\\delta n)}{\\partial t}$",
    "used": [
     {
+     "label": "21-22 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=34"
+    },
+    {
+     "label": "21-22 2(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=41"
+    },
+    {
      "label": "19-20 4(b)",
      "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=52"
     },
@@ -5054,6 +5999,10 @@
    "title": "**Ambipolar coefficients**",
    "eq": "$D' = \\dfrac{D_nD_p(n + p)}{D_nn + D_pp}$, $\\mu' = \\dfrac{\\mu_n\\mu_p(p - n)}{\\mu_nn + \\mu_pp}$",
    "used": [
+    {
+     "label": "21-22 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=34"
+    },
     {
      "label": "19-20 4(b)",
      "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=52"
@@ -5138,6 +6087,10 @@
    "title": "SRH recombination",
    "eq": "$R = \\dfrac{C_nC_pN_t(np - n_i^2)}{C_n(n + n') + C_p(p + p')}$",
    "used": [
+    {
+     "label": "21-22 3(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=51"
+    },
     {
      "label": "19-20 8(c)",
      "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2019-20-pack.pdf#page=108"
@@ -5229,6 +6182,58 @@
    ]
   },
   {
+   "topic": "excess",
+   "subtopic": "Time and space dependence",
+   "title": "**n-type, zero field, uniform generation**",
+   "eq": "$\\dfrac{d(\\delta p)}{dt} = g' - \\dfrac{\\delta p}{\\tau_{p0}}$",
+   "used": [
+    {
+     "label": "21-22 2(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=41"
+    }
+   ]
+  },
+  {
+   "topic": "excess",
+   "subtopic": "Time and space dependence",
+   "title": "**Build-up solution**",
+   "eq": "$\\delta p(t) = g'\\tau_{p0}\\left(1 - e^{-t/\\tau_{p0}}\\right)$",
+   "used": [
+    {
+     "label": "21-22 2(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=41"
+    }
+   ]
+  },
+  {
+   "topic": "excess",
+   "subtopic": "Generation and recombination",
+   "title": "Excess recombination rate",
+   "eq": "$R' = \\dfrac{\\delta n}{\\tau_{n0}}$ (p-type), $R' = \\dfrac{\\delta p}{\\tau_{p0}}$ (n-type)",
+   "used": [
+    {
+     "label": "21-22 3(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=51"
+    },
+    {
+     "label": "21-22 2(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=41"
+    }
+   ]
+  },
+  {
+   "topic": "excess",
+   "subtopic": "Generation and recombination",
+   "title": "Band-to-band rate",
+   "eq": "$\\dfrac{dn}{dt} = \\alpha_r\\left[n_i^2 - np\\right]$",
+   "used": [
+    {
+     "label": "21-22 3(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=51"
+    }
+   ]
+  },
+  {
    "topic": "pn",
    "subtopic": "Junction capacitance",
    "title": "**Built-in potential**",
@@ -5262,6 +6267,10 @@
    "title": "**Charge balance**",
    "eq": "$N_ax_p = N_dx_n$",
    "used": [
+    {
+     "label": "21-22 3(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=46"
+    },
     {
      "label": "20-21 2(c)",
      "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=37"
@@ -5314,6 +6323,10 @@
    "title": "**Junction capacitance**",
    "eq": "$C' = \\dfrac{\\epsilon_s}{W} = \\left\\{\\dfrac{e\\epsilon_sN_aN_d}{2(V_{bi} + V_R)(N_a + N_d)}\\right\\}^{1/2}$",
    "used": [
+    {
+     "label": "21-22 5(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=88"
+    },
     {
      "label": "18-19 2(d)",
      "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2018-19-pack.pdf#page=30"
@@ -5395,6 +6408,14 @@
    "eq": "$x_n = W\\dfrac{N_a}{N_a + N_d}$, $x_p = W\\dfrac{N_d}{N_a + N_d}$",
    "used": [
     {
+     "label": "21-22 3(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=46"
+    },
+    {
+     "label": "21-22 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=74"
+    },
+    {
      "label": "20-21 2(c)",
      "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=37"
     },
@@ -5455,6 +6476,14 @@
    "eq": "$\\phi_{Fp} = V_t\\ln\\dfrac{N_a}{n_i}$, $\\lvert\\phi_{Fn}\\rvert = V_t\\ln\\dfrac{N_d}{n_i}$",
    "used": [
     {
+     "label": "21-22 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=64"
+    },
+    {
+     "label": "21-22 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=67"
+    },
+    {
      "label": "20-21 3(b)",
      "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=50"
     }
@@ -5466,6 +6495,14 @@
    "title": "**Built-in potential**",
    "eq": "$V_{bi} = \\lvert\\phi_{Fn}\\rvert + \\lvert\\phi_{Fp}\\rvert = V_t\\ln\\dfrac{N_aN_d}{n_i^2}$",
    "used": [
+    {
+     "label": "21-22 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=67"
+    },
+    {
+     "label": "21-22 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=74"
+    },
     {
      "label": "20-21 3(b)",
      "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=50"
@@ -5482,6 +6519,14 @@
    "title": "**Depletion width**",
    "eq": "$W = x_n + x_p = \\left\\{\\dfrac{2\\epsilon_sV_{bi}}{e}\\left[\\dfrac{N_a + N_d}{N_aN_d}\\right]\\right\\}^{1/2}$",
    "used": [
+    {
+     "label": "21-22 3(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=46"
+    },
+    {
+     "label": "21-22 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=74"
+    },
     {
      "label": "20-21 2(c)",
      "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=37"
@@ -5521,6 +6566,50 @@
     {
      "label": "20-21 4(d)",
      "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=75"
+    }
+   ]
+  },
+  {
+   "topic": "pn",
+   "subtopic": "Depletion width",
+   "title": "Poisson's equation",
+   "eq": "$\\dfrac{dE}{dx} = \\dfrac{\\rho(x)}{\\epsilon_s}$, $E = -\\dfrac{d\\phi}{dx}$",
+   "used": [
+    {
+     "label": "21-22 3(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=46"
+    },
+    {
+     "label": "21-22 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=84"
+    }
+   ]
+  },
+  {
+   "topic": "pn",
+   "subtopic": "Depletion width",
+   "title": "**Peak field**",
+   "eq": "$E_{max} = -\\dfrac{eN_dx_n}{\\epsilon_s} = -\\dfrac{eN_ax_p}{\\epsilon_s} = -\\dfrac{2V_{bi}}{W}$",
+   "used": [
+    {
+     "label": "21-22 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=74"
+    },
+    {
+     "label": "21-22 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=84"
+    }
+   ]
+  },
+  {
+   "topic": "pn",
+   "subtopic": "Junction capacitance",
+   "title": "One-sided junction",
+   "eq": "$\\left(\\dfrac{1}{C'}\\right)^2 = \\dfrac{2(V_{bi} + V_R)}{e\\epsilon_sN_d}$",
+   "used": [
+    {
+     "label": "21-22 5(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=88"
     }
    ]
   },
@@ -5582,6 +6671,10 @@
    "title": "**Fermi potential**",
    "eq": "$\\phi_{fp} = V_t\\ln\\dfrac{N_a}{n_i}$",
    "used": [
+    {
+     "label": "21-22 5(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=79"
+    },
     {
      "label": "20-21 4(b)",
      "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=67"
@@ -5691,6 +6784,10 @@
    "eq": "$\\phi_s = 2\\phi_{fp}$",
    "used": [
     {
+     "label": "21-22 5(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=79"
+    },
+    {
      "label": "20-21 6(c)",
      "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=105"
     }
@@ -5799,6 +6896,10 @@
    "eq": "$p_{E0} = \\dfrac{n_i^2}{N_E}$, $n_{B0} = \\dfrac{n_i^2}{N_B}$, $p_{C0} = \\dfrac{n_i^2}{N_C}$",
    "used": [
     {
+     "label": "21-22 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=71"
+    },
+    {
      "label": "20-21 4(c)",
      "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=71"
     }
@@ -5837,6 +6938,74 @@
     {
      "label": "20-21 4(c)",
      "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2020-21-pack.pdf#page=71"
+    }
+   ]
+  },
+  {
+   "topic": "bjt",
+   "subtopic": "Operating modes",
+   "title": "**Law of the junction, NPN**",
+   "eq": "$n_B(0) = n_{B0}e^{V_{BE}/V_t}$, $p_E(0) = p_{E0}e^{V_{BE}/V_t}$, $n_B(x_B) = n_{B0}e^{V_{BC}/V_t}$, $p_C(0) = p_{C0}e^{V_{BC}/V_t}$",
+   "used": [
+    {
+     "label": "21-22 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=71"
+    }
+   ]
+  },
+  {
+   "topic": "bjt",
+   "subtopic": "Minority distribution",
+   "title": "**Equilibrium minority carriers, PNP**",
+   "eq": "$n_{E0} = \\dfrac{n_i^2}{N_E}$, $p_{B0} = \\dfrac{n_i^2}{N_B}$, $n_{C0} = \\dfrac{n_i^2}{N_C}$",
+   "used": [
+    {
+     "label": "21-22 5(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=91"
+    }
+   ]
+  },
+  {
+   "topic": "bjt",
+   "subtopic": "Minority distribution",
+   "title": "**E–B edges, PNP**",
+   "eq": "$p_B(0) = p_{B0}e^{V_{EB}/V_t}$, $n_E(0) = n_{E0}e^{V_{EB}/V_t}$",
+   "used": [
+    {
+     "label": "21-22 5(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=91"
+    }
+   ]
+  },
+  {
+   "topic": "bjt",
+   "subtopic": "Operating modes",
+   "title": "**Four modes (NPN)**",
+   "eq": "active: $V_{BE} > 0$, $V_{BC} < 0$; saturation: $V_{BE} > 0$, $V_{BC} > 0$; cutoff: $V_{BE} < 0$, $V_{BC} < 0$; inverse: $V_{BE} < 0$, $V_{BC} > 0$",
+   "used": [
+    {
+     "label": "21-22 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=71"
+    },
+    {
+     "label": "21-22 5(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=91"
+    },
+    {
+     "label": "21-22 6(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=107"
+    }
+   ]
+  },
+  {
+   "topic": "bjt",
+   "subtopic": "Operating modes",
+   "title": "Current gain",
+   "eq": "$i_C = \\beta i_B$, $\\beta = \\dfrac{\\alpha}{1 - \\alpha}$",
+   "used": [
+    {
+     "label": "21-22 6(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE421-SSD/SSD-2021-22-pack.pdf#page=107"
     }
    ]
   },

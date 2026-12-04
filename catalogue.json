@@ -678,11 +678,11 @@
       "session": "2021-22",
       "document": "Exam pack",
       "detail": "Past-paper solution + formula sheet",
-      "pages": 38,
+      "pages": 148,
       "file": "EEE421-SSD/SSD-2021-22-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "fc09e85680aabf5b"
+      "updated": "2026-12-05T02:23+06:00",
+      "source": "83a1bcf988ed3260"
     },
     {
       "id": "EEE421-2021-22-answers-pack",
@@ -690,11 +690,11 @@
       "session": "2021-22",
       "document": "Answers pack",
       "detail": "Question paper + the answers alone (no Theory) + formula sheet",
-      "pages": 28,
+      "pages": 88,
       "file": "EEE421-SSD/SSD-2021-22-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "3e43bc7bdc3734f2"
+      "updated": "2026-12-05T02:23+06:00",
+      "source": "2c77a7cff9dbfd89"
     },
     {
       "id": "EEE421-2021-22-question-paper",
@@ -702,11 +702,11 @@
       "session": "2021-22",
       "document": "Question paper",
       "detail": "The paper alone, without solutions",
-      "pages": 1,
+      "pages": 3,
       "file": "EEE421-SSD/SSD-2021-22-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "472d5da03e6860d6"
+      "updated": "2026-12-05T02:23+06:00",
+      "source": "7d81556193f75209"
     },
     {
       "id": "EEE443-2018-19-pack",
@@ -1485,12 +1485,12 @@
       "session": "All papers",
       "document": "Question analysis",
       "detail": "Topics, marks and formulas across the papers",
-      "pages": 46,
+      "pages": 52,
       "file": "EEE421-SSD/SSD-question-analysis.pdf",
       "page": "analysis.html?subject=EEE421",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "b90870e9a9af4634"
+      "updated": "2026-12-05T02:23+06:00",
+      "source": "a5f39b9c474d373e"
     },
     {
       "id": "EEE421-formulas",
@@ -1501,8 +1501,8 @@
       "pages": 20,
       "file": "EEE421-SSD/SSD-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "6ea4e7a884203b28"
+      "updated": "2026-12-05T02:23+06:00",
+      "source": "5e89c0260a78bdd0"
     },
     {
       "id": "EEE443-question-analysis",
