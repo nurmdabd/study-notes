@@ -174,6 +174,26 @@
       ]
     },
     {
+      "folder": "EEE465-Opto",
+      "code": "EEE465",
+      "short": "Opto",
+      "title": "Optoelectronics",
+      "offerings": [
+        {
+          "dept": "EEE",
+          "semester": "4-2",
+          "code": "EEE 465",
+          "syllabus": "old"
+        },
+        {
+          "dept": "EEE",
+          "semester": "4-2",
+          "code": "EEE 0714 4265",
+          "syllabus": "new"
+        }
+      ]
+    },
+    {
       "folder": "EEE455-VLSI",
       "code": "EEE455",
       "short": "VLSI",
@@ -1101,6 +1121,78 @@
       "source": "690477f49f86416b"
     },
     {
+      "id": "EEE465-2019-20-pack",
+      "subject": "EEE465",
+      "session": "2019-20",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 86,
+      "file": "EEE465-Opto/Opto-2019-20-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-04T13:26+06:00",
+      "source": "c4e8b343128d8645"
+    },
+    {
+      "id": "EEE465-2019-20-answers-pack",
+      "subject": "EEE465",
+      "session": "2019-20",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 56,
+      "file": "EEE465-Opto/Opto-2019-20-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-04T13:26+06:00",
+      "source": "8174c60429e59fa4"
+    },
+    {
+      "id": "EEE465-2019-20-question-paper",
+      "subject": "EEE465",
+      "session": "2019-20",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 3,
+      "file": "EEE465-Opto/Opto-2019-20-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-04T13:26+06:00",
+      "source": "95c9fd117416398e"
+    },
+    {
+      "id": "EEE465-2020-21-pack",
+      "subject": "EEE465",
+      "session": "2020-21",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 106,
+      "file": "EEE465-Opto/Opto-2020-21-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-04T13:26+06:00",
+      "source": "6c9b417e1df07bdf"
+    },
+    {
+      "id": "EEE465-2020-21-answers-pack",
+      "subject": "EEE465",
+      "session": "2020-21",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 64,
+      "file": "EEE465-Opto/Opto-2020-21-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-04T13:26+06:00",
+      "source": "ea52292695a354c6"
+    },
+    {
+      "id": "EEE465-2020-21-question-paper",
+      "subject": "EEE465",
+      "session": "2020-21",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 3,
+      "file": "EEE465-Opto/Opto-2020-21-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-04T13:26+06:00",
+      "source": "aa5cc918eb58ec00"
+    },
+    {
       "id": "EEE475-2018-19-pack",
       "subject": "EEE475",
       "session": "2018-19",
@@ -1419,6 +1511,31 @@
       "printable": true,
       "updated": "2026-12-02T22:28+06:00",
       "source": "5223e1f634614c66"
+    },
+    {
+      "id": "EEE465-question-analysis",
+      "subject": "EEE465",
+      "session": "All papers",
+      "document": "Question analysis",
+      "detail": "Topics, marks and formulas across the papers",
+      "pages": 30,
+      "file": "EEE465-Opto/Opto-question-analysis.pdf",
+      "page": "analysis.html?subject=EEE465",
+      "printable": true,
+      "updated": "2026-12-04T13:26+06:00",
+      "source": "fd7622e9d88ca47f"
+    },
+    {
+      "id": "EEE465-formulas",
+      "subject": "EEE465",
+      "session": "All papers",
+      "document": "Formula summary",
+      "detail": "Every formula across the papers, by topic, with its symbols",
+      "pages": 14,
+      "file": "EEE465-Opto/Opto-formulas.pdf",
+      "printable": true,
+      "updated": "2026-12-04T13:26+06:00",
+      "source": "6a1351e498fb337a"
     },
     {
       "id": "EEE475-question-analysis",

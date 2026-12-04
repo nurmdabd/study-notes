@@ -1,0 +1,3313 @@
+{
+ "subject": "EEE465",
+ "title": "Optoelectronics",
+ "sessions": [
+  "2020-21",
+  "2019-20"
+ ],
+ "topics": [
+  {
+   "id": "waveoptics",
+   "title": "Interference and diffraction",
+   "book": "Kasap Sec. 1.6-1.7, 1.10-1.14",
+   "tier": "Likely",
+   "symbols": [
+    {
+     "symbol": "$a$",
+     "meaning": "slit width (m)"
+    },
+    {
+     "symbol": "$\\theta_m$",
+     "meaning": "angle of the $m$-th dark fringe from the centre (rad)"
+    },
+    {
+     "symbol": "$m$",
+     "meaning": "order of the minimum"
+    },
+    {
+     "symbol": "$\\lambda$",
+     "meaning": "wavelength (m)"
+    },
+    {
+     "symbol": "$I(\\theta)$",
+     "meaning": "intensity at angle $\\theta$ (W m$^{-2}$)"
+    },
+    {
+     "symbol": "$I_0$",
+     "meaning": "intensity at the centre (W m$^{-2}$)"
+    },
+    {
+     "symbol": "$\\beta$",
+     "meaning": "half the phase difference across the slit (rad)"
+    },
+    {
+     "symbol": "$\\theta$",
+     "meaning": "angle from the axis (rad)"
+    },
+    {
+     "symbol": "$D$",
+     "meaning": "lens-to-screen distance (focal length) (m)"
+    },
+    {
+     "symbol": "$y_1$",
+     "meaning": "distance of the first minimum from the centre (m)"
+    },
+    {
+     "symbol": "$R$",
+     "meaning": "fraction of intensity reflected"
+    },
+    {
+     "symbol": "$n_1$, $n_2$",
+     "meaning": "refractive indices of the two media"
+    },
+    {
+     "symbol": "$d$",
+     "meaning": "coating thickness (m)"
+    },
+    {
+     "symbol": "$n_c$",
+     "meaning": "coating index"
+    },
+    {
+     "symbol": "$n$",
+     "meaning": "film index"
+    },
+    {
+     "symbol": "$t$",
+     "meaning": "film thickness (m)"
+    }
+   ]
+  },
+  {
+   "id": "polarization",
+   "title": "Polarization of light",
+   "book": "Kasap Sec. 1.6, 6.1-6.3",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$n_1$, $n_2$",
+     "meaning": "refractive indices of the first and second media"
+    },
+    {
+     "symbol": "$\\theta_i$",
+     "meaning": "angle of incidence (°)"
+    },
+    {
+     "symbol": "$\\theta_t$",
+     "meaning": "angle of refraction (°)"
+    },
+    {
+     "symbol": "$r_s$",
+     "meaning": "reflection coefficient, field perpendicular to the plane of incidence"
+    },
+    {
+     "symbol": "$r_p$",
+     "meaning": "reflection coefficient, field parallel to the plane of incidence"
+    },
+    {
+     "symbol": "$R_s$, $R_p$",
+     "meaning": "fractions of the $s$ and $p$ intensity reflected"
+    },
+    {
+     "symbol": "$P$",
+     "meaning": "degree of polarization (0 to 1)"
+    },
+    {
+     "symbol": "$I_{max}$, $I_{min}$",
+     "meaning": "intensities of the two perpendicular components (W m$^{-2}$)"
+    },
+    {
+     "symbol": "$\\theta_B$",
+     "meaning": "angle at which $R_p = 0$ (°)"
+    },
+    {
+     "symbol": "$E_x$, $E_y$",
+     "meaning": "field components (V/m)"
+    },
+    {
+     "symbol": "$E_{xo}$, $E_{yo}$",
+     "meaning": "their amplitudes (V/m)"
+    },
+    {
+     "symbol": "$\\omega$",
+     "meaning": "angular frequency (rad/s)"
+    },
+    {
+     "symbol": "$t$",
+     "meaning": "time (s)"
+    },
+    {
+     "symbol": "$k$",
+     "meaning": "wave number (m$^{-1}$)"
+    },
+    {
+     "symbol": "$z$",
+     "meaning": "position along the beam (m)"
+    },
+    {
+     "symbol": "$\\phi$",
+     "meaning": "phase difference (rad)"
+    },
+    {
+     "symbol": "$\\alpha$",
+     "meaning": "angle of the major axis from $x$ (°)"
+    },
+    {
+     "symbol": "$I(\\theta)$",
+     "meaning": "intensity through the analyzer (W m$^{-2}$)"
+    },
+    {
+     "symbol": "$I(0)$",
+     "meaning": "intensity at $\\theta = 0$ (W m$^{-2}$)"
+    },
+    {
+     "symbol": "$\\theta$",
+     "meaning": "angle between the field and the transmission axis (°)"
+    },
+    {
+     "symbol": "$\\Delta n$",
+     "meaning": "change of refractive index"
+    },
+    {
+     "symbol": "$a_1$",
+     "meaning": "linear electro-optic coefficient (m/V)"
+    },
+    {
+     "symbol": "$n$",
+     "meaning": "refractive index"
+    },
+    {
+     "symbol": "$r$",
+     "meaning": "Pockels coefficient (m/V)"
+    },
+    {
+     "symbol": "$E$",
+     "meaning": "applied field (V/m)"
+    },
+    {
+     "symbol": "$K$",
+     "meaning": "Kerr coefficient (m/V$^2$)"
+    },
+    {
+     "symbol": "$\\lambda$",
+     "meaning": "wavelength (m)"
+    }
+   ]
+  },
+  {
+   "id": "semiconductors",
+   "title": "Optical properties of semiconductors",
+   "book": "Kasap Sec. 3.1-3.10, 5.3",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$R_{rad}$",
+     "meaning": "radiative recombinations per unit volume per second (cm$^{-3}$ s$^{-1}$)"
+    },
+    {
+     "symbol": "$B$",
+     "meaning": "radiative recombination coefficient (cm$^3$ s$^{-1}$)"
+    },
+    {
+     "symbol": "$n$",
+     "meaning": "electron concentration (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$p$",
+     "meaning": "hole concentration (cm$^{-3}$)"
+    },
+    {
+     "symbol": "$\\tau_r$",
+     "meaning": "radiative lifetime of an extra electron (s)"
+    },
+    {
+     "symbol": "$\\eta_{IQE}$",
+     "meaning": "fraction of recombinations that give a photon"
+    },
+    {
+     "symbol": "$\\tau_{nr}$",
+     "meaning": "non-radiative lifetime (s)"
+    },
+    {
+     "symbol": "$I(x)$",
+     "meaning": "intensity at depth $x$ (W cm$^{-2}$)"
+    },
+    {
+     "symbol": "$I_{opt}$",
+     "meaning": "intensity at the surface (W cm$^{-2}$)"
+    },
+    {
+     "symbol": "$\\alpha$",
+     "meaning": "absorption coefficient (cm$^{-1}$)"
+    },
+    {
+     "symbol": "$x$",
+     "meaning": "depth (cm)"
+    },
+    {
+     "symbol": "$G$",
+     "meaning": "electron–hole pairs generated per unit volume per second (cm$^{-3}$ s$^{-1}$)"
+    },
+    {
+     "symbol": "$h\\nu$",
+     "meaning": "photon energy (eV)"
+    },
+    {
+     "symbol": "$\\hbar\\Omega$",
+     "meaning": "phonon energy (eV), − when a phonon is absorbed"
+    },
+    {
+     "symbol": "$K_{phonon}$",
+     "meaning": "phonon wave vector (m$^{-1}$)"
+    },
+    {
+     "symbol": "$k_c$",
+     "meaning": "wave vector of the CB minimum (m$^{-1}$)"
+    },
+    {
+     "symbol": "$I_0$",
+     "meaning": "intensity at the surface (W m$^{-2}$)"
+    }
+   ]
+  },
+  {
+   "id": "luminescence",
+   "title": "Luminescence",
+   "book": "Wilson and Hawkes Ch. 4.1-4.5",
+   "tier": "Likely",
+   "symbols": [
+    {
+     "symbol": "$\\Delta E$",
+     "meaning": "Stokes shift (eV)"
+    },
+    {
+     "symbol": "$h\\nu_{abs}$, $h\\nu_{em}$",
+     "meaning": "absorbed and emitted photon energies (eV)"
+    },
+    {
+     "symbol": "$\\lambda_{abs}$, $\\lambda_{em}$",
+     "meaning": "their wavelengths (nm)"
+    },
+    {
+     "symbol": "$P$",
+     "meaning": "light output power (W)"
+    },
+    {
+     "symbol": "$P_0(f)$",
+     "meaning": "constant that depends on the frequency $f$ (W)"
+    },
+    {
+     "symbol": "$V_1$",
+     "meaning": "constant of the device (V)"
+    },
+    {
+     "symbol": "$V_0$",
+     "meaning": "amplitude of the applied voltage (V)"
+    },
+    {
+     "symbol": "$\\Delta n(x)$",
+     "meaning": "excess electron concentration at distance $x$ from the depletion edge (m$^{-3}$)"
+    },
+    {
+     "symbol": "$L_e$",
+     "meaning": "electron diffusion length (m)"
+    }
+   ]
+  },
+  {
+   "id": "leds",
+   "title": "Light-emitting diodes",
+   "book": "Kasap Sec. 3.11-3.17; Wilson and Hawkes Sec. 4.6-4.7",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$\\lambda$",
+     "meaning": "emitted wavelength (µm)"
+    },
+    {
+     "symbol": "$E_g$",
+     "meaning": "bandgap energy (eV or J); bandgap of the active material (eV)"
+    },
+    {
+     "symbol": "$h$",
+     "meaning": "Planck's constant (J s)"
+    },
+    {
+     "symbol": "$c$",
+     "meaning": "speed of light (m/s)"
+    },
+    {
+     "symbol": "$\\eta_{EQE}$",
+     "meaning": "photons emitted per electron of current"
+    },
+    {
+     "symbol": "$P_o$",
+     "meaning": "emitted optical power (W)"
+    },
+    {
+     "symbol": "$h\\nu$",
+     "meaning": "photon energy (J)"
+    },
+    {
+     "symbol": "$I$",
+     "meaning": "LED current (A)"
+    },
+    {
+     "symbol": "$e$",
+     "meaning": "electron charge (C)"
+    },
+    {
+     "symbol": "$\\eta_{IQE}$",
+     "meaning": "internal quantum efficiency; photons generated per injected electron"
+    },
+    {
+     "symbol": "$\\eta_{EE}$",
+     "meaning": "light extraction efficiency"
+    },
+    {
+     "symbol": "$\\theta_c$",
+     "meaning": "angle beyond which light is totally reflected (°); half-angle of the escape cone (°)"
+    },
+    {
+     "symbol": "$n_1$",
+     "meaning": "index of the chip"
+    },
+    {
+     "symbol": "$n_2$",
+     "meaning": "index outside"
+    },
+    {
+     "symbol": "$\\tau_r$",
+     "meaning": "radiative lifetime of an injected electron (s)"
+    },
+    {
+     "symbol": "$B$",
+     "meaning": "radiative recombination coefficient (m$^3$ s$^{-1}$)"
+    },
+    {
+     "symbol": "$N_a$",
+     "meaning": "acceptor concentration of the p-type active layer (m$^{-3}$)"
+    },
+    {
+     "symbol": "$\\tau_{nr}$",
+     "meaning": "non-radiative lifetime (s)"
+    },
+    {
+     "symbol": "$\\nu$",
+     "meaning": "frequency (Hz)"
+    },
+    {
+     "symbol": "$\\eta_{extraction}$",
+     "meaning": "fraction of generated photons that leave"
+    },
+    {
+     "symbol": "$\\eta_{PCE}$",
+     "meaning": "optical power out per electrical power in"
+    },
+    {
+     "symbol": "$V$",
+     "meaning": "voltage across the LED (V)"
+    },
+    {
+     "symbol": "$R$",
+     "meaning": "fraction of intensity reflected"
+    },
+    {
+     "symbol": "$NA$",
+     "meaning": "numerical aperture of a fiber in air"
+    },
+    {
+     "symbol": "$\\theta_a$",
+     "meaning": "acceptance angle (°)"
+    },
+    {
+     "symbol": "$n_1$, $n_2$",
+     "meaning": "core and cladding indices"
+    },
+    {
+     "symbol": "$\\eta_c$",
+     "meaning": "fraction of the LED's power guided by the fiber"
+    }
+   ]
+  },
+  {
+   "id": "lasers",
+   "title": "Stimulated emission, lasers and optical amplifiers",
+   "book": "Kasap Ch. 4",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$R_{se}$",
+     "meaning": "stimulated emissions per unit volume per second (m$^{-3}$ s$^{-1}$)"
+    },
+    {
+     "symbol": "$B_{21}$",
+     "meaning": "Einstein coefficient (m$^3$ J$^{-1}$ s$^{-1}$)"
+    },
+    {
+     "symbol": "$\\rho(\\nu)$",
+     "meaning": "spectral energy density of the radiation (J s m$^{-3}$)"
+    },
+    {
+     "symbol": "$N_2$",
+     "meaning": "atoms per unit volume in the upper level (m$^{-3}$)"
+    },
+    {
+     "symbol": "$R_{12}$",
+     "meaning": "absorption rate (m$^{-3}$ s$^{-1}$)"
+    },
+    {
+     "symbol": "$R_{sp}$",
+     "meaning": "spontaneous emission rate (m$^{-3}$ s$^{-1}$)"
+    },
+    {
+     "symbol": "$N_1$",
+     "meaning": "atoms per unit volume in the lower level (m$^{-3}$)"
+    },
+    {
+     "symbol": "$A_{21}$",
+     "meaning": "spontaneous emission coefficient (s$^{-1}$)"
+    },
+    {
+     "symbol": "$B_{12}$",
+     "meaning": "absorption coefficient (m$^3$ J$^{-1}$ s$^{-1}$)"
+    },
+    {
+     "symbol": "$E_2$, $E_1$",
+     "meaning": "upper and lower level energies (J)"
+    },
+    {
+     "symbol": "$k$",
+     "meaning": "Boltzmann's constant (J/K)"
+    },
+    {
+     "symbol": "$T$",
+     "meaning": "absolute temperature (K)"
+    },
+    {
+     "symbol": "$E_{Fn}$, $E_{Fp}$",
+     "meaning": "quasi-Fermi levels of electrons and holes (eV)"
+    },
+    {
+     "symbol": "$e$",
+     "meaning": "electron charge (C)"
+    },
+    {
+     "symbol": "$V$",
+     "meaning": "forward bias (V)"
+    },
+    {
+     "symbol": "$E_g$",
+     "meaning": "bandgap (eV)"
+    },
+    {
+     "symbol": "$G_{dB}$",
+     "meaning": "gain (dB)"
+    },
+    {
+     "symbol": "$P_{in}$, $P_{out}$",
+     "meaning": "input and output power (W)"
+    },
+    {
+     "symbol": "$G_{rt}$",
+     "meaning": "power ratio after one round trip"
+    },
+    {
+     "symbol": "$R_1$, $R_2$",
+     "meaning": "mirror reflectances"
+    },
+    {
+     "symbol": "$g$",
+     "meaning": "gain coefficient (cm$^{-1}$)"
+    },
+    {
+     "symbol": "$\\alpha$",
+     "meaning": "internal loss coefficient (cm$^{-1}$)"
+    },
+    {
+     "symbol": "$L$",
+     "meaning": "cavity length (cm)"
+    },
+    {
+     "symbol": "$g_{th}$",
+     "meaning": "gain coefficient needed for lasing (cm$^{-1}$)"
+    },
+    {
+     "symbol": "$R$",
+     "meaning": "reflectance of a cleaved facet"
+    },
+    {
+     "symbol": "$n$",
+     "meaning": "refractive index of the crystal; quantum number 1, 2, "
+    },
+    {
+     "symbol": "$m$",
+     "meaning": "mode number (integer)"
+    },
+    {
+     "symbol": "$\\lambda$",
+     "meaning": "free-space wavelength (m)"
+    },
+    {
+     "symbol": "$R_{12}$, $R_{spon}$, $R_{stim}$",
+     "meaning": "absorption, spontaneous and stimulated emission rates (m$^{-3}$ s$^{-1}$)"
+    },
+    {
+     "symbol": "$N_1$, $N_2$",
+     "meaning": "populations of the lower and upper levels (m$^{-3}$)"
+    },
+    {
+     "symbol": "$A_{21}$, $B_{12}$, $B_{21}$",
+     "meaning": "Einstein coefficients"
+    },
+    {
+     "symbol": "$h$",
+     "meaning": "Planck's constant (J s)"
+    },
+    {
+     "symbol": "$c$",
+     "meaning": "speed of light (m/s)"
+    },
+    {
+     "symbol": "$\\nu$",
+     "meaning": "frequency of the transition (Hz)"
+    },
+    {
+     "symbol": "$\\rho_{eq}$",
+     "meaning": "blackbody spectral energy density (J s m$^{-3}$)"
+    },
+    {
+     "symbol": "$E_{5s}$, $E_{3p}$",
+     "meaning": "energies of Ne $\\mathrm{2p^5\\,5s^1}$ and $\\mathrm{2p^5\\,3p^1}$ (20.66 and 18.70 eV)"
+    },
+    {
+     "symbol": "$\\varepsilon_n$",
+     "meaning": "energy above $E_c$ (electrons) or below $E_v$ (holes) (J)"
+    },
+    {
+     "symbol": "$m^*$",
+     "meaning": "effective mass (kg)"
+    },
+    {
+     "symbol": "$d$",
+     "meaning": "well width (m)"
+    },
+    {
+     "symbol": "$\\varepsilon_1$",
+     "meaning": "first electron level (eV)"
+    },
+    {
+     "symbol": "$\\varepsilon_1'$",
+     "meaning": "first hole level (eV)"
+    }
+   ]
+  },
+  {
+   "id": "detectors",
+   "title": "Photodetectors",
+   "book": "Kasap Sec. 5.1-5.12",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$R$",
+     "meaning": "responsivity (A/W)"
+    },
+    {
+     "symbol": "$I_{ph}$",
+     "meaning": "photocurrent (A)"
+    },
+    {
+     "symbol": "$P_o$",
+     "meaning": "incident optical power (W)"
+    },
+    {
+     "symbol": "$\\eta$",
+     "meaning": "electrons collected per incident photon; quantum efficiency"
+    },
+    {
+     "symbol": "$e$",
+     "meaning": "electron charge (C)"
+    },
+    {
+     "symbol": "$h\\nu$",
+     "meaning": "photon energy (J)"
+    },
+    {
+     "symbol": "$h$",
+     "meaning": "Planck's constant (J s)"
+    },
+    {
+     "symbol": "$c$",
+     "meaning": "speed of light (m/s)"
+    },
+    {
+     "symbol": "$\\lambda$",
+     "meaning": "wavelength (m)"
+    },
+    {
+     "symbol": "$I$",
+     "meaning": "total reverse current (A); intensity (W m$^{-2}$)"
+    },
+    {
+     "symbol": "$I_d$",
+     "meaning": "dark current (A)"
+    },
+    {
+     "symbol": "$i_n$",
+     "meaning": "r.m.s. noise current (A)"
+    },
+    {
+     "symbol": "$B$",
+     "meaning": "bandwidth (Hz)"
+    },
+    {
+     "symbol": "$t_r$",
+     "meaning": "10 %–90 % rise time (s)"
+    },
+    {
+     "symbol": "$\\tau$",
+     "meaning": "time constant (s)"
+    },
+    {
+     "symbol": "$Q$",
+     "meaning": "collected charge (C)"
+    },
+    {
+     "symbol": "$P$",
+     "meaning": "pulse power (W)"
+    },
+    {
+     "symbol": "$T$",
+     "meaning": "pulse duration (s)"
+    },
+    {
+     "symbol": "$A$",
+     "meaning": "receiving area (m$^2$); junction area (m$^2$)"
+    },
+    {
+     "symbol": "$D$",
+     "meaning": "diameter (m)"
+    },
+    {
+     "symbol": "$M$",
+     "meaning": "multiplication factor"
+    },
+    {
+     "symbol": "$I_{pho}$",
+     "meaning": "primary (unmultiplied) photocurrent (A)"
+    },
+    {
+     "symbol": "$R_{APD}$",
+     "meaning": "responsivity with gain (A/W)"
+    },
+    {
+     "symbol": "$E$",
+     "meaning": "electric field (V/m)"
+    },
+    {
+     "symbol": "$x$",
+     "meaning": "position (m)"
+    },
+    {
+     "symbol": "$\\rho_{net}$",
+     "meaning": "net space charge density (C/m$^3$)"
+    },
+    {
+     "symbol": "$\\varepsilon$",
+     "meaning": "permittivity (F/m)"
+    },
+    {
+     "symbol": "$C$",
+     "meaning": "depletion capacitance (F)"
+    },
+    {
+     "symbol": "$W$",
+     "meaning": "depletion width (m), grows with reverse bias"
+    }
+   ]
+  },
+  {
+   "id": "solar",
+   "title": "Solar cells",
+   "book": "Kasap Sec. 5.14",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$I$",
+     "meaning": "current delivered to the load (A)"
+    },
+    {
+     "symbol": "$I_{ph}$",
+     "meaning": "photocurrent (A)"
+    },
+    {
+     "symbol": "$I_0$",
+     "meaning": "reverse saturation current (A)"
+    },
+    {
+     "symbol": "$e$",
+     "meaning": "electron charge (C)"
+    },
+    {
+     "symbol": "$V$",
+     "meaning": "cell voltage (V)"
+    },
+    {
+     "symbol": "$\\eta$",
+     "meaning": "ideality factor (1 to 2); panel efficiency"
+    },
+    {
+     "symbol": "$k$",
+     "meaning": "Boltzmann's constant (J/K)"
+    },
+    {
+     "symbol": "$T$",
+     "meaning": "temperature (K)"
+    },
+    {
+     "symbol": "$I_{sc}$",
+     "meaning": "current with the terminals shorted (A)"
+    },
+    {
+     "symbol": "$V_{oc}$",
+     "meaning": "voltage with no load (V)"
+    },
+    {
+     "symbol": "$FF$",
+     "meaning": "fill factor"
+    },
+    {
+     "symbol": "$I_m$, $V_m$",
+     "meaning": "current and voltage at the maximum power point (A, V)"
+    },
+    {
+     "symbol": "$\\eta_{cell}$",
+     "meaning": "power conversion efficiency"
+    },
+    {
+     "symbol": "$P_{in}$",
+     "meaning": "incident light power (W)"
+    },
+    {
+     "symbol": "$P$",
+     "meaning": "electrical power (W)"
+    },
+    {
+     "symbol": "$N$",
+     "meaning": "number of panels"
+    },
+    {
+     "symbol": "$S$",
+     "meaning": "irradiance (W/m$^2$)"
+    },
+    {
+     "symbol": "$A$",
+     "meaning": "area of one panel (m$^2$)"
+    },
+    {
+     "symbol": "$E$",
+     "meaning": "energy (Wh)"
+    },
+    {
+     "symbol": "$t$",
+     "meaning": "time (h)"
+    },
+    {
+     "symbol": "$L$",
+     "meaning": "minority-carrier diffusion length (m)"
+    },
+    {
+     "symbol": "$D$",
+     "meaning": "diffusion coefficient (m$^2$/s)"
+    },
+    {
+     "symbol": "$\\tau$",
+     "meaning": "minority-carrier lifetime (s)"
+    },
+    {
+     "symbol": "$m$",
+     "meaning": "air mass number (AM$m$)"
+    },
+    {
+     "symbol": "$\\theta$",
+     "meaning": "angle of the Sun from the vertical (°)"
+    },
+    {
+     "symbol": "$R_s$",
+     "meaning": "series resistance (Ω)"
+    },
+    {
+     "symbol": "$R_{sh}$",
+     "meaning": "shunt resistance (Ω)"
+    },
+    {
+     "symbol": "$K$",
+     "meaning": "constant of the cell (A m$^2$ W$^{-1}$)"
+    },
+    {
+     "symbol": "$I_{light}$",
+     "meaning": "light intensity (W m$^{-2}$)"
+    },
+    {
+     "symbol": "$V_{oc1}$, $V_{oc2}$",
+     "meaning": "open-circuit voltages at the two intensities (V)"
+    },
+    {
+     "symbol": "$I_{sc1}$, $I_{sc2}$",
+     "meaning": "short-circuit currents (A)"
+    }
+   ]
+  },
+  {
+   "id": "modulation",
+   "title": "Modulation of light",
+   "book": "Kasap Sec. 6.5-6.9, 4.18",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$I(t)$",
+     "meaning": "intensity (W)"
+    },
+    {
+     "symbol": "$I_0$",
+     "meaning": "average intensity (W)"
+    },
+    {
+     "symbol": "$m$",
+     "meaning": "modulation index"
+    },
+    {
+     "symbol": "$f_m$",
+     "meaning": "modulation frequency (Hz)"
+    },
+    {
+     "symbol": "$t$",
+     "meaning": "time (s)"
+    },
+    {
+     "symbol": "$I_{max}$, $I_{min}$",
+     "meaning": "largest and smallest intensity (W)"
+    },
+    {
+     "symbol": "$P_{in}$, $P_{out}$",
+     "meaning": "power before and after (W)"
+    },
+    {
+     "symbol": "$L_{dB}$",
+     "meaning": "loss (dB)"
+    },
+    {
+     "symbol": "$\\Delta\\phi$",
+     "meaning": "phase difference between $E_x$ and $E_y$ (rad)"
+    },
+    {
+     "symbol": "$n_o$",
+     "meaning": "ordinary index"
+    },
+    {
+     "symbol": "$r_{22}$",
+     "meaning": "Pockels coefficient of LiNbO$_3$ (m/V)"
+    },
+    {
+     "symbol": "$L$",
+     "meaning": "crystal length (m)"
+    },
+    {
+     "symbol": "$d$",
+     "meaning": "electrode separation (m)"
+    },
+    {
+     "symbol": "$V$",
+     "meaning": "applied voltage (V)"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "2020-21-2(a)",
+   "label": "20-21 2(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "semiconductors",
+   "subtopic": "Direct and indirect bandgap",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=24",
+   "text": "Discuss the role of phonons in the absorption process of an indirect band-gap material.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Photon gives energy but almost no momentum; in an indirect gap a phonon must be absorbed or emitted to supply ħk_c; h$\\nu$ = E_g $\\mp$ ħΩ; three-body process, so α near the edge is small (10²-10³ cm$^{-1}$ in Si), rises slowly, depends on temperature; thick absorbers needed.",
+   "draws": [
+    "Diagram: E-k diagram of phonon-assisted absorption and the absorption edges of Si and GaAs"
+   ]
+  },
+  {
+   "id": "2019-20-1(a)",
+   "label": "19-20 1(a)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "semiconductors",
+   "subtopic": "Direct and indirect bandgap",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=12",
+   "text": "Why direct bandgap materials are suitable for optoelectronic applications? Give suitable examples.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Direct gap: CB minimum above VB maximum at the same k, so recombination needs no phonon and gives h$\\nu$ ≈ E_g; large B (10$^{-10}$ cm³/s), short radiative lifetime, high IQE, strong absorption, fast, lasing possible, alloys tune λ. Examples GaAs, AlGaAs, InGaAsP, AlGaInP, InGaN. Si, Ge indirect: detectors, not emitters.",
+   "draws": [
+    "Diagram: E-k diagrams of a direct (GaAs) and an indirect (Si) gap"
+   ],
+   "compare": [
+    "Direct vs indirect bandgap: vertical transition, photon vs phonon needed, heat"
+   ]
+  },
+  {
+   "id": "2019-20-1(b)",
+   "label": "19-20 1(b)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "semiconductors",
+   "subtopic": "Radiative and non-radiative recombination",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=15",
+   "text": "How the radiative recombination differs from the non-radiative recombination? Explain.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Radiative: band to band, energy to a photon, rate Bnp, favoured by direct gap and pure crystals. Non-radiative: via traps (SRH), Auger (third carrier), surface states; energy to phonons (heat). η_IQE = τ_nr/(τ_r + τ_nr).",
+   "draws": [
+    "Diagram: radiative, trap-assisted and Auger recombination on band edges"
+   ],
+   "compare": [
+    "Radiative vs non-radiative recombination: photon vs heat, band to band vs traps and Auger"
+   ]
+  },
+  {
+   "id": "2019-20-1(c)",
+   "label": "19-20 1(c)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "semiconductors",
+   "subtopic": "Radiative recombination rate",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=18",
+   "text": "In a semiconductor with a direct bandgap, the electron concentration in the conduction band is $n_e = 10^{18}\\,cm^{-3}$ and the hole concentration in the valance *[sic: should be valence]* band is $n_h = 10^{18}\\,cm^{-3}$. The radiative recombination coefficient $B$ is $10^{-10}\\,cm^3s^{-1}$. Calculate the rate of radiative recombination $R_{rad}$.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "R_rad = B n p; τ_r = 1/(B p).",
+   "answer": "10$^{26}$ cm$^{-3}$ s$^{-1}$; τ_r = 10 ns"
+  },
+  {
+   "id": "2019-20-1(d)",
+   "label": "19-20 1(d)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "semiconductors",
+   "subtopic": "Generation rate",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=19",
+   "text": "A semiconductor with an absorption coefficient of $\\alpha = 10^{4}\\,cm^{-1}$ is illuminated with light of intensity $I_{opt} = 0.5\\,Wcm^{-2}$. Calculate the generation rate $G$ of excess carriers in the material.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Absorbed power density αI; G = αI/h$\\nu$ with h$\\nu$ in joules (photon energy not given: 1.42 eV used).",
+   "answer": "G = 5×10³/h$\\nu$ cm$^{-3}$ s$^{-1}$; 2.2×10$^{22}$ cm$^{-3}$ s$^{-1}$ for 1.42 eV"
+  },
+  {
+   "id": "2019-20-1(e)",
+   "label": "19-20 1(e)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "semiconductors",
+   "subtopic": "Optoelectronic materials",
+   "type": "theory",
+   "marks": 3.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=21",
+   "text": "Enlist the elemental and compound semiconductor materials typically used for optoelectronic applications.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Elemental: Si (1.12 eV), Ge (0.66 eV), indirect, detectors and solar cells. Compound: III-V GaAs, InP, GaP, GaN; ternary AlGaAs, InGaAs, GaAsP, InGaN; quaternary InGaAsP, AlGaInP; II-VI ZnSe, ZnS, CdS, CdTe, HgCdTe; IV-IV SiC."
+  },
+  {
+   "id": "2019-20-2(a)",
+   "label": "19-20 2(a)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "waveoptics",
+   "subtopic": "Single-slit diffraction",
+   "type": "numerical",
+   "marks": 3.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=23",
+   "text": "What will be the angular separation of the first order fringe from the central maximum, when a light of wavelength 500 $nm$ is diffracted at a slit of width 0.5 $mm$?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "First minimum a sin θ = λ; first secondary maximum at 1.43λ/a.",
+   "answer": "θ = 1×10$^{-3}$ rad = 0.057°",
+   "draws": [
+    "Graph: single-slit intensity pattern with the first minima"
+   ]
+  },
+  {
+   "id": "2019-20-2(b)",
+   "label": "19-20 2(b)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "waveoptics",
+   "subtopic": "Single-slit diffraction",
+   "type": "numerical",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=26",
+   "text": "A screen is placed 2 $m$ away from the lens to obtain the diffraction pattern in the focal plane of the lens in a single slit diffraction experiment. What will be the slit width if the first minimum lies 5 $mm$ on either side of the central maximum when plane light waves of wavelength 4000 $A^0$ are incident?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Lens maps θ to y = D tan θ; first minimum a = λD/y.",
+   "answer": "a = 0.16 mm",
+   "draws": [
+    "Diagram: slit, lens and screen in the focal plane with the first minimum at y"
+   ]
+  },
+  {
+   "id": "2019-20-2(c)",
+   "label": "19-20 2(c)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "waveoptics",
+   "subtopic": "Anti-reflection coating",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=27",
+   "text": "A fiber-optic communication system uses a laser source emitting polarized light at a wavelength of 1550 $nm$. To minimize signal loss due to reflections at fiber junctions, an anti-reflective coating with a refractive index of 1.45 is applied to the fiber ends. Calculate the optimal thickness of the anti-reflective coating required to minimize reflection at this wavelength.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Both reflections get π; destructive: 2 n_c d = λ/2, d = λ/(4 n_c); ideal n_c = √(n1 n2).",
+   "answer": "d = 267 nm",
+   "draws": [
+    "Diagram: two reflected rays at a coating on glass"
+   ]
+  },
+  {
+   "id": "2019-20-2(d)",
+   "label": "19-20 2(d)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "polarization",
+   "subtopic": "Fresnel reflection and degree of polarization",
+   "type": "numerical",
+   "marks": 3.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=30",
+   "text": "Determine the degree of polarization when unpolarized light reflects at an angle of $60^0$ from a surface with refractive index 1.33.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Snell for θ_t; Fresnel r_s, r_p; R = r²; P = (R_s − R_p)/(R_s + R_p); Brewster tan θ_B = n2/n1.",
+   "answer": "θ_t = 40.63°; R_s = 0.1139, R_p = 0.0044; P = 0.93"
+  },
+  {
+   "id": "2019-20-2(e)",
+   "label": "19-20 2(e)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "waveoptics",
+   "subtopic": "Thin-film interference",
+   "type": "numerical",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=32",
+   "text": "Thin film interference occurs in a film of thickness 300 $nm$ and refractive index 1.4. Determine the wavelength of the strongly reflected light.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Free film in air: only top reflection gets π; strong reflection 2nt = (m + ½)λ, λ = 4nt/(2m + 1); pick the visible one.",
+   "answer": "λ = 560 nm (1680, 336 nm outside the visible)",
+   "draws": [
+    "Diagram: two reflected rays from a thin film in air"
+   ]
+  },
+  {
+   "id": "2019-20-2(f)",
+   "label": "19-20 2(f)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "polarization",
+   "subtopic": "Methods of polarization",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=33",
+   "text": "Explain three different methods for obtaining polarized light.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Reflection at Brewster angle tan θ_B = n2/n1 (s-polarized reflected light; pile of plates). Selective absorption: dichroic tourmaline, Polaroid. Double refraction: o- and e-rays in calcite; Nicol prism removes the o-ray by TIR at Canada balsam. (Scattering also.)",
+   "draws": [
+    "Diagram: Brewster reflection, dichroic sheet, birefringent crystal"
+   ]
+  },
+  {
+   "id": "2019-20-3(a)",
+   "label": "19-20 3(a)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "leds",
+   "subtopic": "LED applications",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=36",
+   "text": "Discuss the applications of LEDs in display technology and optical communication.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Displays: indicators, seven-segment, RGB video screens, white-LED LCD backlights with local dimming, micro-LED, traffic and vehicle lights. Communication: directly modulated sources for short multimode links (850, 1300, 650 nm POF), Burrus and edge emitters, IR remotes, opto-isolators, Li-Fi; cheap and reliable but broad spectrum and beam."
+  },
+  {
+   "id": "2019-20-3(b)",
+   "label": "19-20 3(b)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "leds",
+   "subtopic": "Emission wavelength and colour",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=37",
+   "text": "Calculate the emitted wavelength of an LED if the bandgap energy is 2.1 $eV$. What are the factors affecting the color output of an LED?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "λ = hc/E_g (1240.8/E_g nm); colour factors: composition, temperature, current, dopants, QW width, phosphor, package.",
+   "answer": "λ = 591 nm (amber)"
+  },
+  {
+   "id": "2019-20-3(c)",
+   "label": "19-20 3(c)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "leds",
+   "subtopic": "Double-heterostructure LED",
+   "type": "theory",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=38",
+   "text": "Compare the properties of semiconductors used in confining and cladding layers of a Dual Heterostructure LED.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Active layer: narrow gap (sets λ), higher index (waveguide), thin 0.1-0.2 µm, lightly doped. Claddings: wide gap (barriers ΔE_c, ΔE_v trap carriers), lower index (optical confinement), transparent, heavily doped N and P; all lattice-matched.",
+   "draws": [
+    "Diagram: DH LED layers, forward-biased band diagram and refractive-index profile"
+   ],
+   "compare": [
+    "Active vs cladding layer: narrow gap, high index vs wide gap, low index, transparent"
+   ]
+  },
+  {
+   "id": "2019-20-3(d)",
+   "label": "19-20 3(d)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "leds",
+   "subtopic": "OLED vs LED",
+   "type": "theory",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=42",
+   "text": "Explain the difference between organic LEDs (OLEDs) and conventional LEDs.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "OLED: organic thin films (HOMO/LUMO, excitons) between ITO and metal, low-temperature, large-area, flexible, self-emitting displays, lower brightness and life. LED: crystalline pn junction, epitaxial, small very bright efficient long-lived fast chip.",
+   "draws": [
+    "Diagram: OLED and conventional LED layer stacks"
+   ],
+   "compare": [
+    "OLED vs conventional LED: organic films, surface source, flexible vs crystal junction, bright point source, long life"
+   ]
+  },
+  {
+   "id": "2020-21-2(c)",
+   "label": "20-21 2(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "leds",
+   "subtopic": "LED efficiencies",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=28",
+   "text": "Distinguish between *Internal Quantum Efficiency* ($\\eta_{int}$) and *External Quantum Efficiency* ($\\eta_{ext}$). List two major loss mechanisms that reduce $\\eta_{ext}$.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "η_int = photons generated per injected electron = τ_nr/(τ_r + τ_nr); η_ext = photons out per electron = (P_o/h$\\nu$)/(I/e) = η_int η_extraction. Losses: total internal reflection beyond θ_c ≈ 16.6°, absorption in substrate, contacts and active layer (also Fresnel reflection, contact shadowing).",
+   "draws": [
+    "Diagram: escape cone, total internal reflection and Fresnel reflection in an LED chip"
+   ],
+   "compare": [
+    "Internal vs external quantum efficiency: generated vs emitted photons per electron"
+   ]
+  },
+  {
+   "id": "2020-21-3(c)",
+   "label": "20-21 3(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "leds",
+   "subtopic": "LED efficiencies",
+   "type": "numerical",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=42",
+   "text": "A particular 870 nm IR LED for use in optical links and instrumentation has a GaAs chip. Active layer that has been doped p-type with $2\\times10^{17}\\,cm^{-3}$ of acceptors and the nonradiative lifetime is about 100 ns. At a forward current of 30 mA, the voltage across it is 1.35 V, and the emitted optical power is 6.5 mW. Calculate the IQE, EQE, and PCE, and estimate the light extraction ratio. For GaAs, pre-exponential factor $B = 2\\times10^{-16}\\,m^2s^{-1}$ *[sic: should be m$^3$ s$^{-1}$]*.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "τ_r = 1/(B N_a); IQE = τ_nr/(τ_nr + τ_r); EQE = (P_o/h$\\nu$)/(I/e); PCE = P_o/(IV); extraction = EQE/IQE.",
+   "answer": "τ_r = 25 ns; IQE 0.80; EQE 0.152; PCE 0.16; extraction 0.19"
+  },
+  {
+   "id": "2019-20-3(e)",
+   "label": "19-20 3(e)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "leds",
+   "subtopic": "LED efficiencies",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=44",
+   "text": "If an LED has an internal quantum efficiency of 80% and an external quantum efficiency of 25%, calculate the light extraction efficiency.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "η_EQE = η_IQE × η_EE, so η_EE = η_EQE/η_IQE.",
+   "answer": "η_EE = 0.3125 (31 %)"
+  },
+  {
+   "id": "2019-20-4(a)",
+   "label": "19-20 4(a)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "lasers",
+   "subtopic": "Laser diode principle",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=46",
+   "text": "Discuss the working principle of a laser diode, including the role of energy band transitions, population inversion, and optical feedback in achieving stimulated emission.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "CB electrons recombine with VB holes giving h$\\nu$ ≈ E_g; stimulated emission gives identical photons. Degenerate p+n+ junction forward biased eV > E_g: E_Fn − E_Fp > E_g, inversion layer with gain. Cleaved facets (R ≈ 0.32) form a Fabry-Perot cavity, modes mλ/2n = L. Threshold when gain = loss; above it narrow coherent output.",
+   "draws": [
+    "Diagram: forward-biased degenerate junction with the inversion layer",
+    "Diagram: laser diode Fabry-Perot cavity with cleaved facets"
+   ]
+  },
+  {
+   "id": "2020-21-5(a)",
+   "label": "20-21 5(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "lasers",
+   "subtopic": "Einstein coefficients and rates",
+   "type": "derivation",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=56",
+   "text": "Using appropriate rate equations or theoretical arguments, prove the following statement- \"For stimulated emission to exceed photon absorption, population inversion is necessary and for stimulated emission to dominate over spontaneous emission, a sufficiently large photon concentration must be present\".",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "Rates B12 N1 ρ, A21 N2, B21 N2 ρ; equilibrium with Boltzmann and Planck gives B12 = B21, A21/B21 = 8πh$\\nu$³/c³. R_stim/R_abs = N2/N1 > 1 needs inversion; R_stim/R_spon = (c³/8πh$\\nu$³)ρ needs a large photon density (equilibrium ratio 1/(e$^{h\\nu/kT}$ − 1) ≈ 10$^{-34}$ for visible light), hence the cavity."
+  },
+  {
+   "id": "2019-20-4(b)",
+   "label": "19-20 4(b)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "lasers",
+   "subtopic": "Einstein coefficients and rates",
+   "type": "numerical",
+   "marks": 3.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=49",
+   "text": "The rate of stimulated emission in a laser medium is given by $R_{se} = B_{21}\\rho(\\vartheta)N_2$, where $B_{21}$ is the Einstein coefficient, $\\rho(\\vartheta)$ is the energy density of radiation, and $N_2$ is the number of atoms in the excited state. If $B_{21} = 1.5\\times10^{-10}\\,m^3J^{-1}s^{-1}$, $\\rho(\\vartheta) = 2\\times10^{-3}\\,Jm^{-3}$, and $N_2 = 10^{18}$ atoms, calculate the rate of stimulated emission.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "R_se = B21 ρ N2 (units m$^{-3}$ s$^{-1}$).",
+   "answer": "R_se = 3×10$^{5}$ m$^{-3}$ s$^{-1}$"
+  },
+  {
+   "id": "2019-20-4(c)",
+   "label": "19-20 4(c)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "lasers",
+   "subtopic": "Optical amplifier gain",
+   "type": "numerical",
+   "marks": 2.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=50",
+   "text": "An optical amplifier has a small-signal gain of 20 $dB$. If the input optical power is 1 $\\mu W$, determine the amplified output power.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "G = 10$^{G_{dB}/10}$; P_out = G P_in.",
+   "answer": "G = 100; P_out = 100 µW"
+  },
+  {
+   "id": "2020-21-8(c)",
+   "label": "20-21 TT2 8(c)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "lasers",
+   "subtopic": "Population inversion",
+   "type": "theory",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=85",
+   "text": "Describe how population inversion departs from thermal equilibrium as defined by Boltzmann statistics.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Boltzmann N2/N1 = exp(−(E2 − E1)/kT) < 1 (10$^{-34}$ for 2 eV at 300 K); inversion N2 > N1 would need T < 0, so non-equilibrium; kept by continuous pumping (three/four-level, metastable level), lost when pumping stops.",
+   "draws": [
+    "Diagram: Boltzmann level populations and an inverted pair"
+   ]
+  },
+  {
+   "id": "2019-20-4(d)",
+   "label": "19-20 4(d)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "lasers",
+   "subtopic": "Population inversion",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=50",
+   "text": "A laser system has energy levels $E_1$ and $E_2$ with $N_1 = 5\\times10^{17}$ atoms/$m^3$ in the lower state and $N_2 = 1\\times10^{18}$ atoms/$m^3$ in the excited state. Verify whether population inversion exists.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Inversion if N2 > N1 (N2/N1 > 1); Boltzmann would need T < 0.",
+   "answer": "N2/N1 = 2: inversion exists"
+  },
+  {
+   "id": "2019-20-4(f)",
+   "label": "19-20 4(f)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "lasers",
+   "subtopic": "Population inversion",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=53",
+   "text": "Why population inversion of an atomic system should be in non-equilibrium to make a LASER?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Net gain needs N2 > N1 since B12 = B21; Boltzmann N2/N1 = e$^{-\\Delta E/kT}$ < 1 for all T > 0, inversion would need T < 0, so it is non-equilibrium and needs continuous pumping (optical, discharge, current). Two-level pumping only equalises; three/four-level with metastable upper level.",
+   "draws": [
+    "Diagram: Boltzmann populations and a pumped three-level system"
+   ]
+  },
+  {
+   "id": "2019-20-4(e)",
+   "label": "19-20 4(e)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "lasers",
+   "subtopic": "Threshold gain",
+   "type": "numerical",
+   "marks": 3.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=52",
+   "text": "A laser cavity has a gain coefficient of 0.05 $cm^{-1}$ and mirror reflectivities of 95% and 98%. Calculate the threshold gain coefficient required for laser action in a cavity of length 5 $cm$.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "g_th = α + (1/2L) ln(1/(R1 R2)); no loss given so α = 0; compare with the medium gain; round trip R1R2e$^{2gL}$.",
+   "answer": "g_th = 7.2×10$^{-3}$ cm$^{-1}$; 0.05 > g_th so it lases (0.0572 cm$^{-1}$ if 0.05 is the loss)"
+  },
+  {
+   "id": "2020-21-6(c)",
+   "label": "20-21 6(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "detectors",
+   "subtopic": "Responsivity and quantum efficiency",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=70",
+   "text": "A Si PIN photodiode has an active light receiving area of diameter 0.4 mm. When radiation of wavelength 700 nm (red light) and intensity 0.1 mW cm$^{-2}$ is incident, it generates a photocurrent of 56.6 nA. What is the responsivity and QE of the photodiode at 700 nm?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "A = πD²/4; P_o = I A; R = I_ph/P_o; η = R hc/(eλ).",
+   "answer": "R = 0.45 A/W; η = 0.80"
+  },
+  {
+   "id": "2019-20-5(a)",
+   "label": "19-20 5(a)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "detectors",
+   "subtopic": "Responsivity and quantum efficiency",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=56",
+   "text": "A photodetector in a pulse oximeter detects light intensity variations corresponding to blood oxygen levels. If the detected optical power varies between 100 $\\mu W$ and 200 $\\mu W$, calculate the corresponding range of photocurrents for a detector with responsivity of 0.7 $A/W$.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "I_ph = R P_o for each power.",
+   "answer": "70 µA to 140 µA"
+  },
+  {
+   "id": "2019-20-5(c)",
+   "label": "19-20 5(c)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "detectors",
+   "subtopic": "Responsivity and quantum efficiency",
+   "type": "numerical",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=59",
+   "text": "A photodetector has a responsivity $R = 0.6\\,A/W$ at a wavelength of 850 $nm$. If the incident optical power is 2 $mW$, calculate the photocurrent generated by the detector.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "I_ph = R P_o; check η = R hc/(eλ).",
+   "answer": "I_ph = 1.2 mA; η = 0.88"
+  },
+  {
+   "id": "2019-20-5(e)",
+   "label": "19-20 5(e)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "detectors",
+   "subtopic": "Responsivity and quantum efficiency",
+   "type": "numerical",
+   "marks": 3.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=62",
+   "text": "A LIDAR system uses a photodetector to measure reflected laser pulses. If the received pulse power is 1 $mW$ and the pulse duration is 10 $ns$, calculate the charge collected by the detector with a responsivity of 0.9 $A/W$.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "I_ph = RP during the pulse; Q = I_ph T = RPT.",
+   "answer": "Q = 9 pC"
+  },
+  {
+   "id": "2019-20-5(b)",
+   "label": "19-20 5(b)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "detectors",
+   "subtopic": "Dark current and noise",
+   "type": "numerical",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=57",
+   "text": "A PIN photodiode has a dark current of 2 $nA$. If the photocurrent due to incident lights is 100 $\\mu A$, what is the total output current of the photodiode? Explain the impact of dark current on the sensitivity of the PIN photodiode.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "I = I_ph + I_d; dark current adds shot noise √(2eI_dB), raises NEP, lowers weak-light sensitivity; grows with T, bias, narrow gap.",
+   "answer": "I = 100.002 µA"
+  },
+  {
+   "id": "2019-20-5(d)",
+   "label": "19-20 5(d)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "detectors",
+   "subtopic": "Rise time and bandwidth",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=60",
+   "text": "What do you understand by the rise time of a photodetector? A photodetector has a bandwidth of 100 $MHz$. Estimate the rise time $(t_r)$ of the detector (assume an ideal system).",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "10-90 % rise time t_r = 2.2τ, τ = 1/(2πB), so t_r = 0.35/B.",
+   "answer": "t_r = 3.5 ns",
+   "draws": [
+    "Graph: step response with the 10 % and 90 % points"
+   ]
+  },
+  {
+   "id": "2020-21-4(b)",
+   "label": "20-21 4(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "solar",
+   "subtopic": "Solar cell I-V and fill factor",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=48",
+   "text": "What is fill-factor (FF)? Draw the equivalent circuit and discuss the current-voltage characteristics of a solar cell.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "FF = I_m V_m/(I_sc V_oc), squareness, 0.7-0.85. Equivalent circuit: I_ph source, diode, shunt R_sh, series R_s, load. I-V: dark diode curve shifted down by I_ph, I = −I_ph + I0[exp(eV/ηkT) − 1]; crosses at −I_sc and V_oc; power in the fourth quadrant, maximum at the knee; R_s and R_sh round the knee.",
+   "draws": [
+    "Diagram: solar cell equivalent circuit with I_ph, diode, R_sh, R_s and load",
+    "Graph: dark and illuminated solar cell I-V with I_sc, V_oc, maximum power point and FF"
+   ]
+  },
+  {
+   "id": "2020-21-8(d)",
+   "label": "20-21 TT2 8(d)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "solar",
+   "subtopic": "Solar cell I-V and fill factor",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=86",
+   "text": "Sketch the **I-V characteristics** of a solar cell under illumination and define the following parameters: **short-circuit current (Isc)**, **open-circuit voltage (Voc)**, and **Fill Factor (FF)**. Explain why a Fill Factor closer to unity is a desirable goal in solar cell design.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Illuminated I-V: diode curve shifted by I_ph, flat at I_sc, knee, falls to V_oc. I_sc at V = 0 (= I_ph); V_oc at I = 0 = (ηkT/e) ln(1 + I_sc/I0); FF = I_mV_m/(I_scV_oc). FF near 1 gives the most power P_m = FF I_sc V_oc and efficiency; low FF means high R_s, low R_sh or a poor junction.",
+   "draws": [
+    "Graph: illuminated solar cell I-V with I_sc, V_oc, maximum power point and FF"
+   ]
+  },
+  {
+   "id": "2019-20-6(a)",
+   "label": "19-20 6(a)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "solar",
+   "subtopic": "Solar cell I-V and fill factor",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=63",
+   "text": "What is the open circuit voltage and short circuit current of a solar cell? Discuss the significance of form factor in a solar cell. How can you improve this parameter?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "I_sc = I_ph at V = 0; V_oc = (ηkT/e) ln(I_ph/I0 + 1) at I = 0; FF = I_mV_m/(I_scV_oc): squareness, sets P_m and efficiency, 0.75-0.85 for Si. Improve: lower R_s (contacts, grid), higher R_sh (edge isolation, passivation), lower I0, cooling.",
+   "draws": [
+    "Graph: solar cell I-V and P-V curves with I_sc, V_oc, maximum power point and fill-factor rectangles"
+   ]
+  },
+  {
+   "id": "2019-20-6(b)",
+   "label": "19-20 6(b)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "solar",
+   "subtopic": "Solar cell types",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=66",
+   "text": "How do different types of solar cell (e.g. monocrystalline, polycrystalline, thin-film) compare in terms of efficiency and cost?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Mono-Si: 20-24 %, highest cost per wafer, least area, stable. Poly-Si: 15-20 %, cheaper, more area. Thin film: a-Si 6-10 % (degrades), CdTe 16-19 %, CIGS 14-19 %: cheapest per m², flexible, good in heat and diffuse light, most area.",
+   "compare": [
+    "Monocrystalline vs polycrystalline vs thin film: efficiency and cost per area fall together"
+   ]
+  },
+  {
+   "id": "2019-20-6(c)",
+   "label": "19-20 6(c)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "solar",
+   "subtopic": "Solar energy yield",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=67",
+   "text": "A solar farm has 500 solar panels, each with an efficiency of 20% and an area of $2m^2$. If the average solar radiation is 900 $W/m^2$ and the panels receive sunlight for 5 hours per day, calculate the total energy generated in one day.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "P = N η S A; E = P t.",
+   "answer": "360 W per panel; 180 kW; 900 kWh (3.24 GJ) per day"
+  },
+  {
+   "id": "2019-20-6(d)",
+   "label": "19-20 6(d)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "modulation",
+   "subtopic": "Intensity modulation",
+   "type": "numerical",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=68",
+   "text": "A laser beam with an initial intensity $I_0$ is amplitude modulated by a sinusoidal signal given by $I(t) = I_0(1 + m\\cos(2\\pi f_mt))$ with initial intensity being $I_0 = 10\\,mW$, modulation index $m = 0.5$, modulation frequency $f_m = 1\\,KHz$ and $t$ is the time in seconds. (i) Find the maximum and minimum intensity values of the modulated signal. (ii) Determine the intensity at $t = 0.5\\,ms$. (iii) If this modulated light is transmitted through an optical fiber with a loss of 3 $dB$, what is the new maximum intensity at the output of the fiber?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "I_max,min = I0(1 ± m); I(t) at 2πf_m t = π; 3 dB loss multiplies by 10$^{-0.3}$.",
+   "answer": "15 mW, 5 mW; 5 mW at 0.5 ms; 7.52 mW after 3 dB",
+   "draws": [
+    "Graph: modulated intensity before and after a 3 dB fiber"
+   ]
+  },
+  {
+   "id": "2020-21-1(a)",
+   "label": "20-21 1(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "luminescence",
+   "subtopic": "Photoluminescence and the CRT",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=13",
+   "text": "What is Stokes shift in photoluminescence? How does the \"Cathode Ray Tube (CRT)\" work? What is the role of evaporated aluminum layer in a CRT screen?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Stokes shift: lattice relaxation after absorption loses energy as heat, so h$\\nu$_em < h$\\nu$_abs (KCl:Tl 250/305 nm). CRT: heated cathode, grid (brightness), accelerating and focusing anodes, deflection plates or coils, phosphor screen (cathodoluminescence), evacuated envelope. Aluminium film: reflects backward light (brighter, contrast), conducts the beam charge away, stops ion burn; thin enough for the electrons.",
+   "draws": [
+    "Graph: configuration-coordinate picture and absorption/emission bands showing the Stokes shift",
+    "Diagram: cathode ray tube with gun, deflection plates and aluminised phosphor screen"
+   ]
+  },
+  {
+   "id": "2020-21-1(b)",
+   "label": "20-21 1(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "luminescence",
+   "subtopic": "Electroluminescence",
+   "type": "theory",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=16",
+   "text": "Why the construction of an a.c. electroluminescence device differs from the dc electroluminescence device? Describe the electroluminescence mechanism: (i) involving quantum mechanical tunneling, and (ii) involving an avalanche process.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "a.c. powder: ZnS:Cu grains in insulating binder, no conducting path, light in bursts each half cycle, hundreds of V r.m.s., about 40 cd/m², 1 %. d.c. powder: Cu_xS-coated ZnS:Cu,Mn grains packed to touch, formed Cu-depleted high-field layer at the anode, about 100 V, 300 cd/m², 0.1 %. Tunnelling: tilted bands, acceptor electron tunnels into the CB, CB electron falls into the empty acceptor and emits. Avalanche: hot electron impact-excites a VB electron, hole empties an acceptor, CB electron falls in and emits.",
+   "draws": [
+    "Diagram: a.c. and d.c. powder electroluminescent device layers",
+    "Diagram: tunnelling and avalanche mechanisms on tilted bands"
+   ],
+   "compare": [
+    "a.c. vs d.c. powder EL device: insulating binder vs conducting coated grains, bursts vs steady light"
+   ]
+  },
+  {
+   "id": "2020-21-1(c)",
+   "label": "20-21 1(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "luminescence",
+   "subtopic": "Injection electroluminescence and the LED",
+   "type": "theory",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=21",
+   "text": "Explain how injection electroluminescence leads to spontaneous emissions in semiconductor materials. Also, describe how this mechanism is utilized in the formation and operation of a PN junction light-emitting diode (LED).",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Forward bias lowers the barrier to e(V0 − V), injecting minority carriers, Δn(x) = Δn(0)e$^{-x/Le}$; radiative recombination in a direct gap gives h$\\nu$ ≈ E_g at random times and directions (spontaneous). LED: n+ and thin p layer epitaxial on a substrate, recombination in p near the surface, small top contact; λ = hc/E_g, power $\\propto$ current.",
+   "draws": [
+    "Diagram: pn junction bands without bias and under forward bias with injection and recombination"
+   ]
+  },
+  {
+   "id": "2020-21-2(b)",
+   "label": "20-21 2(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "leds",
+   "subtopic": "LED materials",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=26",
+   "text": "Compare the materials used for *Visible* LEDs versus *Infrared* LEDs. Provide at least one example of a material system for each.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Visible: E_g 1.8-3.1 eV: GaAsP, GaP:N, AlGaInP (red-yellow), InGaN/GaN (blue-green) on GaAs, GaP, sapphire, SiC. Infrared: E_g 0.75-1.6 eV, all direct: GaAs (870 nm), AlGaAs (820-850 nm), InGaAsP/InP (1.3, 1.55 µm), InGaAs. Lattice matching, alloys tune E_g.",
+   "compare": [
+    "Visible vs infrared LED materials: wide vs narrow gap, displays vs fiber links"
+   ]
+  },
+  {
+   "id": "2020-21-2(d)",
+   "label": "20-21 2(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "leds",
+   "subtopic": "SLED and ELED",
+   "type": "theory",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=30",
+   "text": "Describe the structural features of a *Surface Emitting LED* (SLED) versus an *Edge Emitting LED* (ELED).",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "SLED: emits through a face parallel to the active layer, small round contact, no guiding, Burrus etched well with epoxy, Lambertian 120°. ELED: emits from an edge, stripe contact, active layer is the core of a dielectric waveguide, beam 30° × 120°, higher radiance, narrower spectrum.",
+   "draws": [
+    "Diagram: surface-emitting (Burrus) and edge-emitting LED structures"
+   ],
+   "compare": [
+    "Surface-emitting vs edge-emitting LED: face vs edge, round vs stripe contact, wide vs narrow beam"
+   ]
+  },
+  {
+   "id": "2020-21-7(d)",
+   "label": "20-21 TT1 7(d)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "leds",
+   "subtopic": "SLED and ELED",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=80",
+   "text": "What is the role of \"dielectric waveguide\" in ELED and how is it formed?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "ELED waveguide confines light to the active region and guides it to the edge: small bright directional beam, good fiber coupling, narrower spectrum. Formed by a DH: InGaAs active (0.83 eV) between InGaAsP confining layers (1 eV, higher n) clad by InP (1.35 eV, lower n), TIR at the boundaries, stripe contact.",
+   "draws": [
+    "Diagram: stripe-contact DH ELED layers and refractive-index profile"
+   ]
+  },
+  {
+   "id": "2020-21-2(e)",
+   "label": "20-21 2(e)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "leds",
+   "subtopic": "LED to fiber coupling",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=32",
+   "text": "Discuss the challenges associated with coupling an LED to an *Optical Fiber*. How does the *Numerical Aperture* (NA) of the fiber affect the coupling efficiency?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Challenges: wide Lambertian beam vs narrow acceptance cone, emitting area larger than the core, Fresnel losses, alignment, low radiance. NA = sin θ_a = √(n1² − n2²); Lambertian coupling η_c = NA² (4 % for NA 0.2); larger NA couples more (but more modal dispersion).",
+   "draws": [
+    "Diagram: LED butted to a fiber with the acceptance cone"
+   ]
+  },
+  {
+   "id": "2020-21-7(c)",
+   "label": "20-21 TT1 7(c)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "leds",
+   "subtopic": "LED to fiber coupling",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=77",
+   "text": "What is a \"Burrus-type\" structure? Show the coupling of light from SLED into optical fibers. Why are epoxy resin and microlens used in these types of coupling?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Burrus type: SLED with a well etched through the substrate near the active region, fiber bonded inside with epoxy. Epoxy bonds and index-matches (less Fresnel loss, wider escape cone). High-index microlens (n 1.9-2) converges the wide cone into the acceptance angle.",
+   "draws": [
+    "Diagram: Burrus-type well coupling and microlens coupling of a SLED to a fiber"
+   ]
+  },
+  {
+   "id": "2020-21-3(a)",
+   "label": "20-21 3(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "lasers",
+   "subtopic": "Heterostructure laser",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=35",
+   "text": "Explain the advantages of **Heterojunction Lasers** over Homojunction lasers. How do they provide both *Optical* and *Electrical* confinement?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "DH (N-AlGaAs/p-GaAs/P-AlGaAs): threshold about 5-10 A/mm² vs 500 for homojunction, CW at room temperature, higher efficiency, transparent claddings. Electrical confinement: ΔE_c and ΔE_v trap carriers in the 0.1-0.2 µm active layer. Optical confinement: higher index (3.6 vs 3.4) forms a waveguide.",
+   "draws": [
+    "Diagram: DH laser layers, band diagram, refractive index and optical field"
+   ],
+   "compare": [
+    "Heterojunction vs homojunction laser: confined vs spread carriers and light, low vs high threshold"
+   ]
+  },
+  {
+   "id": "2020-21-3(b)",
+   "label": "20-21 3(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "lasers",
+   "subtopic": "Stimulated emission and population inversion",
+   "type": "theory",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=39",
+   "text": "Distinguish between **Spontaneous Emission** and **Stimulated Emission**. Why is stimulated emission essential for laser operation? Define **Population Inversion**. Why is it a non-equilibrium state, and how is it achieved in a semiconductor laser?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Spontaneous: random, A21 N2, incoherent. Stimulated: photon-triggered, identical photon, B21 N2 ρ, coherent gain; essential for amplification. Inversion N2 > N1 so stimulated exceeds absorption; Boltzmann gives N2/N1 < 1 at any T > 0, so non-equilibrium, needs pumping. Semiconductor: large forward current into a degenerate or DH junction, E_Fn − E_Fp = eV > h$\\nu$ > E_g.",
+   "draws": [
+    "Diagram: absorption, spontaneous and stimulated emission between two levels"
+   ],
+   "compare": [
+    "Spontaneous vs stimulated emission: random vs identical photons, noise vs gain"
+   ]
+  },
+  {
+   "id": "2020-21-8(a)",
+   "label": "20-21 TT2 8(a)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "lasers",
+   "subtopic": "Stimulated emission and population inversion",
+   "type": "theory",
+   "marks": 1.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=83",
+   "text": "Define **stimulated emission**",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "An incoming photon h$\\nu$ = E2 − E1 makes an excited electron drop, emitting an identical photon (frequency, direction, phase, polarization); rate B21 N2 ρ."
+  },
+  {
+   "id": "2020-21-8(b)",
+   "label": "20-21 TT2 8(b)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "lasers",
+   "subtopic": "Stimulated emission and population inversion",
+   "type": "theory",
+   "marks": 3.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=83",
+   "text": "and explain why **population inversion** is a necessary condition for laser action.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Photons gained by stimulated emission $\\propto$ N2, lost by absorption $\\propto$ N1, B12 = B21; gain only if N2 > N1; otherwise the medium absorbs; gain must also exceed losses for lasing."
+  },
+  {
+   "id": "2020-21-4(a)",
+   "label": "20-21 4(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "solar",
+   "subtopic": "Solar spectrum and carrier collection",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=45",
+   "text": "What is solar constant or air-mass zero (AM0)? How does the minority carrier diffusion length influence the performance of a photovoltaic device?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Solar constant: power per unit area just outside the atmosphere facing the Sun, about 1.353 kW/m²; AM0 spectrum (m = sec θ = 0 air path); AM1.5 1000 W/m² at the ground. Only pairs in W or within L = √(Dτ) of it are collected (L_h + W + L_e); long L raises I_sc and V_oc, short L (defects) lowers them; base on the long-L side, thin top layer.",
+   "draws": [
+    "Diagram: air-mass paths and AM0/AM1.5 spectra",
+    "Diagram: collection volume L_h + W + L_e in a pn solar cell"
+   ]
+  },
+  {
+   "id": "2020-21-4(c)",
+   "label": "20-21 4(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "solar",
+   "subtopic": "Effect of light intensity",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=51",
+   "text": "A solar cell under an illumination of 500 W m$^{-2}$ has a short circuit current of 14.1 mA and open-circuit voltage of 0.385 V. What is the short-circuit current and open-circuit voltage when the light intensity is doubled?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "I_sc $\\propto$ intensity; V_oc2 = V_oc1 + (ηkT/e) ln(I_sc2/I_sc1), η = 1, 300 K.",
+   "answer": "I_sc = 28.2 mA; V_oc = 0.403 V"
+  },
+  {
+   "id": "2020-21-4(d)",
+   "label": "20-21 4(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "detectors",
+   "subtopic": "Photodiode and APD structure",
+   "type": "theory",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=52",
+   "text": "Sketch the schematic diagram of a PN photodiode and an avalanche photodiode (APD). Sketch and illustrate the net space charge density and electric field profiles within the depletion region for each device.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "p+n photodiode: depletion mostly in n; ρ_net thin −eN_a and wide +eN_d; field triangular, peak at the junction. Reach-through APD n+pπp+: ρ_net thin +, moderate − in p, tiny − in π, thin − in p+; field peaks at n+p, falls steeply across p (multiplication), nearly flat across π (absorption, drift).",
+   "draws": [
+    "Diagram: pn photodiode and reach-through APD structures with net space charge and field profiles"
+   ],
+   "compare": [
+    "pn photodiode vs APD: no gain, triangular field vs avalanche gain, separate absorption and multiplication regions"
+   ]
+  },
+  {
+   "id": "2020-21-4(e)",
+   "label": "20-21 4(e)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "detectors",
+   "subtopic": "Photodiode biasing",
+   "type": "theory",
+   "marks": 2.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=54",
+   "text": "Explain why photodiode are *[sic: should be photodiodes are]* typically operated under reverse-bias conditions.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Reverse bias: photocurrent $\\propto$ power over a tiny dark current, wider depletion (more absorption in the field, higher responsivity), stronger field and lower capacitance (faster), avalanche gain in APDs."
+  },
+  {
+   "id": "2020-21-5(b)",
+   "label": "20-21 5(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "lasers",
+   "subtopic": "He-Ne laser",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=58",
+   "text": "Analyze the mechanism of population inversion and laser action in a helium-neon (He-Ne) laser using suitable energy level diagrams. Explain why the neon atom does not decay directly from the $\\mathrm{2p^5\\,3s^1}$ level to the ground state via photon emission.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Discharge electrons excite He to metastable 1s¹2s¹ (20.61 eV); resonant collision transfers energy to Ne 2p$^5$5s¹ (20.66 eV); inversion over 2p$^5$3p¹ (18.70 eV); lasing 632.8 nm; 3p decays fast to 3s; Ne 3s metastable because the return to $\\mathrm{2p^6}$ needs a spin flip that a photon cannot cause; only wall collisions empty it (narrow tube).",
+   "draws": [
+    "Diagram: He-Ne energy levels with pumping, transfer, lasing and decay"
+   ]
+  },
+  {
+   "id": "2020-21-5(c)",
+   "label": "20-21 5(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "lasers",
+   "subtopic": "Quantum well",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=61",
+   "text": "Consider a GaAs quantum well. Effective mass of a conduction electron in GaAs is 0.07$m_e$, where $m_e$ is the electron mass in vacuum. Calculate the first two electron energy levels for a quantum well of thickness 10 nm. What is the hole energy, below $E_v$ of GaAs, if the effective mass of the hole is 0.50$m_e$?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Infinite well ε_n = h²n²/(8m*d²); electrons m* = 0.07 m_e; holes 0.50 m_e (scale by mass ratio); n² for the second level.",
+   "answer": "ε1 = 0.054 eV, ε2 = 0.215 eV above E_c; hole 0.0075 eV below E_v"
+  },
+  {
+   "id": "2020-21-5(d)",
+   "label": "20-21 5(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "detectors",
+   "subtopic": "APD responsivity",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=63",
+   "text": "In *[sic: should be An]* InGaAs avalanche photodiode (APD) has a QE of 60% at 1.55 µm in the absence of multiplication. It is biased to operate with a multiplication of 12. Calculate the photocurrent if the incident optical power is 20 nW. What is the responsivity when the multiplication is 12?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "R = η eλ/(hc); I_pho = R P_o; I_ph = M I_pho; R_APD = M R.",
+   "answer": "R = 0.75 A/W; I_ph = 180 nA; R_APD = 9.0 A/W"
+  },
+  {
+   "id": "2020-21-6(a)",
+   "label": "20-21 6(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "polarization",
+   "subtopic": "Polarization states",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=66",
+   "text": "A polarized light wave at any instant is presented by the superposition of two orthogonal electric field components $E_x = E_{xo}Cos(\\omega t - kz)$ and $E_y = E_{yo}Cos(\\omega t - kz + \\phi)$. Sketch the resulting polarization states using free-hand diagrams and identify the type of polarization (linear, circular, or elliptical) for the following values of ($E_{xo}$, $E_{yo}$, $\\phi$): (i) $(0, 1, 0)$ (ii) $(1, 1, 0)$ (iii) $(1, 1, \\pi/2)$ (iv) $(1, 1, -\\pi/2)$ (v) $(1, 2, 0)$ (vi) $(1, 2, \\pi/4)$ (vii) $(1, 2, \\pi/2)$",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Ellipse (Ex/Exo)² + (Ey/Eyo)² − 2(ExEy/ExoEyo)cos φ = sin²φ; φ = 0 linear, equal amplitudes with φ = ±π/2 circular; 0 < φ < π clockwise facing the wave (right). (0,1,0) linear y; (1,1,0) linear 45°; (1,1,π/2) right circular; (1,1,−π/2) left circular; (1,2,0) linear 63.4°; (1,2,π/4) right elliptical tilted 68.3°; (1,2,π/2) right elliptical on the axes.",
+   "draws": [
+    "Diagram: seven polarization states traced by the field vector"
+   ]
+  },
+  {
+   "id": "2020-21-6(b)",
+   "label": "20-21 6(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "polarization",
+   "subtopic": "Malus law and electro-optic effects",
+   "type": "theory",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=68",
+   "text": "State Malus's law and explain its significance in the analysis of polarized light. Describe the Kerr effect and the Pockels effect in the context of electro-optic effects, highlighting their physical mechanisms and key differences.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Malus: I = I(0) cos²θ; identifies and measures polarization, attenuators, converts polarization modulation to intensity. Pockels Δn = a1E (½n³rE), only non-centrosymmetric crystals, sign follows E; Kerr Δn = λKE², all materials, weaker. Field distorts electron clouds and lattice, inducing birefringence, phase Δφ = (2π/λ)ΔnL.",
+   "compare": [
+    "Pockels vs Kerr effect: linear vs quadratic in E, crystals without inversion symmetry vs all materials"
+   ]
+  },
+  {
+   "id": "2020-21-6(d)",
+   "label": "20-21 6(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "modulation",
+   "subtopic": "Pockels phase modulator",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=71",
+   "text": "What should be the aspect ratio (d/L) for a transverse LiNbO$_3$ phase modulator that will operate at a free-space wavelength of 0.5 µm and will provide a phase shift of $\\pi$ (half wavelength) between the two field components propagating through the crystal for an applied voltage of 24 V? (Use Table 1)",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Transverse LiNbO3: Δφ = (2π/λ) n_o³ r22 (L/d) V = π, so d/L = 2 n_o³ r22 V/λ (Table 1: n_o = 2.272, r22 = 3.4 pm/V).",
+   "answer": "d/L = 3.83×10$^{-3}$"
+  },
+  {
+   "id": "2020-21-7(a)",
+   "label": "20-21 TT1 7(a)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "leds",
+   "subtopic": "LED structures",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=74",
+   "text": "Show the structure of (i) a planar surface-emitting homojunction green GaP:N LED (pn junction) (ii) AlGaInP heterostructure LED (iii) III-Nitride based MQW LED for emission from the UV to green.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "GaP:N homojunction: n+ GaP substrate, n+ GaP:N, thin p GaP:N, small top contact, segmented back contact. AlGaInP: n-GaAs, n-AlInP, AlGaInP active, p-AlInP, p-GaP window. III-nitride: sapphire, GaN buffer, n-GaN (contact on a step), InGaN/GaN MQWs, p-AlGaN, p-GaN.",
+   "draws": [
+    "Diagram: GaP:N homojunction, AlGaInP heterostructure and InGaN MQW LED layer stacks"
+   ]
+  },
+  {
+   "id": "2020-21-7(b)",
+   "label": "20-21 TT1 7(b)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "leds",
+   "subtopic": "Heterostructure LED",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=76",
+   "text": "What are the drawbacks of pn junction LED? How to achieve exponentially high efficiency for LED?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "pn LED drawbacks: narrow p side, surface recombination; recombination over a large volume, reabsorption; low carrier density and efficiency; no light guiding. High efficiency: double heterostructures or MQWs (carrier confinement by ΔE_c, ΔE_v, transparent wide-gap layers, index guiding), lattice matching, transparent substrates, current spreading, shaped surfaces.",
+   "draws": [
+    "Diagram: homojunction and double-heterostructure band diagrams under forward bias"
+   ],
+   "compare": [
+    "Homojunction vs double-heterostructure LED: spread vs confined recombination"
+   ]
+  },
+  {
+   "id": "2020-21-8(e)",
+   "label": "20-21 TT2 8(e)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "solar",
+   "subtopic": "Personal essay",
+   "type": "theory",
+   "marks": 2.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=88",
+   "text": "As this is your last final exam of your undergraduate life, I am going to surprise you with this question! Remember! We, all in our school, wrote \"My Future Plan\" as becoming a doctor or engineer and then come back to our village to help the people. So, on the verge of completing your engineering degree, does your future plan still remain same? Explain why or why not.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Personal question (model answer): state yes, no or partly with reasons; for example the aim of helping the village remains but as an engineer-entrepreneur bringing solar power and local jobs."
+  },
+  {
+   "id": "2020-21-8(f)",
+   "label": "20-21 TT2 8(f)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "solar",
+   "subtopic": "Personal essay",
+   "type": "theory",
+   "marks": 3.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=88",
+   "text": "Also write a paragraph on \"My Future Plan: Establishing a Solar Cell business in my village\" withing *[sic: should be within]* 50 words.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Personal paragraph within 50 words (model answer): a village solar business selling and installing panels, batteries and solar pumps on monthly payments, training local youths, giving cheap clean electricity and jobs."
+  }
+ ],
+ "formulas": [
+  {
+   "topic": "waveoptics",
+   "subtopic": "Single-slit diffraction",
+   "title": "**Single-slit minima**",
+   "eq": "$a\\sin\\theta_m = m\\lambda$, $\\;m = \\pm1, \\pm2, \\dots$",
+   "used": [
+    {
+     "label": "19-20 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=23"
+    }
+   ]
+  },
+  {
+   "topic": "waveoptics",
+   "subtopic": "Single-slit diffraction",
+   "title": "Single-slit intensity",
+   "eq": "$I(\\theta) = I_0\\left[\\dfrac{\\sin\\beta}{\\beta}\\right]^2$, $\\;\\beta = \\dfrac{\\pi a\\sin\\theta}{\\lambda}$",
+   "used": [
+    {
+     "label": "19-20 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=23"
+    }
+   ]
+  },
+  {
+   "topic": "waveoptics",
+   "subtopic": "Single-slit diffraction",
+   "title": "**Slit width from the screen**",
+   "eq": "$a = \\dfrac{\\lambda D}{y_1}$",
+   "used": [
+    {
+     "label": "19-20 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=26"
+    }
+   ]
+  },
+  {
+   "topic": "waveoptics",
+   "subtopic": "Anti-reflection coating",
+   "title": "Normal-incidence reflectance",
+   "eq": "$R = \\left(\\dfrac{n_1 - n_2}{n_1 + n_2}\\right)^2$",
+   "used": [
+    {
+     "label": "19-20 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=27"
+    }
+   ]
+  },
+  {
+   "topic": "waveoptics",
+   "subtopic": "Anti-reflection coating",
+   "title": "**Anti-reflection coating**",
+   "eq": "$d = \\dfrac{\\lambda}{4n_c}$ (and odd multiples), $\\;n_c = \\sqrt{n_1n_2}$ for zero reflection",
+   "used": [
+    {
+     "label": "19-20 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=27"
+    }
+   ]
+  },
+  {
+   "topic": "waveoptics",
+   "subtopic": "Thin-film interference",
+   "title": "**Thin film in air: strong reflection**",
+   "eq": "$2nt = \\left(m + \\tfrac12\\right)\\lambda$, $\\;\\lambda = \\dfrac{4nt}{2m + 1}$",
+   "used": [
+    {
+     "label": "19-20 2(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=32"
+    }
+   ]
+  },
+  {
+   "topic": "waveoptics",
+   "subtopic": "Thin-film interference",
+   "title": "Thin film in air: weak reflection",
+   "eq": "$2nt = m\\lambda$",
+   "used": [
+    {
+     "label": "19-20 2(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=32"
+    }
+   ]
+  },
+  {
+   "topic": "polarization",
+   "subtopic": "Fresnel reflection and degree of polarization",
+   "title": "Snell's law",
+   "eq": "$n_1\\sin\\theta_i = n_2\\sin\\theta_t$",
+   "used": [
+    {
+     "label": "19-20 2(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=30"
+    }
+   ]
+  },
+  {
+   "topic": "polarization",
+   "subtopic": "Fresnel reflection and degree of polarization",
+   "title": "**Fresnel coefficient, $s$**",
+   "eq": "$r_s = \\dfrac{n_1\\cos\\theta_i - n_2\\cos\\theta_t}{n_1\\cos\\theta_i + n_2\\cos\\theta_t}$",
+   "used": [
+    {
+     "label": "19-20 2(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=30"
+    }
+   ]
+  },
+  {
+   "topic": "polarization",
+   "subtopic": "Fresnel reflection and degree of polarization",
+   "title": "**Fresnel coefficient, $p$**",
+   "eq": "$r_p = \\dfrac{n_2\\cos\\theta_i - n_1\\cos\\theta_t}{n_2\\cos\\theta_i + n_1\\cos\\theta_t}$",
+   "used": [
+    {
+     "label": "19-20 2(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=30"
+    }
+   ]
+  },
+  {
+   "topic": "polarization",
+   "subtopic": "Fresnel reflection and degree of polarization",
+   "title": "Reflectances",
+   "eq": "$R_s = r_s^2$, $\\;R_p = r_p^2$",
+   "used": [
+    {
+     "label": "19-20 2(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=30"
+    }
+   ]
+  },
+  {
+   "topic": "polarization",
+   "subtopic": "Fresnel reflection and degree of polarization",
+   "title": "**Degree of polarization**",
+   "eq": "$P = \\dfrac{I_{max} - I_{min}}{I_{max} + I_{min}} = \\dfrac{R_s - R_p}{R_s + R_p}$",
+   "used": [
+    {
+     "label": "19-20 2(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=30"
+    }
+   ]
+  },
+  {
+   "topic": "polarization",
+   "subtopic": "Methods of polarization",
+   "title": "**Brewster's angle**",
+   "eq": "$\\tan\\theta_B = \\dfrac{n_2}{n_1}$",
+   "used": [
+    {
+     "label": "19-20 2(f)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=33"
+    }
+   ]
+  },
+  {
+   "topic": "polarization",
+   "subtopic": "Polarization states",
+   "title": "**Field components**",
+   "eq": "$E_x = E_{xo}\\cos(\\omega t - kz)$, $\\;E_y = E_{yo}\\cos(\\omega t - kz + \\phi)$",
+   "used": [
+    {
+     "label": "20-21 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=66"
+    }
+   ]
+  },
+  {
+   "topic": "polarization",
+   "subtopic": "Polarization states",
+   "title": "**Polarization ellipse**",
+   "eq": "$\\left(\\dfrac{E_x}{E_{xo}}\\right)^2 + \\left(\\dfrac{E_y}{E_{yo}}\\right)^2 - 2\\dfrac{E_xE_y}{E_{xo}E_{yo}}\\cos\\phi = \\sin^2\\phi$",
+   "used": [
+    {
+     "label": "20-21 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=66"
+    }
+   ]
+  },
+  {
+   "topic": "polarization",
+   "subtopic": "Polarization states",
+   "title": "Tilt of the major axis",
+   "eq": "$\\tan2\\alpha = \\dfrac{2E_{xo}E_{yo}\\cos\\phi}{E_{xo}^2 - E_{yo}^2}$",
+   "used": [
+    {
+     "label": "20-21 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=66"
+    }
+   ]
+  },
+  {
+   "topic": "polarization",
+   "subtopic": "Malus law and electro-optic effects",
+   "title": "**Malus's law**",
+   "eq": "$I(\\theta) = I(0)\\cos^2\\theta$",
+   "used": [
+    {
+     "label": "20-21 6(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=68"
+    }
+   ]
+  },
+  {
+   "topic": "polarization",
+   "subtopic": "Malus law and electro-optic effects",
+   "title": "**Pockels effect**",
+   "eq": "$\\Delta n = a_1E = \\tfrac12 n^3rE$",
+   "used": [
+    {
+     "label": "20-21 6(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=68"
+    }
+   ]
+  },
+  {
+   "topic": "polarization",
+   "subtopic": "Malus law and electro-optic effects",
+   "title": "**Kerr effect**",
+   "eq": "$\\Delta n = \\lambda KE^2$",
+   "used": [
+    {
+     "label": "20-21 6(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=68"
+    }
+   ]
+  },
+  {
+   "topic": "semiconductors",
+   "subtopic": "Radiative recombination rate",
+   "title": "**Radiative recombination rate**",
+   "eq": "$R_{rad} = B\\,n\\,p$",
+   "used": [
+    {
+     "label": "19-20 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=18"
+    }
+   ]
+  },
+  {
+   "topic": "semiconductors",
+   "subtopic": "Radiative recombination rate",
+   "title": "Radiative lifetime",
+   "eq": "$\\tau_r = \\dfrac{1}{B\\,p}$",
+   "used": [
+    {
+     "label": "19-20 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=18"
+    }
+   ]
+  },
+  {
+   "topic": "semiconductors",
+   "subtopic": "Radiative and non-radiative recombination",
+   "title": "**Internal quantum efficiency**",
+   "eq": "$\\eta_{IQE} = \\dfrac{\\tau_r^{-1}}{\\tau_r^{-1} + \\tau_{nr}^{-1}} = \\dfrac{\\tau_{nr}}{\\tau_r + \\tau_{nr}}$",
+   "used": [
+    {
+     "label": "19-20 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=15"
+    }
+   ]
+  },
+  {
+   "topic": "semiconductors",
+   "subtopic": "Generation rate",
+   "title": "Absorption of light",
+   "eq": "$I(x) = I_{opt}\\,e^{-\\alpha x}$",
+   "used": [
+    {
+     "label": "19-20 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=19"
+    }
+   ]
+  },
+  {
+   "topic": "semiconductors",
+   "subtopic": "Generation rate",
+   "title": "**Generation rate**",
+   "eq": "$G = \\dfrac{\\alpha\\,I_{opt}}{h\\nu}$",
+   "used": [
+    {
+     "label": "19-20 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=19"
+    }
+   ]
+  },
+  {
+   "topic": "semiconductors",
+   "subtopic": "Direct and indirect bandgap",
+   "title": "**Phonon-assisted absorption**",
+   "eq": "$h\\nu = E_g \\mp \\hbar\\Omega$, $\\;\\hbar K_{phonon} = \\hbar k_c$",
+   "used": [
+    {
+     "label": "20-21 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=24"
+    }
+   ]
+  },
+  {
+   "topic": "semiconductors",
+   "subtopic": "Direct and indirect bandgap",
+   "title": "Absorption of light",
+   "eq": "$I(x) = I_0\\,e^{-\\alpha x}$",
+   "used": [
+    {
+     "label": "20-21 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=24"
+    }
+   ]
+  },
+  {
+   "topic": "luminescence",
+   "subtopic": "Photoluminescence and the CRT",
+   "title": "**Stokes shift**",
+   "eq": "$\\Delta E = h\\nu_{abs} - h\\nu_{em} > 0$, $\\;\\lambda_{em} > \\lambda_{abs}$",
+   "used": [
+    {
+     "label": "20-21 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=13"
+    }
+   ]
+  },
+  {
+   "topic": "luminescence",
+   "subtopic": "Electroluminescence",
+   "title": "a.c. electroluminescence",
+   "eq": "$P = P_0(f)\\exp\\left[-\\left(\\dfrac{V_1}{V_0}\\right)^{1/2}\\right]$",
+   "used": [
+    {
+     "label": "20-21 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=16"
+    }
+   ]
+  },
+  {
+   "topic": "luminescence",
+   "subtopic": "Injection electroluminescence and the LED",
+   "title": "**Injected minority carriers**",
+   "eq": "$\\Delta n(x) = \\Delta n(0)\\exp\\left(-\\dfrac{x}{L_e}\\right)$",
+   "used": [
+    {
+     "label": "20-21 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=21"
+    }
+   ]
+  },
+  {
+   "topic": "leds",
+   "subtopic": "Emission wavelength and colour",
+   "title": "**Photon energy and bandgap**",
+   "eq": "$\\lambda = \\dfrac{hc}{E_g}$, $\\;\\lambda\\,[\\text{nm}] \\approx \\dfrac{1240}{E_g\\,[\\text{eV}]}$",
+   "used": [
+    {
+     "label": "19-20 3(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=37"
+    }
+   ]
+  },
+  {
+   "topic": "leds",
+   "subtopic": "LED efficiencies",
+   "title": "**External quantum efficiency**",
+   "eq": "$\\eta_{EQE} = \\dfrac{P_o/h\\nu}{I/e}$",
+   "used": [
+    {
+     "label": "19-20 3(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=44"
+    }
+   ]
+  },
+  {
+   "topic": "leds",
+   "subtopic": "LED efficiencies",
+   "title": "**Efficiency chain**",
+   "eq": "$\\eta_{EQE} = \\eta_{IQE}\\,\\eta_{EE}$",
+   "used": [
+    {
+     "label": "19-20 3(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=44"
+    }
+   ]
+  },
+  {
+   "topic": "leds",
+   "subtopic": "LED efficiencies",
+   "title": "Critical angle",
+   "eq": "$\\theta_c = \\sin^{-1}\\dfrac{n_2}{n_1}$",
+   "used": [
+    {
+     "label": "20-21 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=28"
+    },
+    {
+     "label": "19-20 3(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=44"
+    }
+   ]
+  },
+  {
+   "topic": "leds",
+   "subtopic": "LED materials",
+   "title": "**Emission wavelength**",
+   "eq": "$\\lambda \\approx \\dfrac{hc}{E_g} = \\dfrac{1.24}{E_g\\,[\\text{eV}]}\\ \\mu\\text{m}$",
+   "used": [
+    {
+     "label": "20-21 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=26"
+    }
+   ]
+  },
+  {
+   "topic": "leds",
+   "subtopic": "LED efficiencies",
+   "title": "**Radiative lifetime**",
+   "eq": "$\\tau_r = \\dfrac{1}{BN_a}$",
+   "used": [
+    {
+     "label": "20-21 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=42"
+    }
+   ]
+  },
+  {
+   "topic": "leds",
+   "subtopic": "LED efficiencies",
+   "title": "**Internal quantum efficiency**",
+   "eq": "$\\eta_{IQE} = \\dfrac{1/\\tau_r}{1/\\tau_r + 1/\\tau_{nr}} = \\dfrac{\\tau_{nr}}{\\tau_r + \\tau_{nr}}$",
+   "used": [
+    {
+     "label": "20-21 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=42"
+    }
+   ]
+  },
+  {
+   "topic": "leds",
+   "subtopic": "LED efficiencies",
+   "title": "Photon energy",
+   "eq": "$h\\nu = \\dfrac{hc}{\\lambda}$",
+   "used": [
+    {
+     "label": "20-21 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=42"
+    }
+   ]
+  },
+  {
+   "topic": "leds",
+   "subtopic": "LED efficiencies",
+   "title": "**External quantum efficiency**",
+   "eq": "$\\eta_{EQE} = \\dfrac{P_o/h\\nu}{I/e} = \\eta_{IQE}\\,\\eta_{extraction}$",
+   "used": [
+    {
+     "label": "20-21 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=42"
+    }
+   ]
+  },
+  {
+   "topic": "leds",
+   "subtopic": "LED efficiencies",
+   "title": "**Power conversion efficiency**",
+   "eq": "$\\eta_{PCE} = \\dfrac{P_o}{IV}$",
+   "used": [
+    {
+     "label": "20-21 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=42"
+    }
+   ]
+  },
+  {
+   "topic": "leds",
+   "subtopic": "LED efficiencies",
+   "title": "Extraction ratio",
+   "eq": "$\\eta_{extraction} = \\dfrac{\\eta_{EQE}}{\\eta_{IQE}}$",
+   "used": [
+    {
+     "label": "20-21 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=42"
+    }
+   ]
+  },
+  {
+   "topic": "leds",
+   "subtopic": "LED efficiencies",
+   "title": "Fresnel reflectance (normal incidence)",
+   "eq": "$R = \\left(\\dfrac{n_1 - n_2}{n_1 + n_2}\\right)^2$",
+   "used": [
+    {
+     "label": "20-21 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=28"
+    }
+   ]
+  },
+  {
+   "topic": "leds",
+   "subtopic": "LED to fiber coupling",
+   "title": "**Numerical aperture**",
+   "eq": "$NA = \\sin\\theta_a = \\sqrt{n_1^2 - n_2^2}$",
+   "used": [
+    {
+     "label": "20-21 2(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=32"
+    }
+   ]
+  },
+  {
+   "topic": "leds",
+   "subtopic": "LED to fiber coupling",
+   "title": "**Coupling of a Lambertian LED**",
+   "eq": "$\\eta_c = NA^2$ (emitter smaller than the core)",
+   "used": [
+    {
+     "label": "20-21 2(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=32"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Einstein coefficients and rates",
+   "title": "**Stimulated emission rate**",
+   "eq": "$R_{se} = B_{21}\\,\\rho(\\nu)\\,N_2$",
+   "used": [
+    {
+     "label": "19-20 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=49"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Population inversion",
+   "title": "Absorption and spontaneous rates",
+   "eq": "$R_{12} = B_{12}\\rho(\\nu)N_1$, $\\;R_{sp} = A_{21}N_2$, $\\;B_{12} = B_{21}$",
+   "used": [
+    {
+     "label": "19-20 4(f)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=53"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Population inversion",
+   "title": "**Boltzmann distribution**",
+   "eq": "$\\dfrac{N_2}{N_1} = \\exp\\left(-\\dfrac{E_2 - E_1}{kT}\\right)$",
+   "used": [
+    {
+     "label": "20-21 8(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=85"
+    },
+    {
+     "label": "19-20 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=50"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Population inversion",
+   "title": "**Population inversion**",
+   "eq": "$N_2 > N_1$ (needs pumping; would need $T < 0$)",
+   "used": [
+    {
+     "label": "19-20 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=50"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Laser diode principle",
+   "title": "Inversion in a semiconductor",
+   "eq": "$E_{Fn} - E_{Fp} = eV > E_g$",
+   "used": [
+    {
+     "label": "19-20 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=46"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Optical amplifier gain",
+   "title": "**Amplifier gain in dB**",
+   "eq": "$G_{dB} = 10\\log_{10}\\dfrac{P_{out}}{P_{in}}$, $\\;P_{out} = P_{in}\\,10^{G_{dB}/10}$",
+   "used": [
+    {
+     "label": "19-20 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=50"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Threshold gain",
+   "title": "Round-trip gain",
+   "eq": "$G_{rt} = R_1R_2\\,e^{2(g - \\alpha)L}$",
+   "used": [
+    {
+     "label": "19-20 4(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=52"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Threshold gain",
+   "title": "**Threshold gain**",
+   "eq": "$g_{th} = \\alpha + \\dfrac{1}{2L}\\ln\\dfrac{1}{R_1R_2}$",
+   "used": [
+    {
+     "label": "19-20 4(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=52"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Laser diode principle",
+   "title": "Facet reflectance",
+   "eq": "$R = \\left(\\dfrac{n - 1}{n + 1}\\right)^2$",
+   "used": [
+    {
+     "label": "19-20 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=46"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Laser diode principle",
+   "title": "Cavity modes",
+   "eq": "$m\\,\\dfrac{\\lambda}{2n} = L$",
+   "used": [
+    {
+     "label": "19-20 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=46"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Einstein coefficients and rates",
+   "title": "**Transition rates**",
+   "eq": "$R_{12} = B_{12}N_1\\rho(\\nu)$, $\\;R_{spon} = A_{21}N_2$, $\\;R_{stim} = B_{21}N_2\\rho(\\nu)$",
+   "used": [
+    {
+     "label": "20-21 5(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=56"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Einstein coefficients and rates",
+   "title": "**Einstein relations**",
+   "eq": "$B_{12} = B_{21}$, $\\;\\dfrac{A_{21}}{B_{21}} = \\dfrac{8\\pi h\\nu^3}{c^3}$",
+   "used": [
+    {
+     "label": "20-21 5(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=56"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Einstein coefficients and rates",
+   "title": "Planck's law",
+   "eq": "$\\rho_{eq}(\\nu) = \\dfrac{8\\pi h\\nu^3/c^3}{\\exp(h\\nu/kT) - 1}$",
+   "used": [
+    {
+     "label": "20-21 5(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=56"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Einstein coefficients and rates",
+   "title": "**Stimulated against absorption**",
+   "eq": "$\\dfrac{R_{stim}}{R_{12}} = \\dfrac{N_2}{N_1}$",
+   "used": [
+    {
+     "label": "20-21 5(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=56"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Einstein coefficients and rates",
+   "title": "**Stimulated against spontaneous**",
+   "eq": "$\\dfrac{R_{stim}}{R_{spon}} = \\dfrac{c^3}{8\\pi h\\nu^3}\\rho(\\nu)$",
+   "used": [
+    {
+     "label": "20-21 5(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=56"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Stimulated emission and population inversion",
+   "title": "Inversion in a semiconductor",
+   "eq": "$E_g < h\\nu < E_{Fn} - E_{Fp} = eV$",
+   "used": [
+    {
+     "label": "20-21 3(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=39"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "He-Ne laser",
+   "title": "He-Ne laser line",
+   "eq": "$\\lambda = \\dfrac{hc}{E_{5s} - E_{3p}}$",
+   "used": [
+    {
+     "label": "20-21 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=58"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Quantum well",
+   "title": "**Quantum well levels**",
+   "eq": "$\\varepsilon_n = \\dfrac{h^2n^2}{8m^*d^2}$",
+   "used": [
+    {
+     "label": "20-21 5(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=61"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Quantum well",
+   "title": "Quantum well emission",
+   "eq": "$h\\nu = E_g + \\varepsilon_1 + \\varepsilon_1'$",
+   "used": [
+    {
+     "label": "20-21 5(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=61"
+    }
+   ]
+  },
+  {
+   "topic": "detectors",
+   "subtopic": "Responsivity and quantum efficiency",
+   "title": "**Responsivity**",
+   "eq": "$R = \\dfrac{I_{ph}}{P_o}$, $\\;I_{ph} = R\\,P_o$",
+   "used": [
+    {
+     "label": "19-20 5(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=56"
+    }
+   ]
+  },
+  {
+   "topic": "detectors",
+   "subtopic": "Responsivity and quantum efficiency",
+   "title": "**Quantum efficiency**",
+   "eq": "$\\eta = \\dfrac{I_{ph}/e}{P_o/h\\nu} = R\\,\\dfrac{hc}{e\\lambda}$",
+   "used": [
+    {
+     "label": "20-21 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=70"
+    },
+    {
+     "label": "19-20 5(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=59"
+    }
+   ]
+  },
+  {
+   "topic": "detectors",
+   "subtopic": "Dark current and noise",
+   "title": "**Total photodiode current**",
+   "eq": "$I = I_{ph} + I_d$",
+   "used": [
+    {
+     "label": "19-20 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=57"
+    }
+   ]
+  },
+  {
+   "topic": "detectors",
+   "subtopic": "Dark current and noise",
+   "title": "Shot noise of the dark current",
+   "eq": "$i_n = \\sqrt{2eI_dB}$",
+   "used": [
+    {
+     "label": "19-20 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=57"
+    }
+   ]
+  },
+  {
+   "topic": "detectors",
+   "subtopic": "Rise time and bandwidth",
+   "title": "**Rise time**",
+   "eq": "$t_r = 2.2\\,\\tau = \\dfrac{0.35}{B}$, $\\;\\tau = \\dfrac{1}{2\\pi B}$",
+   "used": [
+    {
+     "label": "19-20 5(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=60"
+    }
+   ]
+  },
+  {
+   "topic": "detectors",
+   "subtopic": "Responsivity and quantum efficiency",
+   "title": "**Charge from a pulse**",
+   "eq": "$Q = I_{ph}\\,T = R\\,P\\,T$",
+   "used": [
+    {
+     "label": "19-20 5(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=62"
+    }
+   ]
+  },
+  {
+   "topic": "detectors",
+   "subtopic": "APD responsivity",
+   "title": "**Responsivity**",
+   "eq": "$R = \\dfrac{I_{ph}}{P_o} = \\eta\\dfrac{e\\lambda}{hc}$",
+   "used": [
+    {
+     "label": "20-21 5(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=63"
+    }
+   ]
+  },
+  {
+   "topic": "detectors",
+   "subtopic": "Responsivity and quantum efficiency",
+   "title": "Power on a circular area",
+   "eq": "$P_o = I A$, $\\;A = \\dfrac{\\pi D^2}{4}$",
+   "used": [
+    {
+     "label": "20-21 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=70"
+    }
+   ]
+  },
+  {
+   "topic": "detectors",
+   "subtopic": "APD responsivity",
+   "title": "**APD photocurrent and responsivity**",
+   "eq": "$I_{ph} = M I_{pho}$, $\\;R_{APD} = M R$",
+   "used": [
+    {
+     "label": "20-21 5(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=63"
+    }
+   ]
+  },
+  {
+   "topic": "detectors",
+   "subtopic": "Photodiode and APD structure",
+   "title": "Field from space charge",
+   "eq": "$\\dfrac{dE}{dx} = \\dfrac{\\rho_{net}}{\\varepsilon}$",
+   "used": [
+    {
+     "label": "20-21 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=52"
+    }
+   ]
+  },
+  {
+   "topic": "detectors",
+   "subtopic": "Photodiode biasing",
+   "title": "Junction capacitance",
+   "eq": "$C = \\dfrac{\\varepsilon A}{W}$",
+   "used": [
+    {
+     "label": "20-21 4(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=54"
+    }
+   ]
+  },
+  {
+   "topic": "solar",
+   "subtopic": "Solar cell I-V and fill factor",
+   "title": "**Solar cell I–V**",
+   "eq": "$I = I_{ph} - I_0\\left[\\exp\\left(\\dfrac{eV}{\\eta kT}\\right) - 1\\right]$",
+   "used": [
+    {
+     "label": "20-21 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=48"
+    },
+    {
+     "label": "19-20 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=63"
+    }
+   ]
+  },
+  {
+   "topic": "solar",
+   "subtopic": "Solar cell I-V and fill factor",
+   "title": "**Short-circuit current**",
+   "eq": "$I_{sc} = I_{ph}$",
+   "used": [
+    {
+     "label": "19-20 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=63"
+    }
+   ]
+  },
+  {
+   "topic": "solar",
+   "subtopic": "Solar cell I-V and fill factor",
+   "title": "**Open-circuit voltage**",
+   "eq": "$V_{oc} = \\dfrac{\\eta kT}{e}\\ln\\left(\\dfrac{I_{ph}}{I_0} + 1\\right)$",
+   "used": [
+    {
+     "label": "19-20 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=63"
+    }
+   ]
+  },
+  {
+   "topic": "solar",
+   "subtopic": "Solar cell I-V and fill factor",
+   "title": "**Fill factor**",
+   "eq": "$FF = \\dfrac{I_mV_m}{I_{sc}V_{oc}}$",
+   "used": [
+    {
+     "label": "20-21 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=48"
+    },
+    {
+     "label": "19-20 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=63"
+    }
+   ]
+  },
+  {
+   "topic": "solar",
+   "subtopic": "Solar cell I-V and fill factor",
+   "title": "Cell efficiency",
+   "eq": "$\\eta_{cell} = \\dfrac{FF\\,I_{sc}V_{oc}}{P_{in}}$",
+   "used": [
+    {
+     "label": "20-21 8(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=86"
+    },
+    {
+     "label": "19-20 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=63"
+    }
+   ]
+  },
+  {
+   "topic": "solar",
+   "subtopic": "Solar energy yield",
+   "title": "**Panel power and energy**",
+   "eq": "$P = N\\,\\eta\\,S\\,A$, $\\;E = P\\,t$",
+   "used": [
+    {
+     "label": "19-20 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=67"
+    }
+   ]
+  },
+  {
+   "topic": "solar",
+   "subtopic": "Solar spectrum and carrier collection",
+   "title": "**Diffusion length**",
+   "eq": "$L = \\sqrt{D\\tau}$",
+   "used": [
+    {
+     "label": "20-21 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=45"
+    }
+   ]
+  },
+  {
+   "topic": "solar",
+   "subtopic": "Solar spectrum and carrier collection",
+   "title": "**Air mass**",
+   "eq": "$m = \\sec\\theta$",
+   "used": [
+    {
+     "label": "20-21 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=45"
+    }
+   ]
+  },
+  {
+   "topic": "solar",
+   "subtopic": "Solar cell I-V and fill factor",
+   "title": "With series and shunt resistance",
+   "eq": "$I = I_{ph} - I_0\\left[e^{e(V + IR_s)/\\eta kT} - 1\\right] - \\dfrac{V + IR_s}{R_{sh}}$",
+   "used": [
+    {
+     "label": "20-21 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=48"
+    }
+   ]
+  },
+  {
+   "topic": "solar",
+   "subtopic": "Effect of light intensity",
+   "title": "**Short-circuit current**",
+   "eq": "$I_{sc} = I_{ph} = K\\,I_{light}$",
+   "used": [
+    {
+     "label": "20-21 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=51"
+    }
+   ]
+  },
+  {
+   "topic": "solar",
+   "subtopic": "Solar cell I-V and fill factor",
+   "title": "**Open-circuit voltage**",
+   "eq": "$V_{oc} = \\dfrac{\\eta kT}{e}\\ln\\left(1 + \\dfrac{I_{ph}}{I_0}\\right)$",
+   "used": [
+    {
+     "label": "20-21 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=48"
+    }
+   ]
+  },
+  {
+   "topic": "solar",
+   "subtopic": "Effect of light intensity",
+   "title": "**$V_{oc}$ at a new intensity**",
+   "eq": "$V_{oc2} = V_{oc1} + \\dfrac{\\eta kT}{e}\\ln\\dfrac{I_{sc2}}{I_{sc1}}$",
+   "used": [
+    {
+     "label": "20-21 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=51"
+    }
+   ]
+  },
+  {
+   "topic": "modulation",
+   "subtopic": "Intensity modulation",
+   "title": "**Intensity modulation**",
+   "eq": "$I(t) = I_0\\left[1 + m\\cos(2\\pi f_mt)\\right]$",
+   "used": [
+    {
+     "label": "19-20 6(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=68"
+    }
+   ]
+  },
+  {
+   "topic": "modulation",
+   "subtopic": "Intensity modulation",
+   "title": "Maximum and minimum",
+   "eq": "$I_{max} = I_0(1 + m)$, $\\;I_{min} = I_0(1 - m)$",
+   "used": [
+    {
+     "label": "19-20 6(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=68"
+    }
+   ]
+  },
+  {
+   "topic": "modulation",
+   "subtopic": "Intensity modulation",
+   "title": "**Loss in dB**",
+   "eq": "$\\dfrac{P_{out}}{P_{in}} = 10^{-L_{dB}/10}$",
+   "used": [
+    {
+     "label": "19-20 6(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=68"
+    }
+   ]
+  },
+  {
+   "topic": "modulation",
+   "subtopic": "Pockels phase modulator",
+   "title": "**Transverse Pockels phase difference**",
+   "eq": "$\\Delta\\phi = \\dfrac{2\\pi}{\\lambda}n_o^3r_{22}\\dfrac{L}{d}V$",
+   "used": [
+    {
+     "label": "20-21 6(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=71"
+    }
+   ]
+  },
+  {
+   "topic": "modulation",
+   "subtopic": "Pockels phase modulator",
+   "title": "**Aspect ratio for $\\Delta\\phi = \\pi$**",
+   "eq": "$\\dfrac{d}{L} = \\dfrac{2n_o^3r_{22}V}{\\lambda}$",
+   "used": [
+    {
+     "label": "20-21 6(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=71"
+    }
+   ]
+  }
+ ]
+}
