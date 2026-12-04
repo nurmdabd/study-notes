@@ -1052,7 +1052,7 @@
    "subtopic": "Single-slit diffraction",
    "type": "numerical",
    "marks": 3.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=23",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=24",
    "text": "What will be the angular separation of the first order fringe from the central maximum, when a light of wavelength 500 $nm$ is diffracted at a slit of width 0.5 $mm$?",
    "repeat_of": "",
    "times": 1,
@@ -1094,7 +1094,7 @@
    "subtopic": "Anti-reflection coating",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=27",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=28",
    "text": "A fiber-optic communication system uses a laser source emitting polarized light at a wavelength of 1550 $nm$. To minimize signal loss due to reflections at fiber junctions, an anti-reflective coating with a refractive index of 1.45 is applied to the fiber ends. Calculate the optimal thickness of the anti-reflective coating required to minimize reflection at this wavelength.",
    "repeat_of": "",
    "times": 1,
@@ -1154,7 +1154,7 @@
    "subtopic": "Methods of polarization",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=33",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=34",
    "text": "Explain three different methods for obtaining polarized light.",
    "repeat_of": "",
    "times": 1,
@@ -1174,7 +1174,7 @@
    "subtopic": "LED applications",
    "type": "theory",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=36",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=37",
    "text": "Discuss the applications of LEDs in display technology and optical communication.",
    "repeat_of": "",
    "times": 1,
@@ -1191,7 +1191,7 @@
    "subtopic": "Emission wavelength and colour",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=37",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=38",
    "text": "Calculate the emitted wavelength of an LED if the bandgap energy is 2.1 $eV$. What are the factors affecting the color output of an LED?",
    "repeat_of": "",
    "times": 1,
@@ -1209,7 +1209,7 @@
    "subtopic": "Double-heterostructure LED",
    "type": "theory",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=38",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=39",
    "text": "Compare the properties of semiconductors used in confining and cladding layers of a Dual Heterostructure LED.",
    "repeat_of": "",
    "times": 1,
@@ -1232,7 +1232,7 @@
    "subtopic": "OLED vs LED",
    "type": "theory",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=42",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=43",
    "text": "Explain the difference between organic LEDs (OLEDs) and conventional LEDs.",
    "repeat_of": "",
    "times": 1,
@@ -1296,7 +1296,7 @@
    "subtopic": "LED efficiencies",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=44",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=45",
    "text": "If an LED has an internal quantum efficiency of 80% and an external quantum efficiency of 25%, calculate the light extraction efficiency.",
    "repeat_of": "",
    "times": 1,
@@ -1314,7 +1314,7 @@
    "subtopic": "Laser diode principle",
    "type": "theory",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=46",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=47",
    "text": "Discuss the working principle of a laser diode, including the role of energy band transitions, population inversion, and optical feedback in achieving stimulated emission.",
    "repeat_of": "",
    "times": 1,
@@ -1351,7 +1351,7 @@
    "subtopic": "Einstein coefficients and rates",
    "type": "numerical",
    "marks": 3.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=49",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=50",
    "text": "The rate of stimulated emission in a laser medium is given by $R_{se} = B_{21}\\rho(\\vartheta)N_2$, where $B_{21}$ is the Einstein coefficient, $\\rho(\\vartheta)$ is the energy density of radiation, and $N_2$ is the number of atoms in the excited state. If $B_{21} = 1.5\\times10^{-10}\\,m^3J^{-1}s^{-1}$, $\\rho(\\vartheta) = 2\\times10^{-3}\\,Jm^{-3}$, and $N_2 = 10^{18}$ atoms, calculate the rate of stimulated emission.",
    "repeat_of": "",
    "times": 1,
@@ -1369,7 +1369,7 @@
    "subtopic": "Optical amplifier gain",
    "type": "numerical",
    "marks": 2.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=50",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=51",
    "text": "An optical amplifier has a small-signal gain of 20 $dB$. If the input optical power is 1 $\\mu W$, determine the amplified output power.",
    "repeat_of": "",
    "times": 1,
@@ -1387,7 +1387,7 @@
    "subtopic": "Population inversion",
    "type": "theory",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=85",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=87",
    "text": "Describe how population inversion departs from thermal equilibrium as defined by Boltzmann statistics.",
    "repeat_of": "",
    "times": 1,
@@ -1407,7 +1407,7 @@
    "subtopic": "Population inversion",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=50",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=52",
    "text": "A laser system has energy levels $E_1$ and $E_2$ with $N_1 = 5\\times10^{17}$ atoms/$m^3$ in the lower state and $N_2 = 1\\times10^{18}$ atoms/$m^3$ in the excited state. Verify whether population inversion exists.",
    "repeat_of": "",
    "times": 1,
@@ -1425,7 +1425,7 @@
    "subtopic": "Population inversion",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=53",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=54",
    "text": "Why population inversion of an atomic system should be in non-equilibrium to make a LASER?",
    "repeat_of": "",
    "times": 1,
@@ -1445,7 +1445,7 @@
    "subtopic": "Threshold gain",
    "type": "numerical",
    "marks": 3.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=52",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=53",
    "text": "A laser cavity has a gain coefficient of 0.05 $cm^{-1}$ and mirror reflectivities of 95% and 98%. Calculate the threshold gain coefficient required for laser action in a cavity of length 5 $cm$.",
    "repeat_of": "",
    "times": 1,
@@ -1463,7 +1463,7 @@
    "subtopic": "Responsivity and quantum efficiency",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=70",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=72",
    "text": "A Si PIN photodiode has an active light receiving area of diameter 0.4 mm. When radiation of wavelength 700 nm (red light) and intensity 0.1 mW cm$^{-2}$ is incident, it generates a photocurrent of 56.6 nA. What is the responsivity and QE of the photodiode at 700 nm?",
    "repeat_of": "",
    "times": 1,
@@ -1481,7 +1481,7 @@
    "subtopic": "Responsivity and quantum efficiency",
    "type": "numerical",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=56",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=57",
    "text": "A photodetector in a pulse oximeter detects light intensity variations corresponding to blood oxygen levels. If the detected optical power varies between 100 $\\mu W$ and 200 $\\mu W$, calculate the corresponding range of photocurrents for a detector with responsivity of 0.7 $A/W$.",
    "repeat_of": "",
    "times": 1,
@@ -1499,7 +1499,7 @@
    "subtopic": "Responsivity and quantum efficiency",
    "type": "numerical",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=59",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=60",
    "text": "A photodetector has a responsivity $R = 0.6\\,A/W$ at a wavelength of 850 $nm$. If the incident optical power is 2 $mW$, calculate the photocurrent generated by the detector.",
    "repeat_of": "",
    "times": 1,
@@ -1517,7 +1517,7 @@
    "subtopic": "Responsivity and quantum efficiency",
    "type": "numerical",
    "marks": 3.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=62",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=63",
    "text": "A LIDAR system uses a photodetector to measure reflected laser pulses. If the received pulse power is 1 $mW$ and the pulse duration is 10 $ns$, calculate the charge collected by the detector with a responsivity of 0.9 $A/W$.",
    "repeat_of": "",
    "times": 1,
@@ -1535,7 +1535,7 @@
    "subtopic": "Dark current and noise",
    "type": "numerical",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=57",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=58",
    "text": "A PIN photodiode has a dark current of 2 $nA$. If the photocurrent due to incident lights is 100 $\\mu A$, what is the total output current of the photodiode? Explain the impact of dark current on the sensitivity of the PIN photodiode.",
    "repeat_of": "",
    "times": 1,
@@ -1553,7 +1553,7 @@
    "subtopic": "Rise time and bandwidth",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=60",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=61",
    "text": "What do you understand by the rise time of a photodetector? A photodetector has a bandwidth of 100 $MHz$. Estimate the rise time $(t_r)$ of the detector (assume an ideal system).",
    "repeat_of": "",
    "times": 1,
@@ -1595,7 +1595,7 @@
    "subtopic": "Solar cell I-V and fill factor",
    "type": "theory",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=86",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=88",
    "text": "Sketch the **I-V characteristics** of a solar cell under illumination and define the following parameters: **short-circuit current (Isc)**, **open-circuit voltage (Voc)**, and **Fill Factor (FF)**. Explain why a Fill Factor closer to unity is a desirable goal in solar cell design.",
    "repeat_of": "",
    "times": 1,
@@ -1615,7 +1615,7 @@
    "subtopic": "Solar cell I-V and fill factor",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=63",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=64",
    "text": "What is the open circuit voltage and short circuit current of a solar cell? Discuss the significance of form factor in a solar cell. How can you improve this parameter?",
    "repeat_of": "",
    "times": 1,
@@ -1635,7 +1635,7 @@
    "subtopic": "Solar cell types",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=66",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=67",
    "text": "How do different types of solar cell (e.g. monocrystalline, polycrystalline, thin-film) compare in terms of efficiency and cost?",
    "repeat_of": "",
    "times": 1,
@@ -1655,7 +1655,7 @@
    "subtopic": "Solar energy yield",
    "type": "numerical",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=67",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=68",
    "text": "A solar farm has 500 solar panels, each with an efficiency of 20% and an area of $2m^2$. If the average solar radiation is 900 $W/m^2$ and the panels receive sunlight for 5 hours per day, calculate the total energy generated in one day.",
    "repeat_of": "",
    "times": 1,
@@ -1673,7 +1673,7 @@
    "subtopic": "Intensity modulation",
    "type": "numerical",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=68",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=69",
    "text": "A laser beam with an initial intensity $I_0$ is amplitude modulated by a sinusoidal signal given by $I(t) = I_0(1 + m\\cos(2\\pi f_mt))$ with initial intensity being $I_0 = 10\\,mW$, modulation index $m = 0.5$, modulation frequency $f_m = 1\\,KHz$ and $t$ is the time in seconds. (i) Find the maximum and minimum intensity values of the modulated signal. (ii) Determine the intensity at $t = 0.5\\,ms$. (iii) If this modulated light is transmitted through an optical fiber with a loss of 3 $dB$, what is the new maximum intensity at the output of the fiber?",
    "repeat_of": "",
    "times": 1,
@@ -1802,7 +1802,7 @@
    "subtopic": "SLED and ELED",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=80",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=82",
    "text": "What is the role of \"dielectric waveguide\" in ELED and how is it formed?",
    "repeat_of": "",
    "times": 1,
@@ -1842,7 +1842,7 @@
    "subtopic": "LED to fiber coupling",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=77",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=79",
    "text": "What is a \"Burrus-type\" structure? Show the coupling of light from SLED into optical fibers. Why are epoxy resin and microlens used in these types of coupling?",
    "repeat_of": "",
    "times": 1,
@@ -1908,7 +1908,7 @@
    "subtopic": "Stimulated emission and population inversion",
    "type": "theory",
    "marks": 1.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=83",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=85",
    "text": "Define **stimulated emission**",
    "repeat_of": "",
    "times": 1,
@@ -1925,7 +1925,7 @@
    "subtopic": "Stimulated emission and population inversion",
    "type": "theory",
    "marks": 3.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=83",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=85",
    "text": "and explain why **population inversion** is a necessary condition for laser action.",
    "repeat_of": "",
    "times": 1,
@@ -2021,7 +2021,7 @@
    "subtopic": "He-Ne laser",
    "type": "theory",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=58",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=59",
    "text": "Analyze the mechanism of population inversion and laser action in a helium-neon (He-Ne) laser using suitable energy level diagrams. Explain why the neon atom does not decay directly from the $\\mathrm{2p^5\\,3s^1}$ level to the ground state via photon emission.",
    "repeat_of": "",
    "times": 1,
@@ -2041,7 +2041,7 @@
    "subtopic": "Quantum well",
    "type": "numerical",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=61",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=62",
    "text": "Consider a GaAs quantum well. Effective mass of a conduction electron in GaAs is 0.07$m_e$, where $m_e$ is the electron mass in vacuum. Calculate the first two electron energy levels for a quantum well of thickness 10 nm. What is the hole energy, below $E_v$ of GaAs, if the effective mass of the hole is 0.50$m_e$?",
    "repeat_of": "",
    "times": 1,
@@ -2059,7 +2059,7 @@
    "subtopic": "APD responsivity",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=63",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=64",
    "text": "In *[sic: should be An]* InGaAs avalanche photodiode (APD) has a QE of 60% at 1.55 µm in the absence of multiplication. It is biased to operate with a multiplication of 12. Calculate the photocurrent if the incident optical power is 20 nW. What is the responsivity when the multiplication is 12?",
    "repeat_of": "",
    "times": 1,
@@ -2077,7 +2077,7 @@
    "subtopic": "Polarization states",
    "type": "theory",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=66",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=67",
    "text": "A polarized light wave at any instant is presented by the superposition of two orthogonal electric field components $E_x = E_{xo}Cos(\\omega t - kz)$ and $E_y = E_{yo}Cos(\\omega t - kz + \\phi)$. Sketch the resulting polarization states using free-hand diagrams and identify the type of polarization (linear, circular, or elliptical) for the following values of ($E_{xo}$, $E_{yo}$, $\\phi$): (i) $(0, 1, 0)$ (ii) $(1, 1, 0)$ (iii) $(1, 1, \\pi/2)$ (iv) $(1, 1, -\\pi/2)$ (v) $(1, 2, 0)$ (vi) $(1, 2, \\pi/4)$ (vii) $(1, 2, \\pi/2)$",
    "repeat_of": "",
    "times": 1,
@@ -2097,7 +2097,7 @@
    "subtopic": "Malus law and electro-optic effects",
    "type": "theory",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=68",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=70",
    "text": "State Malus's law and explain its significance in the analysis of polarized light. Describe the Kerr effect and the Pockels effect in the context of electro-optic effects, highlighting their physical mechanisms and key differences.",
    "repeat_of": "",
    "times": 1,
@@ -2117,7 +2117,7 @@
    "subtopic": "Pockels phase modulator",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=71",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=73",
    "text": "What should be the aspect ratio (d/L) for a transverse LiNbO$_3$ phase modulator that will operate at a free-space wavelength of 0.5 µm and will provide a phase shift of $\\pi$ (half wavelength) between the two field components propagating through the crystal for an applied voltage of 24 V? (Use Table 1)",
    "repeat_of": "",
    "times": 1,
@@ -2135,7 +2135,7 @@
    "subtopic": "LED structures",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=74",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=76",
    "text": "Show the structure of (i) a planar surface-emitting homojunction green GaP:N LED (pn junction) (ii) AlGaInP heterostructure LED (iii) III-Nitride based MQW LED for emission from the UV to green.",
    "repeat_of": "",
    "times": 1,
@@ -2155,7 +2155,7 @@
    "subtopic": "Heterostructure LED",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=76",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=78",
    "text": "What are the drawbacks of pn junction LED? How to achieve exponentially high efficiency for LED?",
    "repeat_of": "",
    "times": 1,
@@ -2178,7 +2178,7 @@
    "subtopic": "Personal essay",
    "type": "theory",
    "marks": 2.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=88",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=90",
    "text": "As this is your last final exam of your undergraduate life, I am going to surprise you with this question! Remember! We, all in our school, wrote \"My Future Plan\" as becoming a doctor or engineer and then come back to our village to help the people. So, on the verge of completing your engineering degree, does your future plan still remain same? Explain why or why not.",
    "repeat_of": "",
    "times": 1,
@@ -2195,7 +2195,7 @@
    "subtopic": "Personal essay",
    "type": "theory",
    "marks": 3.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=88",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=90",
    "text": "Also write a paragraph on \"My Future Plan: Establishing a Solar Cell business in my village\" withing *[sic: should be within]* 50 words.",
    "repeat_of": "",
    "times": 1,
@@ -2213,7 +2213,7 @@
    "used": [
     {
      "label": "19-20 2(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=23"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=24"
     }
    ]
   },
@@ -2225,7 +2225,7 @@
    "used": [
     {
      "label": "19-20 2(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=23"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=24"
     }
    ]
   },
@@ -2249,7 +2249,7 @@
    "used": [
     {
      "label": "19-20 2(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=27"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=28"
     }
    ]
   },
@@ -2261,7 +2261,7 @@
    "used": [
     {
      "label": "19-20 2(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=27"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=28"
     }
    ]
   },
@@ -2357,7 +2357,7 @@
    "used": [
     {
      "label": "19-20 2(f)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=33"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=34"
     }
    ]
   },
@@ -2369,7 +2369,7 @@
    "used": [
     {
      "label": "20-21 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=66"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=67"
     }
    ]
   },
@@ -2381,7 +2381,7 @@
    "used": [
     {
      "label": "20-21 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=66"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=67"
     }
    ]
   },
@@ -2393,7 +2393,7 @@
    "used": [
     {
      "label": "20-21 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=66"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=67"
     }
    ]
   },
@@ -2405,7 +2405,7 @@
    "used": [
     {
      "label": "20-21 6(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=68"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=70"
     }
    ]
   },
@@ -2417,7 +2417,7 @@
    "used": [
     {
      "label": "20-21 6(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=68"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=70"
     }
    ]
   },
@@ -2429,7 +2429,7 @@
    "used": [
     {
      "label": "20-21 6(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=68"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=70"
     }
    ]
   },
@@ -2561,7 +2561,7 @@
    "used": [
     {
      "label": "19-20 3(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=37"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=38"
     }
    ]
   },
@@ -2573,7 +2573,7 @@
    "used": [
     {
      "label": "19-20 3(e)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=44"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=45"
     }
    ]
   },
@@ -2585,7 +2585,7 @@
    "used": [
     {
      "label": "19-20 3(e)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=44"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=45"
     }
    ]
   },
@@ -2601,7 +2601,7 @@
     },
     {
      "label": "19-20 3(e)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=44"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=45"
     }
    ]
   },
@@ -2733,7 +2733,7 @@
    "used": [
     {
      "label": "19-20 4(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=49"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=50"
     }
    ]
   },
@@ -2745,7 +2745,7 @@
    "used": [
     {
      "label": "19-20 4(f)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=53"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=54"
     }
    ]
   },
@@ -2757,11 +2757,11 @@
    "used": [
     {
      "label": "20-21 8(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=85"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=87"
     },
     {
      "label": "19-20 4(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=50"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=52"
     }
    ]
   },
@@ -2773,7 +2773,7 @@
    "used": [
     {
      "label": "19-20 4(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=50"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=52"
     }
    ]
   },
@@ -2785,7 +2785,7 @@
    "used": [
     {
      "label": "19-20 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=46"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=47"
     }
    ]
   },
@@ -2797,7 +2797,7 @@
    "used": [
     {
      "label": "19-20 4(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=50"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=51"
     }
    ]
   },
@@ -2809,7 +2809,7 @@
    "used": [
     {
      "label": "19-20 4(e)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=52"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=53"
     }
    ]
   },
@@ -2821,7 +2821,7 @@
    "used": [
     {
      "label": "19-20 4(e)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=52"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=53"
     }
    ]
   },
@@ -2833,7 +2833,7 @@
    "used": [
     {
      "label": "19-20 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=46"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=47"
     }
    ]
   },
@@ -2845,7 +2845,7 @@
    "used": [
     {
      "label": "19-20 4(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=46"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=47"
     }
    ]
   },
@@ -2929,7 +2929,7 @@
    "used": [
     {
      "label": "20-21 5(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=58"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=59"
     }
    ]
   },
@@ -2941,7 +2941,7 @@
    "used": [
     {
      "label": "20-21 5(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=61"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=62"
     }
    ]
   },
@@ -2953,7 +2953,7 @@
    "used": [
     {
      "label": "20-21 5(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=61"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=62"
     }
    ]
   },
@@ -2965,7 +2965,7 @@
    "used": [
     {
      "label": "19-20 5(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=56"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=57"
     }
    ]
   },
@@ -2977,11 +2977,11 @@
    "used": [
     {
      "label": "20-21 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=70"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=72"
     },
     {
      "label": "19-20 5(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=59"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=60"
     }
    ]
   },
@@ -2993,7 +2993,7 @@
    "used": [
     {
      "label": "19-20 5(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=57"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=58"
     }
    ]
   },
@@ -3005,7 +3005,7 @@
    "used": [
     {
      "label": "19-20 5(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=57"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=58"
     }
    ]
   },
@@ -3017,7 +3017,7 @@
    "used": [
     {
      "label": "19-20 5(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=60"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=61"
     }
    ]
   },
@@ -3029,7 +3029,7 @@
    "used": [
     {
      "label": "19-20 5(e)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=62"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=63"
     }
    ]
   },
@@ -3041,7 +3041,7 @@
    "used": [
     {
      "label": "20-21 5(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=63"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=64"
     }
    ]
   },
@@ -3053,7 +3053,7 @@
    "used": [
     {
      "label": "20-21 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=70"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=72"
     }
    ]
   },
@@ -3065,7 +3065,7 @@
    "used": [
     {
      "label": "20-21 5(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=63"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=64"
     }
    ]
   },
@@ -3105,7 +3105,7 @@
     },
     {
      "label": "19-20 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=63"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=64"
     }
    ]
   },
@@ -3117,7 +3117,7 @@
    "used": [
     {
      "label": "19-20 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=63"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=64"
     }
    ]
   },
@@ -3129,7 +3129,7 @@
    "used": [
     {
      "label": "19-20 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=63"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=64"
     }
    ]
   },
@@ -3145,7 +3145,7 @@
     },
     {
      "label": "19-20 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=63"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=64"
     }
    ]
   },
@@ -3157,11 +3157,11 @@
    "used": [
     {
      "label": "20-21 8(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=86"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=88"
     },
     {
      "label": "19-20 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=63"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=64"
     }
    ]
   },
@@ -3173,7 +3173,7 @@
    "used": [
     {
      "label": "19-20 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=67"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=68"
     }
    ]
   },
@@ -3257,7 +3257,7 @@
    "used": [
     {
      "label": "19-20 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=68"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=69"
     }
    ]
   },
@@ -3269,7 +3269,7 @@
    "used": [
     {
      "label": "19-20 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=68"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=69"
     }
    ]
   },
@@ -3281,7 +3281,7 @@
    "used": [
     {
      "label": "19-20 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=68"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=69"
     }
    ]
   },
@@ -3293,7 +3293,7 @@
    "used": [
     {
      "label": "20-21 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=71"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=73"
     }
    ]
   },
@@ -3305,7 +3305,7 @@
    "used": [
     {
      "label": "20-21 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=71"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2020-21-pack.pdf#page=73"
     }
    ]
   }

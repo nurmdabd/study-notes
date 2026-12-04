@@ -1146,11 +1146,11 @@
       "session": "2019-20",
       "document": "Exam pack",
       "detail": "Past-paper solution + formula sheet",
-      "pages": 86,
+      "pages": 88,
       "file": "EEE465-Opto/Opto-2019-20-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T13:26+06:00",
-      "source": "c4e8b343128d8645"
+      "updated": "2026-12-04T13:50+06:00",
+      "source": "75d8262b0badf9c1"
     },
     {
       "id": "EEE465-2019-20-answers-pack",
@@ -1158,11 +1158,11 @@
       "session": "2019-20",
       "document": "Answers pack",
       "detail": "Question paper + the answers alone (no Theory) + formula sheet",
-      "pages": 56,
+      "pages": 58,
       "file": "EEE465-Opto/Opto-2019-20-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T13:26+06:00",
-      "source": "8174c60429e59fa4"
+      "updated": "2026-12-04T13:50+06:00",
+      "source": "a4299c436fd21844"
     },
     {
       "id": "EEE465-2019-20-question-paper",
@@ -1173,8 +1173,8 @@
       "pages": 3,
       "file": "EEE465-Opto/Opto-2019-20-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T13:26+06:00",
-      "source": "95c9fd117416398e"
+      "updated": "2026-12-04T13:50+06:00",
+      "source": "3b837054c8877a9d"
     },
     {
       "id": "EEE465-2020-21-pack",
@@ -1182,11 +1182,11 @@
       "session": "2020-21",
       "document": "Exam pack",
       "detail": "Past-paper solution + formula sheet",
-      "pages": 106,
+      "pages": 108,
       "file": "EEE465-Opto/Opto-2020-21-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T13:26+06:00",
-      "source": "6c9b417e1df07bdf"
+      "updated": "2026-12-04T13:50+06:00",
+      "source": "636c327eee3e33a3"
     },
     {
       "id": "EEE465-2020-21-answers-pack",
@@ -1194,11 +1194,11 @@
       "session": "2020-21",
       "document": "Answers pack",
       "detail": "Question paper + the answers alone (no Theory) + formula sheet",
-      "pages": 64,
+      "pages": 66,
       "file": "EEE465-Opto/Opto-2020-21-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T13:26+06:00",
-      "source": "ea52292695a354c6"
+      "updated": "2026-12-04T13:50+06:00",
+      "source": "8491c8395705fe25"
     },
     {
       "id": "EEE465-2020-21-question-paper",
@@ -1209,8 +1209,8 @@
       "pages": 3,
       "file": "EEE465-Opto/Opto-2020-21-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T13:26+06:00",
-      "source": "aa5cc918eb58ec00"
+      "updated": "2026-12-04T13:50+06:00",
+      "source": "71d8f3b154e53d1d"
     },
     {
       "id": "EEE475-2018-19-pack",
@@ -1614,8 +1614,8 @@
       "file": "EEE465-Opto/Opto-question-analysis.pdf",
       "page": "analysis.html?subject=EEE465",
       "printable": true,
-      "updated": "2026-12-04T13:26+06:00",
-      "source": "fd7622e9d88ca47f"
+      "updated": "2026-12-04T13:50+06:00",
+      "source": "963d2841c34752f7"
     },
     {
       "id": "EEE465-formulas",
@@ -1626,8 +1626,8 @@
       "pages": 14,
       "file": "EEE465-Opto/Opto-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-04T13:26+06:00",
-      "source": "6a1351e498fb337a"
+      "updated": "2026-12-04T13:50+06:00",
+      "source": "260fdf2e0f3f5b19"
     },
     {
       "id": "EEE475-question-analysis",
