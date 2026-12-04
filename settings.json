@@ -31,7 +31,9 @@
     "EEE337",
     "EEE329",
     "EEE339",
-    "EEE445"
+    "EEE445",
+    "EEE465",
+    "EEE481"
   ],
   "item_order": {},
   "default_sort": "custom",
@@ -44,7 +46,9 @@
     "EEE337",
     "EEE329",
     "EEE339",
-    "EEE445"
+    "EEE445",
+    "EEE465",
+    "EEE481"
   ],
   "known_items": [
     "EEE475-question-analysis",
@@ -146,7 +150,23 @@
     "EEE445-2020-21-answers-pack",
     "EEE445-2019-20-answers-pack",
     "EEE445-2020-21-question-paper",
-    "EEE445-2019-20-question-paper"
+    "EEE445-2019-20-question-paper",
+    "EEE465-question-analysis",
+    "EEE465-formulas",
+    "EEE465-2020-21-pack",
+    "EEE465-2019-20-pack",
+    "EEE465-2020-21-answers-pack",
+    "EEE465-2019-20-answers-pack",
+    "EEE465-2020-21-question-paper",
+    "EEE465-2019-20-question-paper",
+    "EEE481-question-analysis",
+    "EEE481-formulas",
+    "EEE481-2020-21-pack",
+    "EEE481-2019-20-pack",
+    "EEE481-2020-21-answers-pack",
+    "EEE481-2019-20-answers-pack",
+    "EEE481-2020-21-question-paper",
+    "EEE481-2019-20-question-paper"
   ],
   "pickup": [
     "On campus (place confirmed on WhatsApp)"
