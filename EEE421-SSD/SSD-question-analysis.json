@@ -3933,10 +3933,7 @@
    "asked_in": [],
    "outline": "",
    "method": "n-type ambipolar equation with $E = 0$ (no drift) and uniform generation (no diffusion): $d\\delta p/dt = g' - \\delta p/\\tau_{p0}$; separate and integrate with $\\delta p(0) = 0$: $\\delta p = g'\\tau_{p0}(1 - e^{-t/\\tau_{p0}})$; $g'\\tau_{p0} = 4.5\\times10^{15}$ cm$^{-3}$.",
-   "answer": "$\\delta p(t) = 4.5\\times10^{15}(1 - e^{-t/0.9~\\mu\\text{s}})$ cm$^{-3}$; 63 % at 0.9 µs",
-   "draws": [
-    "Graph: $\\delta p(t)$ rising to $g\\tau_{p0}$ with the 63 % and 95 % points"
-   ]
+   "answer": "$\\delta p(t) = 4.5\\times10^{15}(1 - e^{-t/0.9~\\mu\\text{s}})$ cm$^{-3}$; 63 % at 0.9 µs"
   },
   {
    "id": "2019-20-4(d)",

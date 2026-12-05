@@ -2294,7 +2294,7 @@
    "subtopic": "Microstrip",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=61",
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=62",
    "text": "What are the uses of a microstrip line? Mention its advantages. Describe the type of losses in a microstrip line.",
    "repeat_of": "2018-19 4(b)",
    "times": 2,
@@ -2982,7 +2982,7 @@
    "subtopic": "Cavity resonators",
    "type": "numerical",
    "marks": 3.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=67",
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=68",
    "text": "A rectangular cavity resonator has dimensions of $a = 5$ cm, $b = 2$ cm, and $d = 15$ cm. Compute the resonant frequency of the dominant mode for a dielectric-field cavity of $\\epsilon_r = 2.56$.",
    "repeat_of": "",
    "times": 1,
@@ -3361,8 +3361,7 @@
    "method": "$u' = 1/\\sqrt{\\mu\\varepsilon}$; $f_c = (u'/2)\\sqrt{(m/a)^2 + (n/b)^2}$; list TE ($m$ or $n$ may be 0) and TM ($m, n \\ge 1$) modes below 15.1 GHz.",
    "answer": "11 TE and 4 TM modes; TE$_{10}$ at 3 GHz",
    "draws": [
-    "Diagram: TE10 field across the guide",
-    "Graph: cutoff frequencies of the filled guide"
+    "Diagram: TE10 field across the guide"
    ]
   },
   {
@@ -3465,8 +3464,7 @@
    "method": "$f_{IF} = f_{RF} - f_{LO}$; the sum and the image ($f_{LO} - f_{IF}$) are rejected by filters.",
    "answer": "$f_{IF} = 10$ MHz; filters pick the IF and reject the sum, leakage and adjacent channels",
    "draws": [
-    "Block diagram: superheterodyne receiver",
-    "Spectrum: frequencies around the mixer"
+    "Block diagram: superheterodyne receiver"
    ]
   },
   {
@@ -3485,10 +3483,7 @@
    "asked_in": [],
    "outline": "",
    "method": "$P_t = P_c(1 + \\mu^2/2)$; each sideband $P_c\\mu^2/4$.",
-   "answer": "132 W (16 W per sideband)",
-   "draws": [
-    "Waveform: AM wave and its power spectrum"
-   ]
+   "answer": "132 W (16 W per sideband)"
   },
   {
    "id": "2021-22-3(a)",
@@ -3520,17 +3515,14 @@
    "subtopic": "EIRP",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=54",
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=55",
    "text": "For an antenna with gain 10 dB transmitting 10 W power at 2.4 GHz, calculate the effective isotropic radiated power (EIRP) of the antenna.",
    "repeat_of": "",
    "times": 1,
    "asked_in": [],
    "outline": "",
    "method": "Gain from dB, $G = 10^{G_{dB}/10}$; EIRP $= P_tG$.",
-   "answer": "100 W = 20 dBW = 50 dBm",
-   "draws": [
-    "Diagram: directive antenna and its isotropic equivalent"
-   ]
+   "answer": "100 W = 20 dBW = 50 dBm"
   },
   {
    "id": "2021-22-10(e)",
@@ -3709,7 +3701,7 @@
    "subtopic": "Radiation from accelerating charges",
    "type": "derivation",
    "marks": 13.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=62",
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=63",
    "text": "Derive Jefeminko's equation and from there, explain the necessity of accelerating charge for electromagnetic radiation.",
    "repeat_of": "",
    "times": 2,
@@ -3732,7 +3724,7 @@
    "subtopic": "Effective height and area",
    "type": "theory",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=69",
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=70",
    "text": "What do you mean by effective height and effective area of an antenna?",
    "repeat_of": "2019-20 1(a)",
    "times": 2,
@@ -5199,7 +5191,7 @@
    "used": [
     {
      "label": "20-21 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=67"
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=68"
     },
     {
      "label": "19-20 4(a)",
@@ -5803,7 +5795,7 @@
    "used": [
     {
      "label": "20-21 5(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=54"
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=55"
     }
    ]
   },
@@ -5819,7 +5811,7 @@
     },
     {
      "label": "20-21 5(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=54"
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=55"
     }
    ]
   },
@@ -6211,7 +6203,7 @@
    "used": [
     {
      "label": "20-21 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=69"
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=70"
     },
     {
      "label": "19-20 1(a)",
@@ -6455,7 +6447,7 @@
    "used": [
     {
      "label": "20-21 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=69"
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=70"
     }
    ]
   },
@@ -6467,7 +6459,7 @@
    "used": [
     {
      "label": "20-21 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=69"
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=70"
     }
    ]
   },
@@ -6479,7 +6471,7 @@
    "used": [
     {
      "label": "20-21 6(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=62"
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=63"
     }
    ]
   },
@@ -6491,7 +6483,7 @@
    "used": [
     {
      "label": "20-21 6(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=62"
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=63"
     }
    ]
   },
@@ -6503,7 +6495,7 @@
    "used": [
     {
      "label": "20-21 6(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=62"
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=63"
     }
    ]
   },
@@ -6515,7 +6507,7 @@
    "used": [
     {
      "label": "20-21 6(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=62"
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=63"
     }
    ]
   },
