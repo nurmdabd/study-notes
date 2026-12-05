@@ -639,7 +639,7 @@
    "subtopic": "SF6 breaker",
    "type": "diagram",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=71",
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=72",
    "text": "Draw the schematics of SF6 circuit breaker.",
    "repeat_of": "2019-20 2(b)",
    "times": 2,
@@ -672,8 +672,7 @@
    ],
    "outline": "Current zero at voltage peak, e ≈ E_m; LC v̈ + v = E_m, v(0) = 0, v̇(0) = 0; v_c = E_m(1 − cos ω_n t); RRRV = E_m ω_n sin ω_n t (zero at 0+, max E_m ω_n at a quarter period); f_n = 1/(2π√(LC)) = 7118 Hz; peak 2E_m at 70.2 µs.",
    "draws": [
-    "Diagram: Fig. 01 source, L, CB, fault",
-    "Graph: restriking voltage for L = 5 mH, C = 0.1 µF"
+    "Diagram: Fig. 01 source, L, CB, fault"
    ]
   },
   {
@@ -769,7 +768,7 @@
    "subtopic": "Restriking voltage numerical",
    "type": "numerical",
    "marks": 9.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=36",
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=37",
    "text": "A 50 Hz, 11 kV, 3-phase alternator with earthed neutral has a reactance of 5 ohm per phase and is connected to a bus-bar through a circuit breaker. The distributed capacitance upto the circuit breaker between phase to neutral is 0.01 μF. Determine- (i) Peak re-striking voltage across the contacts of the breaker (ii) Frequency of oscillations (iii) The average rate of rise of re-striking voltage upto the first peak.",
    "repeat_of": "",
    "times": 2,
@@ -779,10 +778,7 @@
    ],
    "outline": "",
    "method": "L = X/(2πf); E_m = √2 V_L/√3; peak 2E_m; f_n = 1/(2π√(LC)); t = 1/(2f_n); average RRRV = 2E_m/t.",
-   "answer": "L = 0.01592 H; 17.96 kV; 12 616 Hz; 0.453 kV/µs",
-   "draws": [
-    "Graph: v_c(t) with the peak and the average slope"
-   ]
+   "answer": "L = 0.01592 H; 17.96 kV; 12 616 Hz; 0.453 kV/µs"
   },
   {
    "id": "2019-20-7(c)",
@@ -793,7 +789,7 @@
    "subtopic": "Restriking voltage numerical",
    "type": "numerical",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=72",
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=73",
    "text": "A three phase alternator has the line voltage of 11 kV. The generator is connected to a circuit breaker. The inductance upto the circuit breaker is 5 ohm per phase. The distributed capacitance upto the circuit breaker between phase to neutral is 0.01 μF. Determine the followings: *(handwritten beside the question: f = 50 Hz)* (a) The expression for striking voltage (b) Peak re-striking voltage across the CB (c) Max R.R.R.V",
    "repeat_of": "2019-20 3(d)",
    "times": 2,
@@ -814,7 +810,7 @@
    "subtopic": "Definite and time distance",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=39",
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=40",
    "text": "Differentiate between definite distance relay and time distance relay.",
    "repeat_of": "",
    "times": 1,
@@ -837,7 +833,7 @@
    "subtopic": "Sensitivity and burden",
    "type": "theory",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=41",
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=42",
    "text": "Which relay is more sensitive- 1 VA relay or 3 VA relay? Justify your answer.",
    "repeat_of": "",
    "times": 1,
@@ -857,7 +853,7 @@
    "subtopic": "Magnetizing inrush",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=41",
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=42",
    "text": "What types of complicacy arise in transformer protection for magnetizing inrush current? What is the remedy of it?",
    "repeat_of": "",
    "times": 1,
@@ -877,7 +873,7 @@
    "subtopic": "Problems of interruption",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=44",
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=45",
    "text": "What are the problems associated with circuit interruption?",
    "repeat_of": "",
    "times": 1,
@@ -897,7 +893,7 @@
    "subtopic": "Fuse law",
    "type": "numerical",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=45",
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=46",
    "text": "A fuse wire with circular cross-section has a radius of 2.5 mm. The wire blows off at a current of 64 Amp. Calculate the radius of the wire that will blow off at a current of 8 Amp.",
    "repeat_of": "",
    "times": 1,
@@ -915,7 +911,7 @@
    "subtopic": "Buchholz relay",
    "type": "theory",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=47",
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=48",
    "text": "Explain how Buchholz relay reacts during incipient fault. What are the main drawbacks of Buchholz relay?",
    "repeat_of": "",
    "times": 1,
@@ -935,7 +931,7 @@
    "subtopic": "Modified differential",
    "type": "theory",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=50",
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=51",
    "text": "Draw the schematic of modified differential protection scheme of alternator. What is the advantage of using this scheme over typical differential protection?",
    "repeat_of": "",
    "times": 1,
@@ -955,7 +951,7 @@
    "subtopic": "Reactor to limit fault current",
    "type": "numerical",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=53",
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=54",
    "text": "A 3 phase, 10 kV, 20000 kVA alternator has internal reactance of 5% and negligible resistance. Find the external reactance per phase to be connected in series with the alternator so that steady current on short circuit does not exceed 8 times the full load current.",
    "repeat_of": "",
    "times": 1,
@@ -996,7 +992,7 @@
    "subtopic": "Arc and extinction methods",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=54",
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=55",
    "text": "Explain why arc occurs and persists in a circuit breaker. Write down the methods of arc extinction.",
    "repeat_of": "",
    "times": 2,
@@ -1019,7 +1015,7 @@
    "subtopic": "Mho relay",
    "type": "derivation",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=58",
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=59",
    "text": "Using universal torque equation, obtain the trip condition for mho relay.",
    "repeat_of": "",
    "times": 2,
@@ -1041,7 +1037,7 @@
    "subtopic": "Mho relay",
    "type": "derivation",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=77",
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=78",
    "text": "Derive the trip law equation for mho relay.",
    "repeat_of": "2019-20 6(a)",
    "times": 2,
@@ -1063,7 +1059,7 @@
    "subtopic": "Overcurrent relay types",
    "type": "theory",
    "marks": 9.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=62",
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=63",
    "text": "Write short note on- i) Instantaneous over current relay ii) Definite time over current relay iii) IDMT relay",
    "repeat_of": "",
    "times": 1,
@@ -1086,7 +1082,7 @@
    "subtopic": "Symmetrical components",
    "type": "numerical",
    "marks": 3.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=64",
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=65",
    "text": "In a 3-phase system, the phase voltages are as under: $E_a = 1\\angle 0°~V$; $E_b = 1\\angle -120°~V$; $E_c = 0~V$; Find the zero, positive and negative phase sequence components in the “a” phase.",
    "repeat_of": "",
    "times": 1,
@@ -1131,7 +1127,7 @@
    "subtopic": "Relay operating time",
    "type": "numerical",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=66",
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=67",
    "text": "Suppose a relay is connected to a 800/5 current transformer and set at 125%. With a primary fault current of 2000 A and a time setting multiplier of 0.5,determine- (i) Fault current in the relay coil (ii) Plug-setting multiplier (iii) Actual relay operating time. Use the following Time/P.S.M curve.",
    "repeat_of": "",
    "times": 2,
@@ -1155,7 +1151,7 @@
    "subtopic": "Definitions",
    "type": "theory",
    "marks": 9.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=70",
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=71",
    "text": "Define-a) Transient recovry *[sic: should be recovery]* voltage b) Breaking capacity of circuit breaker c) Relay dependability",
    "repeat_of": "",
    "times": 1,
@@ -1172,7 +1168,7 @@
    "subtopic": "Merz-Price scheme",
    "type": "diagram",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=75",
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=76",
    "text": "Draw the schematic of Merz-Price circulating current protection scheme for alternator.",
    "repeat_of": "",
    "times": 1,
@@ -1192,7 +1188,7 @@
    "subtopic": "Directional power relay",
    "type": "theory",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=78",
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=79",
    "text": "Explain the operation of induction type directional power relay with diagram.",
    "repeat_of": "",
    "times": 1,
@@ -1236,7 +1232,7 @@
    "subtopic": "Unprotected winding",
    "type": "numerical",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=80",
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=81",
    "text": "A star-connected, 3-phase, 10-MVA, 6·6 kV alternator has a per phase reactance of 10%. It is protected by Merz-Price circulating-current principle which is set to operate for fault currents not less than 175 A. Calculate the value of earthing resistance to be provided to ensure that only 10% of the alternator winding remains unprotected.",
    "repeat_of": "",
    "times": 2,
@@ -1739,17 +1735,14 @@
    "subtopic": "Busbar differential numerical",
    "type": "numerical",
    "marks": 0.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=85",
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=84",
    "text": "A busbar is protected by a differential protection scheme. The CT ratios are 1000/5 on all feeders. During an internal fault, the currents in the three feeders are 800 A, 750 A, and 50 A, respectively, which are all primary values. Calculate the differential current in the relay. Assuming the relay setting is 20% of the full-load current (1000 A primary), determine whether the relay will operate. Hint: Under internal fault, all currents flow into the busbar *(Class Test 02, Set B, question 2)*",
    "repeat_of": "",
    "times": 1,
    "asked_in": [],
    "outline": "",
    "method": "Internal fault: all currents into the bus; I_d = Σ I; relay current = I_d × 5/1000; setting = 20 % × 1000 A × 5/1000; compare.",
-   "answer": "I_d = 1600 A = 8 A > 1 A: operates",
-   "draws": [
-    "Diagram: busbar with the three feeder currents into the bus"
-   ]
+   "answer": "I_d = 1600 A = 8 A > 1 A: operates"
   }
  ],
  "formulas": [
@@ -1761,7 +1754,7 @@
    "used": [
     {
      "label": "19-20 5(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=53"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=54"
     }
    ]
   },
@@ -1773,7 +1766,7 @@
    "used": [
     {
      "label": "19-20 5(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=53"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=54"
     }
    ]
   },
@@ -1785,7 +1778,7 @@
    "used": [
     {
      "label": "19-20 5(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=53"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=54"
     }
    ]
   },
@@ -1797,7 +1790,7 @@
    "used": [
     {
      "label": "19-20 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=64"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=65"
     }
    ]
   },
@@ -1809,7 +1802,7 @@
    "used": [
     {
      "label": "19-20 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=64"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=65"
     }
    ]
   },
@@ -1821,7 +1814,7 @@
    "used": [
     {
      "label": "19-20 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=64"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=65"
     }
    ]
   },
@@ -1845,7 +1838,7 @@
    "used": [
     {
      "label": "19-20 4(e)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=45"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=46"
     }
    ]
   },
@@ -1857,7 +1850,7 @@
    "used": [
     {
      "label": "19-20 7(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=70"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=71"
     }
    ]
   },
@@ -1905,7 +1898,7 @@
     },
     {
      "label": "19-20 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=36"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=37"
     }
    ]
   },
@@ -1917,7 +1910,7 @@
    "used": [
     {
      "label": "19-20 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=36"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=37"
     }
    ]
   },
@@ -1945,7 +1938,7 @@
     },
     {
      "label": "19-20 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=72"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=73"
     }
    ]
   },
@@ -1957,7 +1950,7 @@
    "used": [
     {
      "label": "19-20 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=36"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=37"
     }
    ]
   },
@@ -1969,7 +1962,7 @@
    "used": [
     {
      "label": "19-20 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=36"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=37"
     }
    ]
   },
@@ -1981,7 +1974,7 @@
    "used": [
     {
      "label": "19-20 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=36"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=37"
     }
    ]
   },
@@ -1997,7 +1990,7 @@
     },
     {
      "label": "19-20 4(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=44"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=45"
     }
    ]
   },
@@ -2117,7 +2110,7 @@
     },
     {
      "label": "19-20 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=66"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=67"
     }
    ]
   },
@@ -2133,7 +2126,7 @@
     },
     {
      "label": "19-20 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=66"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=67"
     }
    ]
   },
@@ -2149,7 +2142,7 @@
     },
     {
      "label": "19-20 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=66"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=67"
     }
    ]
   },
@@ -2165,7 +2158,7 @@
     },
     {
      "label": "19-20 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=66"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=67"
     }
    ]
   },
@@ -2181,7 +2174,7 @@
     },
     {
      "label": "19-20 6(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=62"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=63"
     }
    ]
   },
@@ -2193,7 +2186,7 @@
    "used": [
     {
      "label": "19-20 4(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=41"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=42"
     }
    ]
   },
@@ -2205,7 +2198,7 @@
    "used": [
     {
      "label": "19-20 8(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=78"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=79"
     }
    ]
   },
@@ -2241,7 +2234,7 @@
    "used": [
     {
      "label": "19-20 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=58"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=59"
     }
    ]
   },
@@ -2253,7 +2246,7 @@
    "used": [
     {
      "label": "19-20 8(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=77"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=78"
     }
    ]
   },
@@ -2265,7 +2258,7 @@
    "used": [
     {
      "label": "19-20 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=58"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=59"
     }
    ]
   },
@@ -2293,7 +2286,7 @@
     },
     {
      "label": "19-20 8(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=80"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=81"
     }
    ]
   },
@@ -2305,7 +2298,7 @@
    "used": [
     {
      "label": "19-20 8(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=80"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=81"
     }
    ]
   },
@@ -2321,7 +2314,7 @@
     },
     {
      "label": "19-20 8(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=80"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=81"
     }
    ]
   },
@@ -2393,7 +2386,7 @@
    "used": [
     {
      "label": "20-21 8(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=85"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=84"
     }
    ]
   },
@@ -2405,7 +2398,7 @@
    "used": [
     {
      "label": "20-21 8(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=85"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=84"
     }
    ]
   },

@@ -822,11 +822,11 @@
       "session": "2019-20",
       "document": "Exam pack",
       "detail": "Past-paper solution + formula sheet",
-      "pages": 94,
+      "pages": 96,
       "file": "EEE445-PSP/PSP-2019-20-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "c3dec6b8a7d39f4d"
+      "updated": "2026-12-05T17:37+06:00",
+      "source": "e092e796d070f9cf"
     },
     {
       "id": "EEE445-2019-20-answers-pack",
@@ -837,8 +837,8 @@
       "pages": 60,
       "file": "EEE445-PSP/PSP-2019-20-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "d2fdad2b34fd61e6"
+      "updated": "2026-12-05T17:37+06:00",
+      "source": "ba0feb0264b377f6"
     },
     {
       "id": "EEE445-2019-20-question-paper",
@@ -849,8 +849,8 @@
       "pages": 3,
       "file": "EEE445-PSP/PSP-2019-20-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "6d001e2cce73c76b"
+      "updated": "2026-12-05T17:37+06:00",
+      "source": "050bdaac3eba22e5"
     },
     {
       "id": "EEE445-2020-21-pack",
@@ -861,8 +861,8 @@
       "pages": 98,
       "file": "EEE445-PSP/PSP-2020-21-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "d0cd66cfa4e08aa4"
+      "updated": "2026-12-05T17:37+06:00",
+      "source": "046f0ce920a7c14f"
     },
     {
       "id": "EEE445-2020-21-answers-pack",
@@ -870,11 +870,11 @@
       "session": "2020-21",
       "document": "Answers pack",
       "detail": "Question paper + the answers alone (no Theory) + formula sheet",
-      "pages": 66,
+      "pages": 64,
       "file": "EEE445-PSP/PSP-2020-21-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "4da884f368eb9a91"
+      "updated": "2026-12-05T17:37+06:00",
+      "source": "3f4cbfafc7d1e474"
     },
     {
       "id": "EEE445-2020-21-question-paper",
@@ -885,8 +885,8 @@
       "pages": 3,
       "file": "EEE445-PSP/PSP-2020-21-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "081ced47e39c32fe"
+      "updated": "2026-12-05T17:37+06:00",
+      "source": "7853c7a6f541af10"
     },
     {
       "id": "EEE455-2018-19-pack",
@@ -1575,8 +1575,8 @@
       "file": "EEE445-PSP/PSP-question-analysis.pdf",
       "page": "analysis.html?subject=EEE445",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "7e4e26ead2c43038"
+      "updated": "2026-12-05T17:37+06:00",
+      "source": "a563fdd196731fc0"
     },
     {
       "id": "EEE445-formulas",
@@ -1587,8 +1587,8 @@
       "pages": 12,
       "file": "EEE445-PSP/PSP-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "8ee434b5d19b0e36"
+      "updated": "2026-12-05T17:37+06:00",
+      "source": "cdf1b6457d2660e9"
     },
     {
       "id": "EEE455-question-analysis",
