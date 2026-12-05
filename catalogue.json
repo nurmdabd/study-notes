@@ -642,11 +642,11 @@
       "session": "2020-21",
       "document": "Exam pack",
       "detail": "Past-paper solution + formula sheet",
-      "pages": 164,
+      "pages": 162,
       "file": "EEE421-SSD/SSD-2020-21-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "4e6382940eeea5cb"
+      "updated": "2026-12-05T10:51+06:00",
+      "source": "5317caf0f578ad63"
     },
     {
       "id": "EEE421-2020-21-answers-pack",
@@ -657,8 +657,8 @@
       "pages": 82,
       "file": "EEE421-SSD/SSD-2020-21-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "a0c3c7ddc18c3961"
+      "updated": "2026-12-05T10:51+06:00",
+      "source": "f900fbaa5ecfc899"
     },
     {
       "id": "EEE421-2020-21-question-paper",
@@ -669,8 +669,8 @@
       "pages": 3,
       "file": "EEE421-SSD/SSD-2020-21-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "4829b6f0b5625d13"
+      "updated": "2026-12-05T10:51+06:00",
+      "source": "984d6586a4290da9"
     },
     {
       "id": "EEE421-2021-22-pack",
@@ -1525,8 +1525,8 @@
       "file": "EEE421-SSD/SSD-question-analysis.pdf",
       "page": "analysis.html?subject=EEE421",
       "printable": true,
-      "updated": "2026-12-05T02:23+06:00",
-      "source": "a5f39b9c474d373e"
+      "updated": "2026-12-05T10:51+06:00",
+      "source": "2240c931c04bee10"
     },
     {
       "id": "EEE421-formulas",
@@ -1537,8 +1537,8 @@
       "pages": 20,
       "file": "EEE421-SSD/SSD-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-05T02:23+06:00",
-      "source": "5e89c0260a78bdd0"
+      "updated": "2026-12-05T10:51+06:00",
+      "source": "f3505a720fc5a358"
     },
     {
       "id": "EEE443-question-analysis",
