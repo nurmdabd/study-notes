@@ -283,11 +283,11 @@ check('settings without a paper order get an empty one', (() => { const st = run
     known_items: L2.settings.known_items.concat('EEE999-2021-22-pack') }) });
   check('after the admin saves it, it can be ordered', post(newOrder).ok);
   // a new paper in a subject that is already shown
-  withNew.items.push({ id: 'EEE475-2021-22-pack', subject: 'EEE475', session: '2021-22', document: 'Exam pack', detail: '', pages: 80, file: 'EEE475-RF/RF-2021-22-pack.pdf', printable: true });
+  withNew.items.push({ id: 'EEE475-2099-00-pack', subject: 'EEE475', session: '2099-00', document: 'Exam pack', detail: '', pages: 80, file: 'EEE475-RF/RF-2099-00-pack.pdf', printable: true });
   run('syncNow()');
-  const rfNew = { ...order, items: [{ id: 'EEE475-2021-22-pack', copies: 1, print: 'Black and white' }] };
+  const rfNew = { ...order, items: [{ id: 'EEE475-2099-00-pack', copies: 1, print: 'Black and white' }] };
   check('a new paper of a shown subject stays hidden', /Unknown pack/.test(post(rfNew).error || '') &&
-    !JSON.parse(run(`doGet({parameter:{action:'settings'}})`).body).settings.known_items.includes('EEE475-2021-22-pack'));
+    !JSON.parse(run(`doGet({parameter:{action:'settings'}})`).body).settings.known_items.includes('EEE475-2099-00-pack'));
   check('existing packs count as seen', run('settings_()').known_items.includes('EEE475-2019-20-pack'));
 }
 
@@ -337,7 +337,7 @@ check('settings without a paper order get an empty one', (() => { const st = run
     st.subject_order = ['EEE475', 'EEE329']; st.item_order = {}; writeSettings_(st); })()`);
   check('the list is updated', run('syncReportForm_(fetchCatalogue_(), settings_())') === 'updated');
   const list = f.items.find(i => i.__t.title === 'Which paper?').__t.choices;
-  check('RF first, formula summary and analysis, then newest paper first, Bangla after its paper', list.slice(0, 5).join('|') === 'EEE475 RF formula summary|EEE475 RF question analysis|EEE475 RF 2020-21|EEE475 RF 2020-21 (Bangla)|EEE475 RF 2018-19', list.slice(0, 6).join('|'));
+  check('RF first, formula summary and analysis, then newest paper first, Bangla after its paper', list.slice(0, 6).join('|') === 'EEE475 RF formula summary|EEE475 RF question analysis|EEE475 RF 2021-22|EEE475 RF 2020-21|EEE475 RF 2020-21 (Bangla)|EEE475 RF 2018-19', list.slice(0, 6).join('|'));
   check('a hidden paper is left out', !list.includes('EEE475 RF 2019-20'));
   check('then COM, then the other subjects; Other last', list[list.findIndex(x => x.startsWith('EEE329'))].startsWith('EEE329 COM') &&
     list.findIndex(x => x.startsWith('EEE329')) < list.findIndex(x => x.startsWith('EEE337')) && list[list.length - 1] === 'Other', list.join('|'));

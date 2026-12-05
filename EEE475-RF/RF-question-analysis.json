@@ -2,6 +2,7 @@
  "subject": "EEE475",
  "title": "RF and Microwave Engineering",
  "sessions": [
+  "2021-22",
   "2020-21",
   "2019-20",
   "2018-19"
@@ -11,7 +12,7 @@
    "id": "em-waves",
    "title": "EM waves",
    "book": "Pozar Ch. 1; Sadiku Ch. 10",
-   "tier": "Less often",
+   "tier": "Likely",
    "symbols": [
     {
      "symbol": "$u$",
@@ -40,6 +41,94 @@
     {
      "symbol": "$\\lambda$",
      "meaning": "wavelength (m)"
+    },
+    {
+     "symbol": "$\\mathbf{E}$",
+     "meaning": "electric field (V/m)"
+    },
+    {
+     "symbol": "$\\mathbf{H}$",
+     "meaning": "magnetic field (A/m)"
+    },
+    {
+     "symbol": "$\\mathbf{J}$",
+     "meaning": "current density (A/m²)"
+    },
+    {
+     "symbol": "$\\mu$",
+     "meaning": "permeability (H/m)"
+    },
+    {
+     "symbol": "$\\epsilon$",
+     "meaning": "permittivity (F/m)"
+    },
+    {
+     "symbol": "$t$",
+     "meaning": "time (s)"
+    },
+    {
+     "symbol": "$\\mathbf{F}$",
+     "meaning": "any vector field"
+    },
+    {
+     "symbol": "$\\mu_0$",
+     "meaning": "permeability of free space (H/m)"
+    },
+    {
+     "symbol": "$\\epsilon_0$",
+     "meaning": "permittivity of free space (F/m)"
+    },
+    {
+     "symbol": "$k$",
+     "meaning": "wavenumber (rad/m)"
+    },
+    {
+     "symbol": "$\\omega$",
+     "meaning": "angular frequency (rad/s)"
+    },
+    {
+     "symbol": "$E_0$",
+     "meaning": "amplitude (V/m)"
+    },
+    {
+     "symbol": "$\\mathbf{k}$",
+     "meaning": "wave vector (rad/m)"
+    },
+    {
+     "symbol": "$\\mathbf{r}$",
+     "meaning": "position vector (m)"
+    },
+    {
+     "symbol": "$\\hat{\\mathbf{a}}$",
+     "meaning": "direction of $\\mathbf{E}$"
+    },
+    {
+     "symbol": "$\\hat{\\mathbf{n}}$",
+     "meaning": "unit vector along the travel direction"
+    },
+    {
+     "symbol": "$f$",
+     "meaning": "frequency (Hz)"
+    },
+    {
+     "symbol": "$k_x$, $k_y$, $k_z$",
+     "meaning": "components of $\\mathbf{k}$ (rad/m)"
+    },
+    {
+     "symbol": "$\\mathbf{B}$",
+     "meaning": "magnetic flux density (T)"
+    },
+    {
+     "symbol": "$\\mathbf{A}$",
+     "meaning": "vector potential (Wb/m)"
+    },
+    {
+     "symbol": "$V$",
+     "meaning": "scalar potential (V)"
+    },
+    {
+     "symbol": "$\\rho_v$",
+     "meaning": "volume charge density (C/m³)"
     }
    ]
   },
@@ -127,7 +216,7 @@
     },
     {
      "symbol": "$L$",
-     "meaning": "series inductance (H/m)"
+     "meaning": "series inductance (H/m); equivalent inductance (H)"
     },
     {
      "symbol": "$G$",
@@ -135,7 +224,7 @@
     },
     {
      "symbol": "$C$",
-     "meaning": "shunt capacitance (F/m)"
+     "meaning": "shunt capacitance (F/m); equivalent capacitance (F)"
     },
     {
      "symbol": "$\\gamma$",
@@ -176,6 +265,30 @@
     {
      "symbol": "$u_p$",
      "meaning": "phase velocity (m/s)"
+    },
+    {
+     "symbol": "$v_p$",
+     "meaning": "phase velocity (m/s)"
+    },
+    {
+     "symbol": "$P_{in}$",
+     "meaning": "power delivered at the input (W)"
+    },
+    {
+     "symbol": "$V_o^+$",
+     "meaning": "incident amplitude at the load (V)"
+    },
+    {
+     "symbol": "$\\alpha_{dB}$",
+     "meaning": "attenuation (dB per unit length)"
+    },
+    {
+     "symbol": "$\\Gamma(l)$",
+     "meaning": "reflection coefficient at distance $l$ from the load"
+    },
+    {
+     "symbol": "$X$",
+     "meaning": "input reactance (Ω)"
     }
    ]
   },
@@ -251,7 +364,7 @@
     },
     {
      "symbol": "$k_c$",
-     "meaning": "cutoff wave number (rad/m)"
+     "meaning": "cutoff wave number (rad/m); cutoff wavenumber (rad/m)"
     },
     {
      "symbol": "$k = \\omega\\sqrt{\\mu\\epsilon}$",
@@ -263,7 +376,7 @@
     },
     {
      "symbol": "$f$",
-     "meaning": "frequency (Hz)"
+     "meaning": "operating frequency (Hz)"
     },
     {
      "symbol": "$f_{c,mn}$",
@@ -300,6 +413,94 @@
     {
      "symbol": "$a$",
      "meaning": "radius (m)"
+    },
+    {
+     "symbol": "$E_x$, $E_y$, $E_z$",
+     "meaning": "electric field components (V/m)"
+    },
+    {
+     "symbol": "$H_z$",
+     "meaning": "axial magnetic field (A/m)"
+    },
+    {
+     "symbol": "$\\omega$",
+     "meaning": "angular frequency (rad/s)"
+    },
+    {
+     "symbol": "$\\mu$",
+     "meaning": "permeability (H/m)"
+    },
+    {
+     "symbol": "$x$, $y$",
+     "meaning": "transverse coordinates (m)"
+    },
+    {
+     "symbol": "$H_x$, $H_y$",
+     "meaning": "transverse magnetic field (A/m)"
+    },
+    {
+     "symbol": "$\\epsilon$",
+     "meaning": "permittivity (F/m)"
+    },
+    {
+     "symbol": "$k$",
+     "meaning": "wavenumber of the filling (rad/m)"
+    },
+    {
+     "symbol": "$A_{mn}$",
+     "meaning": "mode amplitude (A/m)"
+    },
+    {
+     "symbol": "$z$",
+     "meaning": "position along the guide (m)"
+    },
+    {
+     "symbol": "$f_{c,10}$, $f_{c,01}$",
+     "meaning": "cutoffs of TE$_{10}$ and TE$_{01}$ (Hz)"
+    },
+    {
+     "symbol": "$v_p$",
+     "meaning": "phase velocity (m/s)"
+    },
+    {
+     "symbol": "$P$",
+     "meaning": "power carried along $z$ (W)"
+    },
+    {
+     "symbol": "$\\varepsilon$",
+     "meaning": "permittivity (F/m)"
+    },
+    {
+     "symbol": "$E_o$",
+     "meaning": "amplitude of $E_z$ (V/m)"
+    },
+    {
+     "symbol": "$H_x^*$, $H_y^*$",
+     "meaning": "complex conjugates of $H_x$, $H_y$"
+    },
+    {
+     "symbol": "$d$",
+     "meaning": "plate separation (m)"
+    },
+    {
+     "symbol": "$B_n$",
+     "meaning": "mode amplitude (A/m)"
+    },
+    {
+     "symbol": "$n$",
+     "meaning": "mode index"
+    },
+    {
+     "symbol": "$\\gamma$",
+     "meaning": "propagation constant (m$^{-1}$)"
+    },
+    {
+     "symbol": "$\\alpha_d$",
+     "meaning": "dielectric attenuation (Np/m)"
+    },
+    {
+     "symbol": "$\\tan\\delta$",
+     "meaning": "loss tangent"
     }
    ]
   },
@@ -428,6 +629,18 @@
     {
      "symbol": "$l_s$",
      "meaning": "stub length (m)"
+    },
+    {
+     "symbol": "$y$",
+     "meaning": "normalized line admittance"
+    },
+    {
+     "symbol": "$l_p$",
+     "meaning": "stub position from the load (m)"
+    },
+    {
+     "symbol": "$b$",
+     "meaning": "normalized susceptance"
     }
    ]
   },
@@ -460,6 +673,94 @@
     {
      "symbol": "$Q$",
      "meaning": "quality factor"
+    },
+    {
+     "symbol": "$A^+$, $A^-$",
+     "meaning": "forward and backward wave amplitudes"
+    },
+    {
+     "symbol": "$\\beta$",
+     "meaning": "phase constant (rad/m)"
+    },
+    {
+     "symbol": "$z$",
+     "meaning": "position along the cavity (m)"
+    },
+    {
+     "symbol": "$\\ell$",
+     "meaning": "third mode index"
+    },
+    {
+     "symbol": "$E_0$",
+     "meaning": "standing-wave amplitude (V/m)"
+    },
+    {
+     "symbol": "$a$, $b$",
+     "meaning": "cavity width and height (m)"
+    },
+    {
+     "symbol": "$x$, $y$",
+     "meaning": "transverse coordinates (m)"
+    },
+    {
+     "symbol": "$P_c$",
+     "meaning": "conductor loss (W)"
+    },
+    {
+     "symbol": "$R_s$",
+     "meaning": "surface resistance (Ω)"
+    },
+    {
+     "symbol": "$\\mathbf{H}_t$",
+     "meaning": "tangential magnetic field on the wall (A/m)"
+    },
+    {
+     "symbol": "$S$",
+     "meaning": "wall area (m²)"
+    },
+    {
+     "symbol": "$\\omega$",
+     "meaning": "angular frequency (rad/s)"
+    },
+    {
+     "symbol": "$\\epsilon$",
+     "meaning": "permittivity (F/m)"
+    },
+    {
+     "symbol": "$k_c$",
+     "meaning": "cutoff wavenumber (rad/m)"
+    },
+    {
+     "symbol": "$H_0$",
+     "meaning": "amplitude of $H_z$ (A/m)"
+    },
+    {
+     "symbol": "$P_{z=d}$, $P_{x=a}$",
+     "meaning": "losses on the walls $z = d$ and $x = a$ (W)"
+    },
+    {
+     "symbol": "$W$",
+     "meaning": "stored energy (J)"
+    },
+    {
+     "symbol": "$P_{loss}$",
+     "meaning": "power lost (W)"
+    },
+    {
+     "symbol": "$Q_d$",
+     "meaning": "Q from dielectric loss alone"
+    },
+    {
+     "symbol": "$\\tan\\delta$",
+     "meaning": "loss tangent"
+    },
+    {
+     "symbol": "$Q_0$",
+     "meaning": "unloaded Q"
+    },
+    {
+     "symbol": "$Q_c$",
+     "meaning": "Q from wall loss alone"
     }
    ]
   },
@@ -635,8 +936,101 @@
    "id": "tubes-devices",
    "title": "Microwave tubes and devices",
    "book": "Pozar Ch. 11",
-   "tier": "Less often",
-   "symbols": []
+   "tier": "Likely",
+   "symbols": [
+    {
+     "symbol": "$\\psi$",
+     "meaning": "pitch angle"
+    },
+    {
+     "symbol": "$p$",
+     "meaning": "helix pitch (m)"
+    },
+    {
+     "symbol": "$a$",
+     "meaning": "helix radius (m)"
+    },
+    {
+     "symbol": "$v_p$",
+     "meaning": "axial phase velocity of the RF wave (m/s)"
+    },
+    {
+     "symbol": "$c$",
+     "meaning": "speed of light (m/s)"
+    },
+    {
+     "symbol": "$v_0$",
+     "meaning": "electron velocity (m/s)"
+    },
+    {
+     "symbol": "$V_0$",
+     "meaning": "accelerating anode voltage (V)"
+    },
+    {
+     "symbol": "$e$",
+     "meaning": "electron charge (C)"
+    },
+    {
+     "symbol": "$m$",
+     "meaning": "electron mass (kg)"
+    },
+    {
+     "symbol": "$B_{0c}$",
+     "meaning": "Hull cutoff magnetic flux density (T)"
+    },
+    {
+     "symbol": "$a$, $b$",
+     "meaning": "cathode and anode radii (m)"
+    },
+    {
+     "symbol": "$\\Delta\\phi$",
+     "meaning": "phase shift between adjacent cavities"
+    },
+    {
+     "symbol": "$N$",
+     "meaning": "number of cavities"
+    },
+    {
+     "symbol": "$n$",
+     "meaning": "mode number"
+    },
+    {
+     "symbol": "$\\theta$",
+     "meaning": "drift transit angle (rad)"
+    },
+    {
+     "symbol": "$\\omega$",
+     "meaning": "angular frequency (rad/s)"
+    },
+    {
+     "symbol": "$L$",
+     "meaning": "drift length (m)"
+    },
+    {
+     "symbol": "$v_d$",
+     "meaning": "carrier drift velocity (m/s)"
+    },
+    {
+     "symbol": "$f$",
+     "meaning": "operating frequency (Hz)"
+    },
+    {
+     "symbol": "$Q_s$",
+     "meaning": "stored minority charge (C)"
+    },
+    {
+     "symbol": "$I_F$, $I_R$",
+     "meaning": "forward and reverse currents (A)"
+    },
+    {
+     "symbol": "$\\tau$",
+     "meaning": "minority-carrier lifetime (s)"
+    },
+    {
+     "symbol": "$t_s$",
+     "meaning": "storage time (s)"
+    }
+   ]
   },
   {
    "id": "systems",
@@ -698,7 +1092,7 @@
     },
     {
      "symbol": "$G$",
-     "meaning": "antenna gain"
+     "meaning": "antenna gain (ratio)"
     },
     {
      "symbol": "$\\sigma$",
@@ -718,7 +1112,7 @@
     },
     {
      "symbol": "$R$",
-     "meaning": "range (m)"
+     "meaning": "range (m); distance (m)"
     },
     {
      "symbol": "$P_r$",
@@ -787,6 +1181,18 @@
     {
      "symbol": "$P_c$",
      "meaning": "carrier power (W)"
+    },
+    {
+     "symbol": "$G_r$",
+     "meaning": "receive antenna gain"
+    },
+    {
+     "symbol": "$P$",
+     "meaning": "power (W)"
+    },
+    {
+     "symbol": "$P_{dBm}$",
+     "meaning": "power in dBm"
     }
    ]
   },
@@ -854,7 +1260,7 @@
     },
     {
      "symbol": "$r$",
-     "meaning": "distance from the focus to the dish (m)"
+     "meaning": "distance from the focus to the dish (m); distance from the source point to the field point (m)"
     },
     {
      "symbol": "$\\theta$",
@@ -978,7 +1384,7 @@
     },
     {
      "symbol": "$I_0$",
-     "meaning": "terminal current (A); current amplitude (A)"
+     "meaning": "terminal current (A); current amplitude (A); peak current at the feed (A)"
     },
     {
      "symbol": "$I$, $z$",
@@ -1022,7 +1428,7 @@
     },
     {
      "symbol": "$\\tau$",
-     "meaning": "integration time (s)"
+     "meaning": "integration time (s); source volume (m³)"
     },
     {
      "symbol": "$A_r$, $A_\\theta$",
@@ -1042,7 +1448,7 @@
     },
     {
      "symbol": "$r$, $\\theta$",
-     "meaning": "spherical coordinates (m, rad)"
+     "meaning": "spherical coordinates (m, rad); distance (m) and polar angle"
     },
     {
      "symbol": "$\\hat{a}_\\phi$",
@@ -1127,6 +1533,42 @@
     {
      "symbol": "$\\mathbf{B}$",
      "meaning": "magnetic flux density (T)"
+    },
+    {
+     "symbol": "$\\hat{r}$",
+     "meaning": "unit vector from the source to the field point; radial unit vector"
+    },
+    {
+     "symbol": "$\\dot{\\rho}_v$, $\\dot{\\mathbf{J}}$",
+     "meaning": "time derivatives of $\\rho_v$ and $\\mathbf{J}$ at $t_r$"
+    },
+    {
+     "symbol": "$E_\\theta$",
+     "meaning": "polar electric field (V/m)"
+    },
+    {
+     "symbol": "$I_z$",
+     "meaning": "dipole current (A)"
+    },
+    {
+     "symbol": "$\\Delta z$",
+     "meaning": "dipole length (m)"
+    },
+    {
+     "symbol": "$\\mathbf{S}$",
+     "meaning": "closed surface around the antenna (m²)"
+    },
+    {
+     "symbol": "$\\phi$",
+     "meaning": "azimuth angle"
+    },
+    {
+     "symbol": "$U_{max}$",
+     "meaning": "largest radiation intensity (W/sr)"
+    },
+    {
+     "symbol": "$\\theta_h$",
+     "meaning": "half-power angle from the beam axis"
     }
    ]
   }
@@ -1176,6 +1618,27 @@
    "points": "Effective aperture $A_e = P_r/S$: the area that collects the received power. $D = 4\\pi A_e/\\lambda^2 = 4\\pi\\varepsilon_{ap}A_p/\\lambda^2$, so an aperture large in wavelengths and uniformly lit gives a high directivity and a narrow beam.",
    "draws": [
     "Diagram: bigger aperture, narrower beam"
+   ]
+  },
+  {
+   "id": "2021-22-11(c)",
+   "label": "21-22 TT3 11(c)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "antennas",
+   "subtopic": "Pattern calculations",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=113",
+   "text": "If the normalized intensity of an antenna $U(\\theta, \\phi) = \\cos^4\\theta\\sin^2\\phi$, $0 \\leq \\theta \\leq \\frac{\\pi}{2}$, $0 \\leq \\phi \\leq 2\\pi$, find total radiated power, , directivity and HPBW.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$P_{rad} = \\iint U\\sin\\theta\\,d\\theta\\,d\\phi$ (separate $\\theta$ and $\\phi$); $D = 4\\pi U_{max}/P_{rad}$; HPBW from $\\cos^4\\theta = 1/2$.",
+   "answer": "$P_{rad} = \\pi/5 = 0.628$ W; $D = 20$ (13.0 dBi); HPBW = 65.5°",
+   "draws": [
+    "Graph: pattern in the φ = 90° plane with half-power points"
    ]
   },
   {
@@ -1531,6 +1994,50 @@
    "points": "Normalize $z_L = Z_L/Z_0$ and plot it; draw the SWR circle through it; rotate clockwise (towards the generator) by $l/\\lambda$ on the wavelength scale; read $z_{in}$; multiply by $Z_0$."
   },
   {
+   "id": "2021-22-4(b)",
+   "label": "21-22 4(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "lines",
+   "subtopic": "Terminated lines",
+   "type": "derivation",
+   "marks": 12.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=47",
+   "text": "Why do we consider the reflected component of voltage and current while dealing with high-frequency signals? Write the expression of $V(z)$ and $I(z)$ for the loss-less transmission line shown in Fig. 4. If $\\Gamma$ is the ratio of the reflected and the incident components of voltage, show that $\\Gamma = \\frac{Z_L - Z_o}{Z_L + Z_o}$. Finally derive that $Z_{in} = Z_o\\frac{Z_L + jZ_o\\tan(\\beta l)}{Z_o + jZ_L\\tan(\\beta l)}$.",
+   "repeat_of": "2020-21 1(c)",
+   "times": 2,
+   "asked_in": [
+    "21-22 4(b)",
+    "20-21 1(c)"
+   ],
+   "outline": "Reflections matter when the line is electrically long; $V = V_0^+e^{-j\\beta z} + V_0^-e^{j\\beta z}$, $I = (V_0^+e^{-j\\beta z} - V_0^-e^{j\\beta z})/Z_0$; $V(0)/I(0) = Z_L$ gives $\\Gamma$; $Z_{in} = V(-l)/I(-l)$; substitute $\\Gamma$; Euler; divide by $2\\cos\\beta l$.",
+   "draws": [
+    "Diagram: terminated line with load at z = 0 (Fig. 4)",
+    "Graph: standing-wave patterns"
+   ]
+  },
+  {
+   "id": "2021-22-4(c)",
+   "label": "21-22 4(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "lines",
+   "subtopic": "Terminated lines",
+   "type": "numerical",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=50",
+   "text": "A lossless transmission line of electrical length $l = 0.3\\lambda$ is terminated with a complex load impedance as shown in Fig. 5. Find the reflection coefficient at the load, the SWR on the line, the reflection coefficient at the input of the line, and the input impedance to the line. If the load, $Z_L$ in Fig. 5 is kept open, calculate the capacitance realized at the input side at 2.5 GHz frequency.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$\\Gamma_L = (Z_L - Z_0)/(Z_L + Z_0)$; SWR $= (1 + |\\Gamma|)/(1 - |\\Gamma|)$; $\\Gamma_{in} = \\Gamma_Le^{-j2\\beta l}$; $Z_{in} = Z_0(1 + \\Gamma_{in})/(1 - \\Gamma_{in})$; open load $Z_{in} = -jZ_0\\cot\\beta l$.",
+   "answer": "$\\Gamma_L = 0.461\\angle-145.3°$, SWR 2.71, $\\Gamma_{in} = 0.461\\angle-1.25°$, $Z_{in} = 203.0 - j5.2~\\Omega$; open: $+j24.37~\\Omega$ (inductive, 1.55 nH; formally $C = -2.61$ pF)",
+   "draws": [
+    "Diagram: Smith chart rotation from the load to the input"
+   ]
+  },
+  {
    "id": "2020-21-1(c)",
    "label": "20-21 1(c)",
    "session": "2020-21",
@@ -1542,8 +2049,11 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=18",
    "text": "In Fig. 1, a lossless transmission line is shown where, $V(z) = V_0^+(e^{-j\\beta z} + \\Gamma e^{j\\beta z})$, $I(z) = \\frac{V_0^+}{Z_0}(e^{-j\\beta z} - \\Gamma e^{j\\beta z})$, $\\Gamma$ is the reflection coefficient at point $z = 0$, $Z_0$ is the characteristics impdedance of the line, $Z_L$ is the load impedance, and $\\beta$ is the phase constant. Show that (i) $\\Gamma = \\frac{Z_L - Z_0}{Z_L + Z_0}$ (ii) $Z_{in}(l) = \\left(\\frac{Z_L - jZ_0\\tan\\beta l}{Z_0 - jZ_L\\tan\\beta l}\\right)Z_0$",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 4(b)",
+    "20-21 1(c)"
+   ],
    "outline": "$Z(z) = V/I$ from the given waves; at $z = 0$, $Z = Z_L$: solve for $\\Gamma$; put $\\Gamma$ in at $z = l$; group terms; Euler; divide by $2\\cos\\beta l$.",
    "draws": [
     "Diagram: line with load and $Z_{in}$ (Fig. 1)",
@@ -1614,6 +2124,32 @@
    ]
   },
   {
+   "id": "2021-22-6(b)",
+   "label": "21-22 6(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "matching",
+   "subtopic": "Single-stub matching",
+   "type": "design",
+   "marks": 13.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=68",
+   "text": "A load impedance $Z_L = 100 + j80~\\Omega$ is to be matched to a $75~\\Omega$ lossless transmission line using a single shunt stub tuner of the same characteristics impedance. Find two designs using open-circuited stubs. You must use the Smith chart for the design. Finally, fill up the following table based on your observations.",
+   "repeat_of": "2020-21 2(b)",
+   "times": 4,
+   "asked_in": [
+    "21-22 6(b)",
+    "20-21 2(b)",
+    "19-20 4(d)",
+    "18-19 3(d)"
+   ],
+   "outline": "Normalize, take $y_L$ (opposite point); turn towards the generator on the SWR circle to the $g = 1$ circle (two points); the stub cancels the susceptance; an open stub starts at $y = 0$ (left end) and turns clockwise to $\\mp jb$.",
+   "answer": "$l_{p1} = 0.228\\lambda$, $l_{s1} = 0.378\\lambda$; $l_{p2} = 0.406\\lambda$, $l_{s2} = 0.122\\lambda$",
+   "draws": [
+    "Circuit: single open shunt stub",
+    "Diagram: Smith chart solution"
+   ]
+  },
+  {
    "id": "2020-21-2(b)",
    "label": "20-21 2(b)",
    "session": "2020-21",
@@ -1625,8 +2161,9 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=26",
    "text": "A $75~\\Omega$ lossless transmission line is connected to a load impedance of $(35 - j50)~\\Omega$. Find the length position, $l_p$, and the length, $l_s$ of a short-circuited stub required to match the load. You need to show two possible solutions using Smith Chart.",
    "repeat_of": "2018-19 3(d)",
-   "times": 3,
+   "times": 4,
    "asked_in": [
+    "21-22 6(b)",
     "20-21 2(b)",
     "19-20 4(d)",
     "18-19 3(d)"
@@ -1669,8 +2206,9 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2019-20-pack.pdf#page=41",
    "text": "A 50 $\\Omega$ transmission line is connected to a load impedance of $35 - j47.5~\\Omega$. Find the position and length of a short-circuited stub required to match the line.",
    "repeat_of": "2018-19 3(d)",
-   "times": 3,
+   "times": 4,
    "asked_in": [
+    "21-22 6(b)",
     "20-21 2(b)",
     "19-20 4(d)",
     "18-19 3(d)"
@@ -1693,8 +2231,9 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2018-19-pack.pdf#page=35",
    "text": "A $50~\\Omega$ transmission line is connected to a load impedance $35 - j47.5~\\Omega$. Find the position and length of a short circuited stub required to match the line.",
    "repeat_of": "",
-   "times": 3,
+   "times": 4,
    "asked_in": [
+    "21-22 6(b)",
     "20-21 2(b)",
     "19-20 4(d)",
     "18-19 3(d)"
@@ -1793,6 +2332,54 @@
    ]
   },
   {
+   "id": "2021-22-6(c)",
+   "label": "21-22 6(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "matching",
+   "subtopic": "Quarter-wave transformer",
+   "type": "numerical",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=71",
+   "text": "Using the concept form $Z_{in} = Z_o\\frac{Z_L + jZ_o\\tan(\\beta l)}{Z_o + jZ_L\\tan(\\beta l)}$, establish a relationship to obtain the characteristics impedance of a quarter wave transformer. Consider a load resistance $R_L = 100~\\Omega$ to be matched to a $75~\\Omega$ line with a quarter wave transformer. Find the characteristics impedance of the matching section.",
+   "repeat_of": "2020-21 2(c)",
+   "times": 5,
+   "asked_in": [
+    "21-22 6(c)",
+    "21-22 TT1 7(c)",
+    "20-21 2(c)",
+    "19-20 4(b)",
+    "18-19 4(d)"
+   ],
+   "outline": "",
+   "method": "Put $\\beta l = \\pi/2$ in $Z_{in}$: $Z_{in} = Z_1^2/R_L$; match: $Z_1 = \\sqrt{Z_0R_L}$.",
+   "answer": "$Z_1 = 86.6~\\Omega$"
+  },
+  {
+   "id": "2021-22-7(c)",
+   "label": "21-22 TT1 7(c)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "matching",
+   "subtopic": "Quarter-wave transformer",
+   "type": "numerical",
+   "marks": 2.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=75",
+   "text": "Calculate the characteristic impedance of a quarter-wave matching transformer to match a 40 $\\Omega$ load to a 75 $\\Omega$ line.",
+   "repeat_of": "2021-22 6(c)",
+   "times": 5,
+   "asked_in": [
+    "21-22 6(c)",
+    "21-22 TT1 7(c)",
+    "20-21 2(c)",
+    "19-20 4(b)",
+    "18-19 4(d)"
+   ],
+   "outline": "",
+   "method": "$Z_1 = \\sqrt{Z_0R_L}$.",
+   "answer": "$Z_1 = 54.8~\\Omega$"
+  },
+  {
    "id": "2020-21-2(c)",
    "label": "20-21 2(c)",
    "session": "2020-21",
@@ -1804,8 +2391,10 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=28",
    "text": "Explain how quarter-wave transformer can be used for impdeance matching. Mention its limitations.",
    "repeat_of": "2018-19 4(d)",
-   "times": 3,
+   "times": 5,
    "asked_in": [
+    "21-22 6(c)",
+    "21-22 TT1 7(c)",
     "20-21 2(c)",
     "19-20 4(b)",
     "18-19 4(d)"
@@ -1829,8 +2418,10 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2019-20-pack.pdf#page=38",
    "text": "Show how quarter wavelength line is used for matching.",
    "repeat_of": "2018-19 4(d)",
-   "times": 3,
+   "times": 5,
    "asked_in": [
+    "21-22 6(c)",
+    "21-22 TT1 7(c)",
     "20-21 2(c)",
     "19-20 4(b)",
     "18-19 4(d)"
@@ -1854,8 +2445,10 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2018-19-pack.pdf#page=43",
    "text": "How is quarter wavelength transmission line used for impedance matching?",
    "repeat_of": "",
-   "times": 3,
+   "times": 5,
    "asked_in": [
+    "21-22 6(c)",
+    "21-22 TT1 7(c)",
     "20-21 2(c)",
     "19-20 4(b)",
     "18-19 4(d)"
@@ -2050,6 +2643,26 @@
    ]
   },
   {
+   "id": "2021-22-6(a)",
+   "label": "21-22 6(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "smith-chart",
+   "subtopic": "Constant-r circles",
+   "type": "derivation",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=65",
+   "text": "From the relation between the reflection coefficient and impedance, derive the equation of constant resistance of a Smith chart. What are the conditions for getting the unit circle and point circle in the Smith chart? Rationally explain using your equation.",
+   "repeat_of": "2020-21 2(a)",
+   "times": 3,
+   "asked_in": [
+    "21-22 6(a)",
+    "20-21 2(a)",
+    "19-20 2(a)"
+   ],
+   "outline": "$z = (1 + \\Gamma)/(1 - \\Gamma)$, $\\Gamma = u + jv$; real part $r = (1 - u^2 - v^2)/[(1 - u)^2 + v^2]$; complete the square: centre $(r/(1 + r), 0)$, radius $1/(1 + r)$; $r = 0$ gives the unit circle ($|\\Gamma| = 1$, pure reactance), $r \\to \\infty$ the point $(1, 0)$ (open circuit)."
+  },
+  {
    "id": "2020-21-2(a)",
    "label": "20-21 2(a)",
    "session": "2020-21",
@@ -2061,8 +2674,9 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=22",
    "text": "Derive the equation of the constant resistance and constant reactance circle of a Smith Chart. You should start form the relation between the reflection coefficient and the normalized load.",
    "repeat_of": "2019-20 2(a)",
-   "times": 2,
+   "times": 3,
    "asked_in": [
+    "21-22 6(a)",
     "20-21 2(a)",
     "19-20 2(a)"
    ],
@@ -2084,8 +2698,9 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2019-20-pack.pdf#page=18",
    "text": "Show that the normalized resistances represent circles in reflection coefficient plane.",
    "repeat_of": "",
-   "times": 2,
+   "times": 3,
    "asked_in": [
+    "21-22 6(a)",
     "20-21 2(a)",
     "19-20 2(a)"
    ],
@@ -2139,6 +2754,46 @@
    ],
    "compare": [
     "TE vs TM modes: $E_z = 0$, cutoff from zeros of $J_n'$, $Z > \\eta$ vs $H_z = 0$, cutoff from zeros of $J_n$, $Z < \\eta$"
+   ]
+  },
+  {
+   "id": "2021-22-8(a)",
+   "label": "21-22 TT2 8(a)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "lines",
+   "subtopic": "Lossy lines",
+   "type": "numerical",
+   "marks": 6.5,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=81",
+   "text": "In the class on lossy transmission line, you saw the following formula on the whiteboard: $P_{in}(-l) = \\frac{|V_o^+|^2}{2}Re\\left\\{\\frac{e^{2\\alpha l} - \\Gamma^*e^{j2\\beta l} + \\Gamma e^{-j2\\beta l} - |\\Gamma|^2e^{-2\\alpha l}}{Z_o^*}\\right\\}$ Suppose, a 75 $\\Omega$ lossy transmission line is matched to a 10 V source and feeds a load $Z_L = 120~\\Omega$ load. If the line is $3\\lambda$ long and the power delivered by the source is 81 W, calculate the attenuation constant in dB/$\\lambda$.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Real $Z_0$ removes the middle terms: $P_{in} = \\frac{|V_o^+|^2}{2Z_0}(e^{2\\alpha l} - |\\Gamma|^2e^{-2\\alpha l})$; solve the quadratic for $e^{2\\alpha l}$; $\\alpha$ per wavelength; 1 Np = 8.686 dB.",
+   "answer": "$\\Gamma = 0.231$; $e^{2\\alpha l} = 121.5$, $\\alpha l = 2.40$ Np; $\\alpha = 0.80$ Np/λ = 6.95 dB/λ (with $|V_o^+| = 10$ V)",
+   "draws": [
+    "Graph: incident and reflected amplitudes along a lossy line"
+   ]
+  },
+  {
+   "id": "2021-22-9(a)",
+   "label": "21-22 TT2 9(a)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "lines",
+   "subtopic": "Lossy lines",
+   "type": "derivation",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=91",
+   "text": "From the lossy transmission line shown in Fig 1, $V(z) = V_o^+(e^{-\\gamma z} + \\Gamma e^{-\\gamma z})$  *[sic: should be $\\Gamma e^{\\gamma z}$]* and , $I(z) = \\frac{V_o^+}{Z_o}(e^{-\\gamma z} - \\Gamma e^{-\\gamma z})$  *[sic: should be $\\Gamma e^{\\gamma z}$]* where $\\gamma$ is the propagation constant. Show that $Z_{in}(-l) = Z_o\\frac{Z_L + Z_o\\tanh(\\gamma l)}{Z_o + Z_L\\tanh(\\gamma l)}$",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "$\\Gamma$ from $V(0)/I(0) = Z_L$; $Z_{in} = V(-l)/I(-l)$ with $e^{\\pm\\gamma l}$; substitute $\\Gamma$; group into $\\cosh$, $\\sinh$; divide by $2\\cosh\\gamma l$: $Z_{in} = Z_0(Z_L + Z_0\\tanh\\gamma l)/(Z_0 + Z_L\\tanh\\gamma l)$.",
+   "draws": [
+    "Diagram: lossy line with load at z = 0 (Figure 1)"
    ]
   },
   {
@@ -2241,6 +2896,27 @@
    ]
   },
   {
+   "id": "2021-22-7(d)",
+   "label": "21-22 TT1 7(d)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "lines",
+   "subtopic": "Reflection coefficient",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=76",
+   "text": "A terminated transmission line with $Z_o = 60~\\Omega$ has a reflection coefficient at the load of $\\Gamma = 0.4\\angle60^0$. (i) What is the load impedance, $Z_L$? (ii) What is the reflection coefficient $0.2\\lambda$ away from the load? (iii) What is the input impedance at $0.2\\lambda$ away from the load?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$Z_L = Z_0(1 + \\Gamma)/(1 - \\Gamma)$; $\\Gamma(l) = \\Gamma_Le^{-j2\\beta l}$ (angle down by $144°$ for $0.2\\lambda$); $Z_{in} = Z_0(1 + \\Gamma(l))/(1 - \\Gamma(l))$.",
+   "answer": "$Z_L = 66.3 + j54.7~\\Omega$; $\\Gamma = 0.4\\angle-84°$; $Z_{in} = 46.8 - j44.3~\\Omega$",
+   "draws": [
+    "Diagram: Smith chart rotation by 0.2λ"
+   ]
+  },
+  {
    "id": "2019-20-4(a)i",
    "label": "19-20 4(a)i",
    "session": "2019-20",
@@ -2339,6 +3015,25 @@
    ]
   },
   {
+   "id": "2021-22-8(e)",
+   "label": "21-22 TT2 8(e)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "waveguides",
+   "subtopic": "TM waves",
+   "type": "derivation",
+   "marks": 3.5,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=87",
+   "text": "In the rectangular waveguide the following relationship has been obtained for $TM_{mn}$ mode. $H_x ={}$ $\\frac{j\\omega\\varepsilon n\\pi}{k_c^2b}E_o\\sin\\bigl(\\frac{m\\pi x}{a}\\bigr)\\cos\\bigl(\\frac{n\\pi y}{b}\\bigr)e^{-j\\beta z}$, $H_y = \\frac{j\\omega\\varepsilon m\\pi}{k_c^2a}$  *[sic: should be $\\frac{-j\\omega\\varepsilon m\\pi}{k_c^2a}$]* $E_o\\cos\\bigl(\\frac{m\\pi x}{a}\\bigr)\\sin\\bigl(\\frac{n\\pi y}{b}\\bigr)e^{-j\\beta z}$, $H_z = 0$, $E_x ={}$ $\\frac{-j\\beta m\\pi}{k_c^2a}E_o\\cos\\bigl(\\frac{m\\pi x}{a}\\bigr)\\sin\\bigl(\\frac{n\\pi y}{b}\\bigr)e^{-j\\beta z}$, $E_x$  *[sic: should be $E_y$]* $= \\frac{-j\\beta n\\pi}{k_c^2b}E_o\\sin\\bigl(\\frac{m\\pi x}{a}\\bigr)\\cos\\bigl(\\frac{n\\pi y}{b}\\bigr)e^{-j\\beta z}$, $E_z ={}$ $E_o\\sin\\bigl(\\frac{m\\pi x}{a}\\bigr)\\sin\\bigl(\\frac{n\\pi y}{b}\\bigr)e^{-j\\beta z}$. Find the components of the electric and magnetic field for $TM_{11}$ mode. Using these components, find the expression of total power flow along z direction.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "Put $m = n = 1$ (with $H_y$ sign corrected); $P = \\frac{1}{2}\\text{Re}\\iint(E_xH_y^* - E_yH_x^*)dx\\,dy$; each product $\\beta\\omega\\epsilon\\pi^2|E_o|^2/k_c^4$ times $\\cos^2\\sin^2$; integrals $ab/4$; $P = \\omega\\epsilon\\beta ab|E_o|^2/8k_c^2$.",
+   "draws": [
+    "Diagram: TM11 field pattern in the cross-section"
+   ]
+  },
+  {
    "id": "2019-20-5(a)",
    "label": "19-20 5(a)",
    "session": "2019-20",
@@ -2379,6 +3074,25 @@
    ]
   },
   {
+   "id": "2021-22-5(b)",
+   "label": "21-22 5(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "lines",
+   "subtopic": "Line equations",
+   "type": "derivation",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=58",
+   "text": "At sinusoidal steady-state conditions, the Telegrapher's equation is simplified to $\\frac{dV(z)}{dz} = -(R + j\\omega L)I(z)$ and $\\frac{dI(z)}{dz} = -(G + j\\omega C)V(z)$. From that relationship, deduce that for low loss transmission line, attenuation constant, $\\alpha \\approx \\frac{1}{2}G\\sqrt{\\frac{L}{C}} + \\frac{1}{2}R\\sqrt{\\frac{C}{L}}$ and phase constant, $\\beta \\approx \\omega\\sqrt{LC}$. [Assume the signal is propagating along z direction and R, G, C and L denote the circuit element from lumped impedance model].",
+   "repeat_of": "2020-21 1(a)",
+   "times": 2,
+   "asked_in": [
+    "21-22 5(b)",
+    "20-21 1(a)"
+   ],
+   "outline": "Eliminate $I$: $V'' = \\gamma^2V$, $\\gamma = \\sqrt{(R + j\\omega L)(G + j\\omega C)}$; take out $j\\omega\\sqrt{LC}$; drop $RG/\\omega^2LC$; $\\sqrt{1 + x} \\approx 1 + x/2$; real part $\\alpha = \\frac{1}{2}(G\\sqrt{L/C} + R\\sqrt{C/L})$, imaginary part $\\beta = \\omega\\sqrt{LC}$."
+  },
+  {
    "id": "2020-21-1(a)",
    "label": "20-21 1(a)",
    "session": "2020-21",
@@ -2390,8 +3104,11 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=12",
    "text": "From the lumped-element equivalent circuit, derive the expression of the propagation constant in terms of series resistance $R$, series inductance $L$, shunt conductance $G$, and shunt capacitance $C$ per unit length. Deduce this expression to low-loss transmission line.",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 5(b)",
+    "20-21 1(a)"
+   ],
    "outline": "KVL and KCL on a section $\\Delta z$; divide by $\\Delta z$, let it go to 0: telegrapher's equations; phasors; wave equation $V'' = \\gamma^2V$ with $\\gamma = \\sqrt{(R + j\\omega L)(G + j\\omega C)}$; low loss: drop $RG$, $\\sqrt{1 + x} \\approx 1 + x/2$.",
    "draws": [
     "Circuit: lumped-element model of a short line",
@@ -2440,6 +3157,24 @@
    ]
   },
   {
+   "id": "2021-22-7(e)",
+   "label": "21-22 TT1 7(e)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "lines",
+   "subtopic": "Line constants",
+   "type": "numerical",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=77",
+   "text": "A transmission line has the following per-unit length parameters: $R = 3~\\frac{\\Omega}{m}$, $G = 0.02~\\frac{\\Omega}{m}$  *[sic: should be S/m]*, $C = 300~\\frac{pF}{m}$. If the propagation constant at 1 GHz frequency is $59.609\\angle89.65^o~m^{-1}$, find the inductance per unit length, L and the velocity of signal (voltage and current) propagation within that transmission line.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$R + j\\omega L = \\gamma^2/(G + j\\omega C)$; $L = \\text{Im}/\\omega$; $v_p = \\omega/\\beta$.",
+   "answer": "$L = 300$ nH/m; $v_p = 1.05\\times10^8$ m/s"
+  },
+  {
    "id": "2020-21-1(b)",
    "label": "20-21 1(b)",
    "session": "2020-21",
@@ -2476,6 +3211,43 @@
    "answer": "$Z_0 = 70.75\\angle-1.37°~\\Omega$; $\\gamma = 0.212 + j8.888$ /km; $u_p = 7.07\\times10^5$ m/s"
   },
   {
+   "id": "2021-22-5(a)",
+   "label": "21-22 5(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "em-waves",
+   "subtopic": "Plane waves",
+   "type": "derivation",
+   "marks": 9.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=55",
+   "text": "From the Helmholtz equation, $\\nabla^2\\mathbf{E} + \\omega^2\\mu_o\\epsilon_o\\mathbf{E} = 0$, show that the general solution of electric field for plane wave is $\\mathbf{E} = E_oe^{j(\\omega t - \\mathbf{k}\\cdot\\mathbf{r})}\\hat{\\mathbf{a}}$ where $\\mathbf{k}$ is the wave vector and $\\hat{\\mathbf{a}}$ is the direction of electric field's oscillation.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "Each Cartesian component obeys $\\nabla^2\\psi + k^2\\psi = 0$; separation of variables, $k_x^2 + k_y^2 + k_z^2 = \\omega^2\\mu_0\\epsilon_0$; $\\psi = E_0e^{-j\\mathbf{k}\\cdot\\mathbf{r}}$; common $\\hat{\\mathbf{a}}$; $\\nabla\\cdot\\mathbf{E} = 0 \\Rightarrow \\mathbf{k}\\cdot\\hat{\\mathbf{a}} = 0$; times $e^{j\\omega t}$.",
+   "draws": [
+    "Diagram: wave vector, phase planes and field direction"
+   ]
+  },
+  {
+   "id": "2021-22-7(b)",
+   "label": "21-22 TT1 7(b)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "em-waves",
+   "subtopic": "Plane waves",
+   "type": "numerical",
+   "marks": 3.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=74",
+   "text": "Suppose the direction of propagation of a microwave signal is 6**i**+2**j**+5**k**. and its frequency is 10 GHz. Find x, y and z component of the wave vector.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$k = 2\\pi f/c$; unit vector $\\hat{\\mathbf{n}} = \\mathbf{n}/|\\mathbf{n}|$; $k_x = kn_x/|\\mathbf{n}|$ and so on.",
+   "answer": "$k = 209.44$ rad/m; $k_x = 155.87$, $k_y = 51.96$, $k_z = 129.89$ rad/m"
+  },
+  {
    "id": "2020-21-3(a)",
    "label": "20-21 3(a)",
    "session": "2020-21",
@@ -2497,6 +3269,77 @@
    ]
   },
   {
+   "id": "2021-22-1(c)",
+   "label": "21-22 1(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "waveguides",
+   "subtopic": "Rectangular waveguide modes",
+   "type": "numerical",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=24",
+   "text": "Consider a rectangular air-filled waveguide as shown in Fig. 2 with dimensions $a = 2.286$ cm and $b = 1.016$ cm (standard X-band). (i) Calculate the cutoff frequencies for the $TE_{10}$ and $TE_{01}$ modes. (ii) If a signal of 10 GHz is injected, mathematically verify which modes will propagate and calculate the phase velocity for the dominant mode.",
+   "repeat_of": "2020-21 3(d)",
+   "times": 3,
+   "asked_in": [
+    "21-22 1(c)",
+    "21-22 TT2 9(c)",
+    "20-21 3(d)"
+   ],
+   "outline": "",
+   "method": "$f_{c,mn} = \\frac{c}{2}\\sqrt{(m/a)^2 + (n/b)^2}$; a mode propagates if $f > f_c$ ($\\beta$ real); $v_p = c/\\sqrt{1 - (f_c/f)^2}$.",
+   "answer": "$f_{c,10} = 6.56$ GHz, $f_{c,01} = 14.76$ GHz; only TE$_{10}$ at 10 GHz; $v_p = 3.98\\times10^8$ m/s",
+   "draws": [
+    "Graph: cutoff frequencies against the signal frequency"
+   ]
+  },
+  {
+   "id": "2021-22-8(c)",
+   "label": "21-22 TT2 8(c)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "waveguides",
+   "subtopic": "Rectangular waveguide modes",
+   "type": "numerical",
+   "marks": 3.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=84",
+   "text": "An air filled rectangular waveguide has dimensions of $a = 3~cm$ and b= $6~cm$. If the signal frequency is 3 GHz, what would be the dominant mode of TE? Calculate the cutoff frequency at the dominant mode.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$f_{c,10} = c/2a$, $f_{c,01} = c/2b$; the dominant mode has the lowest cutoff (half wave across the wider side).",
+   "answer": "TE$_{01}$ dominant ($b > a$), $f_c = 2.5$ GHz; TE$_{10}$ cut off at 5 GHz",
+   "draws": [
+    "Graph: cutoff frequencies against 3 GHz"
+   ]
+  },
+  {
+   "id": "2021-22-9(c)",
+   "label": "21-22 TT2 9(c)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "waveguides",
+   "subtopic": "Rectangular waveguide modes",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=95",
+   "text": "An air filled rectangular waveguide has dimensions of $a = 4~cm$ and b= $2~cm$. If the signal frequency is 10 GHz, calculate the cutoff frequency and the possible number of TE mode within that waveguide.",
+   "repeat_of": "2021-22 1(c)",
+   "times": 3,
+   "asked_in": [
+    "21-22 1(c)",
+    "21-22 TT2 9(c)",
+    "20-21 3(d)"
+   ],
+   "outline": "",
+   "method": "List $f_{c,mn} = \\frac{c}{2}\\sqrt{(m/a)^2 + (n/b)^2}$ and count those below $f$.",
+   "answer": "$f_{c,10} = 3.75$ GHz; 4 TE modes (TE$_{10}$, TE$_{20}$, TE$_{01}$, TE$_{11}$)",
+   "draws": [
+    "Graph: cutoff frequencies against 10 GHz"
+   ]
+  },
+  {
    "id": "2020-21-3(d)",
    "label": "20-21 3(d)",
    "session": "2020-21",
@@ -2508,14 +3351,40 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=39",
    "text": "A rectangular waveguide with dimensions $a = 2.5$ cm, $b = 1$ cm is to operate below 15.1 GHz. How many TE and TM modes can the waveguide transmit if the guide is filled with a medium characterized by $\\sigma = 0$, $\\epsilon = 4\\epsilon_0$, $\\mu_r = 1$? Calculate the cutoff frequencies of the modes.",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 3,
+   "asked_in": [
+    "21-22 1(c)",
+    "21-22 TT2 9(c)",
+    "20-21 3(d)"
+   ],
    "outline": "",
    "method": "$u' = 1/\\sqrt{\\mu\\varepsilon}$; $f_c = (u'/2)\\sqrt{(m/a)^2 + (n/b)^2}$; list TE ($m$ or $n$ may be 0) and TM ($m, n \\ge 1$) modes below 15.1 GHz.",
    "answer": "11 TE and 4 TM modes; TE$_{10}$ at 3 GHz",
    "draws": [
     "Diagram: TE10 field across the guide",
     "Graph: cutoff frequencies of the filled guide"
+   ]
+  },
+  {
+   "id": "2021-22-10(c)",
+   "label": "21-22 TT3 10(c)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "antennas",
+   "subtopic": "Hertzian dipole",
+   "type": "derivation",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=102",
+   "text": "The time-average Poynting vector of the Hertzian dipole antenna is given by $\\frac{\\eta}{8}\\left(\\frac{\\Delta z}{\\lambda}\\right)^2\\frac{I_z^2}{r^2}\\sin^2\\theta\\,\\hat{r}$ . Derive the expression for the total power and identify radiation resistance from it.",
+   "repeat_of": "2020-21 4(c)",
+   "times": 2,
+   "asked_in": [
+    "21-22 TT3 10(c)",
+    "20-21 4(c)"
+   ],
+   "outline": "$P_{rad} = \\oint\\mathbf{P}_{avg}\\cdot d\\mathbf{S}$, $dS = r^2\\sin\\theta\\,d\\theta\\,d\\phi$; $\\int_0^\\pi\\sin^3\\theta\\,d\\theta = 4/3$; $P_{rad} = \\frac{\\pi\\eta}{3}(\\Delta z/\\lambda)^2I_z^2 = 40\\pi^2(\\Delta z/\\lambda)^2I_z^2$; $R_{rad} = 2P_{rad}/I_z^2 = 80\\pi^2(\\Delta z/\\lambda)^2$.",
+   "draws": [
+    "Graph: Hertzian dipole radiation pattern"
    ]
   },
   {
@@ -2568,8 +3437,11 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=47",
    "text": "Find the expression of average power density of Hertzian dipole in far field zone.",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 TT3 10(c)",
+    "20-21 4(c)"
+   ],
    "outline": "Far field keeps the $1/r$ terms: $E_\\theta = \\eta H_\\phi$; $\\mathbf{P}_{avg} = \\tfrac12\\text{Re}(\\mathbf{E}\\times\\mathbf{H}^*)$; put in $|H_\\phi|$; free space $\\eta = 120\\pi$.",
    "draws": [
     "Graph: radiation pattern of a Hertzian dipole"
@@ -2619,6 +3491,27 @@
    ]
   },
   {
+   "id": "2021-22-3(a)",
+   "label": "21-22 3(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "systems",
+   "subtopic": "EIRP",
+   "type": "numerical",
+   "marks": 9.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=37",
+   "text": "A microwave communication link uses two directional antennas. The transmitter outputs 15 W of power at 5.8 GHz. The transmitting antenna has a gain of 20 dB, and the receiving antenna has a gain of 15 dB. Calculate: (i) The effective isotropic radiated power (EIRP) in dBm., and (ii) The received power in mW if the antennas are separated by 10 km in free space.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Gains from dB; EIRP $= P_tG_t$ in dBm; Friis $P_r = P_tG_tG_r(\\lambda/4\\pi R)^2$, or in dB with the path loss $20\\log(4\\pi R/\\lambda)$.",
+   "answer": "EIRP = 61.76 dBm (1500 W); $P_r = 8.04\\times10^{-6}$ mW ($-50.95$ dBm)",
+   "draws": [
+    "Diagram: point-to-point microwave link"
+   ]
+  },
+  {
    "id": "2020-21-5(c)",
    "label": "20-21 5(c)",
    "session": "2020-21",
@@ -2640,6 +3533,26 @@
    ]
   },
   {
+   "id": "2021-22-10(e)",
+   "label": "21-22 TT3 10(e)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "tubes-devices",
+   "subtopic": "Klystron",
+   "type": "theory",
+   "marks": 1.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=106",
+   "text": "An RF engineer has been instructed to design a reflex klystron for amplifying microwave signal. Is the instruction correct? Why? The answer should be in a single sentence.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "No: a reflex klystron is a single-cavity oscillator (the repeller returns the bunches to the same cavity), so it cannot amplify; use a multicavity klystron or a TWT.",
+   "compare": [
+    "Reflex klystron vs multicavity klystron: one cavity, oscillator vs separate buncher and catcher cavities, amplifier"
+   ]
+  },
+  {
    "id": "2020-21-5(d)i",
    "label": "20-21 5(d)i",
    "session": "2020-21",
@@ -2658,6 +3571,27 @@
    "draws": [
     "Diagram: two-cavity klystron",
     "Graph: Applegate diagram"
+   ]
+  },
+  {
+   "id": "2021-22-10(d)",
+   "label": "21-22 TT3 10(d)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "tubes-devices",
+   "subtopic": "Magnetron",
+   "type": "theory",
+   "marks": 3.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=104",
+   "text": "What do you mean by the $\\pi$ mode frequency and hull cutoff magnetic field of magnetron?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "$\\pi$ mode: phase shift $2\\pi n/N$ between adjacent cavities with $n = N/2$, so adjacent segments alternate; the operating mode, kept by strapping; its resonant frequency is the $\\pi$-mode frequency. Hull cutoff field: the $B_0$ at which electrons just graze the anode, $B_{0c} = \\sqrt{8V_0m/e}/[b(1 - a^2/b^2)]$; above it no anode current.",
+   "draws": [
+    "Diagram: cavity magnetron cross-section",
+    "Diagram: electron paths below, at and above the Hull cutoff"
    ]
   },
   {
@@ -2701,6 +3635,27 @@
    ]
   },
   {
+   "id": "2021-22-5(c)",
+   "label": "21-22 5(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "tubes-devices",
+   "subtopic": "Travelling wave tube",
+   "type": "numerical",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=61",
+   "text": "In a Traveling Wave Tube (TWT) amplifier, a helical slow-wave structure is used to reduce the axial phase velocity ($v_p$) of the RF wave so that it matches the DC velocity of the electron beam ($v_0$) for prolonged energy transfer. Given a helix as in Fig. 6 with a pitch of $p = 2.0$ mm and a radius of $a = 5.0$ mm, calculate the required accelerating anode voltage ($V_0$) needed to synchronize the electron beam velocity with the axial phase velocity of the wave. (Hint: $v_p \\approx c\\sin\\psi$, where $\\psi$ is the pitch angle. The electron velocity is $v_0 = \\sqrt{\\frac{2eV_0}{m}}$.)",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$\\tan\\psi = p/2\\pi a$; $v_p = c\\sin\\psi$; synchronism $v_0 = v_p$; $V_0 = mv_p^2/2e$.",
+   "answer": "$\\psi = 3.64°$, $v_p = 1.906\\times10^7$ m/s, $V_0 \\approx 1033$ V",
+   "draws": [
+    "Diagram: helix and one turn unrolled (pitch angle)"
+   ]
+  },
+  {
    "id": "2020-21-5(d)iv",
    "label": "20-21 5(d)iv",
    "session": "2020-21",
@@ -2724,6 +3679,28 @@
    ]
   },
   {
+   "id": "2021-22-11(a)",
+   "label": "21-22 TT3 11(a)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "antennas",
+   "subtopic": "Radiation from accelerating charges",
+   "type": "derivation",
+   "marks": 9.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=108",
+   "text": "If $\\mathbf{A}(r, t_r) ={}$ $\\frac{\\mu_o}{4\\pi}\\int\\frac{\\mathbf{J}(r, t_r)}{r}d\\tau$ and $V(r, t_r) ={}$ $\\frac{1}{4\\pi\\epsilon_o}\\int\\frac{\\rho_v(r, t_r)}{r}d\\tau$, show that $\\mathbf{E} ={}$ $\\frac{1}{4\\pi\\epsilon_o}\\int\\bigl[\\frac{\\rho_v\\hat{r}}{r^2}$ ${}+ \\frac{\\dot{\\rho}_v\\hat{r}}{rc} - \\frac{\\dot{\\mathbf{J}}}{rc^2}\\bigr]d\\tau$",
+   "repeat_of": "2020-21 6(b)",
+   "times": 2,
+   "asked_in": [
+    "21-22 TT3 11(a)",
+    "20-21 6(b)"
+   ],
+   "outline": "$\\mathbf{E} = -\\nabla V - \\partial\\mathbf{A}/\\partial t$; $\\nabla(1/r) = -\\hat{r}/r^2$, $\\nabla t_r = -\\hat{r}/c$, $\\nabla\\rho_v = -\\dot\\rho_v\\hat{r}/c$; $\\nabla V$ by the product rule; $\\partial\\mathbf{A}/\\partial t = \\frac{\\mu_0}{4\\pi}\\int\\dot{\\mathbf{J}}/r$; $\\mu_0 = 1/\\epsilon_0c^2$ joins the integrals.",
+   "draws": [
+    "Diagram: source point, field point and retarded time"
+   ]
+  },
+  {
    "id": "2020-21-6(b)",
    "label": "20-21 6(b)",
    "session": "2020-21",
@@ -2735,8 +3712,11 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=62",
    "text": "Derive Jefeminko's equation and from there, explain the necessity of accelerating charge for electromagnetic radiation.",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 TT3 11(a)",
+    "20-21 6(b)"
+   ],
    "outline": "Retarded potentials; $\\nabla t_r = -\\hat R/c$ and $\\nabla(1/R) = -\\hat R/R^2$; gradient of $V$ and time derivative of $\\mathbf{A}$ give $\\mathbf{E}$; curl of $\\mathbf{A}$ gives $\\mathbf{B}$; the $1/R$ terms need $\\dot\\rho$ and $\\dot{\\mathbf{J}}$: radiation needs accelerating charges.",
    "draws": [
     "Diagram: source point, field point and retarded time",
@@ -2768,6 +3748,290 @@
    "compare": [
     "Effective height vs effective area: open-circuit voltage per field (m) vs received power per power density (m$^2$)"
    ]
+  },
+  {
+   "id": "2021-22-1(a)",
+   "label": "21-22 1(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "waveguides",
+   "subtopic": "TEM mode and waveguides",
+   "type": "theory",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=18",
+   "text": "What is the advantage of a waveguide over a transmission line? What do you mean by the TEM mode of a traveling wave? Suppose you have been appointed as an RF engineer in a company. You have been given a transmission line, circular, parallel plate, and rectangular waveguide. Where will you find the TEM mode? Why?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Waveguide vs line: lower loss (no centre conductor or solid dielectric), higher power, no radiation, rugged; but bulky, narrow band, has a cutoff. TEM: $E_z = H_z = 0$, no cutoff, speed $1/\\sqrt{\\mu\\epsilon}$. TEM needs two conductors ($\\mathbf{E}_t = -\\nabla_t\\Phi$, $\\nabla_t^2\\Phi = 0$): found in the transmission line and the parallel-plate guide, not in circular or rectangular waveguides.",
+   "compare": [
+    "Waveguide vs transmission line: one hollow conductor, TE/TM only, cutoff, low loss vs two conductors, TEM, no cutoff, more loss at microwaves"
+   ]
+  },
+  {
+   "id": "2021-22-1(b)",
+   "label": "21-22 1(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "waveguides",
+   "subtopic": "Rectangular waveguide fields",
+   "type": "derivation",
+   "marks": 11.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=19",
+   "text": "Derive the expression of $E_x$, $E_y$, $E_z$, $H_x$, $H_y$ and $H_z$ at $TE_{mn}$ mode for the rectangular waveguide shown in Fig. 1",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "Maxwell curls with $e^{-j\\beta z}$ → six scalar equations → transverse fields from $E_z$, $H_z$ ($k_c^2 = k^2 - \\beta^2$) → TE: $E_z = 0$ → $(\\partial_x^2 + \\partial_y^2 + k_c^2)h_z = 0$ → separation of variables → $E_x = 0$ at $y = 0, b$ and $E_y = 0$ at $x = 0, a$ give $k_x = m\\pi/a$, $k_y = n\\pi/b$ → $H_z = A_{mn}\\cos\\frac{m\\pi x}{a}\\cos\\frac{n\\pi y}{b}e^{-j\\beta z}$ → differentiate for $E_x$, $E_y$, $H_x$, $H_y$.",
+   "draws": [
+    "Diagram: rectangular waveguide with axes (Fig. 1)",
+    "Diagram: TE10 field across the guide"
+   ]
+  },
+  {
+   "id": "2021-22-8(b)",
+   "label": "21-22 TT2 8(b)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "waveguides",
+   "subtopic": "Rectangular waveguide fields",
+   "type": "derivation",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=83",
+   "text": "An electromagnetic wave is being guided along z direction. Using the following relations, derive the expression for $E_x$ as a function of $E_z$ and $H_z$: $\\frac{\\partial E_z}{\\partial y} + j\\beta E_y = -j\\omega\\mu H_x$, $-j\\beta E_x - \\frac{\\partial E_z}{\\partial x} = -j\\omega\\mu H_y$, $\\frac{\\partial E_y}{\\partial x} - \\frac{\\partial E_x}{\\partial y} = -j\\omega\\mu H_z$, $\\frac{\\partial H_z}{\\partial y} + j\\beta H_y = j\\omega\\varepsilon E_x$, $-j\\beta H_x - \\frac{\\partial H_z}{\\partial x} = j\\omega\\varepsilon E_y$, $\\frac{\\partial H_y}{\\partial x} - \\frac{\\partial H_x}{\\partial y} = j\\omega\\varepsilon E_z$",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "$H_y$ from the second equation; into the fourth; multiply by $\\omega\\mu$; collect $E_x$; $k^2 - \\beta^2 = k_c^2$; $E_x = \\frac{-j}{k_c^2}(\\beta\\partial E_z/\\partial x + \\omega\\mu\\partial H_z/\\partial y)$."
+  },
+  {
+   "id": "2021-22-2(a)",
+   "label": "21-22 2(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "tubes-devices",
+   "subtopic": "IMPATT and step-recovery diodes",
+   "type": "theory",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=28",
+   "text": "Write short note on reverse recovery effect and IMPATT diode.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Reverse recovery: stored charge $Q_s \\approx I_F\\tau$ keeps a reverse current flowing for $t_s \\approx \\tau\\ln(1 + I_F/I_R)$, then it snaps off in $t_t$; a step-recovery diode makes $t_t$ tens of ps (frequency multipliers, pulses). IMPATT (Read n$^+$pip$^+$): avalanche delays the current $90^\\circ$, transit across the drift region ($\\theta = \\omega L/v_d = \\pi$) another $90^\\circ$: negative resistance, $f = v_d/2L$; high power, noisy.",
+   "draws": [
+    "Waveform: diode current during reverse recovery",
+    "Diagram: Read diode structure and field profile",
+    "Waveform: IMPATT voltage and current phases"
+   ]
+  },
+  {
+   "id": "2021-22-2(b)",
+   "label": "21-22 2(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "resonators",
+   "subtopic": "Cavity fields and wall loss",
+   "type": "derivation",
+   "marks": 11.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=31",
+   "text": "The electric and magnetic filed  *[sic: should be field]* components of $TM_{mn}$ mode inside a rectangular waveguide are shown below. Which factor is missing in the expressions to get completeness? Using these equations, find the expression of $E_x$, $E_y$, $E_z$, $H_x$, $H_y$ and $H_z$ in the $TM_{11}$ mode for the rectangular cavity resonator shown in Fig. 3. From your derived expression, determine the conductive loss only at DEFC surface.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "Missing factor: the backward wave ($e^{-j\\beta z} \\to A^+e^{-j\\beta z} \\pm A^-e^{j\\beta z}$) and $H_z = 0$; $E_t = 0$ at $z = 0$ gives $A^- = A^+$, at $z = d$ gives $\\beta = \\ell\\pi/d$; TM$_{11\\ell}$ fields with $\\sin$/$\\cos(\\ell\\pi z/d)$; DEFC is $y = 0$ where only $H_x$ is tangential; $P_c = \\frac{R_s}{2}\\int|H_x|^2dx\\,dz = \\frac{R_s\\omega^2\\epsilon^2\\pi^2ad}{8k_c^4b^2}|E_0|^2$.",
+   "draws": [
+    "Diagram: rectangular cavity with walls ABCD and EFGH (Fig. 3)"
+   ]
+  },
+  {
+   "id": "2021-22-11(b)",
+   "label": "21-22 TT3 11(b)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "resonators",
+   "subtopic": "Cavity fields and wall loss",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=110",
+   "text": "In a rectangular cavity resonator shown in Fig. 1, at $TE_{10l}$ mode, $H_x ={}$ $\\frac{j\\beta\\pi}{k_c^2a}H_o2A^+\\sin\\bigl(\\frac{\\pi x}{a}\\bigr)\\cos\\bigl(\\frac{l\\pi z}{d}\\bigr)$, $H_y = 0$, $H_z ={}$ $-H_o2A^+j\\cos\\bigl(\\frac{\\pi x}{a}\\bigr)\\sin\\bigl(\\frac{l\\pi z}{d}\\bigr)$. Find the conductor loss only at EFGH and BCFG surface with proper integration.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "EFGH is $z = d$ (tangential $H_x$), BCFG is $x = a$ (tangential $H_z$); $\\beta\\pi/(k_c^2a) = \\beta a/\\pi$; $P = \\frac{R_s}{2}\\int|H_t|^2dS$ with $\\sin^2$ integrals $a/2$, $d/2$.",
+   "answer": "$P_{EFGH} = \\frac{R_s\\beta^2a^3b}{4\\pi^2}|2A^+H_0|^2$; $P_{BCFG} = \\frac{R_sbd}{4}|2A^+H_0|^2$",
+   "draws": [
+    "Diagram: rectangular cavity with walls labelled (Fig. 1)"
+   ]
+  },
+  {
+   "id": "2021-22-2(c)",
+   "label": "21-22 2(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "em-waves",
+   "subtopic": "Potential wave equations",
+   "type": "derivation",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=34",
+   "text": "From Maxwell's equations, deduce the following expressions: $\\nabla^2A - \\mu_o\\epsilon_o\\frac{\\partial^2\\mathbf{A}}{\\partial t^2} = -\\mu_o\\mathbf{J}$ and $\\nabla^2V - \\mu_o\\epsilon_o\\frac{\\partial^2V}{\\partial t^2} = -\\frac{\\rho_v}{\\epsilon_o}$",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "21-22 2(c)",
+    "21-22 TT3 10(b)"
+   ],
+   "outline": "$\\nabla\\cdot\\mathbf{B} = 0 \\Rightarrow \\mathbf{B} = \\nabla\\times\\mathbf{A}$; Faraday $\\Rightarrow \\mathbf{E} = -\\nabla V - \\partial\\mathbf{A}/\\partial t$; into Ampère–Maxwell with $\\nabla\\times\\nabla\\times\\mathbf{A} = \\nabla(\\nabla\\cdot\\mathbf{A}) - \\nabla^2\\mathbf{A}$; Lorenz gauge $\\nabla\\cdot\\mathbf{A} = -\\mu_0\\epsilon_0\\partial V/\\partial t$ gives the $\\mathbf{A}$ equation; into Gauss gives the $V$ equation."
+  },
+  {
+   "id": "2021-22-10(b)",
+   "label": "21-22 TT3 10(b)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "em-waves",
+   "subtopic": "Potential wave equations",
+   "type": "derivation",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=101",
+   "text": "From the relationship: $\\nabla\\times(\\nabla\\times\\mathbf{A}) ={}$ $\\mu_o\\mathbf{J} + \\mu_o\\epsilon_o\\frac{\\partial}{\\partial t}\\left(-\\nabla V - \\frac{\\partial\\mathbf{A}}{\\partial t}\\right)$, show that $\\nabla^2A - \\mu_o\\epsilon_o\\frac{\\partial^2\\mathbf{A}}{\\partial t^2} = -\\mu_o\\mathbf{J}$",
+   "repeat_of": "2021-22 2(c)",
+   "times": 2,
+   "asked_in": [
+    "21-22 2(c)",
+    "21-22 TT3 10(b)"
+   ],
+   "outline": "Expand $\\nabla\\times\\nabla\\times\\mathbf{A} = \\nabla(\\nabla\\cdot\\mathbf{A}) - \\nabla^2\\mathbf{A}$; collect the gradient terms; Lorenz gauge $\\nabla\\cdot\\mathbf{A} = -\\mu_0\\epsilon_0\\partial V/\\partial t$ removes them."
+  },
+  {
+   "id": "2021-22-3(b)",
+   "label": "21-22 3(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "antennas",
+   "subtopic": "Half-wave dipole",
+   "type": "derivation",
+   "marks": 16.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=40",
+   "text": "Electric field of Hertzian dipole antenna is given by $\\mathbf{E} = \\frac{I_z\\Delta z}{2\\pi}\\cos(\\theta)e^{-j\\beta r}\\bigl(\\frac{\\beta}{\\omega\\epsilon r^2} - \\frac{j}{\\omega\\epsilon r^3}\\bigr)\\hat{\\mathbf{r}}$ ${}+ \\frac{I_z\\Delta z}{4\\pi}\\sin(\\theta)e^{-j\\beta r}\\bigl(\\frac{\\beta}{\\omega\\epsilon r^2} + \\frac{j\\beta^2}{\\omega\\epsilon r} - \\frac{j}{\\omega\\epsilon r^3}\\bigr)\\hat{\\boldsymbol{\\theta}}$ Use this relationship to find the expression of the far field component of the electric field of half wave dipole antenna.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "Keep the $1/r$ term of the Hertzian field: $E_\\theta = \\frac{j\\eta\\beta I\\Delta z}{4\\pi r}\\sin\\theta e^{-j\\beta r}$; current $I_0\\cos\\beta z$ on $|z| \\leq \\lambda/4$; $1/r' \\approx 1/r$, $r' \\approx r - z\\cos\\theta$; integrate with $\\cos A\\cos B$; $E_\\theta = \\frac{j\\eta I_0e^{-j\\beta r}}{2\\pi r}\\frac{\\cos(\\frac{\\pi}{2}\\cos\\theta)}{\\sin\\theta}$.",
+   "draws": [
+    "Diagram: half-wave dipole current and path difference",
+    "Graph: half-wave and Hertzian dipole patterns"
+   ]
+  },
+  {
+   "id": "2021-22-4(a)",
+   "label": "21-22 4(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "em-waves",
+   "subtopic": "Wave equation",
+   "type": "derivation",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=46",
+   "text": "Using Maxwell's equation, prove that $\\nabla^2\\mathbf{H} - \\mu_o\\epsilon_o\\frac{\\partial^2\\mathbf{H}}{\\partial t^2} = 0$",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "21-22 4(a)",
+    "21-22 TT1 7(a)"
+   ],
+   "outline": "Source-free $\\nabla\\times\\mathbf{H} = \\epsilon_0\\partial\\mathbf{E}/\\partial t$; take the curl; use $\\nabla\\times\\mathbf{E} = -\\mu_0\\partial\\mathbf{H}/\\partial t$; $\\nabla\\times\\nabla\\times\\mathbf{H} = \\nabla(\\nabla\\cdot\\mathbf{H}) - \\nabla^2\\mathbf{H}$ with $\\nabla\\cdot\\mathbf{H} = 0$."
+  },
+  {
+   "id": "2021-22-7(a)",
+   "label": "21-22 TT1 7(a)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "em-waves",
+   "subtopic": "Wave equation",
+   "type": "derivation",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=73",
+   "text": "Using the expressions $\\nabla\\times E = -\\frac{\\partial B}{\\partial t}$ and $\\nabla\\times H = J + \\frac{\\partial D}{\\partial t}$, proof that $\\nabla^2H - \\mu_o\\varepsilon_o\\frac{\\partial^2H}{\\partial t^2} = 0$.",
+   "repeat_of": "2021-22 4(a)",
+   "times": 2,
+   "asked_in": [
+    "21-22 4(a)",
+    "21-22 TT1 7(a)"
+   ],
+   "outline": "Source-free $\\nabla\\times\\mathbf{H} = \\epsilon_0\\partial\\mathbf{E}/\\partial t$; take the curl; use $\\nabla\\times\\mathbf{E} = -\\mu_0\\partial\\mathbf{H}/\\partial t$; $\\nabla\\times\\nabla\\times\\mathbf{H} = \\nabla(\\nabla\\cdot\\mathbf{H}) - \\nabla^2\\mathbf{H}$ with $\\nabla\\cdot\\mathbf{H} = 0$."
+  },
+  {
+   "id": "2021-22-8(d)",
+   "label": "21-22 TT2 8(d)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "waveguides",
+   "subtopic": "Waveguide attenuation",
+   "type": "derivation",
+   "marks": 3.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=85",
+   "text": "Write the relation among $k$, $k_c$ and $\\gamma$. Using that expression, show that the attenuation constant due to dielectric material in a waveguide at TEM mode would be $\\frac{k\\tan\\delta}{2}$.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "$\\gamma^2 = k_c^2 - k^2$; $\\epsilon = \\epsilon'(1 - j\\tan\\delta)$ makes $k$ complex; TEM: $k_c = 0$, $\\gamma = jk\\sqrt{1 - j\\tan\\delta} \\approx k\\tan\\delta/2 + jk$; $\\alpha_d = k\\tan\\delta/2$."
+  },
+  {
+   "id": "2021-22-9(b)",
+   "label": "21-22 TT2 9(b)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "waveguides",
+   "subtopic": "Parallel-plate waveguide",
+   "type": "derivation",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=93",
+   "text": "Using the following matrices, derive the expression for $E_x$ for the parallel plate waveguide shown in Fig. 2. You should start with Helmonthz equation and apply the proper boundary value condition $\\begin{bmatrix}E_x & H_x\\\\ E_y & H_y\\end{bmatrix} = \\frac{j}{k_c^2}\\begin{bmatrix}-\\beta\\frac{\\partial E_z}{\\partial x} - \\omega\\mu\\frac{\\partial H_z}{\\partial y} & -\\beta\\frac{\\partial H_z}{\\partial x} + \\omega\\epsilon_o\\frac{\\partial E_z}{\\partial y}\\\\ -\\beta\\frac{\\partial E_z}{\\partial y} + \\omega\\mu\\frac{\\partial H_z}{\\partial x} & -\\beta\\frac{\\partial H_z}{\\partial y} - \\omega\\epsilon_o\\frac{\\partial E_z}{\\partial x}\\end{bmatrix}$",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "$\\partial/\\partial x = 0$, so only TE gives $E_x = -\\frac{j\\omega\\mu}{k_c^2}\\partial H_z/\\partial y$; Helmholtz $h_z'' + k_c^2h_z = 0$; $E_x = 0$ at $y = 0, d$ gives $k_c = n\\pi/d$; $E_x = \\frac{j\\omega\\mu}{k_c}B_n\\sin\\frac{n\\pi y}{d}e^{-j\\beta z}$.",
+   "draws": [
+    "Diagram: parallel-plate waveguide (Figure 2)",
+    "Graph: $E_x$ across the gap for TE1 and TE2"
+   ]
+  },
+  {
+   "id": "2021-22-9(d)",
+   "label": "21-22 TT2 9(d)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "resonators",
+   "subtopic": "Cavity Q",
+   "type": "numerical",
+   "marks": 3.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=97",
+   "text": "At $TE_{102}$ mode, a polyethylene-filled rectangular cavity resonator has $Q_0 = 2065$ and $Q_c = 11898$. Find the loss tangent of the dielectric",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$1/Q_d = 1/Q_0 - 1/Q_c$; $\\tan\\delta = 1/Q_d$.",
+   "answer": "$Q_d = 2499$, $\\tan\\delta = 0.0004$"
+  },
+  {
+   "id": "2021-22-10(a)",
+   "label": "21-22 TT3 10(a)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "resonators",
+   "subtopic": "Cavity Q",
+   "type": "derivation",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=99",
+   "text": "From the relationship: $\\nabla\\times H = J + \\frac{\\partial D}{\\partial t}$, proof that $Q_d = \\frac{1}{\\tan\\delta}$, where $\\tan\\delta$ is the loss tangent of the dielectric inside the rectangular cavity resonator.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "$\\nabla\\times\\mathbf{H} = j\\omega\\epsilon'(1 - j\\tan\\delta)\\mathbf{E}$; loss current $\\omega\\epsilon'\\tan\\delta\\,\\mathbf{E}$; $P_d = \\frac{\\omega\\epsilon'\\tan\\delta}{2}\\int|E|^2$; at resonance $W = 2W_e = \\frac{\\epsilon'}{2}\\int|E|^2$; $Q_d = \\omega W/P_d = 1/\\tan\\delta$."
   }
  ],
  "formulas": [
@@ -2804,6 +4068,114 @@
     {
      "label": "20-21 3(a)",
      "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=31"
+    }
+   ]
+  },
+  {
+   "topic": "em-waves",
+   "subtopic": "Wave equation",
+   "title": "Curl equations",
+   "eq": "$\\nabla\\times\\mathbf{E} = -\\mu\\dfrac{\\partial\\mathbf{H}}{\\partial t},\\; \\nabla\\times\\mathbf{H} = \\mathbf{J} + \\epsilon\\dfrac{\\partial\\mathbf{E}}{\\partial t}$",
+   "used": [
+    {
+     "label": "21-22 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=46"
+    }
+   ]
+  },
+  {
+   "topic": "em-waves",
+   "subtopic": "Wave equation",
+   "title": "Vector identity",
+   "eq": "$\\nabla\\times\\nabla\\times\\mathbf{F} = \\nabla(\\nabla\\cdot\\mathbf{F}) - \\nabla^2\\mathbf{F}$",
+   "used": [
+    {
+     "label": "21-22 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=46"
+    }
+   ]
+  },
+  {
+   "topic": "em-waves",
+   "subtopic": "Wave equation",
+   "title": "**Wave equation**",
+   "eq": "$\\nabla^2\\mathbf{H} - \\mu_0\\epsilon_0\\dfrac{\\partial^2\\mathbf{H}}{\\partial t^2} = 0$",
+   "used": [
+    {
+     "label": "21-22 7(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=73"
+    }
+   ]
+  },
+  {
+   "topic": "em-waves",
+   "subtopic": "Plane waves",
+   "title": "Helmholtz equation",
+   "eq": "$\\nabla^2\\mathbf{E} + k^2\\mathbf{E} = 0,\\; k = \\omega\\sqrt{\\mu_0\\epsilon_0}$",
+   "used": [
+    {
+     "label": "21-22 5(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=55"
+    }
+   ]
+  },
+  {
+   "topic": "em-waves",
+   "subtopic": "Plane waves",
+   "title": "**Plane wave**",
+   "eq": "$\\mathbf{E} = E_0e^{j(\\omega t - \\mathbf{k}\\cdot\\mathbf{r})}\\hat{\\mathbf{a}},\\; \\mathbf{k}\\cdot\\hat{\\mathbf{a}} = 0$",
+   "used": [
+    {
+     "label": "21-22 5(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=55"
+    }
+   ]
+  },
+  {
+   "topic": "em-waves",
+   "subtopic": "Plane waves",
+   "title": "**Wave vector**",
+   "eq": "$\\mathbf{k} = k\\hat{\\mathbf{n}},\\; k = \\dfrac{2\\pi f}{c},\\; k_x^2 + k_y^2 + k_z^2 = k^2$",
+   "used": [
+    {
+     "label": "21-22 7(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=74"
+    }
+   ]
+  },
+  {
+   "topic": "em-waves",
+   "subtopic": "Potential wave equations",
+   "title": "**Potentials**",
+   "eq": "$\\mathbf{B} = \\nabla\\times\\mathbf{A},\\; \\mathbf{E} = -\\nabla V - \\dfrac{\\partial\\mathbf{A}}{\\partial t}$",
+   "used": [
+    {
+     "label": "21-22 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=34"
+    }
+   ]
+  },
+  {
+   "topic": "em-waves",
+   "subtopic": "Potential wave equations",
+   "title": "Lorenz gauge",
+   "eq": "$\\nabla\\cdot\\mathbf{A} = -\\mu_0\\epsilon_0\\dfrac{\\partial V}{\\partial t}$",
+   "used": [
+    {
+     "label": "21-22 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=34"
+    }
+   ]
+  },
+  {
+   "topic": "em-waves",
+   "subtopic": "Potential wave equations",
+   "title": "**Potential wave equations**",
+   "eq": "$\\nabla^2\\mathbf{A} - \\mu_0\\epsilon_0\\dfrac{\\partial^2\\mathbf{A}}{\\partial t^2} = -\\mu_0\\mathbf{J},\\; \\nabla^2V - \\mu_0\\epsilon_0\\dfrac{\\partial^2V}{\\partial t^2} = -\\dfrac{\\rho_v}{\\epsilon_0}$",
+   "used": [
+    {
+     "label": "21-22 10(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=101"
     }
    ]
   },
@@ -2865,6 +4237,14 @@
    "title": "**Input impedance**",
    "eq": "$Z_{in} = Z_0\\dfrac{Z_L + jZ_0\\tan\\beta l}{Z_0 + jZ_L\\tan\\beta l}$",
    "used": [
+    {
+     "label": "21-22 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=47"
+    },
+    {
+     "label": "21-22 9(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=91"
+    },
     {
      "label": "18-19 3(c)",
      "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2018-19-pack.pdf#page=33"
@@ -2938,6 +4318,10 @@
    "eq": "$\\dfrac{dV}{dz} = -(R + j\\omega L)\\,I,\\; \\dfrac{dI}{dz} = -(G + j\\omega C)\\,V$",
    "used": [
     {
+     "label": "21-22 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=58"
+    },
+    {
      "label": "20-21 1(a)",
      "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=12"
     },
@@ -2982,6 +4366,10 @@
    "eq": "$\\gamma = \\alpha + j\\beta = \\sqrt{(R + j\\omega L)(G + j\\omega C)}$",
    "used": [
     {
+     "label": "21-22 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=58"
+    },
+    {
      "label": "20-21 1(a)",
      "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=12"
     },
@@ -2997,6 +4385,10 @@
    "title": "**Characteristic impedance**",
    "eq": "$Z_0 = \\dfrac{R + j\\omega L}{\\gamma} = \\sqrt{\\dfrac{R + j\\omega L}{G + j\\omega C}}$",
    "used": [
+    {
+     "label": "21-22 7(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=77"
+    },
     {
      "label": "20-21 3(b)",
      "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=34"
@@ -3037,6 +4429,10 @@
    "title": "Lossy input impedance",
    "eq": "$Z_{in} = Z_0\\,\\dfrac{Z_L + Z_0\\tanh\\gamma l}{Z_0 + Z_L\\tanh\\gamma l}$",
    "used": [
+    {
+     "label": "21-22 9(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=91"
+    },
     {
      "label": "19-20 2(d)",
      "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2019-20-pack.pdf#page=23"
@@ -3146,6 +4542,10 @@
    "eq": "$Z_L = Z_0\\,\\dfrac{1 + \\Gamma}{1 - \\Gamma}$",
    "used": [
     {
+     "label": "21-22 7(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=76"
+    },
+    {
      "label": "20-21 1(c)",
      "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=18"
     }
@@ -3160,6 +4560,146 @@
     {
      "label": "20-21 1(c)",
      "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=18"
+    }
+   ]
+  },
+  {
+   "topic": "lines",
+   "subtopic": "Line equations",
+   "title": "**Low-loss line**",
+   "eq": "$\\alpha \\approx \\dfrac{1}{2}G\\sqrt{\\dfrac{L}{C}} + \\dfrac{1}{2}R\\sqrt{\\dfrac{C}{L}},\\; \\beta \\approx \\omega\\sqrt{LC}$",
+   "used": [
+    {
+     "label": "21-22 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=58"
+    }
+   ]
+  },
+  {
+   "topic": "lines",
+   "subtopic": "Line constants",
+   "title": "Series impedance from $\\gamma$",
+   "eq": "$R + j\\omega L = \\dfrac{\\gamma^2}{G + j\\omega C}$",
+   "used": [
+    {
+     "label": "21-22 7(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=77"
+    }
+   ]
+  },
+  {
+   "topic": "lines",
+   "subtopic": "Line constants",
+   "title": "Phase velocity",
+   "eq": "$v_p = \\dfrac{\\omega}{\\beta}$",
+   "used": [
+    {
+     "label": "21-22 7(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=77"
+    }
+   ]
+  },
+  {
+   "topic": "lines",
+   "subtopic": "Terminated lines",
+   "title": "Line voltage and current",
+   "eq": "$V(z) = V_0^+e^{-j\\beta z} + V_0^-e^{j\\beta z},\\; I(z) = \\dfrac{V_0^+e^{-j\\beta z} - V_0^-e^{j\\beta z}}{Z_0}$",
+   "used": [
+    {
+     "label": "21-22 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=47"
+    },
+    {
+     "label": "21-22 9(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=91"
+    }
+   ]
+  },
+  {
+   "topic": "lines",
+   "subtopic": "Lossy lines",
+   "title": "**Power into a lossy line**",
+   "eq": "$P_{in} = \\dfrac{\\lvert V_o^+\\rvert^2}{2Z_0}\\left(e^{2\\alpha l} - \\lvert\\Gamma\\rvert^2e^{-2\\alpha l}\\right)$",
+   "used": [
+    {
+     "label": "21-22 8(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=81"
+    }
+   ]
+  },
+  {
+   "topic": "lines",
+   "subtopic": "Lossy lines",
+   "title": "Nepers to decibels",
+   "eq": "$\\alpha_{dB} = 8.686\\,\\alpha$",
+   "used": [
+    {
+     "label": "21-22 8(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=81"
+    }
+   ]
+  },
+  {
+   "topic": "lines",
+   "subtopic": "Terminated lines",
+   "title": "**Reflection coefficient**",
+   "eq": "$\\Gamma = \\dfrac{V_0^-}{V_0^+} = \\dfrac{Z_L - Z_0}{Z_L + Z_0}$",
+   "used": [
+    {
+     "label": "21-22 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=47"
+    },
+    {
+     "label": "21-22 9(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=91"
+    }
+   ]
+  },
+  {
+   "topic": "lines",
+   "subtopic": "Terminated lines",
+   "title": "**Standing wave ratio**",
+   "eq": "$\\text{SWR} = \\dfrac{1 + \\lvert\\Gamma\\rvert}{1 - \\lvert\\Gamma\\rvert}$",
+   "used": [
+    {
+     "label": "21-22 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=50"
+    }
+   ]
+  },
+  {
+   "topic": "lines",
+   "subtopic": "Reflection coefficient",
+   "title": "$\\Gamma$ along the line",
+   "eq": "$\\Gamma(l) = \\Gamma_Le^{-j2\\beta l}$",
+   "used": [
+    {
+     "label": "21-22 7(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=76"
+    }
+   ]
+  },
+  {
+   "topic": "lines",
+   "subtopic": "Terminated lines",
+   "title": "Open-circuited line",
+   "eq": "$Z_{in} = -jZ_0\\cot\\beta l$",
+   "used": [
+    {
+     "label": "21-22 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=50"
+    }
+   ]
+  },
+  {
+   "topic": "lines",
+   "subtopic": "Terminated lines",
+   "title": "Reactance as $L$ or $C$",
+   "eq": "$L = \\dfrac{X}{\\omega},\\; C = -\\dfrac{1}{\\omega X}$",
+   "used": [
+    {
+     "label": "21-22 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=50"
     }
    ]
   },
@@ -3193,6 +4733,10 @@
    "title": "**Constant-$r$ circle**",
    "eq": "$\\left(u - \\dfrac{r}{1 + r}\\right)^2 + v^2 = \\left(\\dfrac{1}{1 + r}\\right)^2$",
    "used": [
+    {
+     "label": "21-22 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=65"
+    },
     {
      "label": "20-21 2(a)",
      "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=22"
@@ -3228,6 +4772,18 @@
     {
      "label": "20-21 2(a)",
      "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=22"
+    }
+   ]
+  },
+  {
+   "topic": "smith-chart",
+   "subtopic": "Constant-r circles",
+   "title": "Normalized impedance",
+   "eq": "$z = \\dfrac{Z}{Z_0} = r + jx = \\dfrac{1 + \\Gamma}{1 - \\Gamma}$",
+   "used": [
+    {
+     "label": "21-22 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=65"
     }
    ]
   },
@@ -3320,6 +4876,150 @@
    ]
   },
   {
+   "topic": "waveguides",
+   "subtopic": "Rectangular waveguide fields",
+   "title": "**Transverse fields**",
+   "eq": "$E_x = \\dfrac{-j}{k_c^2}\\left(\\beta\\dfrac{\\partial E_z}{\\partial x} + \\omega\\mu\\dfrac{\\partial H_z}{\\partial y}\\right),\\; E_y = \\dfrac{j}{k_c^2}\\left(-\\beta\\dfrac{\\partial E_z}{\\partial y} + \\omega\\mu\\dfrac{\\partial H_z}{\\partial x}\\right)$",
+   "used": [
+    {
+     "label": "21-22 8(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=83"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Rectangular waveguide fields",
+   "title": "Transverse $H$",
+   "eq": "$H_x = \\dfrac{j}{k_c^2}\\left(\\omega\\epsilon\\dfrac{\\partial E_z}{\\partial y} - \\beta\\dfrac{\\partial H_z}{\\partial x}\\right),\\; H_y = \\dfrac{-j}{k_c^2}\\left(\\omega\\epsilon\\dfrac{\\partial E_z}{\\partial x} + \\beta\\dfrac{\\partial H_z}{\\partial y}\\right)$",
+   "used": [
+    {
+     "label": "21-22 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=19"
+    },
+    {
+     "label": "21-22 8(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=83"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Rectangular waveguide fields",
+   "title": "**Cutoff wavenumber**",
+   "eq": "$k_c^2 = k^2 - \\beta^2 = \\left(\\dfrac{m\\pi}{a}\\right)^2 + \\left(\\dfrac{n\\pi}{b}\\right)^2$",
+   "used": [
+    {
+     "label": "21-22 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=19"
+    },
+    {
+     "label": "21-22 8(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=83"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Rectangular waveguide fields",
+   "title": "**TE$_{mn}$ axial field**",
+   "eq": "$H_z = A_{mn}\\cos\\dfrac{m\\pi x}{a}\\cos\\dfrac{n\\pi y}{b}e^{-j\\beta z}$",
+   "used": [
+    {
+     "label": "21-22 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=19"
+    },
+    {
+     "label": "21-22 8(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=83"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Rectangular waveguide modes",
+   "title": "**Cutoff frequency**",
+   "eq": "$f_{c,mn} = \\dfrac{c}{2}\\sqrt{\\left(\\dfrac{m}{a}\\right)^2 + \\left(\\dfrac{n}{b}\\right)^2}$",
+   "used": [
+    {
+     "label": "21-22 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=24"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Rectangular waveguide modes",
+   "title": "Dominant mode",
+   "eq": "$f_{c,10} = \\dfrac{c}{2a}$ ($a > b$), $f_{c,01} = \\dfrac{c}{2b}$ ($b > a$)",
+   "used": [
+    {
+     "label": "21-22 8(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=84"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Rectangular waveguide modes",
+   "title": "**Guide phase velocity**",
+   "eq": "$v_p = \\dfrac{c}{\\sqrt{1 - (f_c/f)^2}}$",
+   "used": [
+    {
+     "label": "21-22 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=24"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "TM waves",
+   "title": "**TM$_{11}$ power flow**",
+   "eq": "$P = \\dfrac{1}{2}\\text{Re}\\displaystyle\\iint\\left(E_xH_y^* - E_yH_x^*\\right)dx\\,dy = \\dfrac{\\omega\\varepsilon\\beta ab}{8k_c^2}\\lvert E_o\\rvert^2$",
+   "used": [
+    {
+     "label": "21-22 8(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=87"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Parallel-plate waveguide",
+   "title": "Parallel-plate TE$_n$",
+   "eq": "$E_x = \\dfrac{j\\omega\\mu}{k_c}B_n\\sin\\dfrac{n\\pi y}{d}e^{-j\\beta z},\\; k_c = \\dfrac{n\\pi}{d}$",
+   "used": [
+    {
+     "label": "21-22 9(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=93"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Waveguide attenuation",
+   "title": "$k$, $k_c$ and $\\gamma$",
+   "eq": "$\\gamma^2 = k_c^2 - k^2$",
+   "used": [
+    {
+     "label": "21-22 8(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=85"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Waveguide attenuation",
+   "title": "**Dielectric attenuation (TEM)**",
+   "eq": "$\\alpha_d = \\dfrac{k\\tan\\delta}{2}$",
+   "used": [
+    {
+     "label": "21-22 8(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=85"
+    }
+   ]
+  },
+  {
    "topic": "networks",
    "subtopic": "Signal flow graphs",
    "title": "**Input impedance**",
@@ -3398,6 +5098,10 @@
    "eq": "$Z_1 = \\sqrt{Z_0R_L}$",
    "used": [
     {
+     "label": "21-22 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=71"
+    },
+    {
      "label": "20-21 2(c)",
      "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=28"
     },
@@ -3464,6 +5168,30 @@
    ]
   },
   {
+   "topic": "matching",
+   "subtopic": "Single-stub matching",
+   "title": "Open-circuited stub",
+   "eq": "$y_{stub} = j\\tan\\beta l_s$",
+   "used": [
+    {
+     "label": "21-22 6(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=68"
+    }
+   ]
+  },
+  {
+   "topic": "matching",
+   "subtopic": "Single-stub matching",
+   "title": "**Single-stub condition**",
+   "eq": "$y(l_p) = 1 \\pm jb,\\; y_{stub} = \\mp jb$",
+   "used": [
+    {
+     "label": "21-22 6(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=68"
+    }
+   ]
+  },
+  {
    "topic": "resonators",
    "subtopic": "Cavity resonators",
    "title": "**Cavity resonance**",
@@ -3488,6 +5216,118 @@
     {
      "label": "19-20 4(a)",
      "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2019-20-pack.pdf#page=35"
+    }
+   ]
+  },
+  {
+   "topic": "resonators",
+   "subtopic": "Cavity fields and wall loss",
+   "title": "Standing wave in a cavity",
+   "eq": "$e^{-j\\beta z} \\to A^+e^{-j\\beta z} \\pm A^-e^{j\\beta z},\\; A^- = A^+,\\; \\beta = \\dfrac{\\ell\\pi}{d}$",
+   "used": [
+    {
+     "label": "21-22 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=31"
+    },
+    {
+     "label": "21-22 11(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=110"
+    }
+   ]
+  },
+  {
+   "topic": "resonators",
+   "subtopic": "Cavity fields and wall loss",
+   "title": "**TM$_{11\\ell}$ axial field**",
+   "eq": "$E_z = E_0\\sin\\dfrac{\\pi x}{a}\\sin\\dfrac{\\pi y}{b}\\cos\\dfrac{\\ell\\pi z}{d}$",
+   "used": [
+    {
+     "label": "21-22 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=31"
+    },
+    {
+     "label": "21-22 11(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=110"
+    }
+   ]
+  },
+  {
+   "topic": "resonators",
+   "subtopic": "Cavity fields and wall loss",
+   "title": "**Wall loss**",
+   "eq": "$P_c = \\dfrac{R_s}{2}\\displaystyle\\oint_{walls}\\lvert\\mathbf{H}_t\\rvert^2\\,dS$",
+   "used": [
+    {
+     "label": "21-22 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=31"
+    },
+    {
+     "label": "21-22 11(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=110"
+    }
+   ]
+  },
+  {
+   "topic": "resonators",
+   "subtopic": "Cavity fields and wall loss",
+   "title": "Loss on wall $y = 0$ (TM$_{11\\ell}$)",
+   "eq": "$P_c = \\dfrac{R_s\\omega^2\\epsilon^2\\pi^2ad}{8k_c^4b^2}\\lvert E_0\\rvert^2$",
+   "used": [
+    {
+     "label": "21-22 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=31"
+    },
+    {
+     "label": "21-22 11(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=110"
+    }
+   ]
+  },
+  {
+   "topic": "resonators",
+   "subtopic": "Cavity fields and wall loss",
+   "title": "TE$_{10\\ell}$ wall losses",
+   "eq": "$P_{z=d} = \\dfrac{R_s\\beta^2a^3b}{4\\pi^2}\\lvert 2A^+H_0\\rvert^2,\\; P_{x=a} = \\dfrac{R_sbd}{4}\\lvert 2A^+H_0\\rvert^2$",
+   "used": [
+    {
+     "label": "21-22 11(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=110"
+    }
+   ]
+  },
+  {
+   "topic": "resonators",
+   "subtopic": "Cavity Q",
+   "title": "**Quality factor**",
+   "eq": "$Q = \\dfrac{\\omega W}{P_{loss}}$",
+   "used": [
+    {
+     "label": "21-22 10(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=99"
+    }
+   ]
+  },
+  {
+   "topic": "resonators",
+   "subtopic": "Cavity Q",
+   "title": "**Dielectric Q**",
+   "eq": "$Q_d = \\dfrac{1}{\\tan\\delta}$",
+   "used": [
+    {
+     "label": "21-22 10(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=99"
+    }
+   ]
+  },
+  {
+   "topic": "resonators",
+   "subtopic": "Cavity Q",
+   "title": "**Unloaded Q**",
+   "eq": "$\\dfrac{1}{Q_0} = \\dfrac{1}{Q_c} + \\dfrac{1}{Q_d}$",
+   "used": [
+    {
+     "label": "21-22 9(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=97"
     }
    ]
   },
@@ -3744,6 +5584,90 @@
    ]
   },
   {
+   "topic": "tubes-devices",
+   "subtopic": "Travelling wave tube",
+   "title": "Helix pitch angle",
+   "eq": "$\\tan\\psi = \\dfrac{p}{2\\pi a}$",
+   "used": [
+    {
+     "label": "21-22 5(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=61"
+    }
+   ]
+  },
+  {
+   "topic": "tubes-devices",
+   "subtopic": "Travelling wave tube",
+   "title": "**Axial phase velocity**",
+   "eq": "$v_p = c\\sin\\psi$",
+   "used": [
+    {
+     "label": "21-22 5(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=61"
+    }
+   ]
+  },
+  {
+   "topic": "tubes-devices",
+   "subtopic": "Travelling wave tube",
+   "title": "**Synchronizing voltage**",
+   "eq": "$v_0 = \\sqrt{\\dfrac{2eV_0}{m}} = v_p \\Rightarrow V_0 = \\dfrac{mv_p^2}{2e}$",
+   "used": [
+    {
+     "label": "21-22 5(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=61"
+    }
+   ]
+  },
+  {
+   "topic": "tubes-devices",
+   "subtopic": "Magnetron",
+   "title": "**Hull cutoff field**",
+   "eq": "$B_{0c} = \\dfrac{\\sqrt{8V_0m/e}}{b\\left(1 - a^2/b^2\\right)}$",
+   "used": [
+    {
+     "label": "21-22 10(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=104"
+    }
+   ]
+  },
+  {
+   "topic": "tubes-devices",
+   "subtopic": "Magnetron",
+   "title": "$\\pi$ mode",
+   "eq": "$\\Delta\\phi = \\pi,\\; n = \\dfrac{N}{2}$",
+   "used": [
+    {
+     "label": "21-22 10(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=104"
+    }
+   ]
+  },
+  {
+   "topic": "tubes-devices",
+   "subtopic": "IMPATT and step-recovery diodes",
+   "title": "IMPATT transit angle",
+   "eq": "$\\theta = \\dfrac{\\omega L}{v_d} = \\pi,\\; f = \\dfrac{v_d}{2L}$",
+   "used": [
+    {
+     "label": "21-22 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=28"
+    }
+   ]
+  },
+  {
+   "topic": "tubes-devices",
+   "subtopic": "IMPATT and step-recovery diodes",
+   "title": "Reverse recovery",
+   "eq": "$Q_s \\approx I_F\\tau,\\; t_s \\approx \\tau\\ln\\left(1 + \\dfrac{I_F}{I_R}\\right)$",
+   "used": [
+    {
+     "label": "21-22 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=28"
+    }
+   ]
+  },
+  {
    "topic": "systems",
    "subtopic": "Radio link budget",
    "title": "**Directivity from aperture**",
@@ -3890,6 +5814,10 @@
    "eq": "$\\text{EIRP} = P_tG_t$",
    "used": [
     {
+     "label": "21-22 3(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=37"
+    },
+    {
      "label": "20-21 5(c)",
      "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=54"
     }
@@ -3952,6 +5880,42 @@
     {
      "label": "20-21 5(b)",
      "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=53"
+    }
+   ]
+  },
+  {
+   "topic": "systems",
+   "subtopic": "EIRP",
+   "title": "Gain in dB",
+   "eq": "$G = 10^{G_{dB}/10}$",
+   "used": [
+    {
+     "label": "21-22 3(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=37"
+    }
+   ]
+  },
+  {
+   "topic": "systems",
+   "subtopic": "EIRP",
+   "title": "**Friis equation**",
+   "eq": "$P_r = P_tG_tG_r\\left(\\dfrac{\\lambda}{4\\pi R}\\right)^2$",
+   "used": [
+    {
+     "label": "21-22 3(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=37"
+    }
+   ]
+  },
+  {
+   "topic": "systems",
+   "subtopic": "EIRP",
+   "title": "Power in dBm",
+   "eq": "$P_{dBm} = 10\\log_{10}\\dfrac{P}{1~\\text{mW}}$",
+   "used": [
+    {
+     "label": "21-22 3(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=37"
     }
    ]
   },
@@ -4552,6 +6516,126 @@
     {
      "label": "20-21 6(b)",
      "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2020-21-pack.pdf#page=62"
+    }
+   ]
+  },
+  {
+   "topic": "antennas",
+   "subtopic": "Radiation from accelerating charges",
+   "title": "Retarded potentials",
+   "eq": "$V = \\dfrac{1}{4\\pi\\epsilon_0}\\displaystyle\\int\\dfrac{\\rho_v(t_r)}{r}d\\tau,\\; \\mathbf{A} = \\dfrac{\\mu_0}{4\\pi}\\displaystyle\\int\\dfrac{\\mathbf{J}(t_r)}{r}d\\tau,\\; t_r = t - \\dfrac{r}{c}$",
+   "used": [
+    {
+     "label": "21-22 11(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=108"
+    }
+   ]
+  },
+  {
+   "topic": "antennas",
+   "subtopic": "Radiation from accelerating charges",
+   "title": "**Field from the retarded potentials**",
+   "eq": "$\\mathbf{E} = \\dfrac{1}{4\\pi\\epsilon_0}\\displaystyle\\int\\left[\\dfrac{\\rho_v\\hat{r}}{r^2} + \\dfrac{\\dot{\\rho}_v\\hat{r}}{rc} - \\dfrac{\\dot{\\mathbf{J}}}{rc^2}\\right]d\\tau$",
+   "used": [
+    {
+     "label": "21-22 11(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=108"
+    }
+   ]
+  },
+  {
+   "topic": "antennas",
+   "subtopic": "Half-wave dipole",
+   "title": "**Hertzian dipole far field**",
+   "eq": "$E_\\theta = \\dfrac{j\\eta\\beta I_z\\Delta z}{4\\pi r}\\sin\\theta\\,e^{-j\\beta r}$",
+   "used": [
+    {
+     "label": "21-22 3(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=40"
+    }
+   ]
+  },
+  {
+   "topic": "antennas",
+   "subtopic": "Half-wave dipole",
+   "title": "**Half-wave dipole far field**",
+   "eq": "$E_\\theta = \\dfrac{j60I_0e^{-j\\beta r}}{r}\\,\\dfrac{\\cos\\left(\\frac{\\pi}{2}\\cos\\theta\\right)}{\\sin\\theta}$",
+   "used": [
+    {
+     "label": "21-22 3(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=40"
+    }
+   ]
+  },
+  {
+   "topic": "antennas",
+   "subtopic": "Hertzian dipole",
+   "title": "Average Poynting vector",
+   "eq": "$\\mathbf{P}_{avg} = \\dfrac{\\eta}{8}\\left(\\dfrac{\\Delta z}{\\lambda}\\right)^2\\dfrac{I_z^2\\sin^2\\theta}{r^2}\\hat{r}$",
+   "used": [
+    {
+     "label": "21-22 10(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=102"
+    }
+   ]
+  },
+  {
+   "topic": "antennas",
+   "subtopic": "Hertzian dipole",
+   "title": "**Radiated power**",
+   "eq": "$P_{rad} = \\oint\\mathbf{P}_{avg}\\cdot d\\mathbf{S} = 40\\pi^2\\left(\\dfrac{\\Delta z}{\\lambda}\\right)^2I_z^2$",
+   "used": [
+    {
+     "label": "21-22 10(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=102"
+    }
+   ]
+  },
+  {
+   "topic": "antennas",
+   "subtopic": "Hertzian dipole",
+   "title": "**Radiation resistance**",
+   "eq": "$R_{rad} = \\dfrac{2P_{rad}}{I_z^2} = 80\\pi^2\\left(\\dfrac{\\Delta z}{\\lambda}\\right)^2$",
+   "used": [
+    {
+     "label": "21-22 10(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=102"
+    }
+   ]
+  },
+  {
+   "topic": "antennas",
+   "subtopic": "Pattern calculations",
+   "title": "Power from intensity",
+   "eq": "$P_{rad} = \\displaystyle\\int_0^{2\\pi}\\int_0^{\\pi}U(\\theta, \\phi)\\sin\\theta\\,d\\theta\\,d\\phi$",
+   "used": [
+    {
+     "label": "21-22 11(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=113"
+    }
+   ]
+  },
+  {
+   "topic": "antennas",
+   "subtopic": "Pattern calculations",
+   "title": "**Directivity**",
+   "eq": "$D = \\dfrac{4\\pi U_{max}}{P_{rad}}$",
+   "used": [
+    {
+     "label": "21-22 11(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=113"
+    }
+   ]
+  },
+  {
+   "topic": "antennas",
+   "subtopic": "Pattern calculations",
+   "title": "Half-power beamwidth",
+   "eq": "$U(\\theta_h) = \\tfrac{1}{2}U_{max},\\; \\text{HPBW} = 2\\theta_h$",
+   "used": [
+    {
+     "label": "21-22 11(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE475-RF/RF-2021-22-pack.pdf#page=113"
     }
    ]
   }

@@ -1333,6 +1333,42 @@
       "source": "ce5e72da54f8dd1d"
     },
     {
+      "id": "EEE475-2021-22-pack",
+      "subject": "EEE475",
+      "session": "2021-22",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 134,
+      "file": "EEE475-RF/RF-2021-22-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-05T09:45+06:00",
+      "source": "7e6598669bacc934"
+    },
+    {
+      "id": "EEE475-2021-22-answers-pack",
+      "subject": "EEE475",
+      "session": "2021-22",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 96,
+      "file": "EEE475-RF/RF-2021-22-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-05T09:45+06:00",
+      "source": "9f4e32db6a42184b"
+    },
+    {
+      "id": "EEE475-2021-22-question-paper",
+      "subject": "EEE475",
+      "session": "2021-22",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 6,
+      "file": "EEE475-RF/RF-2021-22-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-05T09:45+06:00",
+      "source": "f5b9b81aa476d666"
+    },
+    {
       "id": "EEE481-2019-20-pack",
       "subject": "EEE481",
       "session": "2019-20",
@@ -1635,12 +1671,12 @@
       "session": "All papers",
       "document": "Question analysis",
       "detail": "Topics, marks and formulas across the papers",
-      "pages": 36,
+      "pages": 48,
       "file": "EEE475-RF/RF-question-analysis.pdf",
       "page": "analysis.html?subject=EEE475",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "842851e6b9d42e81"
+      "updated": "2026-12-05T09:45+06:00",
+      "source": "f2afdf72dd712c8d"
     },
     {
       "id": "EEE475-formulas",
@@ -1648,11 +1684,11 @@
       "session": "All papers",
       "document": "Formula summary",
       "detail": "Every formula across the papers, by topic, with its symbols",
-      "pages": 16,
+      "pages": 20,
       "file": "EEE475-RF/RF-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "3672da74e4937b50"
+      "updated": "2026-12-05T09:45+06:00",
+      "source": "ac8fe9c1ae2951d3"
     },
     {
       "id": "EEE481-question-analysis",
