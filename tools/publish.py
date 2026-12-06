@@ -23,19 +23,30 @@ Each item's "updated" is when its PDF last changed: now if the share copy's hash
 item, otherwise the old value, or for an item without one the file's last commit here.
 Every site PDF gets a short title for the browser tab ("VLSI 2019-20 Exam Pack"); the share copy opens without a password,
 so it is read with the empty password, retitled and locked again with the same permissions.
+
+Only ticked items reach this public repo (tools/site_files.py, 2026-12-06): every site file goes, encrypted, to this
+repo's release `site-files` (new or changed ones only; each item records its file's SHA-256 as "sha", a question
+analysis's data file as "data" and "data_sha"), and then `site_files.sync` puts here only the files of the items
+ticked on the admin page, removing the rest. When the admin page ticks an item later, the workflow
+.github/workflows/site-files.yml fetches its file. Needs the key (site_files.py) and `gh` signed in.
 """
 import filecmp
 import hashlib
 import json
+import os
 import re
 import secrets
 import shutil
 import subprocess
 import sys
+import tempfile
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from pypdf import PdfReader, PdfWriter
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import site_files as sf  # noqa: E402
 
 SITE = Path(__file__).resolve().parent.parent
 SRC = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else SITE.parent / "academic-material"
@@ -45,28 +56,57 @@ catalogue = json.loads(CAT.read_text(encoding="utf-8"))
 subjects = {s["folder"]: s for s in catalogue["subjects"]}
 old_updated = {it["file"]: it["updated"] for it in catalogue["items"] if it.get("updated")}
 old_source = {it["file"]: it["source"] for it in catalogue["items"] if it.get("source")}
+old_sha = {it["file"]: it["sha"] for it in catalogue["items"] if it.get("sha")}
+old_sha.update({it["data"]: it["data_sha"] for it in catalogue["items"] if it.get("data_sha")})
+ASSETS = sf.release_assets() or set()
+STAGE = Path(tempfile.mkdtemp())
+KEY = None
+uploads = {}   # asset name -> encrypted file
+fresh = {}     # site path -> its new plain copy (sync copies it instead of downloading)
+referenced = set()
+
+
+def store(rel, plain):
+    """Encrypt plain for the release (uploaded at the end) and hand it to the sync. Return its SHA-256."""
+    global KEY
+    KEY = KEY or sf.key_file()
+    enc = STAGE / sf.asset(rel)
+    sf.openssl("encrypt", plain, enc, KEY)
+    uploads[sf.asset(rel)] = enc
+    fresh[rel] = plain
+    return sf.sha256(plain)
+
+
+def keep(rel, digest):
+    """True when the release already holds this file (same SHA-256 as the catalogue records)."""
+    referenced.add(sf.asset(rel))
+    return bool(digest) and old_sha.get(rel) == digest and sf.asset(rel) in ASSETS
 NOW = datetime.now(timezone(timedelta(hours=6))).isoformat(timespec="minutes")
 
 
 def publish(share, dest, title):
-    """Copy a share PDF to dest with a short title, unless it is unchanged. Return (updated, source hash)."""
+    """Store a share PDF, retitled, for the site, unless it is unchanged. Return (updated, source hash, sha)."""
     rel = dest.relative_to(SITE).as_posix()
+    referenced.add(sf.asset(rel))
     source = hashlib.sha256(share.read_bytes()).hexdigest()[:16]
     same = old_source[rel] == source if rel in old_source else dest.exists() and filecmp.cmp(share, dest, shallow=False)
     updated = NOW
     if same:
         updated = old_updated.get(rel) or subprocess.run(["git", "log", "-1", "--format=%cI", "--", rel], cwd=SITE,
                                                          capture_output=True, text=True).stdout.strip() or NOW
-        if rel in old_source:
-            return updated, source
+        if rel in old_source and keep(rel, old_sha.get(rel)):
+            return updated, source, old_sha[rel]
+        if rel in old_source and dest.exists():   # unchanged and here already: store this copy (same bytes)
+            return updated, source, store(rel, dest)
+    out = STAGE / dest.name
     reader = PdfReader(share)
     reader.decrypt("")
     flags = reader.trailer["/Encrypt"]["/P"]
     writer = PdfWriter(clone_from=reader)
     writer.add_metadata({"/Title": title})
     writer.encrypt(user_password="", owner_password=secrets.token_hex(16), permissions_flag=flags & 0xFFFFFFFF, algorithm="AES-128")
-    writer.write(dest)
-    return updated, source
+    writer.write(out)
+    return updated, source, store(rel, out)
 
 
 items = []
@@ -86,7 +126,7 @@ for share in sorted(SRC.glob("EEE*/past-papers/*/pdf/*-pack*_share.pdf"),
     pages = len(PdfReader(printed if printed.exists() else share).pages)
     dest = SITE / folder / f"{folder.split('-', 1)[1]}-{session}-pack{'-Bangla' if bangla else ''}.pdf"
     dest.parent.mkdir(exist_ok=True)
-    updated, source = publish(share, dest, f"{folder.split('-', 1)[1]} {session} Exam Pack" + (" (Bangla)" if bangla else ""))
+    updated, source, sha = publish(share, dest, f"{folder.split('-', 1)[1]} {session} Exam Pack" + (" (Bangla)" if bangla else ""))
     published.add(dest)
     code = subjects[folder]["code"]
     items.append({
@@ -100,6 +140,7 @@ for share in sorted(SRC.glob("EEE*/past-papers/*/pdf/*-pack*_share.pdf"),
         "printable": True,
         "updated": updated,
         "source": source,
+        "sha": sha,
     })
 
 # each session's standalone question paper, right after that session's packs
@@ -111,7 +152,7 @@ for share in sorted(SRC.glob("EEE*/past-papers/*/pdf/*-question-paper_share.pdf"
     printed = share.with_name(f"{session}-question-paper_print.pdf")
     dest = SITE / folder / f"{folder.split('-', 1)[1]}-{session}-question-paper.pdf"
     dest.parent.mkdir(exist_ok=True)
-    updated, source = publish(share, dest, f"{folder.split('-', 1)[1]} {session} Question Paper")
+    updated, source, sha = publish(share, dest, f"{folder.split('-', 1)[1]} {session} Question Paper")
     published.add(dest)
     code = subjects[folder]["code"]
     item = {
@@ -125,6 +166,7 @@ for share in sorted(SRC.glob("EEE*/past-papers/*/pdf/*-question-paper_share.pdf"
         "printable": True,
         "updated": updated,
         "source": source,
+        "sha": sha,
     }
     last = max((i for i, it in enumerate(items) if it["subject"] == code and it["session"] == session), default=len(items) - 1)
     items.insert(last + 1, item)
@@ -142,7 +184,7 @@ for share in sorted(SRC.glob("EEE*/past-papers/*/pdf/*-answers-pack_share.pdf"))
     printed = share.with_name(f"{session}-answers-pack_print.pdf")
     dest = SITE / folder / f"{short}-{session}-answers-pack.pdf"
     dest.parent.mkdir(exist_ok=True)
-    updated, source = publish(share, dest, f"{short} {session} Answers Pack")
+    updated, source, sha = publish(share, dest, f"{short} {session} Answers Pack")
     published.add(dest)
     item = {
         "id": f"{code}-{session}-answers-pack",
@@ -155,6 +197,7 @@ for share in sorted(SRC.glob("EEE*/past-papers/*/pdf/*-answers-pack_share.pdf"))
         "printable": True,
         "updated": updated,
         "source": source,
+        "sha": sha,
     }
     packs = [i for i, it in enumerate(items) if it["subject"] == code and it["session"] == session and it["document"].startswith("Exam pack")]
     items.insert(packs[-1] + 1 if packs else len(items), item)
@@ -166,9 +209,12 @@ for share in sorted(SRC.glob("EEE*/past-papers/analysis/pdf/*-question-analysis_
         sys.exit(f"{folder} is not listed under 'subjects' in catalogue.json; add it first.")
     short, code = folder.split("-", 1)[1], subjects[folder]["code"]
     dest = SITE / folder / f"{short}-question-analysis.pdf"
-    updated, source = publish(share, dest, f"{short} Question Analysis")
+    updated, source, sha = publish(share, dest, f"{short} Question Analysis")
     published.add(dest)
-    shutil.copy2(share.parents[1] / f"{code}-question-analysis.json", SITE / folder / f"{short}-question-analysis.json")
+    data, data_src = f"{folder}/{short}-question-analysis.json", share.parents[1] / f"{code}-question-analysis.json"
+    data_sha = sf.sha256(data_src)
+    if not keep(data, data_sha):
+        store(data, data_src)
     printed = share.with_name(f"{code}-question-analysis_print.pdf")
     items.append({
         "id": f"{code}-question-analysis",
@@ -179,9 +225,12 @@ for share in sorted(SRC.glob("EEE*/past-papers/analysis/pdf/*-question-analysis_
         "pages": len(PdfReader(printed if printed.exists() else share).pages),
         "file": f"{folder}/{dest.name}",
         "page": f"analysis.html?subject={code}",
+        "data": data,
+        "data_sha": data_sha,
         "printable": True,
         "updated": updated,
         "source": source,
+        "sha": sha,
     })
 
 # each subject's formula summary (the question analysis's formula tables alone), after its question analysis
@@ -191,7 +240,7 @@ for share in sorted(SRC.glob("EEE*/past-papers/analysis/pdf/*-formulas_share.pdf
         sys.exit(f"{folder} is not listed under 'subjects' in catalogue.json; add it first.")
     short, code = folder.split("-", 1)[1], subjects[folder]["code"]
     dest = SITE / folder / f"{short}-formulas.pdf"
-    updated, source = publish(share, dest, f"{short} Formula Summary")
+    updated, source, sha = publish(share, dest, f"{short} Formula Summary")
     published.add(dest)
     printed = share.with_name(f"{code}-formulas_print.pdf")
     item = {
@@ -205,17 +254,31 @@ for share in sorted(SRC.glob("EEE*/past-papers/analysis/pdf/*-formulas_share.pdf
         "printable": True,
         "updated": updated,
         "source": source,
+        "sha": sha,
     }
     after = [i for i, it in enumerate(items) if it["id"] == f"{code}-question-analysis"]
     items.insert(after[0] + 1 if after else len(items), item)
 
-for old in SITE.glob("EEE*/*.pdf"):
-    if old not in published:
-        old.unlink()
-        print(f"  removed {old.relative_to(SITE)}")
+# the encrypted copies: upload the new ones, delete those no item uses any more
+if uploads:
+    if not ASSETS and sf.release_assets() is None:
+        subprocess.run(["gh", "release", "create", sf.RELEASE, "-R", sf.REPO, "--title", "Site files (encrypted)",
+                        "--notes", "Every site file, encrypted; the repo holds only the ticked ones. Managed by "
+                        "tools/publish.py and tools/site_files.py.", "--latest=false"], check=True)
+    names = sorted(uploads)
+    for i in range(0, len(names), 15):
+        subprocess.run(["gh", "release", "upload", sf.RELEASE, "-R", sf.REPO, "--clobber",
+                        *[str(uploads[n]) for n in names[i:i + 15]]], check=True)
+    print(f"  uploaded {len(names)} encrypted files to the release {sf.RELEASE}")
+for stale in sorted(ASSETS - referenced):
+    subprocess.run(["gh", "release", "delete-asset", sf.RELEASE, stale, "-R", sf.REPO, "-y"], check=True)
+    print(f"  deleted {stale} from the release")
 
 catalogue["items"] = items
 CAT.write_text(json.dumps(catalogue, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 print(f"{len(items)} items published from {SRC}")
+sf.sync(fresh)
+if KEY and os.environ.get("SITE_KEY"):
+    KEY.unlink()
 for it in items:
     print(f"  {it['id']:<25} {it['pages']:>4} pages  {it['file']}")

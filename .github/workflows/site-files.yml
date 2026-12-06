@@ -1,0 +1,58 @@
+# Only ticked items' PDFs are in this public repo. When the admin page saves settings.json (or a publish changes
+# catalogue.json), this fetches the newly ticked files from the encrypted release `site-files` and removes the
+# unticked ones; after a removal it restarts the history, so the removed PDF is gone from the repo's history too.
+# See tools/site_files.py. Needs the repository secret SITE_KEY.
+name: Site files follow the admin ticks
+
+on:
+  push:
+    branches: [main]
+    paths: [settings.json, catalogue.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: site-files
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Fetch ticked files, remove unticked ones, commit
+        env:
+          SITE_KEY: ${{ secrets.SITE_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            : > out.txt
+            python3 tools/site_files.py sync --github-output out.txt
+            . ./out.txt; rm out.txt
+            if [ "$changed" != true ]; then echo "nothing to change"; exit 0; fi
+            git add -A
+            if [ "$removed" = true ]; then
+              # one commit of the site as it stands, so an unticked PDF leaves no copy in the history
+              new=$(git commit-tree "$(git write-tree)" -m "Site as it stands (history restarted: an item was unticked)")
+              lease="--force-with-lease=main:$(git rev-parse origin/main)"
+              git reset -q "$new"
+            else
+              git commit -q -m "Site files follow the admin ticks"
+              lease=""
+            fi
+            if git push -q $lease origin HEAD:main; then
+              gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" > /dev/null || echo "Pages build request failed (it may start by itself)"
+              exit 0
+            fi
+            echo "push failed (main moved?); trying again"
+          done
+          exit 1

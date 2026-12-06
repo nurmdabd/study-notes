@@ -69,6 +69,21 @@ The "Report a mistake" form's **Which paper?** list can follow the website by it
 
 After this, a new paper appears in the form when you tick it on the admin page and save (the admin page says "The report form's paper list was updated too"); a paper you hide leaves the list. Reports already sent keep the paper name they were sent with.
 
+## 6. Let ticked papers reach the website (once)
+
+The repo is public, so it holds only the PDFs you have ticked on the admin page. Every PDF is also kept, locked with a
+key, in the release `site-files`. When you tick a paper and Save, a GitHub Action unlocks its PDF with the key and adds
+it to the site (it shows a minute or two later); when you untick one, the Action removes the PDF and restarts the
+repo's history so no copy is left. The Action needs the key once, as a repository secret. On the laptop, run:
+
+```
+gh secret set SITE_KEY -R nurmdabd/study-notes < ~/.config/study-notes/site-key
+```
+
+Keep `~/.config/study-notes/site-key` safe (`publish.py` uses it too). If it is ever lost, make a new one
+(`openssl rand -base64 48 > ~/.config/study-notes/site-key`), set the secret again, and republish every file
+(delete the `site-files` release, then run `publish.py` after removing `"sha"` from the items).
+
 ## Updating the script
 
 When `apps-script/Code.gs` changes:
