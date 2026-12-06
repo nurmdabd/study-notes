@@ -9,6 +9,11 @@ on:
     branches: [main]
     paths: [settings.json, catalogue.json]
   workflow_dispatch:
+    inputs:
+      check:
+        description: "Only check that the key and the release work"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -25,7 +30,14 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - name: Check the key and the release
+        if: ${{ inputs.check }}
+        env:
+          SITE_KEY: ${{ secrets.SITE_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/site_files.py check
       - name: Fetch ticked files, remove unticked ones, commit
+        if: ${{ !inputs.check }}
         env:
           SITE_KEY: ${{ secrets.SITE_KEY }}
           GH_TOKEN: ${{ github.token }}

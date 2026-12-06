@@ -7,6 +7,7 @@ the items that are visible on the site: ticked on the admin page (known, not hid
 as index.html's hidden()). catalogue.json lists every item, ticked or not, with each file's SHA-256 (`sha`, `data_sha`).
 
     python3 tools/site_files.py sync      # bring the folder in line with settings.json: fetch, check, remove
+    python3 tools/site_files.py check     # the key and the release work (one small file, decrypted and verified)
 
 `sync` downloads and decrypts the files of visible items that are missing here or differ from the catalogue, and deletes
 the files of items that are not visible (or no longer listed). It prints what it did; with --github-output it also
@@ -151,14 +152,38 @@ def sync(fresh=None, github_output=None):
     return added, removed
 
 
+def check():
+    """Download, decrypt and verify the smallest file of the release: proves the key and the release work."""
+    cat = json.loads((SITE / "catalogue.json").read_text(encoding="utf-8"))
+    files = {rel: d for it in cat["items"] for rel, d in item_files(it) if d}
+    r = subprocess.run(["gh", "release", "view", RELEASE, "-R", REPO, "--json", "assets",
+                        "-q", ".assets[] | [.name, .size] | @tsv"], capture_output=True, text=True, check=True)
+    sizes = dict((n, int(z)) for n, z in (line.split("\t") for line in r.stdout.splitlines()))
+    rel = min((rel for rel in files if asset(rel) in sizes), key=lambda rel: sizes[asset(rel)])
+    key = key_file()
+    with tempfile.TemporaryDirectory() as tmp:
+        subprocess.run(["gh", "release", "download", RELEASE, "-R", REPO, "-D", tmp, "-p", asset(rel)], check=True)
+        out = Path(tmp) / "plain"
+        openssl("decrypt", Path(tmp) / asset(rel), out, key)
+        ok = sha256(out) == files[rel]
+    if os.environ.get("SITE_KEY"):
+        key.unlink()
+    print(f"check: {rel} {'decrypts and matches catalogue.json' if ok else 'does NOT match catalogue.json'}")
+    if not ok:
+        sys.exit(1)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = ap.add_subparsers(dest="cmd", required=True)
     p = sp.add_parser("sync")
     p.add_argument("--github-output", default=os.environ.get("GITHUB_OUTPUT"))
+    sp.add_parser("check")
     a = ap.parse_args()
     if a.cmd == "sync":
         sync(github_output=a.github_output)
+    else:
+        check()
 
 
 if __name__ == "__main__":
