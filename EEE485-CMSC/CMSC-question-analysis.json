@@ -1,0 +1,1420 @@
+{
+ "subject": "EEE485",
+ "title": "Cellular Mobile and Satellite Communication",
+ "sessions": [
+  "2020-21"
+ ],
+ "topics": [
+  {
+   "id": "cellular",
+   "title": "Cellular concept: cells, frequency reuse, clusters and capacity",
+   "book": "Rappaport Ch. 3",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$S$",
+     "meaning": "total duplex channels"
+    },
+    {
+     "symbol": "$k$",
+     "meaning": "channels per cell"
+    },
+    {
+     "symbol": "$N$",
+     "meaning": "cluster size (cells)"
+    },
+    {
+     "symbol": "$B$",
+     "meaning": "total bandwidth (Hz)"
+    },
+    {
+     "symbol": "$B_{ch}$",
+     "meaning": "bandwidth per duplex channel (Hz)"
+    },
+    {
+     "symbol": "$i$",
+     "meaning": "cells moved in a straight line"
+    },
+    {
+     "symbol": "$j$",
+     "meaning": "cells moved after a 60° turn"
+    },
+    {
+     "symbol": "$C$",
+     "meaning": "channels in use over the area"
+    },
+    {
+     "symbol": "$M$",
+     "meaning": "number of clusters"
+    },
+    {
+     "symbol": "$D$",
+     "meaning": "distance between co-channel cell centres (m)"
+    },
+    {
+     "symbol": "$R$",
+     "meaning": "cell radius, centre to corner (m)"
+    },
+    {
+     "symbol": "$Q$",
+     "meaning": "co-channel reuse ratio"
+    },
+    {
+     "symbol": "$d_1$",
+     "meaning": "distance between centres of neighbouring cells (m)"
+    }
+   ]
+  },
+  {
+   "id": "interference",
+   "title": "Co-channel and adjacent channel interference",
+   "book": "Rappaport Ch. 3",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$S/I$",
+     "meaning": "signal-to-interference ratio"
+    },
+    {
+     "symbol": "$n$",
+     "meaning": "path loss exponent"
+    },
+    {
+     "symbol": "$i_0$",
+     "meaning": "number of co-channel interferers (6 in the first tier)"
+    }
+   ]
+  },
+  {
+   "id": "handoff",
+   "title": "Handoff and dwell time",
+   "book": "Rappaport Ch. 3",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$\\Delta$",
+     "meaning": "handoff margin (dB)"
+    },
+    {
+     "symbol": "$P_{ho}$",
+     "meaning": "received level at which handoff starts (dBm)"
+    },
+    {
+     "symbol": "$P_{min}$",
+     "meaning": "minimum usable received level (dBm)"
+    },
+    {
+     "symbol": "$t_d$",
+     "meaning": "dwell time (s)"
+    },
+    {
+     "symbol": "$d$",
+     "meaning": "path length inside the cell (m)"
+    },
+    {
+     "symbol": "$v$",
+     "meaning": "mobile speed (m/s)"
+    }
+   ]
+  },
+  {
+   "id": "trunking",
+   "title": "Trunking and traffic intensity",
+   "book": "Rappaport Ch. 3",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$A$",
+     "meaning": "traffic intensity (erlang)"
+    },
+    {
+     "symbol": "$\\lambda$",
+     "meaning": "call rate (calls/h)"
+    },
+    {
+     "symbol": "$H$",
+     "meaning": "holding time (h)"
+    },
+    {
+     "symbol": "$A_{tot}$",
+     "meaning": "total traffic (erlang)"
+    },
+    {
+     "symbol": "$C$",
+     "meaning": "number of channels"
+    },
+    {
+     "symbol": "$A_c$",
+     "meaning": "traffic per channel (erlang)"
+    }
+   ]
+  },
+  {
+   "id": "equalization",
+   "title": "Adaptive equalization",
+   "book": "Rappaport Ch. 7",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$\\hat d_k$",
+     "meaning": "equalizer output at time $k$"
+    },
+    {
+     "symbol": "$w_{nk}$",
+     "meaning": "weight of tap $n$ at time $k$"
+    },
+    {
+     "symbol": "$y_{k-n}$",
+     "meaning": "received sample delayed by $n$ periods"
+    },
+    {
+     "symbol": "$N$",
+     "meaning": "number of delay elements"
+    },
+    {
+     "symbol": "$e_k$",
+     "meaning": "error"
+    },
+    {
+     "symbol": "$d_k$",
+     "meaning": "desired (training) value"
+    },
+    {
+     "symbol": "$\\mathbf{w}_k$",
+     "meaning": "weight vector"
+    },
+    {
+     "symbol": "$\\mu$",
+     "meaning": "step size"
+    },
+    {
+     "symbol": "$\\mathbf{y}_k$",
+     "meaning": "input vector"
+    }
+   ]
+  },
+  {
+   "id": "multiple-access",
+   "title": "Multiple access: FDMA, TDMA, CDMA and Walsh codes",
+   "book": "Rappaport Ch. 9; Maral and Bousquet Ch. 6",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$H_N$",
+     "meaning": "Hadamard matrix of order $N$ (rows = Walsh codes)"
+    },
+    {
+     "symbol": "$H_{2N}$",
+     "meaning": "matrix of the next order"
+    },
+    {
+     "symbol": "$H_1$",
+     "meaning": "starting $1 \\times 1$ matrix"
+    },
+    {
+     "symbol": "$N$",
+     "meaning": "code length (power of 2)"
+    },
+    {
+     "symbol": "$c_{1,n}$, $c_{2,n}$",
+     "meaning": "chips of two codes"
+    },
+    {
+     "symbol": "$L$",
+     "meaning": "code length"
+    },
+    {
+     "symbol": "$T$",
+     "meaning": "transpose (superscript)"
+    },
+    {
+     "symbol": "$I$",
+     "meaning": "identity matrix"
+    },
+    {
+     "symbol": "$\\Delta f$",
+     "meaning": "channel spacing (Hz)"
+    },
+    {
+     "symbol": "$f_{first}$, $f_{last}$",
+     "meaning": "first and last channel centres (Hz)"
+    },
+    {
+     "symbol": "$n$",
+     "meaning": "number of channels; bits per sample"
+    },
+    {
+     "symbol": "$B_{band}$",
+     "meaning": "bandwidth of one band (Hz)"
+    },
+    {
+     "symbol": "$n_{band}$",
+     "meaning": "channels in the band"
+    },
+    {
+     "symbol": "$f_m$",
+     "meaning": "centre of channel $m$ (Hz); highest signal frequency (Hz)"
+    },
+    {
+     "symbol": "$m$",
+     "meaning": "channel number"
+    },
+    {
+     "symbol": "$f_1$",
+     "meaning": "centre of channel 1 (Hz)"
+    },
+    {
+     "symbol": "$f_s$",
+     "meaning": "sampling rate (Hz)"
+    },
+    {
+     "symbol": "$T_F$",
+     "meaning": "TDMA frame period (s)"
+    },
+    {
+     "symbol": "$f_{clk}$",
+     "meaning": "master clock = bit rate (Hz)"
+    },
+    {
+     "symbol": "$N_{ch}$",
+     "meaning": "number of channels"
+    },
+    {
+     "symbol": "$T_{slot}$",
+     "meaning": "time slot (s)"
+    },
+    {
+     "symbol": "$B$",
+     "meaning": "RF bandwidth (Hz)"
+    },
+    {
+     "symbol": "$\\alpha$",
+     "meaning": "roll-off factor"
+    },
+    {
+     "symbol": "$R_b$",
+     "meaning": "bit rate (bit/s)"
+    }
+   ]
+  },
+  {
+   "id": "gsm-network",
+   "title": "GSM network, its nodes and traffic cases",
+   "book": "Ericsson Chs. 1, 6, 9 and 14",
+   "tier": "Must know",
+   "symbols": []
+  },
+  {
+   "id": "gsm-radio",
+   "title": "GSM radio problems: time alignment, dispersion, C/I and C/A",
+   "book": "Ericsson Ch. 3",
+   "tier": "Must know",
+   "symbols": []
+  },
+  {
+   "id": "gsm-channels",
+   "title": "GSM channel concept and logical channels",
+   "book": "Ericsson Ch. 4",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$T_b$",
+     "meaning": "GSM bit period (s), 270.833 kbit/s"
+    },
+    {
+     "symbol": "$T_{TS}$",
+     "meaning": "time slot (s)"
+    },
+    {
+     "symbol": "$T_F$",
+     "meaning": "TDMA frame (s)"
+    },
+    {
+     "symbol": "$N_{phys}$",
+     "meaning": "physical channels"
+    },
+    {
+     "symbol": "$N_c$",
+     "meaning": "carriers (124 in GSM 900)"
+    },
+    {
+     "symbol": "$R_{TCH}$",
+     "meaning": "gross full-rate TCH rate (bit/s)"
+    },
+    {
+     "symbol": "$d_{max}$",
+     "meaning": "largest MS–BTS distance (m)"
+    },
+    {
+     "symbol": "$c$",
+     "meaning": "speed of light (m/s)"
+    }
+   ]
+  },
+  {
+   "id": "satellite-systems",
+   "title": "Satellite systems, services and frequency allocation",
+   "book": "Maral and Bousquet Ch. 1",
+   "tier": "Must know",
+   "symbols": []
+  },
+  {
+   "id": "orbits",
+   "title": "Orbits: Kepler's laws and the geostationary orbit",
+   "book": "Maral and Bousquet Ch. 2",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$V$",
+     "meaning": "satellite velocity (m/s)"
+    },
+    {
+     "symbol": "$a$",
+     "meaning": "orbit radius (m)"
+    },
+    {
+     "symbol": "$T$",
+     "meaning": "orbital period (s)"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "2020-21-1(a)",
+   "label": "20-21 1(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "satellite-systems",
+   "subtopic": "Configuration of a satellite system",
+   "type": "theory",
+   "marks": 15.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=12",
+   "text": "Briefly describe the configuration of a satellite communication system.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Space segment (satellites: payload with transponders and antennas; platform with power, attitude control, propulsion, TTC, thermal control); control segment (TTC stations, network control); ground segment (user stations, gateways, hubs). Joined by uplinks, downlinks and intersatellite links; EIRP rates the transmitter, G/T the receiver, $C/N_0$ the link; stations share the satellite by multiple access.",
+   "draws": [
+    "Diagram: space, control and ground segments with uplinks, downlinks and intersatellite link"
+   ]
+  },
+  {
+   "id": "2020-21-1(b)",
+   "label": "20-21 1(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "satellite-systems",
+   "subtopic": "Space radiocommunication services",
+   "type": "theory",
+   "marks": 3.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=14",
+   "text": "Mention the name of some space radio communications services.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "ITU services: fixed (FSS), mobile (MSS), broadcasting (BSS), Earth exploration, space research, space operation, radiodetermination, inter-satellite and amateur satellite services."
+  },
+  {
+   "id": "2020-21-1(c)",
+   "label": "20-21 1(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "satellite-systems",
+   "subtopic": "Frequency allocations",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=15",
+   "text": "Briefly explain the frequency allocations of different radio communication services.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "ITU allocates bands per service and region (three regions). FSS 6/4 GHz (C), 8/7 (X), 14/12 (Ku), 30/20 (Ka); MSS 1.6/1.5 GHz (L), 2/2.2 GHz (S); BSS 12 GHz (Ku). Uplink above downlink (higher frequency where power is easier)."
+  },
+  {
+   "id": "2020-21-1(d)",
+   "label": "20-21 1(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "orbits",
+   "subtopic": "Kepler's laws",
+   "type": "theory",
+   "marks": 2.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=17",
+   "text": "Mention Kepler's laws for the movement of the planets around the sun.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "First: orbit is an ellipse with the central body at one focus. Second: the radius sweeps equal areas in equal times (fastest at perigee, slowest at apogee). Third: $T^2 \\propto a^3$, $T = 2\\pi\\sqrt{a^3/\\mu}$.",
+   "draws": [
+    "Diagram: elliptical orbit with the central body at a focus and equal-area sectors"
+   ]
+  },
+  {
+   "id": "2020-21-2(a)",
+   "label": "20-21 2(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "cellular",
+   "subtopic": "Why a cell phone",
+   "type": "theory",
+   "marks": 2.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=19",
+   "text": "Why is a mobile phone called a cell phone?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "The service area is divided into small cells (hexagons on paper), each with its own low-power base station and channel group; the groups are reused in distant cells; the phone works on this cellular network and is handed from cell to cell."
+  },
+  {
+   "id": "2020-21-2(b)",
+   "label": "20-21 2(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "cellular",
+   "subtopic": "Frequency reuse factor and valid clusters",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=20",
+   "text": "What is the frequency reuse factor? Which makes a cell frequency pattern valid or invalid? Also, explain the relation between frequency reuse and capacity.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Cluster of N cells shares the S channels; reuse factor 1/N. Valid N = $i^2 + ij + j^2$ (1, 3, 4, 7, 9, 12, …): move i cells, turn 60°, move j cells to the co-channel cell; otherwise clusters cannot tile. Capacity C = MkN = MS: smaller N, more capacity, more co-channel interference.",
+   "draws": [
+    "Diagram: N = 7 reuse pattern with i = 2, j = 1 path to the co-channel cell"
+   ]
+  },
+  {
+   "id": "2020-21-2(c)",
+   "label": "20-21 2(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "interference",
+   "subtopic": "Co-channel and adjacent channel interference",
+   "type": "theory",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=22",
+   "text": "Define interference in cellular communication. Explain the causes of: (i) Co-channel interference (ii) Adjacent channel interference",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Interference = unwanted signals from other transmitters. Co-channel: same frequencies in reuse cells, S/I = $(\\sqrt{3N})^n/i_0$, not cured by more power; remedies larger N, sectoring, power control. Adjacent channel: leakage from nearby frequencies through imperfect filters, near–far effect; remedies good filtering, channel spacing within a cell, power control.",
+   "draws": [
+    "Diagram: serving cell with six first-tier co-channel cells",
+    "Graph: adjacent channel leaking through the receiver filter"
+   ]
+  },
+  {
+   "id": "2020-21-2(d)",
+   "label": "20-21 2(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "cellular",
+   "subtopic": "Channels per cell and capacity",
+   "type": "numerical",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=24",
+   "text": "A cellular system has a total bandwidth of 800 MHz. Each full-duplex channel requires 20 MHz. The cluster size is 8 cells, and the cluster is repeated 30 times. Find: (i) Frequency reuse factor (ii) Total number of channels (iii) Channels per cell (iv) Total system capacity",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Reuse factor 1/N; channels per cluster S = given (simplex pairs counted once); k = S/N per cell; capacity C = M S = M k N for M clusters.",
+   "answer": "1/8; S = 40; k = 5; C = 1200 channels (N = 8 is not a valid hexagonal cluster, used as given)"
+  },
+  {
+   "id": "2020-21-3(a)",
+   "label": "20-21 3(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "handoff",
+   "subtopic": "Handoff process",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=26",
+   "text": "Describe the hand-off process in cellular mobile communication.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Signal monitored as the mobile leaves the cell (MAHO in GSM), averaged against fading; at the handoff threshold (Δ above the minimum usable level) the MSC picks the best neighbour, allocates a channel (guard channels or queuing give priority) and switches the call; too late a handoff drops the call; hard, soft and intersystem handoffs.",
+   "draws": [
+    "Graph: received levels of BS 1 and BS 2 against distance with the handoff threshold and minimum usable level"
+   ]
+  },
+  {
+   "id": "2020-21-3(b)",
+   "label": "20-21 3(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "orbits",
+   "subtopic": "Geostationary orbit radius and velocity",
+   "type": "numerical",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=28",
+   "text": "Find out the velocity of a geosynchronous satellite.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Gravity = centripetal force gives V = $\\sqrt{\\mu/a}$; period one sidereal day T = 86 164 s gives a = $(\\mu T^2/4\\pi^2)^{1/3}$; altitude = a − R_E.",
+   "answer": "a = 42 164 km (35 786 km altitude); V = 3.075 km/s"
+  },
+  {
+   "id": "2020-21-3(c)",
+   "label": "20-21 3(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "multiple-access",
+   "subtopic": "FDMA channel plan in the IF band",
+   "type": "design",
+   "marks": 15.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=30",
+   "text": "A satellite communication system operates with an intermediate frequency (IF) range from 52.0225 MHz to 87.9775 MHz. The system is required to support two separate bands, each carrying 400 voice channels. (i) The bandwidth required for each band. (ii) Allocation of frequency bands within the given IF range. (iii) Suitable channel spacing for voice communication.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "Read the given values as the first and last channel centres; 800 channels give 799 spacings: 35.955 MHz/799 = 45 kHz. Each band 400 × 45 kHz = 18 MHz: band 1 52–70 MHz (channels 1–400), band 2 70–88 MHz (401–800); pilot at the IF centre 70 MHz; SCPC/FDMA with 64 kbit/s PCM QPSK.",
+   "draws": [
+    "Diagram: two-band channel plan from 52 to 88 MHz with channel spacing and pilot"
+   ]
+  },
+  {
+   "id": "2020-21-4(a)",
+   "label": "20-21 4(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "gsm-network",
+   "subtopic": "Connecting the GSM network for a call",
+   "type": "diagram",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=33",
+   "text": "Connect all the networking components in Fig.1 so that you can initiate a call from the left mobile phone to the right mobile phone, and briefly explain the operating principle.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Phone –radio– BTS –Abis– BSC –A– MSC; each BTS to one BSC, each BSC to one MSC, MSC 1 –trunk– MSC 2; HLR/AUC/EIR consulted. Call: RACH/AGCH/SDCCH set-up to MSC 1, authentication, HLR gives MSC 2's roaming number, call routed to MSC 2, which pages the right phone; TCHs assigned and speech flows.",
+   "draws": [
+    "Diagram: Fig. 1 components connected, phones to BTSs to BSCs to MSCs, with the call path"
+   ]
+  },
+  {
+   "id": "2020-21-4(b)",
+   "label": "20-21 4(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "trunking",
+   "subtopic": "Traffic intensity",
+   "type": "numerical",
+   "marks": 3.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=36",
+   "text": "A communication channel carries 6 calls per hour, each lasting 10 minutes. If the system has 5 such channels, determine: (i) Traffic intensity per channel (ii) Total traffic intensity of the system",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Traffic per channel A_c = λH (calls per hour × hours per call); total A = channels × A_c.",
+   "answer": "1 E per channel; 5 E in total"
+  },
+  {
+   "id": "2020-21-4(c)",
+   "label": "20-21 4(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "equalization",
+   "subtopic": "Adaptive equalization",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=37",
+   "text": "Why is Adaptive Equalization used? Provide an appropriate block diagram and explain the operating principle of Adaptive Equalization.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Multipath time dispersion causes ISI on a time-varying channel. Transversal filter $\\hat d_k = \\sum w_{nk} y_{k-n}$; training with a known sequence, error $e_k = d_k - \\hat d_k$ drives LMS/RLS weight updates; then tracking (decision directed). GSM: 26-bit training sequence, Viterbi equalizer.",
+   "draws": [
+    "Diagram: adaptive transversal equalizer with tapped delay line, weights, error and adaptation algorithm"
+   ]
+  },
+  {
+   "id": "2020-21-4(d)",
+   "label": "20-21 4(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "cellular",
+   "subtopic": "Co-channel reuse distance",
+   "type": "derivation",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=39",
+   "text": "Derive the distance between Co-channel cell centers.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "Neighbour centres √3R apart (twice R cos 30°). Co-channel centre reached by i steps, 60° turn, j steps; cosine rule with 120°: $D^2 = 3R^2(i^2 + ij + j^2) = 3R^2N$; D = R√(3N), reuse ratio Q = D/R = √(3N).",
+   "draws": [
+    "Diagram: hexagon grid with the i and j steps and the distance D"
+   ]
+  },
+  {
+   "id": "2020-21-5(a)",
+   "label": "20-21 5(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "satellite-systems",
+   "subtopic": "Satellite versus terrestrial communication",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=43",
+   "text": "Discuss the advantages & disadvantages of satellite over terrestrial communication.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Advantages: wide coverage, distance-independent cost, broadcast and multiple access, remote and mobile users, flexibility, large bandwidth. Disadvantages: 0.25 s delay (echo), high launch cost and limited life, about 200 dB path loss and rain fading, crowded orbit and spectrum, security, no polar coverage from GEO."
+  },
+  {
+   "id": "2020-21-5(b)",
+   "label": "20-21 5(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "multiple-access",
+   "subtopic": "Walsh codes",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=44",
+   "text": "Describe Walsh code generation process and give example using 4 $\\times$ 4 matrix.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "$H_1$ = [1], $H_{2N}$ = [[H_N, H_N], [H_N, −H_N]]; $H_4$ rows (+1 +1 +1 +1), (+1 −1 +1 −1), (+1 +1 −1 −1), (+1 −1 −1 +1); mutually orthogonal ($H_4H_4^T$ = 4I); each user gets one row as its code."
+  },
+  {
+   "id": "2020-21-5(c)",
+   "label": "20-21 5(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "multiple-access",
+   "subtopic": "FDMA vs TDMA vs CDMA",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=46",
+   "text": "Compare among TDMA, FDMA, and CDMA.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "FDMA: own frequency band, continuous, simple, intermodulation and adjacent channel problems, hard capacity. TDMA: own time slot, bursts, synchronisation and equalizers needed, hard capacity. CDMA: own code, whole band all the time, power control needed, soft capacity, N = 1 and soft handoff.",
+   "compare": [
+    "FDMA vs TDMA vs CDMA: frequency band vs time slot vs code"
+   ]
+  },
+  {
+   "id": "2020-21-5(d)",
+   "label": "20-21 5(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "multiple-access",
+   "subtopic": "TDMA system design",
+   "type": "design",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=47",
+   "text": "Design a Time Division Multiple Access system for satellite where the following parameters are given below: Other parameters depends on your own choice.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "Sample each 4 kHz channel at 16 kHz (above Nyquist 8 kHz); frame = one sample of every channel, T_F = 1/16 kHz = 62.5 µs; bits per frame = 2.048 MHz/16 kHz = 128, so 8 bits per sample (256 levels, SQNR ≈ 49.9 dB); slot 62.5/16 = 3.906 µs, bit 488.3 ns; 2.048 Mbit/s (128 kbit/s per channel); QPSK 1.024 Mbaud, about 1.38 MHz with roll-off 0.35.",
+   "draws": [
+    "Diagram: TDMA system block diagram from 16 channels through sampler, quantizer, multiplexer and modulator",
+    "Diagram: TDMA frame of 16 slots of 8 bits with times"
+   ]
+  },
+  {
+   "id": "2020-21-6(a)",
+   "label": "20-21 6(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "gsm-network",
+   "subtopic": "Direct access to Internet services",
+   "type": "theory",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=52",
+   "text": "Explain briefly with diagram, how direct access to internet services are provided.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "An access server integrated in or attached to the MSC terminates the GSM data call and connects it directly to the ISP/Internet instead of through the PSTN to a modem pool: MS → BSS → MSC → access server → Internet; shorter set-up, all digital, less PSTN load.",
+   "draws": [
+    "Diagram: MS, BSS, MSC with access server to the Internet, against the PSTN modem-pool path"
+   ]
+  },
+  {
+   "id": "2020-21-6(b)",
+   "label": "20-21 6(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "gsm-network",
+   "subtopic": "Location updating",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=53",
+   "text": "Describe the cases when MSs move into a new service area and within MSC service area.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Same LA: no update. New LA, same MSC/VLR: MS reads the new LAI on BCCH, SDCCH, authentication, location updating request, VLR updates the LAI, acknowledge. New MSC/VLR: the new VLR asks the HLR, the HLR sends the data, updates the location and cancels the old VLR record; the new VLR stores and acknowledges.",
+   "draws": [
+    "Diagram: location updating in a new location area of the same MSC/VLR and in one of a new MSC/VLR, with the HLR and the old VLR"
+   ]
+  },
+  {
+   "id": "2020-21-6(c)",
+   "label": "20-21 6(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "gsm-network",
+   "subtopic": "HLR, VLR, AUC and EIR",
+   "type": "theory",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=55",
+   "text": "Write short notes on: (i) Home Location Register (HLR) (ii) Visitor Location Register (VLR) (iii) Authentication Center (AUC) (iv) Equipment Identity Register (EIR)",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "HLR: permanent central subscriber database (identity, services, current MSC/VLR, authentication data). VLR: temporary copy for subscribers in one MSC area, with their LA. AUC: secret key $K_i$, makes RAND/SRES/$K_c$ triplets for authentication and ciphering. EIR: IMEI lists (white, grey, black) to bar stolen or faulty phones.",
+   "draws": [
+    "Diagram: GSM switching system with MSC/VLR, HLR, AUC and EIR"
+   ]
+  },
+  {
+   "id": "2020-21-7(a)",
+   "label": "20-21 TT1 7(a)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "gsm-network",
+   "subtopic": "Modern vs old cellular systems",
+   "type": "theory",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=57",
+   "text": "Difference between Modern cellular system and old cellular systems",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Old (1G): analogue FM, FDMA, low capacity, no security, slow network-controlled handoff, no international roaming, voice only, large phones. Modern (2G on): digital coding, TDMA/CDMA, higher capacity and quality, authentication and ciphering, SIM, MAHO, roaming, SMS and data, small low-power phones, open standards.",
+   "compare": [
+    "Old vs modern cellular systems: analogue FDMA voice vs digital TDMA/CDMA with security and data"
+   ]
+  },
+  {
+   "id": "2020-21-7(b)",
+   "label": "20-21 TT1 7(b)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "gsm-network",
+   "subtopic": "GSM abbreviations",
+   "type": "theory",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=58",
+   "text": "Abbreviation of 10 terms (From Ericsson GSM SURVEY)",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "GSM, MS, BTS, BSC, MSC, HLR, VLR, AUC, EIR and SIM written out (Global System for Mobile communication, Mobile Station, Base Transceiver Station, Base Station Controller, Mobile services Switching Center, Home and Visitor Location Registers, AUthentication Center, Equipment Identity Register, Subscriber Identity Module)."
+  },
+  {
+   "id": "2020-21-7(c)",
+   "label": "20-21 TT1 7(c)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "gsm-radio",
+   "subtopic": "Time alignment vs time dispersion",
+   "type": "theory",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=59",
+   "text": "Write Differences between time alignment and time dispersion",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Time alignment: a long MS–BTS path makes a burst arrive outside its slot and hit the next user; cured by timing advance (up to 63 bits, about 35 km). Time dispersion: a far reflector gives a delayed copy that overlaps later bits (ISI within one signal); cured by adaptive equalization with the training sequence.",
+   "draws": [
+    "Diagram: late burst overlapping the next time slot",
+    "Diagram: reflected delayed copy overlapping later bits"
+   ],
+   "compare": [
+    "Time alignment vs time dispersion: burst from another user out of its slot vs delayed copy of the same signal"
+   ]
+  },
+  {
+   "id": "2020-21-7(d)",
+   "label": "20-21 TT1 7(d)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "gsm-radio",
+   "subtopic": "Time alignment, C/I and C/A problems",
+   "type": "theory",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=61",
+   "text": "Image given for Time alignment, Carrier to Interference, Carrier to adjacent write something about the problems",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Time alignment: late bursts from distant MSs overlap the next slot (timing advance). C/I: the same carrier from a co-channel cell, needs at least 9 dB (reuse distance, planning, power control, frequency hopping). C/A: leakage from the carrier 200 kHz away, needs at least −9 dB (no adjacent carriers in the same or neighbouring cells, filtering).",
+   "draws": [
+    "Diagram: late burst overlapping the next time slot",
+    "Graph: C/I and C/A along the route between two BTSs with the 9 dB and −9 dB limits"
+   ]
+  },
+  {
+   "id": "2020-21-8(a)",
+   "label": "20-21 TT2 8(a)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "handoff",
+   "subtopic": "Successful handoff",
+   "type": "theory",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=64",
+   "text": "which is successful handoff",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Proper handoff: the call is transferred to BS 2 after the level crosses the handoff threshold and before it reaches the minimum usable level; improper: the level reaches the minimum first and the call drops; margin Δ = threshold − minimum.",
+   "draws": [
+    "Graph: received levels of BS 1 and BS 2 against distance with the handoff threshold and minimum usable level"
+   ]
+  },
+  {
+   "id": "2020-21-8(b)",
+   "label": "20-21 TT2 8(b)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "gsm-channels",
+   "subtopic": "GSM frame and timing calculations",
+   "type": "numerical",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=65",
+   "text": "Channel concept er math ta",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Bit T_b = 48/13 µs (270.833 kbit/s); slot 156.25 T_b; frame 8 slots; 26- and 51-multiframes; superframe 26 × 51 frames; hyperframe 2048 superframes; physical channels = carriers × 8; TCH rate = 456 bits/20 ms; timing advance 63 bits gives the range.",
+   "answer": "T_b = 3.692 µs; slot 576.9 µs; frame 4.615 ms; multiframes 120 ms and 235.4 ms; superframe 6.12 s; hyperframe 3 h 28 min 53.76 s; 992 physical channels; 22.8 kbit/s; about 35 km"
+  },
+  {
+   "id": "2020-21-8(c)",
+   "label": "20-21 TT2 8(c)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "gsm-channels",
+   "subtopic": "GSM logical channels",
+   "type": "theory",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=67",
+   "text": "Kon channel er kaj ki",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "FCCH: frequency lock; SCH: frame number and BSIC; BCCH: cell data (LAI, power, neighbours); PCH: paging; RACH: access request; AGCH: SDCCH assignment; SDCCH: set-up, authentication, location update, SMS; SACCH: power and TA orders, measurement reports; FACCH: handover commands; TCH: speech or data (full or half rate).",
+   "draws": [
+    "Diagram: tree of GSM logical channels, traffic and control (broadcast, common, dedicated)"
+   ]
+  },
+  {
+   "id": "2020-21-8(d)",
+   "label": "20-21 TT2 8(d)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "handoff",
+   "subtopic": "Dwell time",
+   "type": "theory",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=69",
+   "text": "Dwell time, how to determine it",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "The time a call stays in one cell without handoff; estimated as $t_d$ = d/v (longest 2R/v); in practice found from measured times between handoffs: a random variable depending on speed, path, propagation, interference and thresholds.",
+   "draws": [
+    "Diagram: mobile path of length d across a cell of radius R, dwell time d/v between handoffs"
+   ]
+  }
+ ],
+ "formulas": [
+  {
+   "topic": "cellular",
+   "subtopic": "Frequency reuse factor and valid clusters",
+   "title": "**Channels per cluster**",
+   "eq": "$S = kN$",
+   "used": [
+    {
+     "label": "20-21 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=20"
+    }
+   ]
+  },
+  {
+   "topic": "cellular",
+   "subtopic": "Channels per cell and capacity",
+   "title": "Number of channels",
+   "eq": "$S = \\dfrac{B}{B_{ch}}$",
+   "used": [
+    {
+     "label": "20-21 2(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=24"
+    }
+   ]
+  },
+  {
+   "topic": "cellular",
+   "subtopic": "Frequency reuse factor and valid clusters",
+   "title": "Frequency reuse factor",
+   "eq": "$1/N$",
+   "used": [
+    {
+     "label": "20-21 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=20"
+    }
+   ]
+  },
+  {
+   "topic": "cellular",
+   "subtopic": "Frequency reuse factor and valid clusters",
+   "title": "**Valid cluster sizes**",
+   "eq": "$N = i^2 + ij + j^2$",
+   "used": [
+    {
+     "label": "20-21 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=20"
+    }
+   ]
+  },
+  {
+   "topic": "cellular",
+   "subtopic": "Channels per cell and capacity",
+   "title": "**System capacity**",
+   "eq": "$C = MkN = MS$",
+   "used": [
+    {
+     "label": "20-21 2(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=24"
+    }
+   ]
+  },
+  {
+   "topic": "cellular",
+   "subtopic": "Co-channel reuse distance",
+   "title": "**Co-channel distance**",
+   "eq": "$D = R\\sqrt{3N}$",
+   "used": [
+    {
+     "label": "20-21 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=39"
+    }
+   ]
+  },
+  {
+   "topic": "cellular",
+   "subtopic": "Co-channel reuse distance",
+   "title": "Co-channel reuse ratio",
+   "eq": "$Q = \\dfrac{D}{R} = \\sqrt{3N}$",
+   "used": [
+    {
+     "label": "20-21 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=39"
+    }
+   ]
+  },
+  {
+   "topic": "cellular",
+   "subtopic": "Co-channel reuse distance",
+   "title": "Neighbour spacing",
+   "eq": "$d_1 = \\sqrt{3}R$",
+   "used": [
+    {
+     "label": "20-21 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=39"
+    }
+   ]
+  },
+  {
+   "topic": "cellular",
+   "subtopic": "Co-channel reuse distance",
+   "title": "Co-channel distance (cosine rule)",
+   "eq": "$D^2 = 3R^2(i^2 + ij + j^2)$",
+   "used": [
+    {
+     "label": "20-21 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=39"
+    }
+   ]
+  },
+  {
+   "topic": "interference",
+   "subtopic": "Co-channel and adjacent channel interference",
+   "title": "**Signal-to-interference ratio**",
+   "eq": "$\\dfrac{S}{I} = \\dfrac{(D/R)^n}{i_0} = \\dfrac{(\\sqrt{3N})^n}{i_0}$",
+   "used": [
+    {
+     "label": "20-21 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=22"
+    }
+   ]
+  },
+  {
+   "topic": "handoff",
+   "subtopic": "Handoff process",
+   "title": "Handoff margin",
+   "eq": "$\\Delta = P_{ho} - P_{min}$",
+   "used": [
+    {
+     "label": "20-21 3(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=26"
+    }
+   ]
+  },
+  {
+   "topic": "handoff",
+   "subtopic": "Dwell time",
+   "title": "**Dwell time**",
+   "eq": "$t_d = \\dfrac{d}{v}$",
+   "used": [
+    {
+     "label": "20-21 8(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=69"
+    }
+   ]
+  },
+  {
+   "topic": "trunking",
+   "subtopic": "Traffic intensity",
+   "title": "**Traffic intensity**",
+   "eq": "$A = \\lambda H$",
+   "used": [
+    {
+     "label": "20-21 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=36"
+    }
+   ]
+  },
+  {
+   "topic": "trunking",
+   "subtopic": "Traffic intensity",
+   "title": "Total traffic",
+   "eq": "$A_{tot} = C A_c$",
+   "used": [
+    {
+     "label": "20-21 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=36"
+    }
+   ]
+  },
+  {
+   "topic": "equalization",
+   "subtopic": "Adaptive equalization",
+   "title": "**Equalizer output**",
+   "eq": "$\\hat d_k = \\sum_{n=0}^{N} w_{nk}\\, y_{k-n}$",
+   "used": [
+    {
+     "label": "20-21 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=37"
+    }
+   ]
+  },
+  {
+   "topic": "equalization",
+   "subtopic": "Adaptive equalization",
+   "title": "Error signal",
+   "eq": "$e_k = d_k - \\hat d_k$",
+   "used": [
+    {
+     "label": "20-21 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=37"
+    }
+   ]
+  },
+  {
+   "topic": "equalization",
+   "subtopic": "Adaptive equalization",
+   "title": "LMS update",
+   "eq": "$\\mathbf{w}_{k+1} = \\mathbf{w}_k + \\mu\\, e_k\\, \\mathbf{y}_k$",
+   "used": [
+    {
+     "label": "20-21 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=37"
+    }
+   ]
+  },
+  {
+   "topic": "multiple-access",
+   "subtopic": "Walsh codes",
+   "title": "**Walsh (Hadamard) recursion**",
+   "eq": "$H_{2N} = \\begin{bmatrix} H_N & H_N \\\\ H_N & -H_N \\end{bmatrix}$, $H_1 = [1]$",
+   "used": [
+    {
+     "label": "20-21 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=44"
+    }
+   ]
+  },
+  {
+   "topic": "multiple-access",
+   "subtopic": "Walsh codes",
+   "title": "Orthogonality",
+   "eq": "$\\sum_{n=1}^{L} c_{1,n}c_{2,n} = 0$, $H_N H_N^T = N I$",
+   "used": [
+    {
+     "label": "20-21 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=44"
+    }
+   ]
+  },
+  {
+   "topic": "multiple-access",
+   "subtopic": "FDMA channel plan in the IF band",
+   "title": "FDMA channel spacing",
+   "eq": "$\\Delta f = \\dfrac{f_{last} - f_{first}}{n - 1}$",
+   "used": [
+    {
+     "label": "20-21 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=30"
+    }
+   ]
+  },
+  {
+   "topic": "multiple-access",
+   "subtopic": "FDMA channel plan in the IF band",
+   "title": "Band width",
+   "eq": "$B_{band} = n_{band}\\,\\Delta f$",
+   "used": [
+    {
+     "label": "20-21 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=30"
+    }
+   ]
+  },
+  {
+   "topic": "multiple-access",
+   "subtopic": "FDMA channel plan in the IF band",
+   "title": "Channel centre",
+   "eq": "$f_m = f_1 + (m - 1)\\Delta f$",
+   "used": [
+    {
+     "label": "20-21 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=30"
+    }
+   ]
+  },
+  {
+   "topic": "multiple-access",
+   "subtopic": "TDMA system design",
+   "title": "Nyquist rate",
+   "eq": "$f_s \\geq 2f_m$",
+   "used": [
+    {
+     "label": "20-21 5(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=47"
+    }
+   ]
+  },
+  {
+   "topic": "multiple-access",
+   "subtopic": "TDMA system design",
+   "title": "**Frame period**",
+   "eq": "$T_F = \\dfrac{1}{f_s}$",
+   "used": [
+    {
+     "label": "20-21 5(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=47"
+    }
+   ]
+  },
+  {
+   "topic": "multiple-access",
+   "subtopic": "TDMA system design",
+   "title": "**Bits per frame and per sample**",
+   "eq": "$\\dfrac{f_{clk}}{f_s} = N_{ch}\\,n$",
+   "used": [
+    {
+     "label": "20-21 5(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=47"
+    }
+   ]
+  },
+  {
+   "topic": "multiple-access",
+   "subtopic": "TDMA system design",
+   "title": "Slot duration",
+   "eq": "$T_{slot} = \\dfrac{T_F}{N_{ch}}$",
+   "used": [
+    {
+     "label": "20-21 5(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=47"
+    }
+   ]
+  },
+  {
+   "topic": "multiple-access",
+   "subtopic": "TDMA system design",
+   "title": "Quantisation SNR",
+   "eq": "$\\text{SQNR} \\approx 6.02n + 1.76$ dB",
+   "used": [
+    {
+     "label": "20-21 5(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=47"
+    }
+   ]
+  },
+  {
+   "topic": "multiple-access",
+   "subtopic": "TDMA system design",
+   "title": "QPSK bandwidth",
+   "eq": "$B = (1 + \\alpha)\\dfrac{R_b}{2}$",
+   "used": [
+    {
+     "label": "20-21 5(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=47"
+    }
+   ]
+  },
+  {
+   "topic": "gsm-channels",
+   "subtopic": "GSM frame and timing calculations",
+   "title": "**Bit period**",
+   "eq": "$T_b = \\dfrac{48}{13}~\\mu\\text{s} = 3.692~\\mu\\text{s}$",
+   "used": [
+    {
+     "label": "20-21 8(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=65"
+    }
+   ]
+  },
+  {
+   "topic": "gsm-channels",
+   "subtopic": "GSM frame and timing calculations",
+   "title": "Time slot",
+   "eq": "$T_{TS} = 156.25\\,T_b = 576.9~\\mu\\text{s}$",
+   "used": [
+    {
+     "label": "20-21 8(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=65"
+    }
+   ]
+  },
+  {
+   "topic": "gsm-channels",
+   "subtopic": "GSM frame and timing calculations",
+   "title": "**TDMA frame**",
+   "eq": "$T_F = 8\\,T_{TS} = 4.615~\\text{ms}$",
+   "used": [
+    {
+     "label": "20-21 8(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=65"
+    }
+   ]
+  },
+  {
+   "topic": "gsm-channels",
+   "subtopic": "GSM frame and timing calculations",
+   "title": "Multiframes, superframe, hyperframe",
+   "eq": "$26T_F = 120$ ms, $51T_F = 235.4$ ms, $1326T_F = 6.12$ s, $2048 \\times 6.12$ s",
+   "used": [
+    {
+     "label": "20-21 8(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=65"
+    }
+   ]
+  },
+  {
+   "topic": "gsm-channels",
+   "subtopic": "GSM frame and timing calculations",
+   "title": "Physical channels",
+   "eq": "$N_{phys} = 8\\,N_c$",
+   "used": [
+    {
+     "label": "20-21 8(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=65"
+    }
+   ]
+  },
+  {
+   "topic": "gsm-channels",
+   "subtopic": "GSM frame and timing calculations",
+   "title": "Traffic channel rate",
+   "eq": "$R_{TCH} = \\dfrac{114 \\times 24}{26\\,T_F}$",
+   "used": [
+    {
+     "label": "20-21 8(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=65"
+    }
+   ]
+  },
+  {
+   "topic": "gsm-channels",
+   "subtopic": "GSM frame and timing calculations",
+   "title": "**Timing advance range**",
+   "eq": "$d_{max} = \\dfrac{c\\,(63\\,T_b)}{2}$",
+   "used": [
+    {
+     "label": "20-21 8(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=65"
+    }
+   ]
+  },
+  {
+   "topic": "orbits",
+   "subtopic": "Geostationary orbit radius and velocity",
+   "title": "**Circular orbit velocity**",
+   "eq": "$V = \\sqrt{\\dfrac{\\mu}{a}}$",
+   "used": [
+    {
+     "label": "20-21 3(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=28"
+    }
+   ]
+  },
+  {
+   "topic": "orbits",
+   "subtopic": "Geostationary orbit radius and velocity",
+   "title": "**Kepler's third law**",
+   "eq": "$T = 2\\pi\\sqrt{\\dfrac{a^3}{\\mu}}$",
+   "used": [
+    {
+     "label": "20-21 3(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=28"
+    }
+   ]
+  },
+  {
+   "topic": "orbits",
+   "subtopic": "Geostationary orbit radius and velocity",
+   "title": "Geosynchronous radius",
+   "eq": "$a = \\left(\\dfrac{\\mu T^2}{4\\pi^2}\\right)^{1/3}$",
+   "used": [
+    {
+     "label": "20-21 3(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE485-CMSC/CMSC-2020-21-pack.pdf#page=28"
+    }
+   ]
+  }
+ ]
+}
