@@ -273,6 +273,20 @@
           "syllabus": "new"
         }
       ]
+    },
+    {
+      "folder": "EEE485-CMSC",
+      "code": "EEE485",
+      "short": "CMSC",
+      "title": "Cellular Mobile and Satellite Communication",
+      "offerings": [
+        {
+          "dept": "EEE",
+          "semester": "4-2",
+          "code": "EEE 485",
+          "syllabus": "old"
+        }
+      ]
     }
   ],
   "items": [
@@ -1538,6 +1552,45 @@
       "sha": "da0a64761cfceae10536aea0388f585d8bcf005ad8808942c8265fb8721ef187"
     },
     {
+      "id": "EEE485-2020-21-pack",
+      "subject": "EEE485",
+      "session": "2020-21",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 82,
+      "file": "EEE485-CMSC/CMSC-2020-21-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-11T20:42+06:00",
+      "source": "56f3cdb686567825",
+      "sha": "abed7db9e04f652a4e3ee29126b6bf1826b1ea255982740033eee30617f0a87b"
+    },
+    {
+      "id": "EEE485-2020-21-answers-pack",
+      "subject": "EEE485",
+      "session": "2020-21",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 62,
+      "file": "EEE485-CMSC/CMSC-2020-21-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-11T20:42+06:00",
+      "source": "5391725f82b26606",
+      "sha": "3933d64798c0caef28d170cddb3145bb6b3ae78ad1eacb8483870b8fdca412e3"
+    },
+    {
+      "id": "EEE485-2020-21-question-paper",
+      "subject": "EEE485",
+      "session": "2020-21",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 3,
+      "file": "EEE485-CMSC/CMSC-2020-21-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-11T20:42+06:00",
+      "source": "0582220bb5b0e44e",
+      "sha": "0a9bc1df01b483b84592080acd555bd303047756c033e96126c708ba2b58200d"
+    },
+    {
       "id": "EEE329-question-analysis",
       "subject": "EEE329",
       "session": "All papers",
@@ -1855,6 +1908,35 @@
       "updated": "2026-12-04T15:48+06:00",
       "source": "6001074dfb6eb1cd",
       "sha": "da3ab0c5a559f0d90a84b876c27cb74f1008d20f00cd0f96f33d1daaf00a45ee"
+    },
+    {
+      "id": "EEE485-question-analysis",
+      "subject": "EEE485",
+      "session": "All papers",
+      "document": "Question analysis",
+      "detail": "Topics, marks and formulas across the papers",
+      "pages": 22,
+      "file": "EEE485-CMSC/CMSC-question-analysis.pdf",
+      "page": "analysis.html?subject=EEE485",
+      "data": "EEE485-CMSC/CMSC-question-analysis.json",
+      "data_sha": "1d67136c265ddb1866c49d18b72c599cd681598126814d091ffa2dd585011858",
+      "printable": true,
+      "updated": "2026-12-11T20:42+06:00",
+      "source": "7ff04616e8334ab3",
+      "sha": "75148b8c9bb42173bd588ca4c889fb51003ae7951360f7e69aab61ada7f9bd87"
+    },
+    {
+      "id": "EEE485-formulas",
+      "subject": "EEE485",
+      "session": "All papers",
+      "document": "Formula summary",
+      "detail": "Every formula across the papers, by topic, with its symbols",
+      "pages": 10,
+      "file": "EEE485-CMSC/CMSC-formulas.pdf",
+      "printable": true,
+      "updated": "2026-12-11T20:42+06:00",
+      "source": "eee0467b7a7e7d38",
+      "sha": "a91ce7e1b5fa70b9f80285b81ee1071babd4ebfccc2d5c50516727e913b42f86"
     }
   ]
 }
