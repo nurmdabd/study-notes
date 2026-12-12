@@ -2099,10 +2099,7 @@
    "asked_in": [],
    "outline": "",
    "method": "$\\Gamma_L = (Z_L - Z_0)/(Z_L + Z_0)$; SWR $= (1 + |\\Gamma|)/(1 - |\\Gamma|)$; first voltage maximum where the phase of $\\Gamma(d) = \\Gamma_Le^{-j2\\beta d}$ is 0: $d = \\theta_\\Gamma\\lambda/(4\\pi)$.",
-   "answer": "$\\Gamma_L = 0.598\\angle21.8°$; SWR = 3.98; first maximum $0.0303\\lambda$ from the load",
-   "draws": [
-    "Diagram: the load on a Smith chart"
-   ]
+   "answer": "$\\Gamma_L = 0.598\\angle21.8°$; SWR = 3.98; first maximum $0.0303\\lambda$ from the load"
   },
   {
    "id": "2018-19-4(c)",

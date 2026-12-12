@@ -1313,9 +1313,9 @@
       "pages": 72,
       "file": "EEE475-RF/RF-2018-19-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "975566caff606ddd",
-      "sha": "f365232903737091e1b5db6660fab393778d0e0565ce5f0e0394097f6de93cc3"
+      "updated": "2026-12-12T09:01+06:00",
+      "source": "ffcdc36735f2a72c",
+      "sha": "c1892013c11cce58ccf0f39d5255a435a8fa3cf80d3d979bdffd574401676d95"
     },
     {
       "id": "EEE475-2018-19-answers-pack",
@@ -1326,9 +1326,9 @@
       "pages": 56,
       "file": "EEE475-RF/RF-2018-19-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "d26bfcdd627232a2",
-      "sha": "96b66e5a5e9be3da34b9a860e7bb1c91d8b6877f1e0f5a547d60641a11a2b5cc"
+      "updated": "2026-12-12T09:01+06:00",
+      "source": "6123bd208952048d",
+      "sha": "0a49ecb64b2eebde88fc98cb143336e9987de98c02ca4e1848d6218d701e1531"
     },
     {
       "id": "EEE475-2018-19-question-paper",
@@ -1339,9 +1339,9 @@
       "pages": 3,
       "file": "EEE475-RF/RF-2018-19-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "ae5c6239616f7d96",
-      "sha": "3ae2d9b98eaf2e32593b346601df84b2a6cd8721e0637ff03fbd176aba079657"
+      "updated": "2026-12-12T09:01+06:00",
+      "source": "662bb9885f601112",
+      "sha": "cde9a552dc09e09e62b80e556861484deae112ccb3a49c0b80aaf82855a937cd"
     },
     {
       "id": "EEE475-2019-20-pack",
@@ -1900,11 +1900,11 @@
       "file": "EEE475-RF/RF-question-analysis.pdf",
       "page": "analysis.html?subject=EEE475",
       "data": "EEE475-RF/RF-question-analysis.json",
-      "data_sha": "69974e15ba7b4b170d583f7f76ed29e09241c8f7d743302d279e05c1f9596f8f",
+      "data_sha": "8d4e5b917adb2ed6211a398c9bb6101b439accba5b2b349d235f388dea8a4f94",
       "printable": true,
-      "updated": "2026-12-11T12:07+06:00",
-      "source": "362e93879cda69a8",
-      "sha": "ca556c11ee0738fdc37a18bba3a0457032c3094f3ecbd55876adea0373c20076"
+      "updated": "2026-12-12T09:01+06:00",
+      "source": "ad51f8add68582f4",
+      "sha": "bb477beb747dd0252cecc0bb468047e46708aaaf9b8a3ba37017a7ab6a7998b8"
     },
     {
       "id": "EEE475-formulas",
@@ -1915,9 +1915,9 @@
       "pages": 20,
       "file": "EEE475-RF/RF-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-11T12:07+06:00",
-      "source": "8d751096d73ce2d7",
-      "sha": "1c7595b16ccf75547aa7fe2f708ca1a193119695ec93383ee590dcffaf1fe3b9"
+      "updated": "2026-12-12T09:01+06:00",
+      "source": "51b4850b2dc487a1",
+      "sha": "ede3eae7431ff8ab4aad26956f419e1802afecc2d2c782872c6a09a397b3af97"
     },
     {
       "id": "EEE481-question-analysis",
