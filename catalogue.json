@@ -611,9 +611,9 @@
       "pages": 114,
       "file": "EEE421-SSD/SSD-2018-19-pack.pdf",
       "printable": true,
-      "updated": "2026-12-05T11:39+06:00",
-      "source": "d5c110e641786cb2",
-      "sha": "c62e27b6d4caa680553cfa7f66af2d0d8ea3c972a9ce934bd9352b6f627725f5"
+      "updated": "2026-12-12T08:38+06:00",
+      "source": "5c9c3d88f1066345",
+      "sha": "e45fbcf4daab98733924f69c6bd384b0264313c39d2f91f4e86a0df70279480a"
     },
     {
       "id": "EEE421-2018-19-answers-pack",
@@ -624,9 +624,9 @@
       "pages": 76,
       "file": "EEE421-SSD/SSD-2018-19-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-05T11:39+06:00",
-      "source": "7e916a951ace98e0",
-      "sha": "ac7278229b22d249080976115c52c697daaa45e307637eef29c7691c774db4f9"
+      "updated": "2026-12-12T08:38+06:00",
+      "source": "ca2cef4db3d1b53e",
+      "sha": "dbb4a636121766d25d65315b31e475e99f51324f2e42f55a38a7c69e0c1e82af"
     },
     {
       "id": "EEE421-2018-19-question-paper",
@@ -637,9 +637,9 @@
       "pages": 3,
       "file": "EEE421-SSD/SSD-2018-19-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-05T11:39+06:00",
-      "source": "62c09c0ff3c5a5bc",
-      "sha": "a0aab0ed2efd88567ac6d02b674814ccf6a34ed4c7be965f8bd6312cc99667b7"
+      "updated": "2026-12-12T08:38+06:00",
+      "source": "8f4272d838ab3b9a",
+      "sha": "eb9243f90345305210ffd0611260690fe8715aecae475116c748c4f95cfc55de"
     },
     {
       "id": "EEE421-2019-20-pack",
@@ -650,9 +650,9 @@
       "pages": 132,
       "file": "EEE421-SSD/SSD-2019-20-pack.pdf",
       "printable": true,
-      "updated": "2026-12-05T11:58+06:00",
-      "source": "c3dca073553c8a55",
-      "sha": "9074cb7b29ab67f60480d8a4f4ccf869136e943d9adc467fe2f0a7212da98a6f"
+      "updated": "2026-12-12T08:38+06:00",
+      "source": "1ede0a6b158ba8d5",
+      "sha": "3688211cb04d2db139af58753081b1d566d7d8c4d3a116f753b43d7eacbfb2e1"
     },
     {
       "id": "EEE421-2019-20-answers-pack",
@@ -663,9 +663,9 @@
       "pages": 84,
       "file": "EEE421-SSD/SSD-2019-20-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-05T11:58+06:00",
-      "source": "879aaa9b73f8fbcf",
-      "sha": "bdf6e1bf2402cf85b7e8172b100dcf095ca0c16a6bb349232c111c6062c36913"
+      "updated": "2026-12-12T08:38+06:00",
+      "source": "cd4f558bd1299be7",
+      "sha": "0addda9d7f306acca75082089a4e961e0ea77be067a5dc37d890adea4a3eb02f"
     },
     {
       "id": "EEE421-2019-20-question-paper",
@@ -676,9 +676,9 @@
       "pages": 4,
       "file": "EEE421-SSD/SSD-2019-20-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-05T11:58+06:00",
-      "source": "d59addc215c960eb",
-      "sha": "8c0b6397b97ad168df3ab40468a5faaf2544c15c03cf27795b273af1bf9b8a7a"
+      "updated": "2026-12-12T08:38+06:00",
+      "source": "c086a70fdf317bfd",
+      "sha": "d19aaaa87f2745fcdd13a09ae8ac9e34d3be7228f62bb709435b7779e797d48b"
     },
     {
       "id": "EEE421-2020-21-pack",
@@ -689,9 +689,9 @@
       "pages": 162,
       "file": "EEE421-SSD/SSD-2020-21-pack.pdf",
       "printable": true,
-      "updated": "2026-12-05T10:51+06:00",
-      "source": "5317caf0f578ad63",
-      "sha": "5251311d37649f29fbe011d601853b645a314bbeb45c859f9cfdf81350acf57f"
+      "updated": "2026-12-12T08:38+06:00",
+      "source": "859370406d2c4c6b",
+      "sha": "c5ff5912c69643c1a1c3b57b9177eb9ee11ec3fdfb0fe44fad35e875cbc8d731"
     },
     {
       "id": "EEE421-2020-21-answers-pack",
@@ -702,9 +702,9 @@
       "pages": 82,
       "file": "EEE421-SSD/SSD-2020-21-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-05T10:51+06:00",
-      "source": "f900fbaa5ecfc899",
-      "sha": "a0bacc8674c78ceca8bf0ee880c88657f2a67728a59b57e6aa8f52bfbef0ad45"
+      "updated": "2026-12-12T08:38+06:00",
+      "source": "76dabfd574799b38",
+      "sha": "8f47f325d57fbe62605f4c7df27bf6f21a46b22ece0e2591f4f4359cccb25691"
     },
     {
       "id": "EEE421-2020-21-question-paper",
@@ -715,9 +715,9 @@
       "pages": 3,
       "file": "EEE421-SSD/SSD-2020-21-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-05T10:51+06:00",
-      "source": "984d6586a4290da9",
-      "sha": "0b95aab4fe082389e3d776f9fb700d36f89b5370cb5707b41152d6afb326b812"
+      "updated": "2026-12-12T08:38+06:00",
+      "source": "6520099e95376ea3",
+      "sha": "eb1ca83c6d6233fe25a4f7cb909e3c03a9c03c8ff733f561987c4a5c23faf9f7"
     },
     {
       "id": "EEE421-2021-22-pack",
@@ -1728,9 +1728,9 @@
       "data": "EEE421-SSD/SSD-question-analysis.json",
       "data_sha": "9d6f8099565d67796ddf37369411201329c4fed249cb0f4067ea3db41924edfc",
       "printable": true,
-      "updated": "2026-12-05T17:23+06:00",
-      "source": "0e43cdab7225544d",
-      "sha": "3d4c725b6c870e928fafced49823fae04a19eb39f158afd465d542078c9f0fe8"
+      "updated": "2026-12-12T08:38+06:00",
+      "source": "e4297bf24bfc2cec",
+      "sha": "8d2162bfa3e5ba89f88243e779282ff6394b7eb22910b35db2671aa393bcc3cb"
     },
     {
       "id": "EEE421-formulas",
@@ -1741,9 +1741,9 @@
       "pages": 20,
       "file": "EEE421-SSD/SSD-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-05T17:23+06:00",
-      "source": "42c0f9e820606985",
-      "sha": "42b370cd755f84e0d19c0aadf17904916d05c1e56afa4eb58bd129fbde323ab6"
+      "updated": "2026-12-12T08:38+06:00",
+      "source": "76ff522b42794c4d",
+      "sha": "eda40322c05b3039c159d5fd3e96bac06822134e07d4cd89d50dcffe98996c30"
     },
     {
       "id": "EEE443-question-analysis",
