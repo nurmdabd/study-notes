@@ -1059,10 +1059,7 @@
    "asked_in": [],
    "outline": "",
    "method": "First minimum a sin θ = λ; first secondary maximum at 1.43λ/a.",
-   "answer": "θ = 1×10$^{-3}$ rad = 0.057°",
-   "draws": [
-    "Graph: single-slit intensity pattern with the first minima"
-   ]
+   "answer": "θ = 1×10$^{-3}$ rad = 0.057°"
   },
   {
    "id": "2019-20-2(b)",
@@ -1073,7 +1070,7 @@
    "subtopic": "Single-slit diffraction",
    "type": "numerical",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=26",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=25",
    "text": "A screen is placed 2 $m$ away from the lens to obtain the diffraction pattern in the focal plane of the lens in a single slit diffraction experiment. What will be the slit width if the first minimum lies 5 $mm$ on either side of the central maximum when plane light waves of wavelength 4000 $A^0$ are incident?",
    "repeat_of": "",
    "times": 1,
@@ -1673,17 +1670,14 @@
    "subtopic": "Intensity modulation",
    "type": "numerical",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=69",
+   "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=70",
    "text": "A laser beam with an initial intensity $I_0$ is amplitude modulated by a sinusoidal signal given by $I(t) = I_0(1 + m\\cos(2\\pi f_mt))$ with initial intensity being $I_0 = 10\\,mW$, modulation index $m = 0.5$, modulation frequency $f_m = 1\\,KHz$ and $t$ is the time in seconds. (i) Find the maximum and minimum intensity values of the modulated signal. (ii) Determine the intensity at $t = 0.5\\,ms$. (iii) If this modulated light is transmitted through an optical fiber with a loss of 3 $dB$, what is the new maximum intensity at the output of the fiber?",
    "repeat_of": "",
    "times": 1,
    "asked_in": [],
    "outline": "",
    "method": "I_max,min = I0(1 ± m); I(t) at 2πf_m t = π; 3 dB loss multiplies by 10$^{-0.3}$.",
-   "answer": "15 mW, 5 mW; 5 mW at 0.5 ms; 7.52 mW after 3 dB",
-   "draws": [
-    "Graph: modulated intensity before and after a 3 dB fiber"
-   ]
+   "answer": "15 mW, 5 mW; 5 mW at 0.5 ms; 7.52 mW after 3 dB"
   },
   {
    "id": "2020-21-1(a)",
@@ -2237,7 +2231,7 @@
    "used": [
     {
      "label": "19-20 2(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=26"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=25"
     }
    ]
   },
@@ -3257,7 +3251,7 @@
    "used": [
     {
      "label": "19-20 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=69"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=70"
     }
    ]
   },
@@ -3269,7 +3263,7 @@
    "used": [
     {
      "label": "19-20 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=69"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=70"
     }
    ]
   },
@@ -3281,7 +3275,7 @@
    "used": [
     {
      "label": "19-20 6(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=69"
+     "link": "https://nurmdabd.github.io/study-notes/EEE465-Opto/Opto-2019-20-pack.pdf#page=70"
     }
    ]
   },

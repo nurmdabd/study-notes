@@ -1235,9 +1235,9 @@
       "pages": 88,
       "file": "EEE465-Opto/Opto-2019-20-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T13:50+06:00",
-      "source": "75d8262b0badf9c1",
-      "sha": "f95df19054228867a7acad02b2a07ffc480e285c61d288784644522eba539fb8"
+      "updated": "2026-12-13T09:06+06:00",
+      "source": "d2c8bbe76c3ca6ff",
+      "sha": "bcfe2bdbcf399d3ec93fa94dfc5f9ddef8a8d9197c13677a0704baa2d0f488c1"
     },
     {
       "id": "EEE465-2019-20-answers-pack",
@@ -1245,12 +1245,12 @@
       "session": "2019-20",
       "document": "Answers pack",
       "detail": "Question paper + the answers alone (no Theory) + formula sheet",
-      "pages": 58,
+      "pages": 56,
       "file": "EEE465-Opto/Opto-2019-20-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T13:50+06:00",
-      "source": "a4299c436fd21844",
-      "sha": "f39a913f3614d141bd9885cda87d4e0234e31479c89907e084f2b1df638bfba6"
+      "updated": "2026-12-13T09:06+06:00",
+      "source": "df2c9834a21c61f0",
+      "sha": "f19e0023f7845e04ebb7b955c922bf3a8c03e66b0780d46dab11afe0728d8927"
     },
     {
       "id": "EEE465-2019-20-question-paper",
@@ -1261,9 +1261,9 @@
       "pages": 3,
       "file": "EEE465-Opto/Opto-2019-20-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T13:50+06:00",
-      "source": "3b837054c8877a9d",
-      "sha": "8898c78fb70d7ab6d75b5dc3d3044670386fa4d5f89d8704d9742c84c577358d"
+      "updated": "2026-12-13T09:06+06:00",
+      "source": "7a6c0c8cc286de3e",
+      "sha": "55a7966a3a5185b58c6644a0fcd2e1d3e8f8315e60b20c64f93f7045c497019b"
     },
     {
       "id": "EEE465-2020-21-pack",
@@ -1871,11 +1871,11 @@
       "file": "EEE465-Opto/Opto-question-analysis.pdf",
       "page": "analysis.html?subject=EEE465",
       "data": "EEE465-Opto/Opto-question-analysis.json",
-      "data_sha": "b159da85b3999df5adf9c5b7f1d37320753b23a647abef3e7562f5f06755277a",
+      "data_sha": "2a0e932605634e23a0338b72efdf6245ac5547de451d9d80d9f96101423bb702",
       "printable": true,
-      "updated": "2026-12-04T13:50+06:00",
-      "source": "963d2841c34752f7",
-      "sha": "95e9384c86d0ea5d3aaacd081ee39d47aa0fbfc007b6ab0babcf0a8a9fb6eb74"
+      "updated": "2026-12-13T09:06+06:00",
+      "source": "b1dae6aab64f171e",
+      "sha": "9094ca2c9c0fe8fbc9cd48fe2843afb491dc129406ae83781b10bfadf60fe6d9"
     },
     {
       "id": "EEE465-formulas",
@@ -1886,9 +1886,9 @@
       "pages": 14,
       "file": "EEE465-Opto/Opto-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-04T13:50+06:00",
-      "source": "260fdf2e0f3f5b19",
-      "sha": "74c8d5a6ad6c6cc3eb705248885ddd7cdf11c3a243f9ae49042205f8f4048d1c"
+      "updated": "2026-12-13T09:06+06:00",
+      "source": "49aa4d7876f886b5",
+      "sha": "d82af4eecea3b7571aff4a9ccad4a66a4f3071049fa2626f92035a7a6ddd53f4"
     },
     {
       "id": "EEE475-question-analysis",
