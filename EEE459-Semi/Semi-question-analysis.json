@@ -1658,11 +1658,7 @@
    "repeat_of": "",
    "times": 1,
    "asked_in": [],
-   "outline": "Band edge as a parabola (Taylor expansion); compare with $E = \\hbar^2k^2/2m$ to get $1/m^* = (1/\\hbar^2)d^2E/dk^2$; check with $a = (1/\\hbar)(d^2E/dk^2)(dk/dt)$ and $\\hbar\\,dk/dt = F$, so $F = m^*a$; method: fit a parabola (finite difference) to E–k points at the extremum.",
-   "draws": [
-    "Graph: two E–k parabolas of different curvature",
-    "Graph: parabola fitted to E–k points"
-   ]
+   "outline": "Band edge as a parabola (Taylor expansion); compare with $E = \\hbar^2k^2/2m$ to get $1/m^* = (1/\\hbar^2)d^2E/dk^2$; check with $a = (1/\\hbar)(d^2E/dk^2)(dk/dt)$ and $\\hbar\\,dk/dt = F$, so $F = m^*a$; method: fit a parabola (finite difference) to E–k points at the extremum."
   },
   {
    "id": "2021-22-7(a)",
