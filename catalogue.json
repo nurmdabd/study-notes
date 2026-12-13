@@ -491,12 +491,12 @@
       "session": "2021-22",
       "document": "Exam pack",
       "detail": "Past-paper solution + formula sheet",
-      "pages": 104,
+      "pages": 106,
       "file": "EEE337-PSII/PSII-2021-22-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "c964c414f50b10d4",
-      "sha": "bf5c365166ebea47c5ff1f951b81f3a3ca5f501bb906f19bee0d7ed1643e011b"
+      "updated": "2026-12-13T08:40+06:00",
+      "source": "815b1591d142a36b",
+      "sha": "f1fe75914bea5503415f1644cf30edd0a8497bdac13d74c875b27d4ad27ebc46"
     },
     {
       "id": "EEE337-2021-22-answers-pack",
@@ -507,9 +507,9 @@
       "pages": 64,
       "file": "EEE337-PSII/PSII-2021-22-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "596136bdab013c1d",
-      "sha": "ffbdd5dbc44ad1acd82a905a887c25e6c3e3dd7e8588caaa33fa901f11fa257f"
+      "updated": "2026-12-13T08:40+06:00",
+      "source": "c3d54bbd1445e061",
+      "sha": "30932f204093cd511b489d84880469e2e5f4eb93b1f5d2814155bab429457c3d"
     },
     {
       "id": "EEE337-2021-22-question-paper",
@@ -520,9 +520,9 @@
       "pages": 4,
       "file": "EEE337-PSII/PSII-2021-22-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "84ccc3661a8f9ec8",
-      "sha": "d9a62abceff2e59c0c8c9a74870b9acaf155624ea677c653de83d35bd7db6e0b"
+      "updated": "2026-12-13T08:40+06:00",
+      "source": "920c7299fa00003e",
+      "sha": "59a9ac5fb437707af31a7a2f95023bdf28235a46e8b4c36246f3cf21c65e81db"
     },
     {
       "id": "EEE339-2020-21-pack",
@@ -1668,11 +1668,11 @@
       "file": "EEE337-PSII/PSII-question-analysis.pdf",
       "page": "analysis.html?subject=EEE337",
       "data": "EEE337-PSII/PSII-question-analysis.json",
-      "data_sha": "d3a20b62eef27cd2026625b01adcab03eacc35c21256b9b677790ee4663c6e2f",
+      "data_sha": "626a36dabb0d1d4825eeea18b6220f536093d1416dba5fe7e1d57053588a1e7d",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "1a19c91ebe8f9bef",
-      "sha": "3ba542519b2f3a5be79dc2523cf8a5c249e6442cacf12484e70ca0b29505aad1"
+      "updated": "2026-12-13T08:40+06:00",
+      "source": "ee156dbb6b74fa94",
+      "sha": "d30f63b9d08e01a1716e0041c0b1460e57bb5ce4400dfd7e3dea426b1372fb18"
     },
     {
       "id": "EEE337-formulas",
@@ -1683,9 +1683,9 @@
       "pages": 14,
       "file": "EEE337-PSII/PSII-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "e32a379169d78da7",
-      "sha": "89fa05cf154cb9473cf1ec8930d7ad7daaa47bffea57d01b8ce7433e88ba092a"
+      "updated": "2026-12-13T08:40+06:00",
+      "source": "777cda7570e4f278",
+      "sha": "e73045c5c6e245c03a6128d7809795e752ccecdee4a41dd85c3f86afadb4256c"
     },
     {
       "id": "EEE339-question-analysis",
