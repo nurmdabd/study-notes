@@ -707,7 +707,7 @@
    "subtopic": "Diodes",
    "type": "theory",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=66",
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=67",
    "text": "Explain the reverse recovery time of diode with diagram.",
    "repeat_of": "",
    "times": 1,
@@ -758,9 +758,6 @@
    "asked_in": [],
    "outline": "",
    "points": "Commutation = turning a thyristor off. Natural (line): the ac supply reverses and the current falls to zero by itself (SCR in a controlled rectifier). Forced: a capacitor-inductor circuit forces the current to zero and reverse-biases the SCR in a dc circuit (fast SCR in a chopper or inverter).",
-   "draws": [
-    "Diagram: natural and forced commutation"
-   ],
    "compare": [
     "Natural vs forced commutation: ac supply reverses the current vs external circuit forces it to zero in dc"
    ]
@@ -818,7 +815,7 @@
    "subtopic": "Thyristors",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=68",
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=69",
    "text": "Draw the I-V curve of thyristor. Define Holding current and Latching current for thyristor",
    "repeat_of": "",
    "times": 1,
@@ -947,7 +944,7 @@
    "subtopic": "Full-wave",
    "type": "diagram",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=70",
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=71",
    "text": "With proper alignment, show the waveshape of output voltage, output current, diode currents and source current for a full wave bridge rectifier with sinusoidal source and R-L load.",
    "repeat_of": "",
    "times": 1,
@@ -1052,7 +1049,7 @@
    "subtopic": "Three-phase",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=79",
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=80",
    "text": "A three phase rectifier is supplied by 480 V rms line to line 60 Hz source. The RL load is 100 $\\Omega$ resistor in series with 15 mH inductor. Determine the rms load current and rms diode currents.",
    "repeat_of": "",
    "times": 1,
@@ -1164,7 +1161,7 @@
    "subtopic": "Buck",
    "type": "numerical",
    "marks": 7.5,
-   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=76",
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=77",
    "text": "A buck converter has parameters, Vs=50 V, D=0.4, R=20 $\\Omega$, L=400 $\\mu$H and C=100 $\\mu$F. The switching frequency is 20 kHz. a) Determine the output voltage, b) Determine the average, minimum and maximum inductor current c) The output ripple voltage.",
    "repeat_of": "",
    "times": 1,
@@ -1205,7 +1202,7 @@
    "subtopic": "Boost",
    "type": "diagram",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=74",
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=75",
    "text": "Draw the circuit diagram, equivalent circuit for switch on and off condition and the waveforms of the inductor current, diode current and load voltage for a typical boost converter.",
    "repeat_of": "",
    "times": 1,
@@ -1382,9 +1379,7 @@
    "outline": "",
    "points": "Three H-bridges, each with its own dc source, outputs in series, giving levels $0, \\pm V, \\pm2V, \\pm3V$; each cell switched at its own angle. Pattern swapping rotates the wide and narrow pulses among the cells each half cycle, so every source delivers the same average power and discharges equally.",
    "draws": [
-    "Circuit: cascade of three H-bridges",
-    "Waveform: cell outputs and the stepped total",
-    "Waveform: pattern swapping"
+    "Circuit: cascade of three H-bridges"
    ]
   },
   {
@@ -1396,7 +1391,7 @@
    "subtopic": "PWM",
    "type": "design",
    "marks": 10.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=52",
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=53",
    "text": "Design a bipolar PWM inverter that will produce a 75-V rms 60-Hz output from a 150 V dc source. The load is a series RL combination with R=12$\\Omega$ and L=60 mH. Select the switching frequency such that the current THD is less than 10%. Assume the impedance at the carrier frequency is entirely inductive.",
    "repeat_of": "",
    "times": 1,
@@ -1417,7 +1412,7 @@
    "subtopic": "Square-wave",
    "type": "numerical",
    "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=55",
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=56",
    "text": "Determine the voltage THD of a square wave inverter.",
    "repeat_of": "",
    "times": 1,
@@ -1438,7 +1433,7 @@
    "subtopic": "Filters",
    "type": "numerical",
    "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=57",
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=58",
    "text": "A 10 Ohm resistive load requires a 1000-Hz, 50-V rms sinusoidal voltage. The THD of the load voltage must be no more than 5 percent. An adjustable dc source is available. (i) Design an inverter for this application. (ii) What is maximum voltage across the capacitor?",
    "repeat_of": "",
    "times": 1,
@@ -1485,7 +1480,7 @@
    "subtopic": "Cycloconverters",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=60",
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=61",
    "text": "What is cyclo-converter? Mention its applications.",
    "repeat_of": "",
    "times": 2,
@@ -1509,7 +1504,7 @@
    "subtopic": "TRIAC and BJT",
    "type": "theory",
    "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=62",
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=63",
    "text": "Explain the structure of TRIAC with diagram. Mention the constructional feature of a Power BJT.",
    "repeat_of": "",
    "times": 1,
@@ -1550,7 +1545,7 @@
    "subtopic": "Comparison",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=64",
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=65",
    "text": "Compare the following device in terms of power capacity and switching speed: BJT, MOSFET, GTO, IGBT, MCT",
    "repeat_of": "",
    "times": 1,
@@ -1573,7 +1568,7 @@
    "subtopic": "Nonlinear loads",
    "type": "numerical",
    "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=71",
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=72",
    "text": "A sinusoidal voltage source of $v(t) = 240\\sqrt{2}\\sin(2\\pi60t)$ V is applied to a nonlinear load, resulting in a nonsinusoidal current which is expressed in Fourier series form as $i(t) = 8\\sin(2\\pi60t) + 4\\sin(4\\pi60t)$ A. Determine (a) the power absorbed by the load, (b) the power factor of the load, (c) the distortion factor of the load current, (d) the total harmonic distortion of the load current, (e) crest factor of the load current.",
    "repeat_of": "",
    "times": 1,
@@ -1594,7 +1589,7 @@
    "subtopic": "Field chopping",
    "type": "theory",
    "marks": 2.5,
-   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=78",
+   "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=79",
    "text": "Draw the circuit diagram to control the speed of a separately excited dc motor by chopping field current supply. Explain the operation using required equations.",
    "repeat_of": "",
    "times": 1,
@@ -1812,7 +1807,7 @@
    "used": [
     {
      "label": "20-21 7(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=71"
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=72"
     }
    ]
   },
@@ -1824,7 +1819,7 @@
    "used": [
     {
      "label": "20-21 7(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=71"
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=72"
     }
    ]
   },
@@ -2044,7 +2039,7 @@
    "used": [
     {
      "label": "20-21 7(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=70"
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=71"
     }
    ]
   },
@@ -2092,7 +2087,7 @@
    "used": [
     {
      "label": "20-21 8(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=79"
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=80"
     }
    ]
   },
@@ -2116,7 +2111,7 @@
    "used": [
     {
      "label": "20-21 8(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=79"
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=80"
     }
    ]
   },
@@ -2128,7 +2123,7 @@
    "used": [
     {
      "label": "20-21 8(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=79"
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=80"
     }
    ]
   },
@@ -2392,7 +2387,7 @@
    "used": [
     {
      "label": "20-21 8(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=76"
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=77"
     }
    ]
   },
@@ -2404,7 +2399,7 @@
    "used": [
     {
      "label": "20-21 8(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=76"
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=77"
     }
    ]
   },
@@ -2492,7 +2487,7 @@
    "used": [
     {
      "label": "20-21 8(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=78"
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=79"
     }
    ]
   },
@@ -2504,7 +2499,7 @@
    "used": [
     {
      "label": "20-21 8(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=78"
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=79"
     }
    ]
   },
@@ -2516,7 +2511,7 @@
    "used": [
     {
      "label": "20-21 8(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=78"
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=79"
     }
    ]
   },
@@ -2600,7 +2595,7 @@
    "used": [
     {
      "label": "20-21 5(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=55"
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=56"
     }
    ]
   },
@@ -2612,7 +2607,7 @@
    "used": [
     {
      "label": "20-21 5(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=55"
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=56"
     }
    ]
   },
@@ -2636,7 +2631,7 @@
    "used": [
     {
      "label": "20-21 5(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=52"
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=53"
     }
    ]
   },
@@ -2648,7 +2643,7 @@
    "used": [
     {
      "label": "20-21 5(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=52"
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=53"
     }
    ]
   },
@@ -2660,7 +2655,7 @@
    "used": [
     {
      "label": "20-21 5(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=52"
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=53"
     }
    ]
   },
@@ -2672,7 +2667,7 @@
    "used": [
     {
      "label": "20-21 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=57"
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=58"
     }
    ]
   },
@@ -2684,7 +2679,7 @@
    "used": [
     {
      "label": "20-21 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=57"
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=58"
     }
    ]
   },
@@ -2696,7 +2691,7 @@
    "used": [
     {
      "label": "20-21 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=57"
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=58"
     }
    ]
   },
@@ -2708,7 +2703,7 @@
    "used": [
     {
      "label": "20-21 6(a)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=57"
+     "link": "https://nurmdabd.github.io/study-notes/EEE339-PE/PE-2020-21-pack.pdf#page=58"
     }
    ]
   },

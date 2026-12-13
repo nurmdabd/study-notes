@@ -530,12 +530,12 @@
       "session": "2020-21",
       "document": "Exam pack",
       "detail": "Past-paper solution + formula sheet",
-      "pages": 94,
+      "pages": 96,
       "file": "EEE339-PE/PE-2020-21-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "9da0cefd06f590fa",
-      "sha": "36759c1fa706f3794676ad7417aaf6aa2d056131f5db2ff38b45d5a913867216"
+      "updated": "2026-12-13T08:51+06:00",
+      "source": "8d65d1dcb5edea75",
+      "sha": "4f9704fec15f267ab4a22bc3394de2b62143f94e6bd4c8d733103c62956de8ec"
     },
     {
       "id": "EEE339-2020-21-answers-pack",
@@ -546,9 +546,9 @@
       "pages": 64,
       "file": "EEE339-PE/PE-2020-21-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "d0a399e7729d91c7",
-      "sha": "5a30c81ec8e7e7ead3a6551e118fdef1e025cb142a3d8c62e8953a417027251c"
+      "updated": "2026-12-13T08:51+06:00",
+      "source": "e8acc2aed42f2c4d",
+      "sha": "b34936147928dbf31e91d54d726bfb1183f06e65c807cf349f0c182878272193"
     },
     {
       "id": "EEE339-2020-21-question-paper",
@@ -559,9 +559,9 @@
       "pages": 3,
       "file": "EEE339-PE/PE-2020-21-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "cbc25d05d6df2f27",
-      "sha": "4308216321c476e979838702736ab0fba2cfb530322eb8a610c6b510cc263ee0"
+      "updated": "2026-12-13T08:51+06:00",
+      "source": "1e2e172b35b77891",
+      "sha": "79544fd8017978d86a20e508985903c082f425417898949fe45cd4e9bcc487ed"
     },
     {
       "id": "EEE339-2021-22-pack",
@@ -572,9 +572,9 @@
       "pages": 66,
       "file": "EEE339-PE/PE-2021-22-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "e5638d50fa1333db",
-      "sha": "1a5280c68136ac39ac04f5f8cb7f27c66cc8fa34cd913f7e5ca1ce392c00fd86"
+      "updated": "2026-12-13T08:51+06:00",
+      "source": "807571c784749d65",
+      "sha": "036fc0e8fa74c3926d70f404a3dda06afaf70da90ae4d69e7e9dc03f8db90f97"
     },
     {
       "id": "EEE339-2021-22-answers-pack",
@@ -585,9 +585,9 @@
       "pages": 48,
       "file": "EEE339-PE/PE-2021-22-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "1c25f4cffb3df39c",
-      "sha": "3b2d7d62792246d30c3c1b705a3056a025c49681ba24c8a4f62243183189d019"
+      "updated": "2026-12-13T08:51+06:00",
+      "source": "1cee2ac87d4c1c20",
+      "sha": "dd37084d15c4ec51e6651d7247ba20b8e7df561e13a9618cbb9ad664dc56438c"
     },
     {
       "id": "EEE339-2021-22-question-paper",
@@ -598,9 +598,9 @@
       "pages": 3,
       "file": "EEE339-PE/PE-2021-22-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "c6bd9716d5abb31b",
-      "sha": "aace80d136619e6e5fec7e5e1b7868457a49e1aeb6cd9be51912598bb0c451c7"
+      "updated": "2026-12-13T08:51+06:00",
+      "source": "9022b1d2f8fe011e",
+      "sha": "87d5e421cb2fbd2d505329c6c6fc1ed4f64d5b7e96d6c3beb268bd56acf72bc5"
     },
     {
       "id": "EEE421-2018-19-pack",
@@ -1697,11 +1697,11 @@
       "file": "EEE339-PE/PE-question-analysis.pdf",
       "page": "analysis.html?subject=EEE339",
       "data": "EEE339-PE/PE-question-analysis.json",
-      "data_sha": "742fb4e0c62aa035d1de1eeef242c868373e93cb2f01cc2536dba46b18fd7563",
+      "data_sha": "dbcf84f025f92da5de53b24a5ba242af9e0cb0781bc5774b2af1021553af0a32",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "1379715bcaa50862",
-      "sha": "10fb20c3be52a1cd38cb83f9c470539ce6f62e55aec89e6f92fb473823ad2b65"
+      "updated": "2026-12-13T08:51+06:00",
+      "source": "79f75416c5c2ffe5",
+      "sha": "a1a2c02b6bb33c5bc18cedd4b9b7adbece96d96060a8c73eb54132caf25b9bfa"
     },
     {
       "id": "EEE339-formulas",
@@ -1712,9 +1712,9 @@
       "pages": 12,
       "file": "EEE339-PE/PE-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "a73da864be42fa59",
-      "sha": "98974080260f2830e9f196e561469a63d3b1e39f887201c2d208e85ba8fbe8cc"
+      "updated": "2026-12-13T08:51+06:00",
+      "source": "3bc07f08205ff20c",
+      "sha": "6fdaa073b47a76449796329b9651746ae2dc2f2a0d8994b5057ec4d50082f0a9"
     },
     {
       "id": "EEE421-question-analysis",
