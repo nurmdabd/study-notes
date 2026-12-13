@@ -1890,8 +1890,7 @@
    "method": "Clock arrival window at each flip-flop; data arrival window at FF2; hold: earliest data ≥ latest clock + hold; setup: latest data + setup ≤ $T$ + earliest clock.",
    "answer": "no hold violation (slack +1 ns); no setup violation if $T \\ge 21$ ns",
    "draws": [
-    "Waveform: setup and hold window",
-    "Diagram: timeline of the arrivals"
+    "Waveform: setup and hold window"
    ]
   },
   {
@@ -2728,10 +2727,7 @@
    "times": 1,
    "asked_in": [],
    "outline": "",
-   "points": "Rows ($X$, $Y$, $\\overline{Q}$, $Q$) = (1, 0, 0, 1), (1, 0, 1, 0), (0, 1, 1, 0), (0, 1, 0, 1); master transparent at $\\phi = 0$, slave at $\\phi = 1$: yes, positive edge triggered.",
-   "draws": [
-    "Waveform: the four rows; Q changes only when $\\phi$ rises"
-   ]
+   "points": "Rows ($X$, $Y$, $\\overline{Q}$, $Q$) = (1, 0, 0, 1), (1, 0, 1, 0), (0, 1, 1, 0), (0, 1, 0, 1); master transparent at $\\phi = 0$, slave at $\\phi = 1$: yes, positive edge triggered."
   },
   {
    "id": "2020-21-4(c)",

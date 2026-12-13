@@ -1040,9 +1040,9 @@
       "pages": 94,
       "file": "EEE455-VLSI/VLSI-2020-21-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "18476275314bbc38",
-      "sha": "df83b449006e38d3f1969b5b153e2882643d971b910de782df9f64b8664a82e5"
+      "updated": "2026-12-13T09:00+06:00",
+      "source": "414c1ec770beedbe",
+      "sha": "27f9113e971cf95987412e893468e01f5711a54a679bfed8ad6ae5d53a193fcc"
     },
     {
       "id": "EEE455-2020-21-answers-pack",
@@ -1053,9 +1053,9 @@
       "pages": 66,
       "file": "EEE455-VLSI/VLSI-2020-21-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "10e0f9e6963af371",
-      "sha": "ce7add696a74340b37f8f33af194778ebdf1673e8e8d6ebba78db3040935b183"
+      "updated": "2026-12-13T09:00+06:00",
+      "source": "1d4e71cc6bba0303",
+      "sha": "7b55eec07fb1041f45faf0bb99ef6a2d609b38f3780baaa0546de8e697f02528"
     },
     {
       "id": "EEE455-2020-21-question-paper",
@@ -1066,9 +1066,9 @@
       "pages": 4,
       "file": "EEE455-VLSI/VLSI-2020-21-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "72f2027e3ee3589f",
-      "sha": "add093b8a508b66c857c2a35599176fadfced286877ad6e6977545589bd5c738"
+      "updated": "2026-12-13T09:00+06:00",
+      "source": "5c62aa168efa2634",
+      "sha": "60859553ada1bde7ba517ce0e1f43c89cd92a80838844478c8421010333cc63e"
     },
     {
       "id": "EEE459-2017-18-pack",
@@ -1813,11 +1813,11 @@
       "file": "EEE455-VLSI/VLSI-question-analysis.pdf",
       "page": "analysis.html?subject=EEE455",
       "data": "EEE455-VLSI/VLSI-question-analysis.json",
-      "data_sha": "0b76cdc4b7c9a97a4b216734fea11a315d9d3d1dc5eecffff1b920a651b9fe32",
+      "data_sha": "076bba908b9312d75ac53ad60fb76e1de23e61fa87c218dd38b3038bd704271f",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "f8e5ce5661435b5e",
-      "sha": "00b29c666c0548e8ec3b35f6f7a90d2288bda980b4b7cdc67ffd020e323e3d3e"
+      "updated": "2026-12-13T09:00+06:00",
+      "source": "a42ee4c0613b51bb",
+      "sha": "4aa60321ed0e16bc874b1d94caff19bf764bfa378849c4f2a7cdc8464df596ac"
     },
     {
       "id": "EEE455-formulas",
@@ -1828,9 +1828,9 @@
       "pages": 14,
       "file": "EEE455-VLSI/VLSI-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "c5705cf5dbb2f825",
-      "sha": "c3ba5d1fb1bfa680920eb9ed002c538dd4619cd3d7b380298593c4390e406813"
+      "updated": "2026-12-13T09:00+06:00",
+      "source": "0fbada5a22efa773",
+      "sha": "ecd74482efa8118eeaa726b16d961a2d5c0ae02f99354db86ab144f943577f37"
     },
     {
       "id": "EEE459-question-analysis",
