@@ -3037,8 +3037,7 @@
    "outline": "",
    "points": "RF amplifier, mixer with $f_{LO} = f_s + f_{IF}$, fixed IF amplifier (455 kHz), detector, audio amplifier, AGC; the image is at $f_s + 2f_{IF}$; the fixed IF gives good selectivity and sensitivity.",
    "draws": [
-    "Block diagram: superheterodyne receiver",
-    "Spectrum: the signal and its image frequency"
+    "Block diagram: superheterodyne receiver"
    ],
    "list": [
     "AM / Detection: superheterodyne receiver"

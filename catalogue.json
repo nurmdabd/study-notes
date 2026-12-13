@@ -338,9 +338,9 @@
       "pages": 92,
       "file": "EEE329-COM/COM-2020-21-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "cd7e75fff75e90aa",
-      "sha": "70e2a89414d5c0ac8d906f166f3efa1d8f4c41be102d00dfda29a78eb0e3bed3"
+      "updated": "2026-12-13T08:12+06:00",
+      "source": "41638760ead4194c",
+      "sha": "9caf69f3e778b557ab03156c326b537042458e1605b9dee98feb90ec60ecc01f"
     },
     {
       "id": "EEE329-2020-21-answers-pack",
@@ -351,9 +351,9 @@
       "pages": 74,
       "file": "EEE329-COM/COM-2020-21-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "74db3d5e9b15d95e",
-      "sha": "892804ccb374a627c0dce30c295f1c46d96f92f318f2401a65bd4475eb64d423"
+      "updated": "2026-12-13T08:12+06:00",
+      "source": "cf891e1262a54aba",
+      "sha": "ef3ef1451577ecc56a5646845cf7990206557110b88446663df776df154e25dc"
     },
     {
       "id": "EEE329-2020-21-question-paper",
@@ -364,9 +364,9 @@
       "pages": 3,
       "file": "EEE329-COM/COM-2020-21-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "9fd47537a59c6f20",
-      "sha": "ef296b8ee29a95ff02ea6b3007d67b84b74711b1fbba985b530d0fb770acbb70"
+      "updated": "2026-12-13T08:12+06:00",
+      "source": "be4dd4ce3554bfe1",
+      "sha": "0230e57b7e1a00fb841f7f0057960302205c3e72294494f9ac4ccbea5368e03a"
     },
     {
       "id": "EEE329-2021-22-pack",
@@ -1639,11 +1639,11 @@
       "file": "EEE329-COM/COM-question-analysis.pdf",
       "page": "analysis.html?subject=EEE329",
       "data": "EEE329-COM/COM-question-analysis.json",
-      "data_sha": "a6934f4b7250bca39f83d6a03be06bc147bd80830dd404ea186ea7d611d8319a",
+      "data_sha": "df3244ae0920ede699de27023402ebbe3bcb4382c2a91768693585f85d2c2a42",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "07f4647884b76cb1",
-      "sha": "6039feb9dd6a74d3e7b11ec12bf6981bb97612832a47476eb140398451e4616b"
+      "updated": "2026-12-13T08:12+06:00",
+      "source": "75a5005762f3f055",
+      "sha": "f8302809cc7384b4099508bdbc0b03d1c142ed84514bb11913ba044267eb3103"
     },
     {
       "id": "EEE329-formulas",
@@ -1654,9 +1654,9 @@
       "pages": 16,
       "file": "EEE329-COM/COM-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "4b24853eb73c385a",
-      "sha": "ab2163e0df5a0c2ce4d81c79cd4546f6b35a37607614426e365c4ac022e5750a"
+      "updated": "2026-12-13T08:12+06:00",
+      "source": "c5acd77e9cd217ac",
+      "sha": "10f345b333c10fa79684a910d79964062aa77956ad2110527f8ee82317582ee0"
     },
     {
       "id": "EEE337-question-analysis",
