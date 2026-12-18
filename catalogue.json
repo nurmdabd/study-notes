@@ -1274,9 +1274,9 @@
       "pages": 104,
       "file": "EEE465-Opto/Opto-2018-19-pack.pdf",
       "printable": true,
-      "updated": "2026-12-18T19:19+06:00",
-      "source": "ad9df4037812fdd4",
-      "sha": "b7690ec356f149d93999dd2bce26eba243364dbd4971d15526997a1faca3488a"
+      "updated": "2026-12-18T19:54+06:00",
+      "source": "48fe6180eabc54b9",
+      "sha": "5b406923793373caf2fa8736a1e2a3b3836ece7accdeae65d7c6795e0347ecaa"
     },
     {
       "id": "EEE465-2018-19-answers-pack",
@@ -1287,9 +1287,9 @@
       "pages": 62,
       "file": "EEE465-Opto/Opto-2018-19-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-18T19:19+06:00",
-      "source": "3345ea71514d7095",
-      "sha": "071734b11906242ead51c46a94a3c292d03a70e663cb7e2d50874ec8cef3c928"
+      "updated": "2026-12-18T19:54+06:00",
+      "source": "f165712a746b2fcd",
+      "sha": "139b5d7f9a92dee10a4c368f22e0e67596423cae8293c92573b3470983b61580"
     },
     {
       "id": "EEE465-2018-19-question-paper",
@@ -1300,9 +1300,9 @@
       "pages": 3,
       "file": "EEE465-Opto/Opto-2018-19-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-18T19:19+06:00",
-      "source": "e8aced2af16a0cb6",
-      "sha": "4f665d9b259916c96a459d105f66993efeaa3a5924f1b75023dfa5cd6a7d20f0"
+      "updated": "2026-12-18T19:54+06:00",
+      "source": "be705a53dd44d6a5",
+      "sha": "e809a1618028096d05a79d2df84a980eb9d2b32a98e1a942d216f83a5940d0de"
     },
     {
       "id": "EEE465-2019-20-pack",
@@ -1352,9 +1352,9 @@
       "pages": 108,
       "file": "EEE465-Opto/Opto-2020-21-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T13:50+06:00",
-      "source": "636c327eee3e33a3",
-      "sha": "460b91cd75f98d89c0e4302f3930828f89b549ef446508b8dbad4dd871ea6ff5"
+      "updated": "2026-12-18T19:54+06:00",
+      "source": "64674345192bb9a8",
+      "sha": "3c8f50a63cdfb073babe2c3ec84f4e120cb9e5282c07fba50dda3460e32e1e99"
     },
     {
       "id": "EEE465-2020-21-answers-pack",
@@ -1365,9 +1365,9 @@
       "pages": 66,
       "file": "EEE465-Opto/Opto-2020-21-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T13:50+06:00",
-      "source": "8491c8395705fe25",
-      "sha": "64b6ba2ad14b6ec3863b6d73d8a4c1bb3d414a816958165a89d8019b3a1941fb"
+      "updated": "2026-12-18T19:54+06:00",
+      "source": "faecaeae1f057e24",
+      "sha": "b3283ac644a7c296567096f9b67236dcf37c6ec83395c3f01913a426bbb7e722"
     },
     {
       "id": "EEE465-2020-21-question-paper",
@@ -1378,9 +1378,9 @@
       "pages": 3,
       "file": "EEE465-Opto/Opto-2020-21-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T13:50+06:00",
-      "source": "71d8f3b154e53d1d",
-      "sha": "98702a92b05454e4c96356edb31087373ba8cb6f3587a5d1e54e249922861b6e"
+      "updated": "2026-12-18T19:54+06:00",
+      "source": "d4d0be1411b8b5f1",
+      "sha": "b1070301ab0d562d626d7257a5a872d78050113f5f8bc4ea3ca2651404808036"
     },
     {
       "id": "EEE475-2018-19-pack",
@@ -1949,11 +1949,11 @@
       "file": "EEE465-Opto/Opto-question-analysis.pdf",
       "page": "analysis.html?subject=EEE465",
       "data": "EEE465-Opto/Opto-question-analysis.json",
-      "data_sha": "0df8b7a975e8c5260e3b2b0b31152f0d593dcb80edfaa08fd11fc18f712b1d2e",
+      "data_sha": "13a786d372f2557b7adaf0112e25ca9a02617d88b714ace62cf1678e02da50b5",
       "printable": true,
-      "updated": "2026-12-18T19:19+06:00",
-      "source": "39f8c86f6ab48cac",
-      "sha": "09386078992b04aa0be001ebd4900ad66fb386a1b68b01745d068edd91c02d83"
+      "updated": "2026-12-18T19:54+06:00",
+      "source": "6b2998838f04ddb9",
+      "sha": "990068c378902629442fb2dfc4129d6f87474710492a538cc84d87bc6ccc7033"
     },
     {
       "id": "EEE465-formulas",
@@ -1964,9 +1964,9 @@
       "pages": 16,
       "file": "EEE465-Opto/Opto-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-18T19:19+06:00",
-      "source": "789eec6269dfbb15",
-      "sha": "4a32a4f2777f687aca256adaa88cf0947e7f46403becf0e33f0bfd0a40523817"
+      "updated": "2026-12-18T19:54+06:00",
+      "source": "e25af9bf73b6f27e",
+      "sha": "986ecc0b1fb1095aae740032c750e28e044bd93e594e65d3954e924c810b2a33"
     },
     {
       "id": "EEE475-question-analysis",
