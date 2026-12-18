@@ -3,7 +3,8 @@
  "title": "Power System Protection",
  "sessions": [
   "2020-21",
-  "2019-20"
+  "2019-20",
+  "2018-19"
  ],
  "topics": [
   {
@@ -20,6 +21,34 @@
    "tier": "Must know",
    "symbols": [
     {
+     "symbol": "$\\%X$",
+     "meaning": "percentage reactance on the base; total percentage reactance"
+    },
+    {
+     "symbol": "$X$",
+     "meaning": "reactance per phase (Ω)"
+    },
+    {
+     "symbol": "$\\%X_{new}$",
+     "meaning": "percentage reactance on the base"
+    },
+    {
+     "symbol": "$\\%X_{rated}$",
+     "meaning": "percentage reactance on its own rating"
+    },
+    {
+     "symbol": "$\\%X_1$, $\\%X_2$",
+     "meaning": "the two branch reactances (%)"
+    },
+    {
+     "symbol": "$\\%Z$",
+     "meaning": "total percentage impedance to the fault"
+    },
+    {
+     "symbol": "$\\%R$",
+     "meaning": "total percentage resistance"
+    },
+    {
      "symbol": "$I_{FL}$",
      "meaning": "full-load current (A)"
     },
@@ -34,14 +63,6 @@
     {
      "symbol": "$I_{sc}$",
      "meaning": "short-circuit current (A)"
-    },
-    {
-     "symbol": "$\\%X$",
-     "meaning": "total percentage reactance"
-    },
-    {
-     "symbol": "$X$",
-     "meaning": "reactance per phase (Ω)"
     },
     {
      "symbol": "$V_{ph}$",
@@ -81,7 +102,7 @@
    "id": "grounding",
    "title": "Neutral grounding",
    "book": "Mehta Ch. 26",
-   "tier": "Likely",
+   "tier": "Less often",
    "symbols": []
   },
   {
@@ -93,6 +114,26 @@
     {
      "symbol": "$I$",
      "meaning": "fusing current (A)"
+    },
+    {
+     "symbol": "$\\rho$",
+     "meaning": "resistivity of the element (Ω m)"
+    },
+    {
+     "symbol": "$l$",
+     "meaning": "length (m)"
+    },
+    {
+     "symbol": "$d$",
+     "meaning": "wire diameter"
+    },
+    {
+     "symbol": "$K$",
+     "meaning": "heat lost per second per unit surface at melting (W/m²)"
+    },
+    {
+     "symbol": "$k$",
+     "meaning": "fuse constant of the metal (copper 80, $d$ in mm)"
     },
     {
      "symbol": "$r$",
@@ -116,7 +157,7 @@
    "symbols": [
     {
      "symbol": "$L$",
-     "meaning": "series inductance up to the breaker (H)"
+     "meaning": "series inductance up to the breaker (H); inductance per phase (H)"
     },
     {
      "symbol": "$C$",
@@ -135,6 +176,10 @@
      "meaning": "time after the current zero (s)"
     },
     {
+     "symbol": "$e_{TRV}$",
+     "meaning": "TRV across the contacts (V)"
+    },
+    {
      "symbol": "$\\omega_n$",
      "meaning": "natural angular frequency (rad/s)"
     },
@@ -143,8 +188,12 @@
      "meaning": "natural frequency (Hz)"
     },
     {
-     "symbol": "$v_{peak}$",
-     "meaning": "first (largest) peak of $v_c$ (V)"
+     "symbol": "$e_{TRV(max)}$",
+     "meaning": "first (largest) peak (V)"
+    },
+    {
+     "symbol": "$t_{peak}$",
+     "meaning": "time to the first peak (s)"
     },
     {
      "symbol": "$X_L$",
@@ -157,6 +206,10 @@
     {
      "symbol": "$V$",
      "meaning": "line voltage, r.m.s. (V)"
+    },
+    {
+     "symbol": "$v_{peak}$",
+     "meaning": "first (largest) peak of $v_c$ (V)"
     },
     {
      "symbol": "$e$",
@@ -185,7 +238,24 @@
    "title": "Circuit breakers",
    "book": "Mehta Ch. 19.6-19.17; Rao Ch. 2, 7, 8",
    "tier": "Must know",
-   "symbols": []
+   "symbols": [
+    {
+     "symbol": "$e$",
+     "meaning": "voltage spike across the contacts (V)"
+    },
+    {
+     "symbol": "$i_0$",
+     "meaning": "current at the instant of chopping (A)"
+    },
+    {
+     "symbol": "$L$",
+     "meaning": "load inductance (H)"
+    },
+    {
+     "symbol": "$C$",
+     "meaning": "stray capacitance (F)"
+    }
+   ]
   },
   {
    "id": "ratings",
@@ -222,6 +292,18 @@
    "tier": "Must know",
    "symbols": [
     {
+     "symbol": "$t_{total}$",
+     "meaning": "total operating time (s)"
+    },
+    {
+     "symbol": "$t_{pre\\text{-}arcing}$",
+     "meaning": "fault start to cut-off (s)"
+    },
+    {
+     "symbol": "$t_{arcing}$",
+     "meaning": "cut-off to arc extinction (s)"
+    },
+    {
      "symbol": "$I_r$",
      "meaning": "relay current (A)"
     },
@@ -242,6 +324,22 @@
      "meaning": "time read off the Time/PSM curve (s)"
     },
     {
+     "symbol": "$T$",
+     "meaning": "driving torque"
+    },
+    {
+     "symbol": "$V$, $I$",
+     "meaning": "relay voltage (V) and current (A)"
+    },
+    {
+     "symbol": "$\\theta$",
+     "meaning": "angle between $V$ and $I$; angle by which $V$ leads $I$; phase angle between the fluxes, largest force at 90°"
+    },
+    {
+     "symbol": "$\\tau$",
+     "meaning": "characteristic (maximum-torque) angle; maximum torque angle"
+    },
+    {
      "symbol": "$VA$",
      "meaning": "relay burden to operate (VA)"
     },
@@ -252,22 +350,6 @@
     {
      "symbol": "$Z$",
      "meaning": "coil impedance (Ω)"
-    },
-    {
-     "symbol": "$T$",
-     "meaning": "driving torque"
-    },
-    {
-     "symbol": "$V$, $I$",
-     "meaning": "relay voltage (V) and current (A)"
-    },
-    {
-     "symbol": "$\\theta$",
-     "meaning": "angle by which $V$ leads $I$; phase angle between the fluxes, largest force at 90°"
-    },
-    {
-     "symbol": "$\\tau$",
-     "meaning": "maximum torque angle"
     },
     {
      "symbol": "$F$",
@@ -297,6 +379,22 @@
    "book": "Mehta Art. 21.14-21.16; Rao Ch. 29",
    "tier": "Likely",
    "symbols": [
+    {
+     "symbol": "$t$",
+     "meaning": "operating time (s)"
+    },
+    {
+     "symbol": "$V$",
+     "meaning": "voltage at the relay (V)"
+    },
+    {
+     "symbol": "$I$",
+     "meaning": "fault current (A)"
+    },
+    {
+     "symbol": "$Z$",
+     "meaning": "impedance to the fault (Ω)"
+    },
     {
      "symbol": "$T$",
      "meaning": "net torque"
@@ -366,24 +464,24 @@
      "meaning": "rating (VA)"
     },
     {
+     "symbol": "$x$",
+     "meaning": "fraction of the winding from the neutral (unprotected part)"
+    },
+    {
+     "symbol": "$I_{min}$",
+     "meaning": "minimum operating current (A); smallest fault current that operates the relay (A)"
+    },
+    {
+     "symbol": "$r$",
+     "meaning": "earthing resistance (Ω)"
+    },
+    {
      "symbol": "$X$",
      "meaning": "reactance per phase (Ω); reactance of the whole phase winding (Ω)"
     },
     {
      "symbol": "$\\%X$",
      "meaning": "percentage reactance"
-    },
-    {
-     "symbol": "$I_{min}$",
-     "meaning": "smallest fault current that operates the relay (A); minimum operating current (A)"
-    },
-    {
-     "symbol": "$x$",
-     "meaning": "fraction of the winding from the neutral (unprotected part)"
-    },
-    {
-     "symbol": "$r$",
-     "meaning": "earthing resistance (Ω)"
     }
    ]
   },
@@ -486,6 +584,1167 @@
  ],
  "questions": [
   {
+   "id": "2018-19-1(a)",
+   "label": "18-19 1(a)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "basics",
+   "subtopic": "Switchgear and its essential features",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=12",
+   "text": "Define switchgear. Discuss the essential features of a switchgear system.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "20-21 1(a)",
+    "18-19 1(a)"
+   ],
+   "outline": "",
+   "points": "Switchgear: apparatus for switching, controlling and protecting circuits (switches, isolators, fuses, CBs, relays, CTs and VTs). Features: complete reliability, absolutely certain discrimination, quick operation, provision for manual control, provision for instruments."
+  },
+  {
+   "id": "2018-19-1(b)",
+   "label": "18-19 1(b)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "basics",
+   "subtopic": "Relay; dependability and security",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=14",
+   "text": "What is a protective relay? Distinguish between dependability and security of a relay.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Protective relay detects a fault from CT/VT quantities and closes the breaker trip circuit. Dependability: certainty of tripping for every fault in its zone (correct/desired trips). Security: certainty of not tripping otherwise (correct/total trips). More sensitivity raises dependability, lowers security.",
+   "compare": [
+    "Dependability vs security: never fails to trip vs never trips falsely"
+   ]
+  },
+  {
+   "id": "2018-19-1(c)",
+   "label": "18-19 1(c)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "fuses",
+   "subtopic": "Fuse element characteristics",
+   "type": "theory",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=16",
+   "text": "Write down the desirable characteristics of fusing element.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Low melting point (tin, lead), high conductivity (silver, copper), freedom from oxidation (silver), low cost (lead, tin, copper); no material has all, silver preferred."
+  },
+  {
+   "id": "2019-20-3(d)",
+   "label": "19-20 3(d)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "arc",
+   "subtopic": "Restriking voltage numerical",
+   "type": "numerical",
+   "marks": 9.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=37",
+   "text": "A 50 Hz, 11 kV, 3-phase alternator with earthed neutral has a reactance of 5 ohm per phase and is connected to a bus-bar through a circuit breaker. The distributed capacitance upto the circuit breaker between phase to neutral is 0.01 μF. Determine- (i) Peak re-striking voltage across the contacts of the breaker (ii) Frequency of oscillations (iii) The average rate of rise of re-striking voltage upto the first peak.",
+   "repeat_of": "2018-19 1(d)",
+   "times": 4,
+   "asked_in": [
+    "19-20 3(d)",
+    "19-20 TT1 7(c)",
+    "18-19 1(d)",
+    "18-19 TT2 8(e)"
+   ],
+   "outline": "",
+   "method": "L = X/(2πf); E_m = √2 V_L/√3; peak 2E_m; f_n = 1/(2π√(LC)); t = 1/(2f_n); average RRRV = 2E_m/t.",
+   "answer": "L = 0.01592 H; 17.96 kV; 12 616 Hz; 0.453 kV/µs"
+  },
+  {
+   "id": "2019-20-7(c)",
+   "label": "19-20 TT1 7(c)",
+   "session": "2019-20",
+   "term_test": true,
+   "topic": "arc",
+   "subtopic": "Restriking voltage numerical",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=73",
+   "text": "A three phase alternator has the line voltage of 11 kV. The generator is connected to a circuit breaker. The inductance upto the circuit breaker is 5 ohm per phase. The distributed capacitance upto the circuit breaker between phase to neutral is 0.01 μF. Determine the followings: *(handwritten beside the question: f = 50 Hz)* (a) The expression for striking voltage (b) Peak re-striking voltage across the CB (c) Max R.R.R.V",
+   "repeat_of": "2019-20 3(d)",
+   "times": 4,
+   "asked_in": [
+    "19-20 3(d)",
+    "19-20 TT1 7(c)",
+    "18-19 1(d)",
+    "18-19 TT2 8(e)"
+   ],
+   "outline": "",
+   "method": "L = X/(2πf); E_m = √2 V_L/√3; v = E_m(1 − cos ω_n t), ω_n = 1/√(LC); peak 2E_m; RRRV_max = E_m ω_n.",
+   "answer": "v = 8.98(1 − cos 79 267 t) kV; 17.96 kV; 0.712 kV/µs"
+  },
+  {
+   "id": "2018-19-1(d)",
+   "label": "18-19 1(d)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "arc",
+   "subtopic": "Restriking voltage numerical",
+   "type": "numerical",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=18",
+   "text": "A three phase alternator has the line voltage of 11 kV. The generator is connected to a circuit breaker. The inductance upto the circuit breaker is 5 ohm per phase. The distributed capacitance upto the circuit breaker between phase to neutral is 0.01 μF. Determine the followings: *(handwritten beside the question: for f = 50 Hz)* (i) The expression for striking voltage (ii) Peak re-striking voltage across the CB (iii) Average rate of re-striking voltage (iv) Max R.R.R.V",
+   "repeat_of": "",
+   "times": 4,
+   "asked_in": [
+    "19-20 3(d)",
+    "19-20 TT1 7(c)",
+    "18-19 1(d)",
+    "18-19 TT2 8(e)"
+   ],
+   "outline": "",
+   "method": "L = X/(2πf); E_m = √2 V_L/√3; ω_n = 1/√(LC); v = E_m(1 − cos ω_n t); peak 2E_m at π√(LC); average RRRV = 2E_m/t_peak; RRRV_max = E_m ω_n.",
+   "answer": "v = 8.98(1 − cos 79 267 t) kV; 17.96 kV; 0.453 kV/µs; 0.712 kV/µs"
+  },
+  {
+   "id": "2018-19-8(e)",
+   "label": "18-19 TT2 8(e)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "arc",
+   "subtopic": "Restriking voltage numerical",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=84",
+   "text": "In a short circuit test on a circuit breaker, the following readings were obtained on single frequency transient:time to reach the peak re-striking voltage=100 μs and the peak re-striking voltage=200 kV Determine the average RRRV and frequency of oscillations.",
+   "repeat_of": "2018-19 1(d)",
+   "times": 4,
+   "asked_in": [
+    "19-20 3(d)",
+    "19-20 TT1 7(c)",
+    "18-19 1(d)",
+    "18-19 TT2 8(e)"
+   ],
+   "outline": "",
+   "method": "Average RRRV = peak restriking voltage/time to the peak; f_n = 1/(2 t_peak).",
+   "answer": "2 kV/µs; 5 kHz"
+  },
+  {
+   "id": "2018-19-2(a)",
+   "label": "18-19 2(a)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "relays",
+   "subtopic": "PSM and fuse terms",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=22",
+   "text": "Define-i) Plug-setting multiplier ii) Arcing time of fuse iii) Fusing current",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "PSM = fault current in relay coil / pick-up current (CT rating × setting). Arcing time: from the end of pre-arcing (element melts) to final arc extinction. Fusing current: minimum current that melts the element, I = k √(d³)."
+  },
+  {
+   "id": "2018-19-2(b)",
+   "label": "18-19 2(b)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "breakers",
+   "subtopic": "Axial-blast air breaker",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=23",
+   "text": "With appropriate diagram, show the construction and operation of axial-blast air circuit breaker.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Reservoir, air valve opened by the trip impulse, chamber with hollow nozzle fixed contact and spring-held moving contact; air pushes the moving contact open, blast flows along the arc into the nozzle, cools it and sweeps away ions; arc out at current zero; series isolating switch since the gap (about 1.75 cm) is small.",
+   "draws": [
+    "Diagram: axial-blast ACB: reservoir, valve, chamber, nozzle, moving contact and spring"
+   ]
+  },
+  {
+   "id": "2019-20-3(c)",
+   "label": "19-20 3(c)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "relays",
+   "subtopic": "Directional overcurrent relay",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=33",
+   "text": "With diagram explain the operation of induction type directional overcurrent relay.",
+   "repeat_of": "2018-19 2(c)",
+   "times": 2,
+   "asked_in": [
+    "19-20 3(c)",
+    "18-19 2(c)"
+   ],
+   "outline": "",
+   "points": "Upper wattmeter-type directional element (voltage coil from VT, current coil from CT, T proportional to VI cos(θ − τ)) closes its contacts only for fault power in the trip direction; these complete the secondary winding circuit of the lower induction overcurrent element (PSM taps, TSM), which then times out and closes the trip contacts. Trips only if current > setting and direction correct.",
+   "draws": [
+    "Diagram: directional and overcurrent induction elements with directional contacts in the secondary circuit"
+   ]
+  },
+  {
+   "id": "2018-19-2(c)",
+   "label": "18-19 2(c)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "relays",
+   "subtopic": "Directional overcurrent relay",
+   "type": "theory",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=26",
+   "text": "Explain the construction and working principle of an induction type directional overcurrent relay.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "19-20 3(c)",
+    "18-19 2(c)"
+   ],
+   "outline": "",
+   "points": "Upper wattmeter-type directional element (voltage coil from VT, current coil from CT, T proportional to VI cos(θ − τ)) closes its contacts only for fault power in the trip direction; these complete the secondary winding circuit of the lower induction overcurrent element (PSM taps, TSM), which then times out and closes the trip contacts.",
+   "draws": [
+    "Diagram: directional and overcurrent induction elements with directional contacts in the secondary circuit"
+   ]
+  },
+  {
+   "id": "2020-21-3(b)",
+   "label": "20-21 3(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "ratings",
+   "subtopic": "Breaking, making, short-time",
+   "type": "numerical",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=29",
+   "text": "A three-phase oil circuit breaker is rated as 2500 A, 1500 MV A, 33 kV, 3 second. Determine the following: (i) Rated normal current, (ii) Breaking current, (iii) Making current, and (iv) Short-time rating current.",
+   "repeat_of": "2019-20 1(d)",
+   "times": 3,
+   "asked_in": [
+    "20-21 3(b)",
+    "19-20 1(d)",
+    "18-19 2(d)"
+   ],
+   "outline": "",
+   "method": "Normal current as rated; I_sym = MVA/(√3 V); making = 2.55 × I_sym (peak); short-time = I_sym for the rated seconds.",
+   "answer": "2500 A; 26 243 A rms; 66 920 A peak; 26 243 A for 3 s"
+  },
+  {
+   "id": "2019-20-1(d)",
+   "label": "19-20 1(d)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "ratings",
+   "subtopic": "Breaking, making, short-time",
+   "type": "numerical",
+   "marks": 9.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=17",
+   "text": "A circuit breaker is rated as 1500 A, 1000 MVA, 33 kV, 3-second, 3-phase oil circuit breaker. Find- (i) rated normal current (ii) breaking capacity (iii) rated symmetrical breaking current (iv) rated making current (v) short-time rating (vi) rated service voltage.",
+   "repeat_of": "2018-19 2(d)",
+   "times": 3,
+   "asked_in": [
+    "20-21 3(b)",
+    "19-20 1(d)",
+    "18-19 2(d)"
+   ],
+   "outline": "",
+   "method": "Normal current and MVA as rated; I_sym = MVA/(√3 V); making = 2.55 × I_sym (peak); short-time = I_sym for the rated seconds; service voltage = rated line voltage.",
+   "answer": "1500 A; 1000 MVA; 17 496 A rms; 44 613 A peak; 17 496 A for 3 s; 33 kV rms"
+  },
+  {
+   "id": "2018-19-2(d)",
+   "label": "18-19 2(d)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "ratings",
+   "subtopic": "Breaking, making, short-time",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=28",
+   "text": "A circuit breaker is rated 1500 A, 2000 MVA, 33 kV, 3 sec, 3-phase oil circuit breaker. Determine (i) Breaking current (ii) Making current (iii) Short time rating current.",
+   "repeat_of": "",
+   "times": 3,
+   "asked_in": [
+    "20-21 3(b)",
+    "19-20 1(d)",
+    "18-19 2(d)"
+   ],
+   "outline": "",
+   "method": "I_sym = MVA/(√3 V); making = 2.55 × I_sym (peak); short-time = I_sym for the rated seconds.",
+   "answer": "34 991 A rms; 89 227 A peak; 34 991 A for 3 s"
+  },
+  {
+   "id": "2020-21-3(a)",
+   "label": "20-21 3(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "fuses",
+   "subtopic": "Fuse vs circuit breaker",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=28",
+   "text": "What are the key differences between a fuse and a circuit breaker? Why are circuit breakers generally preferred over fuses?",
+   "repeat_of": "2019-20 1(b)",
+   "times": 4,
+   "asked_in": [
+    "20-21 3(a)",
+    "19-20 1(b)",
+    "18-19 3(a)",
+    "18-19 TT1 7(a)"
+   ],
+   "outline": "",
+   "points": "Fuse: detects and interrupts, automatic, low breaking capacity, very fast, replaced after operation, cheap. CB: interrupts on relay command, large breaking capacity, reclosable, remote control, adjustable characteristics. CB preferred for discrimination, reuse, high capacity, automatic reclosing.",
+   "compare": [
+    "Fuse vs circuit breaker: detect and interrupt, one-time vs interrupt only on relay command, reusable"
+   ]
+  },
+  {
+   "id": "2018-19-3(a)",
+   "label": "18-19 3(a)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "fuses",
+   "subtopic": "Fuse vs circuit breaker",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=31",
+   "text": "Write the differences between a fuse and a circuit breaker.",
+   "repeat_of": "",
+   "times": 4,
+   "asked_in": [
+    "20-21 3(a)",
+    "19-20 1(b)",
+    "18-19 3(a)",
+    "18-19 TT1 7(a)"
+   ],
+   "outline": "",
+   "points": "Fuse: detects and interrupts, automatic, small breaking capacity, about 0.002 s, replaced, no remote control, cheap. CB: interrupts only (relay detects), needs relays, CTs, battery, very large capacity, 0.1-0.2 s, reclosed, remote and adjustable, switches load, costly.",
+   "compare": [
+    "Fuse vs circuit breaker: detects and interrupts, replaced vs interrupts only, reclosed"
+   ]
+  },
+  {
+   "id": "2018-19-3(b)",
+   "label": "18-19 3(b)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "breakers",
+   "subtopic": "Vacuum breaker phenomena",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=32",
+   "text": "With diagram, discuss current chopping, pre-strike and re-strike phenomena in a vacuum circuit breaker. How are these overcome?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Chopping: metal-vapour arc dies at a few amperes before zero on small inductive currents, e = i0 √(L/C). Pre-strike: gap breaks down before touch on closing (inrush, welding). Re-strike: TRV beats the recovering strength (capacitive currents, escalation). Remedies: low-chopping Cu-Cr contacts, surge arresters, RC snubbers, surge capacitors; fast closing, inrush reactors; adequate opening speed and gap, synchronised switching.",
+   "draws": [
+    "Graph: chopped current and the voltage spike",
+    "Graph: pre-strike on closing and re-strike on opening (voltage against gap strength)"
+   ]
+  },
+  {
+   "id": "2020-21-8(b)",
+   "label": "20-21 8(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "arc",
+   "subtopic": "Restriking voltage and RRRV",
+   "type": "derivation",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=80",
+   "text": "Derive an expression for the rate of rise of restriking voltage (RRRV) across the contacts of a circuit breaker (CB) shown in Fig. 01, immediately after current interruption. If the CB interrupts a fault current of 10 kA (rms) and the system having inductance L = 5 mH and capacitance C = 0.1 μF, calculate the peak restriking voltage and the natural frequency of oscillation. Hint: The **peak RRRV** occurs near t = $0^{+}$ *(Class Test 02, Set A, question 2)*",
+   "repeat_of": "2019-20 2(c)",
+   "times": 4,
+   "asked_in": [
+    "20-21 2(c)",
+    "20-21 8(b)",
+    "19-20 2(c)",
+    "18-19 3(c)"
+   ],
+   "outline": "Current zero at voltage peak, e ≈ E_m; LC v̈ + v = E_m, v(0) = 0, v̇(0) = 0; v_c = E_m(1 − cos ω_n t); RRRV = E_m ω_n sin ω_n t (zero at 0+, max E_m ω_n at a quarter period); f_n = 1/(2π√(LC)) = 7118 Hz; peak 2E_m at 70.2 µs.",
+   "draws": [
+    "Diagram: Fig. 01 source, L, CB, fault"
+   ]
+  },
+  {
+   "id": "2019-20-2(c)",
+   "label": "19-20 2(c)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "arc",
+   "subtopic": "Restriking voltage and RRRV",
+   "type": "derivation",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=25",
+   "text": "Derive the standard solution of restriking voltage. From the solution obtain the equation RRRV. Also show that maximum value of RRRV is proportional to the natural frequency of the circuit.",
+   "repeat_of": "2018-19 3(c)",
+   "times": 4,
+   "asked_in": [
+    "20-21 2(c)",
+    "20-21 8(b)",
+    "19-20 2(c)",
+    "18-19 3(c)"
+   ],
+   "outline": "Current zero at voltage peak, e ≈ E_m; KVL L di/dt + v_c = E_m with i = C dv_c/dt gives LC v̈ + v = E_m; v(0) = 0, v̇(0) = 0; v_c = E_m(1 − cos ω_n t), ω_n = 1/√(LC), peak 2E_m at π√(LC); RRRV = E_m ω_n sin ω_n t; max E_m ω_n = 2π f_n E_m proportional to f_n.",
+   "draws": [
+    "Diagram: equivalent circuit e, L, C across CB, fault",
+    "Graph: current, system voltage and restriking voltage around current zero"
+   ]
+  },
+  {
+   "id": "2018-19-3(c)",
+   "label": "18-19 3(c)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "arc",
+   "subtopic": "Restriking voltage and RRRV",
+   "type": "derivation",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=35",
+   "text": "Explain with diagrams the Transient Recovery Voltage and hence deduce the expression for $e_{TRV(max)}$ and RRRV$_{max}$.",
+   "repeat_of": "",
+   "times": 4,
+   "asked_in": [
+    "20-21 2(c)",
+    "20-21 8(b)",
+    "19-20 2(c)",
+    "18-19 3(c)"
+   ],
+   "outline": "Current zero at voltage peak, e ≈ E_m; KVL L di/dt + v_c = E_m with i = C dv_c/dt gives LC v̈ + v = E_m; v(0) = 0, v̇(0) = 0; v_c = E_m(1 − cos ω_n t); peak 2E_m at π√(LC); RRRV = E_m ω_n sin ω_n t; max E_m/√(LC) = 2π f_n E_m.",
+   "draws": [
+    "Diagram: equivalent circuit e, L, C across CB, fault",
+    "Graph: current, system voltage and restriking voltage around current zero"
+   ]
+  },
+  {
+   "id": "2019-20-2(b)",
+   "label": "19-20 2(b)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "breakers",
+   "subtopic": "SF6 breaker",
+   "type": "theory",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=22",
+   "text": "Explain the working principle, advantages, disadvantages and application of a SF$_6$ circuit breaker.",
+   "repeat_of": "2018-19 3(d)",
+   "times": 3,
+   "asked_in": [
+    "19-20 2(b)",
+    "19-20 TT1 7(b)",
+    "18-19 3(d)"
+   ],
+   "outline": "",
+   "points": "Moving contact separates, valve admits SF6 (about 14 kg/cm²) across the arc; electronegative gas captures electrons, fast recovery, arc out at current zero; gas to low-pressure tank (about 3 kg/cm²), recompressed. Advantages: excellent quenching, little chopping, compact, closed silent system, no fire risk, little maintenance. Disadvantages: costly gas, sealing and leaks, toxic arc products, liquefies in cold, greenhouse gas. Use: HV/EHV, GIS.",
+   "draws": [
+    "Diagram: SF6 breaker: chamber, contacts, reservoir, valve, low-pressure tank, compressor"
+   ]
+  },
+  {
+   "id": "2019-20-7(b)",
+   "label": "19-20 TT1 7(b)",
+   "session": "2019-20",
+   "term_test": true,
+   "topic": "breakers",
+   "subtopic": "SF6 breaker",
+   "type": "diagram",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=72",
+   "text": "Draw the schematics of SF6 circuit breaker.",
+   "repeat_of": "2019-20 2(b)",
+   "times": 3,
+   "asked_in": [
+    "19-20 2(b)",
+    "19-20 TT1 7(b)",
+    "18-19 3(d)"
+   ],
+   "outline": "",
+   "draws": [
+    "Diagram: SF6 breaker: chamber, fixed and moving contacts, reservoir, valve, low-pressure tank, compressor"
+   ]
+  },
+  {
+   "id": "2018-19-3(d)",
+   "label": "18-19 3(d)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "breakers",
+   "subtopic": "SF6 breaker",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=40",
+   "text": "Write the advantages and disadvantages of using SF$_6$ gas as an arc quenching medium in circuit breaker.",
+   "repeat_of": "",
+   "times": 3,
+   "asked_in": [
+    "19-20 2(b)",
+    "19-20 TT1 7(b)",
+    "18-19 3(d)"
+   ],
+   "outline": "",
+   "points": "Advantages: electronegative, fast recovery, short arcing, little erosion and chopping; 2-3 × air dielectric strength, compact, GIS; large currents; closed silent system, no moisture; non-inflammable; reused; little maintenance. Disadvantages: costly gas and reconditioning, airtight sealing and leaks, toxic arc products, liquefies in cold, greenhouse gas, moisture sensitive."
+  },
+  {
+   "id": "2018-19-4(a)",
+   "label": "18-19 4(a)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "fuses",
+   "subtopic": "Liquid H.V. fuse",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=43",
+   "text": "Explain the operation of Liquid type High voltage fuse with diagram.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Glass tube of carbon tetrachloride with brass caps; wire sealed at one end, held by a stretched phosphor-bronze spiral spring through a baffle; wire melts, spring pulls it through the baffle into the liquid, gas forces liquid into the passage and quenches the arc; up to 100 A, 132 kV, about 6100 A breaking.",
+   "draws": [
+    "Diagram: liquid fuse: glass tube, CCl4, fuse wire, spiral spring, baffle, brass caps"
+   ]
+  },
+  {
+   "id": "2018-19-4(b)",
+   "label": "18-19 4(b)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "faults",
+   "subtopic": "Short-circuit kVA",
+   "type": "numerical",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=45",
+   "text": "A 3-phase transmission line operating at 33 kV and having a resistance of 5 Ω and reactance of 20 Ω is connected to the generating station through 15000 kVA step-up transformer *[sic: its reactance is not given; 6 % used, from Mehta's answer]*. Connected to the bus-bar are two alternators, one of 10000 kVA with 10% reactance and 5000 kVA with 7.5% reactance. Calculate the short circuit KVA fed to the symmetrical fault between phases if it occurs (i) At the load end of the transmission line (ii) At the high voltage terminals of the transformer",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Base kVA; %X_new = (base/rated) %X; parallel generators; line %X = kVA X/(10 kV²), %R likewise; S.C. kVA = base × 100/%Z with %Z = √(%R² + %X²).",
+   "answer": "(ii) 100 000 kVA (transformer 6 % from the book); (i) 34 800 kVA",
+   "draws": [
+    "Diagram: one-line % reactance diagram with fault points"
+   ]
+  },
+  {
+   "id": "2018-19-4(c)",
+   "label": "18-19 4(c)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "busline",
+   "subtopic": "Pilot-wire and distance feeder protection",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=48",
+   "text": "Describe the following schemes of protection of feeders: i) Differential pilot wire method and ii) Distance protection scheme.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Voltage balance: identical CTs at both ends in series opposition through pilots with relays; balance on load and through faults; internal fault trips both ends; costly pilots, capacitance, CT matching, up to 33 kV. Distance: relays measure V/I proportional to distance, operate below setting; time-distance or stepped zones (zone 1 80-90 % instantaneous, zones 2, 3 delayed) give automatic discrimination.",
+   "draws": [
+    "Diagram: voltage-balance pilot-wire scheme",
+    "Graph: time against distance for distance relays"
+   ],
+   "compare": [
+    "Pilot-wire vs distance protection: compares both ends through pilots vs measures V/I at one end"
+   ]
+  },
+  {
+   "id": "2020-21-6(b)",
+   "label": "20-21 6(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "overvoltage",
+   "subtopic": "Causes of overvoltages",
+   "type": "theory",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=60",
+   "text": "Discuss the causes of over voltages on a power system.",
+   "repeat_of": "2018-19 4(d)",
+   "times": 2,
+   "asked_in": [
+    "20-21 6(b)",
+    "18-19 4(d)"
+   ],
+   "outline": "",
+   "points": "Internal: switching surges (open line, loaded line 2Z_n i, current chopping, capacitive breaking), insulation failure, arcing ground (3-4 times), resonance. External: lightning, most severe."
+  },
+  {
+   "id": "2018-19-4(d)",
+   "label": "18-19 4(d)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "overvoltage",
+   "subtopic": "Causes of overvoltages",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=51",
+   "text": "Define voltage surge. Write down the causes of voltage surge.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "20-21 6(b)",
+    "18-19 4(d)"
+   ],
+   "outline": "",
+   "points": "Surge: sudden, very short rise of voltage above normal that travels as a wave. Internal: switching (open line 2√2E, loaded line 2Z_n i, chopping, capacitive breaking), insulation failure, arcing ground, resonance. External: lightning (direct or induced), the most severe."
+  },
+  {
+   "id": "2019-20-5(a)",
+   "label": "19-20 5(a)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "transformer",
+   "subtopic": "Buchholz relay",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=48",
+   "text": "Explain how Buchholz relay reacts during incipient fault. What are the main drawbacks of Buchholz relay?",
+   "repeat_of": "2018-19 5(a)",
+   "times": 2,
+   "asked_in": [
+    "19-20 5(a)",
+    "18-19 5(a)"
+   ],
+   "outline": "",
+   "points": "Gas-actuated relay in the pipe from tank to conservator. Incipient fault: oil decomposes, gas collects in the top chamber, oil level falls, float tilts, mercury switch closes alarm (gas tested at cock); severe fault: oil surge tilts flap, trip. Drawbacks: only conservator-type oil transformers, only faults below oil level, slow, false alarms (trapped air, low oil, surges), uneconomical below 750 kVA.",
+   "draws": [
+    "Diagram: Buchholz relay with float, flap, gas cock between tank and conservator"
+   ]
+  },
+  {
+   "id": "2018-19-5(a)",
+   "label": "18-19 5(a)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "transformer",
+   "subtopic": "Buchholz relay",
+   "type": "theory",
+   "marks": 11.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=53",
+   "text": "With diagram Describe and explain the working principle of Buchholz relay.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "19-20 5(a)",
+    "18-19 5(a)"
+   ],
+   "outline": "",
+   "points": "Gas-actuated relay in the pipe from tank to conservator: upper float and mercury switch (alarm), lower flap and mercury switch (trip), test cock. Incipient fault: oil decomposes, gas collects, oil level falls, float tilts, alarm; severe fault: oil surge tilts flap, trip. Detects incipient faults early; only conservator-type oil transformers, below oil level, slow, false operation, uneconomical below 750 kVA.",
+   "draws": [
+    "Diagram: Buchholz relay with float, flap, gas cock between tank and conservator"
+   ]
+  },
+  {
+   "id": "2019-20-8(a)",
+   "label": "19-20 TT2 8(a)",
+   "session": "2019-20",
+   "term_test": true,
+   "topic": "alternator",
+   "subtopic": "Merz-Price scheme",
+   "type": "diagram",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=76",
+   "text": "Draw the schematic of Merz-Price circulating current protection scheme for alternator.",
+   "repeat_of": "2018-19 5(b)",
+   "times": 2,
+   "asked_in": [
+    "19-20 TT2 8(a)",
+    "18-19 5(b)"
+   ],
+   "outline": "",
+   "points": "Normal or external fault: current circulates, relays idle; internal earth or phase fault: difference current operates the relay of the faulty phase, trips CB and field.",
+   "draws": [
+    "Diagram: alternator Merz-Price: CT pairs, star-connected secondaries, four pilots, relays in star at the pilot mid-points"
+   ]
+  },
+  {
+   "id": "2018-19-5(b)",
+   "label": "18-19 5(b)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "alternator",
+   "subtopic": "Merz-Price scheme",
+   "type": "theory",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=55",
+   "text": "Explain with a neat diagram the application of Merz-Price circulating current principle for the protection of alternator.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "19-20 TT2 8(a)",
+    "18-19 5(b)"
+   ],
+   "outline": "",
+   "points": "Identical CTs at neutral and line ends, secondaries in star with three phase pilots and a neutral pilot; relays in star across the pilot mid-points. Normal or through fault: currents circulate, relays idle; earth or phase fault: difference current in the faulty phase relay trips main and field breakers.",
+   "draws": [
+    "Diagram: alternator Merz-Price: CT pairs, star-connected secondaries, four pilots, relays in star at the pilot mid-points"
+   ]
+  },
+  {
+   "id": "2020-21-5(d)",
+   "label": "20-21 5(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "alternator",
+   "subtopic": "Unprotected winding",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=53",
+   "text": "A 10 MV A, 11 kV, and three-phase star-connected alternator is protected by the Merz-Price balanced current system, which operates when the out-of-balance current exceeds 20 % of the full-load current. The star point is earthed through a resistance of 9 Ω, and the reactance of the alternator is 2 Ω. Determine what portion of the armature winding remains unprotected.",
+   "repeat_of": "2019-20 8(d)",
+   "times": 3,
+   "asked_in": [
+    "20-21 5(d)",
+    "19-20 TT2 8(d)",
+    "18-19 5(c)"
+   ],
+   "outline": "",
+   "method": "I_FL = S/(√3 V); I_min = 20 % I_FL; V_ph = V/√3; x V_ph/√(r² + (xX)²) = I_min; solve for x.",
+   "answer": "x ≈ 14.88 % unprotected",
+   "draws": [
+    "Diagram: earth fault at x from the neutral with 9 Ω earthing"
+   ]
+  },
+  {
+   "id": "2019-20-8(d)",
+   "label": "19-20 TT2 8(d)",
+   "session": "2019-20",
+   "term_test": true,
+   "topic": "alternator",
+   "subtopic": "Unprotected winding",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=81",
+   "text": "A star-connected, 3-phase, 10-MVA, 6·6 kV alternator has a per phase reactance of 10%. It is protected by Merz-Price circulating-current principle which is set to operate for fault currents not less than 175 A. Calculate the value of earthing resistance to be provided to ensure that only 10% of the alternator winding remains unprotected.",
+   "repeat_of": "2018-19 5(c)",
+   "times": 3,
+   "asked_in": [
+    "20-21 5(d)",
+    "19-20 TT2 8(d)",
+    "18-19 5(c)"
+   ],
+   "outline": "",
+   "method": "V_ph = V/√3; I_FL = S/(√3 V); X = %X V_ph/(100 I_FL); EMF of x of winding = x V_ph; I_min = x V_ph/√(r² + (xX)²); solve for r.",
+   "answer": "r ≈ 2.18 Ω",
+   "draws": [
+    "Diagram: earth fault 10 % from the neutral with earthing resistance r"
+   ]
+  },
+  {
+   "id": "2018-19-5(c)",
+   "label": "18-19 5(c)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "alternator",
+   "subtopic": "Unprotected winding",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=57",
+   "text": "A 3 phase, 2 pole, 11 kV, 10000 kVA has neutral earthed through a resistance of 7 ohms. The machine has current balance protection which operates upon out of balance current exceed 20% of full load. Determine the percentage of winding protected against earth fault.",
+   "repeat_of": "",
+   "times": 3,
+   "asked_in": [
+    "20-21 5(d)",
+    "19-20 TT2 8(d)",
+    "18-19 5(c)"
+   ],
+   "outline": "",
+   "method": "I_FL = S/(√3 V); I_min = 20 % I_FL; V_ph = V/√3; reactance neglected: x = I_min r/V_ph; protected = 1 − x.",
+   "answer": "11.57 % unprotected, 88.43 % protected",
+   "draws": [
+    "Diagram: earth fault x from the neutral with 7 Ω earthing resistance"
+   ]
+  },
+  {
+   "id": "2018-19-6(a)",
+   "label": "18-19 6(a)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "overvoltage",
+   "subtopic": "Arresters and Ferranti absorber",
+   "type": "theory",
+   "marks": 9.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=61",
+   "text": "Write short notes on-i) Rod gap arrester ii) Horn gap arrester iii) Ferranti surge absorber.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "20-21 6(c)",
+    "18-19 6(a)"
+   ],
+   "outline": "",
+   "points": "Rod gap: two 1.5 cm rods bent at right angles, line and earth; sparks over; follow current, rods melt, weather and polarity affect it; back-up only. Horn gap: V horns, line side through R and L; arc starts at narrow gap, rises and lengthens till it goes out; birds, corrosion, slow. Ferranti: air-cored series inductor in an earthed dissipator (transformer with shorted secondary); surge energy becomes heat, flatter front.",
+   "draws": [
+    "Diagram: rod-gap and horn-gap arresters",
+    "Diagram: Ferranti surge absorber and its equivalent circuit"
+   ]
+  },
+  {
+   "id": "2020-21-5(c)",
+   "label": "20-21 5(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "transformer",
+   "subtopic": "Merz-Price complications",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=51",
+   "text": "What are the complicating features of using Merz-Price circulating current principle for the protection of power transformers? What remedial measures can be taken?",
+   "repeat_of": "2018-19 6(b)",
+   "times": 2,
+   "asked_in": [
+    "20-21 5(c)",
+    "18-19 6(b)"
+   ],
+   "outline": "",
+   "points": "Unequal currents → inverse CT ratios; star/delta 30° shift → CTs in delta on star side, star on delta side; tap changing → adjust CT ratio, biased relay; magnetising inrush → higher setting, time delay or harmonic restraint."
+  },
+  {
+   "id": "2018-19-6(b)",
+   "label": "18-19 6(b)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "transformer",
+   "subtopic": "Merz-Price complications",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=64",
+   "text": "Write the complications and remedies of using differential current protection scheme in transformer.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "20-21 5(c)",
+    "18-19 6(b)"
+   ],
+   "outline": "",
+   "points": "Unequal currents → CT ratios in the inverse ratio; star/delta 30° shift → star-side CTs in delta, delta-side CTs in star; tap changing → CT ratio for the middle tap and biased relay; magnetising inrush → high setting or delay, second-harmonic restraint; CT saturation on through faults → percentage differential relay."
+  },
+  {
+   "id": "2019-20-4(e)",
+   "label": "19-20 4(e)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "fuses",
+   "subtopic": "Fuse law",
+   "type": "numerical",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=46",
+   "text": "A fuse wire with circular cross-section has a radius of 2.5 mm. The wire blows off at a current of 64 Amp. Calculate the radius of the wire that will blow off at a current of 8 Amp.",
+   "repeat_of": "2018-19 6(c)",
+   "times": 2,
+   "asked_in": [
+    "19-20 4(e)",
+    "18-19 6(c)"
+   ],
+   "outline": "",
+   "method": "Heat I²ρl/(πr²) = heat lost proportional to 2πrl at melting, so I² proportional to r³; $r_2 = r_1(I_2/I_1)^{2/3}$.",
+   "answer": "r = 0.625 mm"
+  },
+  {
+   "id": "2018-19-6(c)",
+   "label": "18-19 6(c)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "fuses",
+   "subtopic": "Fuse law",
+   "type": "derivation",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=65",
+   "text": "Derive the fuse law for a round wire and show $I^2 \\propto d^3$ where $I$ is the fusing current and $d$ is the diameter of the wire.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "19-20 4(e)",
+    "18-19 6(c)"
+   ],
+   "outline": "R = 4ρl/(πd²), heat produced I²R; heat lost K πd l; equate at melting; l cancels; I² = (Kπ²/4ρ) d³, so I² proportional to d³ and I = k √(d³)."
+  },
+  {
+   "id": "2020-21-4(e)",
+   "label": "20-21 4(e)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "relays",
+   "subtopic": "Relay operating time",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=43",
+   "text": "A 4.5 A, 3-second overcurrent relay has a current setting of 150 % and a time setting multiplier of 0.4 It is connected to a supply circuit through a 400/5 current transformer. Determine the time of operation when the circuit carries a fault current of 5000 A. Use the curve shown in Fig. 1.",
+   "repeat_of": "2019-20 6(d)",
+   "times": 3,
+   "asked_in": [
+    "20-21 4(e)",
+    "19-20 6(d)",
+    "18-19 6(d)"
+   ],
+   "outline": "",
+   "method": "Pick-up = rating × setting; relay current = I × 5/CT primary; PSM = relay current/pick-up; time from Time/PSM curve × TSM.",
+   "answer": "PSM 9.26; curve about 3.2 s; t ≈ 1.28 s",
+   "draws": [
+    "Graph: reading the Time/PSM curve at PSM 9.26"
+   ]
+  },
+  {
+   "id": "2019-20-6(d)",
+   "label": "19-20 6(d)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "relays",
+   "subtopic": "Relay operating time",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=67",
+   "text": "Suppose a relay is connected to a 800/5 current transformer and set at 125%. With a primary fault current of 2000 A and a time setting multiplier of 0.5,determine- (i) Fault current in the relay coil (ii) Plug-setting multiplier (iii) Actual relay operating time. Use the following Time/P.S.M curve.",
+   "repeat_of": "2018-19 6(d)",
+   "times": 3,
+   "asked_in": [
+    "20-21 4(e)",
+    "19-20 6(d)",
+    "18-19 6(d)"
+   ],
+   "outline": "",
+   "method": "Relay current = I × 5/CT primary; pick-up = 5 × setting; PSM = relay current/pick-up; time from the Time/PSM curve × TSM.",
+   "answer": "12.5 A; PSM 2; curve about 9 s, actual about 4.5 s",
+   "draws": [
+    "Graph: reading the Time/PSM curve at PSM 2"
+   ]
+  },
+  {
+   "id": "2018-19-6(d)",
+   "label": "18-19 6(d)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "relays",
+   "subtopic": "Relay operating time",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=67",
+   "text": "Suppose a relay is connected to a 400/5 current transformer and set at 150%. With a primary fault current of 2400 A and a time setting multiplier of 0.6,determine- (i) Fault current in the relay coil (ii) Plug-setting multiplier (iii) Actual relay operating time. Use the following Time/P.S.M curve.",
+   "repeat_of": "",
+   "times": 3,
+   "asked_in": [
+    "20-21 4(e)",
+    "19-20 6(d)",
+    "18-19 6(d)"
+   ],
+   "outline": "",
+   "method": "Relay current = I × 5/CT primary; pick-up = 5 × setting; PSM = relay current/pick-up; time from the Time/PSM curve × TSM.",
+   "answer": "30 A; PSM 4; curve about 5.6 s, actual about 3.4 s",
+   "draws": [
+    "Graph: reading the Time/PSM curve at PSM 4"
+   ]
+  },
+  {
+   "id": "2018-19-7(a)",
+   "label": "18-19 TT1 7(a)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "basics",
+   "subtopic": "CB, fuse and isolator",
+   "type": "theory",
+   "marks": 3.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=71",
+   "text": "Differentiate amiong *[sic: should be among]* Circuit breaker, Fuse and Isolator.",
+   "repeat_of": "2018-19 3(a)",
+   "times": 4,
+   "asked_in": [
+    "20-21 3(a)",
+    "19-20 1(b)",
+    "18-19 3(a)",
+    "18-19 TT1 7(a)"
+   ],
+   "outline": "",
+   "points": "CB: makes and breaks normal and fault currents, automatic by relay, arc-quenching medium, reclosed. Fuse: detects and interrupts by melting, replaced, limited capacity. Isolator: off-load switch, no arc quenching, opened after the breaker for visible isolation.",
+   "compare": [
+    "Circuit breaker vs fuse vs isolator: fault switching vs one-time protection vs off-load isolation"
+   ]
+  },
+  {
+   "id": "2018-19-7(b)",
+   "label": "18-19 TT1 7(b)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "fuses",
+   "subtopic": "Fuse terms",
+   "type": "theory",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=72",
+   "text": "Define-a) Fusing factor b) Pre-arcing time c) Fuse Breaking capacity d) Switch gear",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Fusing factor = minimum fusing current/current rating (> 1, about 2 rewirable). Pre-arcing time: fault start to cut-off, about 0.001 s. Breaking capacity: rms a.c. component of the maximum prospective current at rated voltage. Switchgear: apparatus for switching, controlling and protecting circuits."
+  },
+  {
+   "id": "2020-21-3(c)",
+   "label": "20-21 3(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "fuses",
+   "subtopic": "HRC cartridge fuse",
+   "type": "theory",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=31",
+   "text": "Explain the working principle of the High-Rupturing Capacity (H.R.C.) cartridge fuse and also mention its advantages and disadvantages.",
+   "repeat_of": "2018-19 7(c)",
+   "times": 2,
+   "asked_in": [
+    "20-21 3(c)",
+    "18-19 TT1 7(c)"
+   ],
+   "outline": "",
+   "points": "Silver element between end caps in a ceramic body filled with quartz powder; on a fault the element melts before the first peak, vapour fuses with the powder into a high-resistance mass, arc quenched (cut-off). Advantages: high breaking capacity, current limiting, no maintenance, consistent, cheap. Disadvantages: replaced after operation, heating of nearby contacts.",
+   "draws": [
+    "Diagram: HRC cartridge fuse cross-section"
+   ]
+  },
+  {
+   "id": "2018-19-7(c)",
+   "label": "18-19 TT1 7(c)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "fuses",
+   "subtopic": "HRC cartridge fuse",
+   "type": "diagram",
+   "marks": 2.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=73",
+   "text": "Draw the diagram of a HRC cartridge fuse.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "20-21 3(c)",
+    "18-19 TT1 7(c)"
+   ],
+   "outline": "",
+   "draws": [
+    "Diagram: H.R.C. cartridge fuse: ceramic body, end caps, silver elements with reduced sections, quartz filling"
+   ]
+  },
+  {
+   "id": "2018-19-7(d)",
+   "label": "18-19 TT1 7(d)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "basics",
+   "subtopic": "Achieving reliability",
+   "type": "theory",
+   "marks": 3.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=74",
+   "text": "How is reliability achieved in a protective system?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Simple proven design; quality components and workmanship; back-up and duplicate protection; reliable battery and trip-circuit supervision; correct settings and coordination; regular testing and maintenance, self-monitoring relays."
+  },
+  {
+   "id": "2018-19-7(e)",
+   "label": "18-19 TT1 7(e)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "basics",
+   "subtopic": "Dependability and security numerical",
+   "type": "numerical",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=75",
+   "text": "The performance of a distance relay was monitored over a period of 2 years. It was found that it operated 15 times, 12 were desired trips due to faults in its jurisdiction. It was found that relay failed to issue trip decision on 2 occasions. Compute dependability and security for the relay.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Correct trips; desired trips = correct + failures to trip; dependability = correct/desired; security = correct/total trips.",
+   "answer": "Dependability 12/14 = 85.7 %; security 12/15 = 80 %"
+  },
+  {
+   "id": "2018-19-8(a)",
+   "label": "18-19 TT2 8(a)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "distance",
+   "subtopic": "Time-distance impedance relay",
+   "type": "diagram",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=78",
+   "text": "Draw the schematic of a typical inductioon *[sic: should be induction]* type time-distance impedance relay",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Disc driven by current winds a spiral spring; contacts held open by an armature on a voltage magnet; spring tension overcomes the voltage pull after a time proportional to V/I, i.e. to distance.",
+   "draws": [
+    "Diagram: induction time-distance impedance relay: CT-fed disc, spiral spring coupling, armature on VT magnet, trip contacts"
+   ]
+  },
+  {
+   "id": "2018-19-8(b)",
+   "label": "18-19 TT2 8(b)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "differential",
+   "subtopic": "Sensitivity of differential relays",
+   "type": "theory",
+   "marks": 3.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=80",
+   "text": "Why are differential relays more sensitive than overcurrent relays",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Overcurrent relay must be set above maximum load, so it cannot tell heavy load from a small fault; differential relay sees only the difference of incoming and outgoing currents, zero on load and through faults, so it can be set at a small fraction of full load and is instantaneous.",
+   "compare": [
+    "Differential vs overcurrent relay: set below load current vs set above maximum load"
+   ]
+  },
+  {
+   "id": "2018-19-8(c)",
+   "label": "18-19 TT2 8(c)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "arc",
+   "subtopic": "Recovery voltage",
+   "type": "theory",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=81",
+   "text": "Define recovery voltage of breaker with figure.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Recovery voltage: normal-frequency rms voltage across the contacts after final arc extinction (about the system voltage), reached after the high-frequency restriking transient (up to 2E_m) dies out.",
+   "draws": [
+    "Graph: current, system voltage and restriking voltage around current zero"
+   ]
+  },
+  {
+   "id": "2018-19-8(d)",
+   "label": "18-19 TT2 8(d)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "breakers",
+   "subtopic": "Vacuum breaker",
+   "type": "theory",
+   "marks": 3.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=83",
+   "text": "Write the advantages and disadvantages of Vacuum circuit breaker",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Advantages: compact, reliable, long life, no fire or gas, interrupts at first current zero, little maintenance, quiet, small mechanism. Disadvantages: current chopping overvoltages, vacuum must be maintained, costly at high voltage, re-strikes on capacitive or motor switching."
+  },
+  {
    "id": "2019-20-1(a)",
    "label": "19-20 1(a)",
    "session": "2019-20",
@@ -513,11 +1772,13 @@
    "marks": 6.0,
    "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=13",
    "text": "What are the limitations of a fuse? Differentiate between a switch and a circuit breaker.",
-   "repeat_of": "",
-   "times": 2,
+   "repeat_of": "2018-19 3(a)",
+   "times": 4,
    "asked_in": [
     "20-21 3(a)",
-    "19-20 1(b)"
+    "19-20 1(b)",
+    "18-19 3(a)",
+    "18-19 TT1 7(a)"
    ],
    "outline": "",
    "points": "Fuse limits: replaced after each operation, no relay control, limited breaking capacity at HV, poor discrimination and fixed characteristic, no remote control or indication, ageing. Switch: normal current only, by hand, no arc control. CB: normal and fault current, manual/remote/automatic via relay, arc-quenching medium, breaking, making and short-time ratings.",
@@ -546,48 +1807,6 @@
    ]
   },
   {
-   "id": "2020-21-3(b)",
-   "label": "20-21 3(b)",
-   "session": "2020-21",
-   "term_test": false,
-   "topic": "ratings",
-   "subtopic": "Breaking, making, short-time",
-   "type": "numerical",
-   "marks": 8.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=29",
-   "text": "A three-phase oil circuit breaker is rated as 2500 A, 1500 MV A, 33 kV, 3 second. Determine the following: (i) Rated normal current, (ii) Breaking current, (iii) Making current, and (iv) Short-time rating current.",
-   "repeat_of": "2019-20 1(d)",
-   "times": 2,
-   "asked_in": [
-    "20-21 3(b)",
-    "19-20 1(d)"
-   ],
-   "outline": "",
-   "method": "Normal current as rated; I_sym = MVA/(√3 V); making = 2.55 × I_sym (peak); short-time = I_sym for the rated seconds.",
-   "answer": "2500 A; 26 243 A rms; 66 920 A peak; 26 243 A for 3 s"
-  },
-  {
-   "id": "2019-20-1(d)",
-   "label": "19-20 1(d)",
-   "session": "2019-20",
-   "term_test": false,
-   "topic": "ratings",
-   "subtopic": "Breaking, making, short-time",
-   "type": "numerical",
-   "marks": 9.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=17",
-   "text": "A circuit breaker is rated as 1500 A, 1000 MVA, 33 kV, 3-second, 3-phase oil circuit breaker. Find- (i) rated normal current (ii) breaking capacity (iii) rated symmetrical breaking current (iv) rated making current (v) short-time rating (vi) rated service voltage.",
-   "repeat_of": "",
-   "times": 2,
-   "asked_in": [
-    "20-21 3(b)",
-    "19-20 1(d)"
-   ],
-   "outline": "",
-   "method": "Normal current and MVA as rated; I_sym = MVA/(√3 V); making = 2.55 × I_sym (peak); short-time = I_sym for the rated seconds; service voltage = rated line voltage.",
-   "answer": "1500 A; 1000 MVA; 17 496 A rms; 44 613 A peak; 17 496 A for 3 s; 33 kV rms"
-  },
-  {
    "id": "2019-20-2(a)",
    "label": "19-20 2(a)",
    "session": "2019-20",
@@ -605,98 +1824,6 @@
    "points": "About 90 % of overhead-line faults are transient. Sequence: fault → relay → trip → dead time (de-ionisation) → reclose; transient fault: stays closed, reclaim time; permanent: trip again, further shots with longer dead times, lock-out. Not used on cables, transformers, generators.",
    "draws": [
     "Graph: line current and breaker state during a two-shot reclosure"
-   ]
-  },
-  {
-   "id": "2019-20-2(b)",
-   "label": "19-20 2(b)",
-   "session": "2019-20",
-   "term_test": false,
-   "topic": "breakers",
-   "subtopic": "SF6 breaker",
-   "type": "theory",
-   "marks": 10.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=22",
-   "text": "Explain the working principle, advantages, disadvantages and application of a SF$_6$ circuit breaker.",
-   "repeat_of": "",
-   "times": 2,
-   "asked_in": [
-    "19-20 2(b)",
-    "19-20 TT1 7(b)"
-   ],
-   "outline": "",
-   "points": "Moving contact separates, valve admits SF6 (about 14 kg/cm²) across the arc; electronegative gas captures electrons, fast recovery, arc out at current zero; gas to low-pressure tank (about 3 kg/cm²), recompressed. Advantages: excellent quenching, little chopping, compact, closed silent system, no fire risk, little maintenance. Disadvantages: costly gas, sealing and leaks, toxic arc products, liquefies in cold, greenhouse gas. Use: HV/EHV, GIS.",
-   "draws": [
-    "Diagram: SF6 breaker: chamber, contacts, reservoir, valve, low-pressure tank, compressor"
-   ]
-  },
-  {
-   "id": "2019-20-7(b)",
-   "label": "19-20 TT1 7(b)",
-   "session": "2019-20",
-   "term_test": true,
-   "topic": "breakers",
-   "subtopic": "SF6 breaker",
-   "type": "diagram",
-   "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=72",
-   "text": "Draw the schematics of SF6 circuit breaker.",
-   "repeat_of": "2019-20 2(b)",
-   "times": 2,
-   "asked_in": [
-    "19-20 2(b)",
-    "19-20 TT1 7(b)"
-   ],
-   "outline": "",
-   "draws": [
-    "Diagram: SF6 breaker: chamber, fixed and moving contacts, reservoir, valve, low-pressure tank, compressor"
-   ]
-  },
-  {
-   "id": "2020-21-8(b)",
-   "label": "20-21 8(b)",
-   "session": "2020-21",
-   "term_test": false,
-   "topic": "arc",
-   "subtopic": "Restriking voltage and RRRV",
-   "type": "derivation",
-   "marks": 0.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=80",
-   "text": "Derive an expression for the rate of rise of restriking voltage (RRRV) across the contacts of a circuit breaker (CB) shown in Fig. 01, immediately after current interruption. If the CB interrupts a fault current of 10 kA (rms) and the system having inductance L = 5 mH and capacitance C = 0.1 μF, calculate the peak restriking voltage and the natural frequency of oscillation. Hint: The **peak RRRV** occurs near t = $0^{+}$ *(Class Test 02, Set A, question 2)*",
-   "repeat_of": "2019-20 2(c)",
-   "times": 3,
-   "asked_in": [
-    "20-21 2(c)",
-    "20-21 8(b)",
-    "19-20 2(c)"
-   ],
-   "outline": "Current zero at voltage peak, e ≈ E_m; LC v̈ + v = E_m, v(0) = 0, v̇(0) = 0; v_c = E_m(1 − cos ω_n t); RRRV = E_m ω_n sin ω_n t (zero at 0+, max E_m ω_n at a quarter period); f_n = 1/(2π√(LC)) = 7118 Hz; peak 2E_m at 70.2 µs.",
-   "draws": [
-    "Diagram: Fig. 01 source, L, CB, fault"
-   ]
-  },
-  {
-   "id": "2019-20-2(c)",
-   "label": "19-20 2(c)",
-   "session": "2019-20",
-   "term_test": false,
-   "topic": "arc",
-   "subtopic": "Restriking voltage and RRRV",
-   "type": "derivation",
-   "marks": 10.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=25",
-   "text": "Derive the standard solution of restriking voltage. From the solution obtain the equation RRRV. Also show that maximum value of RRRV is proportional to the natural frequency of the circuit.",
-   "repeat_of": "",
-   "times": 3,
-   "asked_in": [
-    "20-21 2(c)",
-    "20-21 8(b)",
-    "19-20 2(c)"
-   ],
-   "outline": "Current zero at voltage peak, e ≈ E_m; KVL L di/dt + v_c = E_m with i = C dv_c/dt gives LC v̈ + v = E_m; v(0) = 0, v̇(0) = 0; v_c = E_m(1 − cos ω_n t), ω_n = 1/√(LC), peak 2E_m at π√(LC); RRRV = E_m ω_n sin ω_n t; max E_m ω_n = 2π f_n E_m proportional to f_n.",
-   "draws": [
-    "Diagram: equivalent circuit e, L, C across CB, fault",
-    "Graph: current, system voltage and restriking voltage around current zero"
    ]
   },
   {
@@ -738,68 +1865,6 @@
    "draws": [
     "Diagram: transformer with CT1, CT2, pilots and relay"
    ]
-  },
-  {
-   "id": "2019-20-3(c)",
-   "label": "19-20 3(c)",
-   "session": "2019-20",
-   "term_test": false,
-   "topic": "relays",
-   "subtopic": "Directional overcurrent relay",
-   "type": "theory",
-   "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=33",
-   "text": "With diagram explain the operation of induction type directional overcurrent relay.",
-   "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
-   "outline": "",
-   "points": "Upper wattmeter-type directional element (voltage coil from VT, current coil from CT, T proportional to VI cos(θ − τ)) closes its contacts only for fault power in the trip direction; these complete the secondary winding circuit of the lower induction overcurrent element (PSM taps, TSM), which then times out and closes the trip contacts. Trips only if current > setting and direction correct.",
-   "draws": [
-    "Diagram: directional and overcurrent induction elements with directional contacts in the secondary circuit"
-   ]
-  },
-  {
-   "id": "2019-20-3(d)",
-   "label": "19-20 3(d)",
-   "session": "2019-20",
-   "term_test": false,
-   "topic": "arc",
-   "subtopic": "Restriking voltage numerical",
-   "type": "numerical",
-   "marks": 9.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=37",
-   "text": "A 50 Hz, 11 kV, 3-phase alternator with earthed neutral has a reactance of 5 ohm per phase and is connected to a bus-bar through a circuit breaker. The distributed capacitance upto the circuit breaker between phase to neutral is 0.01 μF. Determine- (i) Peak re-striking voltage across the contacts of the breaker (ii) Frequency of oscillations (iii) The average rate of rise of re-striking voltage upto the first peak.",
-   "repeat_of": "",
-   "times": 2,
-   "asked_in": [
-    "19-20 3(d)",
-    "19-20 TT1 7(c)"
-   ],
-   "outline": "",
-   "method": "L = X/(2πf); E_m = √2 V_L/√3; peak 2E_m; f_n = 1/(2π√(LC)); t = 1/(2f_n); average RRRV = 2E_m/t.",
-   "answer": "L = 0.01592 H; 17.96 kV; 12 616 Hz; 0.453 kV/µs"
-  },
-  {
-   "id": "2019-20-7(c)",
-   "label": "19-20 TT1 7(c)",
-   "session": "2019-20",
-   "term_test": true,
-   "topic": "arc",
-   "subtopic": "Restriking voltage numerical",
-   "type": "numerical",
-   "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=73",
-   "text": "A three phase alternator has the line voltage of 11 kV. The generator is connected to a circuit breaker. The inductance upto the circuit breaker is 5 ohm per phase. The distributed capacitance upto the circuit breaker between phase to neutral is 0.01 μF. Determine the followings: *(handwritten beside the question: f = 50 Hz)* (a) The expression for striking voltage (b) Peak re-striking voltage across the CB (c) Max R.R.R.V",
-   "repeat_of": "2019-20 3(d)",
-   "times": 2,
-   "asked_in": [
-    "19-20 3(d)",
-    "19-20 TT1 7(c)"
-   ],
-   "outline": "",
-   "method": "L = X/(2πf); E_m = √2 V_L/√3; v = E_m(1 − cos ω_n t), ω_n = 1/√(LC); peak 2E_m; RRRV_max = E_m ω_n.",
-   "answer": "v = 8.98(1 − cos 79 267 t) kV; 17.96 kV; 0.712 kV/µs"
   },
   {
    "id": "2019-20-4(a)",
@@ -882,44 +1947,6 @@
    "points": "Restriking voltage and high RRRV (restrike), current chopping of small inductive currents (e = i0 √(L/C)), capacitive current breaking (voltage doubling, escalating restrikes 3E_m, 5E_m), arc energy and contact erosion, d.c. and short-line faults. Remedies: resistance switching, fast de-ionising media, multi-break contacts.",
    "draws": [
     "Graph: chopped current and the voltage spike"
-   ]
-  },
-  {
-   "id": "2019-20-4(e)",
-   "label": "19-20 4(e)",
-   "session": "2019-20",
-   "term_test": false,
-   "topic": "fuses",
-   "subtopic": "Fuse law",
-   "type": "numerical",
-   "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=46",
-   "text": "A fuse wire with circular cross-section has a radius of 2.5 mm. The wire blows off at a current of 64 Amp. Calculate the radius of the wire that will blow off at a current of 8 Amp.",
-   "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
-   "outline": "",
-   "method": "Heat I²ρl/(πr²) = heat lost proportional to 2πrl at melting, so I² proportional to r³; $r_2 = r_1(I_2/I_1)^{2/3}$.",
-   "answer": "r = 0.625 mm"
-  },
-  {
-   "id": "2019-20-5(a)",
-   "label": "19-20 5(a)",
-   "session": "2019-20",
-   "term_test": false,
-   "topic": "transformer",
-   "subtopic": "Buchholz relay",
-   "type": "theory",
-   "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=48",
-   "text": "Explain how Buchholz relay reacts during incipient fault. What are the main drawbacks of Buchholz relay?",
-   "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
-   "outline": "",
-   "points": "Gas-actuated relay in the pipe from tank to conservator. Incipient fault: oil decomposes, gas collects in the top chamber, oil level falls, float tilts, mercury switch closes alarm (gas tested at cock); severe fault: oil surge tilts flap, trip. Drawbacks: only conservator-type oil transformers, only faults below oil level, slow, false alarms (trapped air, low oil, surges), uneconomical below 750 kVA.",
-   "draws": [
-    "Diagram: Buchholz relay with float, flap, gas cock between tank and conservator"
    ]
   },
   {
@@ -1095,54 +2122,6 @@
    ]
   },
   {
-   "id": "2020-21-4(e)",
-   "label": "20-21 4(e)",
-   "session": "2020-21",
-   "term_test": false,
-   "topic": "relays",
-   "subtopic": "Relay operating time",
-   "type": "numerical",
-   "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=43",
-   "text": "A 4.5 A, 3-second overcurrent relay has a current setting of 150 % and a time setting multiplier of 0.4 It is connected to a supply circuit through a 400/5 current transformer. Determine the time of operation when the circuit carries a fault current of 5000 A. Use the curve shown in Fig. 1.",
-   "repeat_of": "2019-20 6(d)",
-   "times": 2,
-   "asked_in": [
-    "20-21 4(e)",
-    "19-20 6(d)"
-   ],
-   "outline": "",
-   "method": "Pick-up = rating × setting; relay current = I × 5/CT primary; PSM = relay current/pick-up; time from Time/PSM curve × TSM.",
-   "answer": "PSM 9.26; curve about 3.2 s; t ≈ 1.28 s",
-   "draws": [
-    "Graph: reading the Time/PSM curve at PSM 9.26"
-   ]
-  },
-  {
-   "id": "2019-20-6(d)",
-   "label": "19-20 6(d)",
-   "session": "2019-20",
-   "term_test": false,
-   "topic": "relays",
-   "subtopic": "Relay operating time",
-   "type": "numerical",
-   "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=67",
-   "text": "Suppose a relay is connected to a 800/5 current transformer and set at 125%. With a primary fault current of 2000 A and a time setting multiplier of 0.5,determine- (i) Fault current in the relay coil (ii) Plug-setting multiplier (iii) Actual relay operating time. Use the following Time/P.S.M curve.",
-   "repeat_of": "",
-   "times": 2,
-   "asked_in": [
-    "20-21 4(e)",
-    "19-20 6(d)"
-   ],
-   "outline": "",
-   "method": "Relay current = I × 5/CT primary; pick-up = 5 × setting; PSM = relay current/pick-up; time from the Time/PSM curve × TSM.",
-   "answer": "12.5 A; PSM 2; curve about 9 s, actual about 4.5 s",
-   "draws": [
-    "Graph: reading the Time/PSM curve at PSM 2"
-   ]
-  },
-  {
    "id": "2019-20-7(a)",
    "label": "19-20 TT1 7(a)",
    "session": "2019-20",
@@ -1158,26 +2137,6 @@
    "asked_in": [],
    "outline": "",
    "points": "TRV: transient across CB contacts right after final arc extinction, at f_n = 1/(2π√(LC)) on the recovery voltage, peak up to 2E_m. Breaking capacity: largest rms current interruptible at rated voltage (sym. kA or √3 V I MVA). Dependability: certainty a relay operates for every fault in its zone (security: no false trips)."
-  },
-  {
-   "id": "2019-20-8(a)",
-   "label": "19-20 TT2 8(a)",
-   "session": "2019-20",
-   "term_test": true,
-   "topic": "alternator",
-   "subtopic": "Merz-Price scheme",
-   "type": "diagram",
-   "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=76",
-   "text": "Draw the schematic of Merz-Price circulating current protection scheme for alternator.",
-   "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
-   "outline": "",
-   "points": "Normal or external fault: current circulates, relays idle; internal earth or phase fault: difference current operates the relay of the faulty phase, trips CB and field.",
-   "draws": [
-    "Diagram: alternator Merz-Price: CT pairs, star-connected secondaries, four pilots, relays in star at the pilot mid-points"
-   ]
   },
   {
    "id": "2019-20-8(c)",
@@ -1200,54 +2159,6 @@
    ]
   },
   {
-   "id": "2020-21-5(d)",
-   "label": "20-21 5(d)",
-   "session": "2020-21",
-   "term_test": false,
-   "topic": "alternator",
-   "subtopic": "Unprotected winding",
-   "type": "numerical",
-   "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=53",
-   "text": "A 10 MV A, 11 kV, and three-phase star-connected alternator is protected by the Merz-Price balanced current system, which operates when the out-of-balance current exceeds 20 % of the full-load current. The star point is earthed through a resistance of 9 Ω, and the reactance of the alternator is 2 Ω. Determine what portion of the armature winding remains unprotected.",
-   "repeat_of": "2019-20 8(d)",
-   "times": 2,
-   "asked_in": [
-    "20-21 5(d)",
-    "19-20 TT2 8(d)"
-   ],
-   "outline": "",
-   "method": "I_FL = S/(√3 V); I_min = 20 % I_FL; V_ph = V/√3; x V_ph/√(r² + (xX)²) = I_min; solve for x.",
-   "answer": "x ≈ 14.88 % unprotected",
-   "draws": [
-    "Diagram: earth fault at x from the neutral with 9 Ω earthing"
-   ]
-  },
-  {
-   "id": "2019-20-8(d)",
-   "label": "19-20 TT2 8(d)",
-   "session": "2019-20",
-   "term_test": true,
-   "topic": "alternator",
-   "subtopic": "Unprotected winding",
-   "type": "numerical",
-   "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=81",
-   "text": "A star-connected, 3-phase, 10-MVA, 6·6 kV alternator has a per phase reactance of 10%. It is protected by Merz-Price circulating-current principle which is set to operate for fault currents not less than 175 A. Calculate the value of earthing resistance to be provided to ensure that only 10% of the alternator winding remains unprotected.",
-   "repeat_of": "",
-   "times": 2,
-   "asked_in": [
-    "20-21 5(d)",
-    "19-20 TT2 8(d)"
-   ],
-   "outline": "",
-   "method": "V_ph = V/√3; I_FL = S/(√3 V); X = %X V_ph/(100 I_FL); EMF of x of winding = x V_ph; I_min = x V_ph/√(r² + (xX)²); solve for r.",
-   "answer": "r ≈ 2.18 Ω",
-   "draws": [
-    "Diagram: earth fault 10 % from the neutral with earthing resistance r"
-   ]
-  },
-  {
    "id": "2020-21-1(a)",
    "label": "20-21 1(a)",
    "session": "2020-21",
@@ -1258,9 +2169,12 @@
    "marks": 8.0,
    "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=12",
    "text": "Differentiate between symmetrical and unsymmetrical faults in a three-phase power system. What are the essential features of switchgear required to protect the power system from these faults?",
-   "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "repeat_of": "2018-19 1(a)",
+   "times": 2,
+   "asked_in": [
+    "20-21 1(a)",
+    "18-19 1(a)"
+   ],
    "outline": "",
    "points": "Symmetrical (L–L–L): equal currents 120° apart, balanced, per-phase analysis, rare but most severe. Unsymmetrical (L–G, L–L, L–L–G): unequal currents, unbalanced, symmetrical components, most common (L–G 70-80 %). Switchgear: complete reliability, certain discrimination, quick operation, provision for manual control, instrument facilities.",
    "draws": [
@@ -1339,11 +2253,12 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=23",
    "text": "Write short notes on the following topics, including suitable diagrams for clarification: (i) R.R.R.V., (ii) Capacitive current breaking, and (iii) Current chopping.",
    "repeat_of": "2019-20 2(c)",
-   "times": 3,
+   "times": 4,
    "asked_in": [
     "20-21 2(c)",
     "20-21 8(b)",
-    "19-20 2(c)"
+    "19-20 2(c)",
+    "18-19 3(c)"
    ],
    "outline": "",
    "points": "RRRV = dv_c/dt of v_c = E_m(1 − cos ω_n t), max 2π f_n E_m; restrike if it beats dielectric recovery. Capacitive breaking: current zero at voltage peak leaves line at E_m; restrikes build 3E_m, 5E_m. Chopping: small inductive current forced to zero, e = i0 √(L/C); resistance switching.",
@@ -1351,49 +2266,6 @@
     "Graph: restriking voltage",
     "Diagram and graph: capacitive current breaking with restrikes",
     "Graph: chopped current and voltage spike"
-   ]
-  },
-  {
-   "id": "2020-21-3(a)",
-   "label": "20-21 3(a)",
-   "session": "2020-21",
-   "term_test": false,
-   "topic": "fuses",
-   "subtopic": "Fuse vs circuit breaker",
-   "type": "theory",
-   "marks": 7.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=28",
-   "text": "What are the key differences between a fuse and a circuit breaker? Why are circuit breakers generally preferred over fuses?",
-   "repeat_of": "2019-20 1(b)",
-   "times": 2,
-   "asked_in": [
-    "20-21 3(a)",
-    "19-20 1(b)"
-   ],
-   "outline": "",
-   "points": "Fuse: detects and interrupts, automatic, low breaking capacity, very fast, replaced after operation, cheap. CB: interrupts on relay command, large breaking capacity, reclosable, remote control, adjustable characteristics. CB preferred for discrimination, reuse, high capacity, automatic reclosing.",
-   "compare": [
-    "Fuse vs circuit breaker: detect and interrupt, one-time vs interrupt only on relay command, reusable"
-   ]
-  },
-  {
-   "id": "2020-21-3(c)",
-   "label": "20-21 3(c)",
-   "session": "2020-21",
-   "term_test": false,
-   "topic": "fuses",
-   "subtopic": "HRC cartridge fuse",
-   "type": "theory",
-   "marks": 10.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=31",
-   "text": "Explain the working principle of the High-Rupturing Capacity (H.R.C.) cartridge fuse and also mention its advantages and disadvantages.",
-   "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
-   "outline": "",
-   "points": "Silver element between end caps in a ceramic body filled with quartz powder; on a fault the element melts before the first peak, vapour fuses with the powder into a high-resistance mass, arc quenched (cut-off). Advantages: high breaking capacity, current limiting, no maintenance, consistent, cheap. Disadvantages: replaced after operation, heating of nearby contacts.",
-   "draws": [
-    "Diagram: HRC cartridge fuse cross-section"
    ]
   },
   {
@@ -1520,23 +2392,6 @@
    ]
   },
   {
-   "id": "2020-21-5(c)",
-   "label": "20-21 5(c)",
-   "session": "2020-21",
-   "term_test": false,
-   "topic": "transformer",
-   "subtopic": "Merz-Price complications",
-   "type": "theory",
-   "marks": 6.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=51",
-   "text": "What are the complicating features of using Merz-Price circulating current principle for the protection of power transformers? What remedial measures can be taken?",
-   "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
-   "outline": "",
-   "points": "Unequal currents → inverse CT ratios; star/delta 30° shift → CTs in delta on star side, star on delta side; tap changing → adjust CT ratio, biased relay; magnetising inrush → higher setting, time delay or harmonic restraint."
-  },
-  {
    "id": "2020-21-5(e)",
    "label": "20-21 5(e)",
    "session": "2020-21",
@@ -1574,23 +2429,6 @@
    "points": "Pilot capacitance charging current operates relays; accurately matched multi-gap CTs; expensive long pilots; open pilot disables protection; limited to about 33 kV; pilot impedance upsets balance."
   },
   {
-   "id": "2020-21-6(b)",
-   "label": "20-21 6(b)",
-   "session": "2020-21",
-   "term_test": false,
-   "topic": "overvoltage",
-   "subtopic": "Causes of overvoltages",
-   "type": "theory",
-   "marks": 4.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=60",
-   "text": "Discuss the causes of over voltages on a power system.",
-   "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
-   "outline": "",
-   "points": "Internal: switching surges (open line, loaded line 2Z_n i, current chopping, capacitive breaking), insulation failure, arcing ground (3-4 times), resonance. External: lightning, most severe."
-  },
-  {
    "id": "2020-21-6(c)",
    "label": "20-21 6(c)",
    "session": "2020-21",
@@ -1601,9 +2439,12 @@
    "marks": 5.0,
    "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=62",
    "text": "What is a surge absorber? Write a short note on the Ferranti surge absorber.",
-   "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "repeat_of": "2018-19 6(a)",
+   "times": 2,
+   "asked_in": [
+    "20-21 6(c)",
+    "18-19 6(a)"
+   ],
    "outline": "",
    "points": "Surge absorber reduces the steepness of the wave front by absorbing energy. Ferranti: air-cored inductor in series with the line inside an earthed metal dissipator; equivalent to a transformer with short-circuited secondary; surge energy dissipated as heat; protects transformers.",
    "draws": [
@@ -1747,6 +2588,78 @@
  ],
  "formulas": [
   {
+   "topic": "basics",
+   "subtopic": "Dependability and security numerical",
+   "title": "**Dependability**",
+   "eq": "$\\text{Dependability} = \\dfrac{\\text{correct trips}}{\\text{desired trips}}\\times100~\\%$",
+   "used": [
+    {
+     "label": "18-19 7(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=75"
+    }
+   ]
+  },
+  {
+   "topic": "basics",
+   "subtopic": "Dependability and security numerical",
+   "title": "**Security**",
+   "eq": "$\\text{Security} = \\dfrac{\\text{correct trips}}{\\text{total trips}}\\times100~\\%$",
+   "used": [
+    {
+     "label": "18-19 7(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=75"
+    }
+   ]
+  },
+  {
+   "topic": "faults",
+   "subtopic": "Short-circuit kVA",
+   "title": "**Percentage reactance of a line**",
+   "eq": "$\\%X = \\dfrac{(\\text{kVA})\\,X}{10\\,(\\text{kV})^2}$",
+   "used": [
+    {
+     "label": "18-19 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=45"
+    }
+   ]
+  },
+  {
+   "topic": "faults",
+   "subtopic": "Short-circuit kVA",
+   "title": "**Change of base**",
+   "eq": "$\\%X_{new} = \\dfrac{\\text{base kVA}}{\\text{rated kVA}}\\times\\%X_{rated}$",
+   "used": [
+    {
+     "label": "18-19 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=45"
+    }
+   ]
+  },
+  {
+   "topic": "faults",
+   "subtopic": "Short-circuit kVA",
+   "title": "Parallel reactances",
+   "eq": "$\\%X = \\dfrac{\\%X_1\\,\\%X_2}{\\%X_1 + \\%X_2}$",
+   "used": [
+    {
+     "label": "18-19 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=45"
+    }
+   ]
+  },
+  {
+   "topic": "faults",
+   "subtopic": "Short-circuit kVA",
+   "title": "**Short-circuit kVA**",
+   "eq": "$\\text{S.C. kVA} = \\text{base kVA}\\times\\dfrac{100}{\\%Z}$, $\\;\\%Z = \\sqrt{(\\%R)^2 + (\\%X)^2}$",
+   "used": [
+    {
+     "label": "18-19 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=45"
+    }
+   ]
+  },
+  {
    "topic": "faults",
    "subtopic": "Reactor to limit fault current",
    "title": "Full-load current",
@@ -1833,12 +2746,192 @@
   {
    "topic": "fuses",
    "subtopic": "Fuse law",
+   "title": "Heat balance at melting",
+   "eq": "$\\dfrac{4\\rho l\\,I^2}{\\pi d^2} = K\\,\\pi d\\,l$",
+   "used": [
+    {
+     "label": "18-19 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=65"
+    }
+   ]
+  },
+  {
+   "topic": "fuses",
+   "subtopic": "Fuse law",
+   "title": "**Fuse law**",
+   "eq": "$I^2 = \\dfrac{K\\pi^2}{4\\rho}\\,d^3 \\;\\Rightarrow\\; I^2 \\propto d^3$, $\\;I = k\\,d^{3/2}$",
+   "used": [
+    {
+     "label": "18-19 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=65"
+    }
+   ]
+  },
+  {
+   "topic": "fuses",
+   "subtopic": "Fuse terms",
+   "title": "**Fusing factor**",
+   "eq": "$\\text{fusing factor} = \\dfrac{\\text{minimum fusing current}}{\\text{current rating}}$",
+   "used": [
+    {
+     "label": "18-19 7(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=72"
+    }
+   ]
+  },
+  {
+   "topic": "fuses",
+   "subtopic": "Fuse law",
    "title": "**Fuse law**",
    "eq": "$I^2 \\propto r^3$, $\\;r_2 = r_1\\left(\\dfrac{I_2}{I_1}\\right)^{2/3}$",
    "used": [
     {
      "label": "19-20 4(e)",
      "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=46"
+    }
+   ]
+  },
+  {
+   "topic": "arc",
+   "subtopic": "Restriking voltage and RRRV",
+   "title": "Circuit equation after interruption",
+   "eq": "$LC\\,\\dfrac{d^2v_c}{dt^2} + v_c = E_m$, $\\;v_c(0) = 0,\\ \\dot v_c(0) = 0$",
+   "used": [
+    {
+     "label": "20-21 8(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=80"
+    },
+    {
+     "label": "19-20 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=25"
+    },
+    {
+     "label": "18-19 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=35"
+    }
+   ]
+  },
+  {
+   "topic": "arc",
+   "subtopic": "Restriking voltage and RRRV",
+   "title": "**Transient recovery (restriking) voltage**",
+   "eq": "$e_{TRV} = v_c = E_m\\left(1 - \\cos\\omega_nt\\right)$",
+   "used": [
+    {
+     "label": "18-19 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=35"
+    }
+   ]
+  },
+  {
+   "topic": "arc",
+   "subtopic": "Restriking voltage numerical",
+   "title": "**Natural frequency**",
+   "eq": "$\\omega_n = \\dfrac{1}{\\sqrt{LC}}$, $\\;f_n = \\dfrac{1}{2\\pi\\sqrt{LC}}$",
+   "used": [
+    {
+     "label": "20-21 8(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=80"
+    },
+    {
+     "label": "19-20 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=37"
+    },
+    {
+     "label": "18-19 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=18"
+    }
+   ]
+  },
+  {
+   "topic": "arc",
+   "subtopic": "Restriking voltage and RRRV",
+   "title": "**Peak TRV**",
+   "eq": "$e_{TRV(max)} = 2E_m$ at $t = \\pi\\sqrt{LC} = \\dfrac{1}{2f_n}$",
+   "used": [
+    {
+     "label": "18-19 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=35"
+    }
+   ]
+  },
+  {
+   "topic": "arc",
+   "subtopic": "Restriking voltage and RRRV",
+   "title": "**RRRV**",
+   "eq": "$\\dfrac{de_{TRV}}{dt} = E_m\\,\\omega_n\\sin\\omega_nt$",
+   "used": [
+    {
+     "label": "18-19 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=35"
+    }
+   ]
+  },
+  {
+   "topic": "arc",
+   "subtopic": "Restriking voltage and RRRV",
+   "title": "**Maximum RRRV**",
+   "eq": "$\\text{RRRV}_{max} = \\dfrac{E_m}{\\sqrt{LC}} = 2\\pi f_nE_m$ at $t = \\tfrac{\\pi}{2}\\sqrt{LC}$",
+   "used": [
+    {
+     "label": "18-19 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=35"
+    }
+   ]
+  },
+  {
+   "topic": "arc",
+   "subtopic": "Restriking voltage numerical",
+   "title": "**Average RRRV to the peak**",
+   "eq": "$\\text{RRRV}_{av} = \\dfrac{\\text{peak restriking voltage}}{\\text{time to the peak}} = \\dfrac{2E_m}{\\pi\\sqrt{LC}}$",
+   "used": [
+    {
+     "label": "18-19 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=18"
+    }
+   ]
+  },
+  {
+   "topic": "arc",
+   "subtopic": "Restriking voltage numerical",
+   "title": "Natural frequency from a test",
+   "eq": "$f_n = \\dfrac{1}{2\\,t_{peak}}$",
+   "used": [
+    {
+     "label": "18-19 8(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=84"
+    }
+   ]
+  },
+  {
+   "topic": "arc",
+   "subtopic": "Restriking voltage numerical",
+   "title": "Inductance from reactance",
+   "eq": "$L = \\dfrac{X_L}{2\\pi f}$",
+   "used": [
+    {
+     "label": "19-20 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=37"
+    },
+    {
+     "label": "18-19 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=18"
+    }
+   ]
+  },
+  {
+   "topic": "arc",
+   "subtopic": "Restriking voltage numerical",
+   "title": "Peak phase voltage",
+   "eq": "$E_m = \\sqrt2\\,\\dfrac{V}{\\sqrt3}$",
+   "used": [
+    {
+     "label": "19-20 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=37"
+    },
+    {
+     "label": "18-19 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=18"
     }
    ]
   },
@@ -1857,22 +2950,6 @@
   {
    "topic": "arc",
    "subtopic": "Restriking voltage and RRRV",
-   "title": "Circuit equation after interruption",
-   "eq": "$LC\\,\\dfrac{d^2v_c}{dt^2} + v_c = E_m$, $\\;v_c(0) = 0,\\ \\dot v_c(0) = 0$",
-   "used": [
-    {
-     "label": "20-21 8(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=80"
-    },
-    {
-     "label": "19-20 2(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=25"
-    }
-   ]
-  },
-  {
-   "topic": "arc",
-   "subtopic": "Restriking voltage and RRRV",
    "title": "**Restriking voltage**",
    "eq": "$v_c = E_m\\left(1 - \\cos\\omega_nt\\right)$",
    "used": [
@@ -1883,22 +2960,6 @@
     {
      "label": "19-20 2(c)",
      "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=25"
-    }
-   ]
-  },
-  {
-   "topic": "arc",
-   "subtopic": "Restriking voltage numerical",
-   "title": "**Natural frequency**",
-   "eq": "$\\omega_n = \\dfrac{1}{\\sqrt{LC}}$, $\\;f_n = \\dfrac{1}{2\\pi\\sqrt{LC}}$",
-   "used": [
-    {
-     "label": "20-21 8(b)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=80"
-    },
-    {
-     "label": "19-20 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=37"
     }
    ]
   },
@@ -1947,30 +3008,6 @@
    "subtopic": "Restriking voltage numerical",
    "title": "Average RRRV to the peak",
    "eq": "$\\text{RRRV}_{av} = \\dfrac{2E_m}{\\pi\\sqrt{LC}}$",
-   "used": [
-    {
-     "label": "19-20 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=37"
-    }
-   ]
-  },
-  {
-   "topic": "arc",
-   "subtopic": "Restriking voltage numerical",
-   "title": "Inductance from reactance",
-   "eq": "$L = \\dfrac{X_L}{2\\pi f}$",
-   "used": [
-    {
-     "label": "19-20 3(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=37"
-    }
-   ]
-  },
-  {
-   "topic": "arc",
-   "subtopic": "Restriking voltage numerical",
-   "title": "Peak phase voltage",
-   "eq": "$E_m = \\sqrt2\\,\\dfrac{V}{\\sqrt3}$",
    "used": [
     {
      "label": "19-20 3(d)",
@@ -2043,6 +3080,18 @@
    ]
   },
   {
+   "topic": "breakers",
+   "subtopic": "Vacuum breaker phenomena",
+   "title": "Current chopping voltage",
+   "eq": "$e = i_0\\sqrt{\\dfrac{L}{C}}$",
+   "used": [
+    {
+     "label": "18-19 3(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=32"
+    }
+   ]
+  },
+  {
    "topic": "ratings",
    "subtopic": "Breaking, making, short-time",
    "title": "**Symmetrical breaking current**",
@@ -2051,6 +3100,10 @@
     {
      "label": "19-20 1(d)",
      "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=17"
+    },
+    {
+     "label": "18-19 2(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=28"
     }
    ]
   },
@@ -2067,6 +3120,10 @@
     {
      "label": "19-20 1(d)",
      "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=17"
+    },
+    {
+     "label": "18-19 2(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=28"
     }
    ]
   },
@@ -2083,6 +3140,10 @@
     {
      "label": "19-20 1(d)",
      "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=17"
+    },
+    {
+     "label": "18-19 2(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=28"
     }
    ]
   },
@@ -2100,6 +3161,18 @@
   },
   {
    "topic": "relays",
+   "subtopic": "PSM and fuse terms",
+   "title": "Operating time of a fuse",
+   "eq": "$t_{total} = t_{pre\\text{-}arcing} + t_{arcing}$",
+   "used": [
+    {
+     "label": "18-19 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=22"
+    }
+   ]
+  },
+  {
+   "topic": "relays",
    "subtopic": "Relay operating time",
    "title": "**Relay (coil) current**",
    "eq": "$I_r = I_p\\times\\dfrac{5}{\\text{CT primary}}$",
@@ -2111,6 +3184,10 @@
     {
      "label": "19-20 6(d)",
      "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=67"
+    },
+    {
+     "label": "18-19 6(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=67"
     }
    ]
   },
@@ -2127,12 +3204,16 @@
     {
      "label": "19-20 6(d)",
      "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=67"
+    },
+    {
+     "label": "18-19 6(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=67"
     }
    ]
   },
   {
    "topic": "relays",
-   "subtopic": "Relay operating time",
+   "subtopic": "PSM and fuse terms",
    "title": "**Plug-setting multiplier**",
    "eq": "$\\text{PSM} = \\dfrac{I_r}{I_{pu}}$",
    "used": [
@@ -2143,6 +3224,10 @@
     {
      "label": "19-20 6(d)",
      "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=67"
+    },
+    {
+     "label": "18-19 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=22"
     }
    ]
   },
@@ -2159,13 +3244,17 @@
     {
      "label": "19-20 6(d)",
      "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=67"
+    },
+    {
+     "label": "18-19 6(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=67"
     }
    ]
   },
   {
    "topic": "relays",
-   "subtopic": "Overcurrent relay types",
-   "title": "**Standard inverse (IDMT)**",
+   "subtopic": "Relay operating time",
+   "title": "Standard inverse (IDMT)",
    "eq": "$t = \\dfrac{0.14\\,\\text{TSM}}{\\text{PSM}^{0.02} - 1}$",
    "used": [
     {
@@ -2175,6 +3264,26 @@
     {
      "label": "19-20 6(b)",
      "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=63"
+    },
+    {
+     "label": "18-19 6(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=67"
+    }
+   ]
+  },
+  {
+   "topic": "relays",
+   "subtopic": "Directional overcurrent relay",
+   "title": "Directional element torque",
+   "eq": "$T \\propto VI\\cos(\\theta - \\tau)$",
+   "used": [
+    {
+     "label": "19-20 8(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=79"
+    },
+    {
+     "label": "18-19 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=26"
     }
    ]
   },
@@ -2187,18 +3296,6 @@
     {
      "label": "19-20 4(b)",
      "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=42"
-    }
-   ]
-  },
-  {
-   "topic": "relays",
-   "subtopic": "Directional power relay",
-   "title": "Directional (power) torque",
-   "eq": "$T \\propto VI\\cos(\\theta - \\tau)$",
-   "used": [
-    {
-     "label": "19-20 8(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=79"
     }
    ]
   },
@@ -2223,6 +3320,18 @@
     {
      "label": "20-21 7(c)",
      "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2020-21-pack.pdf#page=74"
+    }
+   ]
+  },
+  {
+   "topic": "distance",
+   "subtopic": "Time-distance impedance relay",
+   "title": "Time-distance relay",
+   "eq": "$t \\propto \\dfrac{V}{I} = Z \\propto \\text{distance}$",
+   "used": [
+    {
+     "label": "18-19 8(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=78"
     }
    ]
   },
@@ -2287,6 +3396,22 @@
     {
      "label": "19-20 8(d)",
      "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2019-20-pack.pdf#page=81"
+    },
+    {
+     "label": "18-19 5(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=57"
+    }
+   ]
+  },
+  {
+   "topic": "alternator",
+   "subtopic": "Unprotected winding",
+   "title": "**Unprotected part of the winding**",
+   "eq": "$x = \\dfrac{I_{min}\\,r}{V_{ph}}$ (reactance neglected)",
+   "used": [
+    {
+     "label": "18-19 5(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=57"
     }
    ]
   },

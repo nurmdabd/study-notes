@@ -876,6 +876,45 @@
       "sha": "fe00606957d7792f3d4934279bc1fcdcaee37791388b0edebb0bb21f46ded36b"
     },
     {
+      "id": "EEE445-2018-19-pack",
+      "subject": "EEE445",
+      "session": "2018-19",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 98,
+      "file": "EEE445-PSP/PSP-2018-19-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-18T13:48+06:00",
+      "source": "174a44a762b89877",
+      "sha": "863019940b1cb4184d24bdcd2ea1b4e75d4ce450593ee09c19c462783680c549"
+    },
+    {
+      "id": "EEE445-2018-19-answers-pack",
+      "subject": "EEE445",
+      "session": "2018-19",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 64,
+      "file": "EEE445-PSP/PSP-2018-19-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-18T13:48+06:00",
+      "source": "c0fee77f6b29321f",
+      "sha": "6f67bdea0987c8c3651bff9d59689596b206ac891992c2fb7e96dc76054c8b0e"
+    },
+    {
+      "id": "EEE445-2018-19-question-paper",
+      "subject": "EEE445",
+      "session": "2018-19",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 3,
+      "file": "EEE445-PSP/PSP-2018-19-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-18T13:48+06:00",
+      "source": "2d830dddd1fa63e4",
+      "sha": "1923f16168e52da22de83aed9ae991c03bf55127f745e3a7e1b484d9117e9fe0"
+    },
+    {
       "id": "EEE445-2019-20-pack",
       "subject": "EEE445",
       "session": "2019-20",
@@ -1780,15 +1819,15 @@
       "session": "All papers",
       "document": "Question analysis",
       "detail": "Topics, marks and formulas across the papers",
-      "pages": 30,
+      "pages": 36,
       "file": "EEE445-PSP/PSP-question-analysis.pdf",
       "page": "analysis.html?subject=EEE445",
       "data": "EEE445-PSP/PSP-question-analysis.json",
-      "data_sha": "d59f6e39aa3daa02a582cc37e851cd6732824395ee73aa6c0a6bf6ee0d40735e",
+      "data_sha": "0ec8665a4a645ee8e14d683b9dd9de1d49b720e97bf5d8ae7367070183e3607c",
       "printable": true,
-      "updated": "2026-12-05T17:37+06:00",
-      "source": "a563fdd196731fc0",
-      "sha": "768f09c9ad9b4e82c4ba373cdbb2f610de8ad61399a54f487eefe89ea2f1f525"
+      "updated": "2026-12-18T13:48+06:00",
+      "source": "9bb32f185fe26351",
+      "sha": "3bf8717b0fb942dc09bb17fd7fdd03c10b1c622383661c8fb53034078699aa7b"
     },
     {
       "id": "EEE445-formulas",
@@ -1799,9 +1838,9 @@
       "pages": 12,
       "file": "EEE445-PSP/PSP-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-05T17:37+06:00",
-      "source": "cdf1b6457d2660e9",
-      "sha": "b17c999002b47699169dfc2b4f957e26d194b218a7b0ec068c0940e664cf4e96"
+      "updated": "2026-12-18T13:48+06:00",
+      "source": "de7fdfef75e21222",
+      "sha": "b72434ea4caa997d3b798177498f039119e100d7cf02db66ebeb57ff0e815638"
     },
     {
       "id": "EEE455-question-analysis",
