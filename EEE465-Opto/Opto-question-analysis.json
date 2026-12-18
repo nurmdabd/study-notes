@@ -1466,7 +1466,7 @@
    "times": 1,
    "asked_in": [],
    "outline": "",
-   "method": "Δt = 1/Δν; l_c = cΔt.",
+   "method": "Δt = 1/Δ$\\nu$; l_c = cΔt.",
    "answer": "Δt = 1 µs; l_c = 300 m"
   },
   {
@@ -1566,9 +1566,9 @@
     "20-21 6(a)",
     "18-19 3(b)"
    ],
-   "outline": "φ = π/2: E_x = A cos θ, E_y = −B sin θ; square and add: E_x²/A² + E_y²/B² = 1, an ellipse with axes along x and y, not a circle since A ≠ B; clockwise facing the wave.",
+   "outline": "φ = π/2: E_x = A cos θ, E_y = −B sin θ; square and add: E_x²/A² + E_y²/B² = 1, an ellipse with axes along x and y, not a circle since A $\\neq$ B; clockwise facing the wave.",
    "draws": [
-    "Diagram: ellipse traced by the field for A ≠ B, φ = π/2"
+    "Diagram: ellipse traced by the field for A $\\neq$ B, φ = π/2"
    ]
   },
   {
@@ -1610,8 +1610,8 @@
     "18-19 3(c)"
    ],
    "outline": "",
-   "method": "ε_n = h²n²/(8m*d²): h²/8m_ed² = 2.612 meV, divide by 0.45 and 0.3; h$\\nu$ = E_g + ε_1 + ε_1′; λ = hc/h$\\nu$.",
-   "answer": "ε_1 = 5.80 meV, ε_1′ = 8.71 meV; h$\\nu$ = 1.4145 eV; λ ≈ 877 nm"
+   "method": "ε_n = h²n²/(8m*d²): h²/8m_ed² = 2.612 meV, divide by 0.45 and 0.3; h$\\nu$ = E_g + ε_1 + ε_1$^\\prime$; λ = hc/h$\\nu$.",
+   "answer": "ε_1 = 5.80 meV, ε_1$^\\prime$ = 8.71 meV; h$\\nu$ = 1.4145 eV; λ ≈ 877 nm"
   },
   {
    "id": "2019-20-3(d)",
@@ -2023,7 +2023,7 @@
     "18-19 5(d)"
    ],
    "outline": "",
-   "method": "I_sc ∝ intensity; V_oc2 = V_oc1 + (ηkT/e) ln(I_sc2/I_sc1), η = 1, 300 K.",
+   "method": "I_sc $\\propto$ intensity; V_oc2 = V_oc1 + (ηkT/e) ln(I_sc2/I_sc1), η = 1, 300 K.",
    "answer": "I_sc = 25 mA; V_oc ≈ 0.532 V"
   },
   {
