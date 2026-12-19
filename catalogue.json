@@ -1669,6 +1669,45 @@
       "sha": "da0a64761cfceae10536aea0388f585d8bcf005ad8808942c8265fb8721ef187"
     },
     {
+      "id": "EEE485-2018-19-pack",
+      "subject": "EEE485",
+      "session": "2018-19",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 98,
+      "file": "EEE485-CMSC/CMSC-2018-19-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-19T17:08+06:00",
+      "source": "5da986da1903cc8d",
+      "sha": "566044eee16a32cd37746acee17fd28b37b67c0ea86ed57a095613f67c1765f5"
+    },
+    {
+      "id": "EEE485-2018-19-answers-pack",
+      "subject": "EEE485",
+      "session": "2018-19",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 68,
+      "file": "EEE485-CMSC/CMSC-2018-19-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-19T17:08+06:00",
+      "source": "64cbe25691626102",
+      "sha": "5c09af0227b7be5f4fba8e77a9f6436000a67a6929aa0e263648f89d1f964c37"
+    },
+    {
+      "id": "EEE485-2018-19-question-paper",
+      "subject": "EEE485",
+      "session": "2018-19",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 3,
+      "file": "EEE485-CMSC/CMSC-2018-19-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-19T17:08+06:00",
+      "source": "8215434eac17fe86",
+      "sha": "7e61d18232e8c6d912b51bb13a727e4e8860b69af2d7a35b2098cc389193e717"
+    },
+    {
       "id": "EEE485-2019-20-pack",
       "subject": "EEE485",
       "session": "2019-20",
@@ -2071,15 +2110,15 @@
       "session": "All papers",
       "document": "Question analysis",
       "detail": "Topics, marks and formulas across the papers",
-      "pages": 28,
+      "pages": 38,
       "file": "EEE485-CMSC/CMSC-question-analysis.pdf",
       "page": "analysis.html?subject=EEE485",
       "data": "EEE485-CMSC/CMSC-question-analysis.json",
-      "data_sha": "c9ddb1301e87b7779e1677ba2e3eaf24cfd257fe85f418c20be63603b04156af",
+      "data_sha": "76574095ae144779aeb09778f618031cad769e9770131539ae2bdc76be5ab667",
       "printable": true,
-      "updated": "2026-12-12T03:53+06:00",
-      "source": "49c3d301e8e73a50",
-      "sha": "1e82015d090ece49ac7398b2978c5a0fe3225a8735b93171074d94ab84a186e9"
+      "updated": "2026-12-19T17:08+06:00",
+      "source": "793f624dc6b8247b",
+      "sha": "3221625dd38e41ca9f7ce9d0892c248aff48797be7f6b8978f93d714620ef4c3"
     },
     {
       "id": "EEE485-formulas",
@@ -2087,12 +2126,12 @@
       "session": "All papers",
       "document": "Formula summary",
       "detail": "Every formula across the papers, by topic, with its symbols",
-      "pages": 10,
+      "pages": 12,
       "file": "EEE485-CMSC/CMSC-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-12T03:53+06:00",
-      "source": "2334d7ba7b99564c",
-      "sha": "09a25f14ec2aff917b6a2d3f4791db9dcd66fcd41cc8a847bd7158ec57203a85"
+      "updated": "2026-12-19T17:08+06:00",
+      "source": "f496123f46142823",
+      "sha": "dec140acaa121ae99cbe91b751b42d85a2e47a699a2137c03be69170adf84458"
     }
   ]
 }
