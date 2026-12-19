@@ -1552,6 +1552,45 @@
       "sha": "b6d92b16b7d9e21a5d4854e4804c687a246a2ffad0acb72ab528527d08c4c6be"
     },
     {
+      "id": "EEE481-2018-19-pack",
+      "subject": "EEE481",
+      "session": "2018-19",
+      "document": "Exam pack",
+      "detail": "Past-paper solution + formula sheet",
+      "pages": 98,
+      "file": "EEE481-OFC/OFC-2018-19-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-19T08:29+06:00",
+      "source": "16c12d40ece2d1cc",
+      "sha": "13726c3ed63961a85fc724023e6b6fb5f44fb5931160abfb266fe29ca83a4f4e"
+    },
+    {
+      "id": "EEE481-2018-19-answers-pack",
+      "subject": "EEE481",
+      "session": "2018-19",
+      "document": "Answers pack",
+      "detail": "Question paper + the answers alone (no Theory) + formula sheet",
+      "pages": 68,
+      "file": "EEE481-OFC/OFC-2018-19-answers-pack.pdf",
+      "printable": true,
+      "updated": "2026-12-19T08:29+06:00",
+      "source": "ab46437b12a21962",
+      "sha": "537d2da4203407c6ba9e46f7bf244ae2e1896d05b355c72f4650c00e2ade8ac6"
+    },
+    {
+      "id": "EEE481-2018-19-question-paper",
+      "subject": "EEE481",
+      "session": "2018-19",
+      "document": "Question paper",
+      "detail": "The paper alone, without solutions",
+      "pages": 4,
+      "file": "EEE481-OFC/OFC-2018-19-question-paper.pdf",
+      "printable": true,
+      "updated": "2026-12-19T08:29+06:00",
+      "source": "20744024ea1157d6",
+      "sha": "58dcdc7ab58fec3a7b463a529862b0e847d9449470a47c901ac49a78a950ec21"
+    },
+    {
       "id": "EEE481-2019-20-pack",
       "subject": "EEE481",
       "session": "2019-20",
@@ -2003,15 +2042,15 @@
       "session": "All papers",
       "document": "Question analysis",
       "detail": "Topics, marks and formulas across the papers",
-      "pages": 28,
+      "pages": 36,
       "file": "EEE481-OFC/OFC-question-analysis.pdf",
       "page": "analysis.html?subject=EEE481",
       "data": "EEE481-OFC/OFC-question-analysis.json",
-      "data_sha": "06b3450b492a8dcee9d77602f4cd315aaed2d635e6702b5b2b81e9113b1b24af",
+      "data_sha": "ee4fd22d5650a99a9c3cdf6d14800b6107feb1b693e8402b46b3e2a23d37b62c",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "e51663ba20942388",
-      "sha": "5acacf322e3ed62286be5bc4930859f7ea5086e03cef776acd4c0255fe90eb42"
+      "updated": "2026-12-19T08:29+06:00",
+      "source": "b62c5965fc3b6ed7",
+      "sha": "06791118257b2efa88b01955f49c1bb53280cf69676757a27385d029f5e5ce4e"
     },
     {
       "id": "EEE481-formulas",
@@ -2019,12 +2058,12 @@
       "session": "All papers",
       "document": "Formula summary",
       "detail": "Every formula across the papers, by topic, with its symbols",
-      "pages": 12,
+      "pages": 14,
       "file": "EEE481-OFC/OFC-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "6001074dfb6eb1cd",
-      "sha": "da3ab0c5a559f0d90a84b876c27cb74f1008d20f00cd0f96f33d1daaf00a45ee"
+      "updated": "2026-12-19T08:29+06:00",
+      "source": "0ca3c80aa45d03b2",
+      "sha": "68eff44325119695cd51127fe300d3bc0c930ea5ff8a4f7a6114bbaa78b7f8b9"
     },
     {
       "id": "EEE485-question-analysis",
