@@ -299,9 +299,9 @@
       "pages": 68,
       "file": "EEE329-COM/COM-2019-20-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "a07c735f65aea3a1",
-      "sha": "17c9e6566e483e0ae712483de4550d24d6a43846c6b78d5185b1f1b909b0247e"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "92c07103e56c4bfb",
+      "sha": "9c44a6dbf39779f16380756a02bb7b5ecea877d660cd7962c9f8e74d864ec4a8"
     },
     {
       "id": "EEE329-2019-20-answers-pack",
@@ -312,9 +312,9 @@
       "pages": 56,
       "file": "EEE329-COM/COM-2019-20-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "928db3605a82c6f5",
-      "sha": "09305a0240f8b0b236907d5af9bb3fd6e94e0a79d7593d52742879800ee6ce2a"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "fcd72ee6254e45cb",
+      "sha": "fde22e5aefb23b281e6e30aa1116a8a5081bb78220829f3d2f10e8f0221ecace"
     },
     {
       "id": "EEE329-2019-20-question-paper",
@@ -325,9 +325,9 @@
       "pages": 2,
       "file": "EEE329-COM/COM-2019-20-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "028c6728355ac92c",
-      "sha": "da8213cd9627ca93eafa5a63d0300e8ebb70a90f96f93f60ada06ae2269511a3"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "cd51fb6a4960f131",
+      "sha": "24ca5006ab733648f662b2a7bbd8a53e7a77b76a58b87dbdeaf937bcb751eb2d"
     },
     {
       "id": "EEE329-2020-21-pack",
@@ -335,12 +335,12 @@
       "session": "2020-21",
       "document": "Exam pack",
       "detail": "Past-paper solution + formula sheet",
-      "pages": 92,
+      "pages": 90,
       "file": "EEE329-COM/COM-2020-21-pack.pdf",
       "printable": true,
-      "updated": "2026-12-13T08:12+06:00",
-      "source": "41638760ead4194c",
-      "sha": "9caf69f3e778b557ab03156c326b537042458e1605b9dee98feb90ec60ecc01f"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "382d5b2ca1c6c6b6",
+      "sha": "7fdbdcc1f552727b9ef03876116320007f9a147ef03217a753c0f415e2372b13"
     },
     {
       "id": "EEE329-2020-21-answers-pack",
@@ -351,9 +351,9 @@
       "pages": 74,
       "file": "EEE329-COM/COM-2020-21-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-13T08:12+06:00",
-      "source": "cf891e1262a54aba",
-      "sha": "ef3ef1451577ecc56a5646845cf7990206557110b88446663df776df154e25dc"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "e538269303e757da",
+      "sha": "1ba818c2642265443dc3c26d325c8ff9a12c07a259dc8cea39b034ec93298d95"
     },
     {
       "id": "EEE329-2020-21-question-paper",
@@ -364,9 +364,9 @@
       "pages": 3,
       "file": "EEE329-COM/COM-2020-21-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-13T08:12+06:00",
-      "source": "be4dd4ce3554bfe1",
-      "sha": "0230e57b7e1a00fb841f7f0057960302205c3e72294494f9ac4ccbea5368e03a"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "46ad197724d910ed",
+      "sha": "d29e02755472667f4df27c681fb439ec88f6df79b4bfba4e205fbaef7089603e"
     },
     {
       "id": "EEE329-2021-22-pack",
@@ -377,9 +377,9 @@
       "pages": 92,
       "file": "EEE329-COM/COM-2021-22-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "fbc6a92baf845d0d",
-      "sha": "c56b27b639c9f90a71d48358b707b7f32fce9baca45ce65465182b452ba92fb8"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "3aff1520a35dbeba",
+      "sha": "a933c0d008db9eb1288a4f306cca462b96fbbedf55b8e6ba19811b4cc9858915"
     },
     {
       "id": "EEE329-2021-22-answers-pack",
@@ -390,9 +390,9 @@
       "pages": 78,
       "file": "EEE329-COM/COM-2021-22-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "2c003de3a7a4c5c0",
-      "sha": "d08552d11206c13157e78c1a459e7b47cf3a94988026abb9662ce001495730c5"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "86679c88e18c3e9d",
+      "sha": "abb50c43c398ae72d507c19563a5f23732ed7929792665bcb2408284cfcada76"
     },
     {
       "id": "EEE329-2021-22-question-paper",
@@ -403,9 +403,9 @@
       "pages": 3,
       "file": "EEE329-COM/COM-2021-22-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "6bcf110d5e9bacf5",
-      "sha": "8fca07a19b8c200721c937ce532aa648af15b8b9df5507b4a5ffd1f0fc090796"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "5b05f5295271f926",
+      "sha": "62f808f7c5b836527fbe4fcf4f922bc47d2f10d04eb3826371136fcee911c18a"
     },
     {
       "id": "EEE329-2022-23-pack",
@@ -416,9 +416,9 @@
       "pages": 38,
       "file": "EEE329-COM/COM-2022-23-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "e8f936307ee2f844",
-      "sha": "76560573880ce9d76563682dc9972778cb4b1c9c99aea42eaa794a54fd12889d"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "38c91e7a49ba78d3",
+      "sha": "19c24531780e314a8a93616745c4558b20062832ff0957c30665fe1fcb77923e"
     },
     {
       "id": "EEE329-2022-23-answers-pack",
@@ -429,9 +429,9 @@
       "pages": 34,
       "file": "EEE329-COM/COM-2022-23-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "cd19917cb9f9a08d",
-      "sha": "e168f60d38cb42b9df3d6bb661c47a19bc516a3cdd40a1cc07d26b7fbe00d015"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "25c24578fc6128d2",
+      "sha": "2c62d23b9b00c3465133908beb647a571191231ce6293898f83619ad2fd30ad3"
     },
     {
       "id": "EEE329-2022-23-question-paper",
@@ -442,9 +442,9 @@
       "pages": 2,
       "file": "EEE329-COM/COM-2022-23-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "f65ac6eff48a0c9c",
-      "sha": "e0f85574d83f3216ce17b9c4bbd00779b9a8576f780d2c9856368be1f74e749f"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "c9e5560a029f008a",
+      "sha": "4b7d13562edec4f2ec9531c01c48850678f9e541a2acb76a382493f561996d18"
     },
     {
       "id": "EEE337-2020-21-pack",
@@ -455,9 +455,9 @@
       "pages": 84,
       "file": "EEE337-PSII/PSII-2020-21-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "4cb298f32d5b71cb",
-      "sha": "410b27a41c1d9db4138328e46f8aaaa05385395a799330b952c536d7c0b6e3bd"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "1455e28339180821",
+      "sha": "e93e812b55d6ff6c7d4ff42ea68821f1a02c9fdb8b629f34232485c810962cb4"
     },
     {
       "id": "EEE337-2020-21-answers-pack",
@@ -468,9 +468,9 @@
       "pages": 54,
       "file": "EEE337-PSII/PSII-2020-21-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "cea9b57429ad7aee",
-      "sha": "ce473c319d6784becfc180ff96d3f0764df4c624e69d14298b082d1f5d3ec481"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "6183088bfd1c6cd8",
+      "sha": "ee2b78309743b2a00d5e1342623463cd3f15521b0efb146d62f60bea8aad291e"
     },
     {
       "id": "EEE337-2020-21-question-paper",
@@ -481,9 +481,9 @@
       "pages": 2,
       "file": "EEE337-PSII/PSII-2020-21-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "ea4eac67a79c2aea",
-      "sha": "61ec1e33284cd1832f18d3d9652234a8689f31b6536c9668f9d8fd489b3c9068"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "0860d9d58f66177c",
+      "sha": "f555b5978a6cd4d1dca4a4279b6cd6d425db13c1504a8abd551239d4ce421bfb"
     },
     {
       "id": "EEE337-2021-22-pack",
@@ -494,9 +494,9 @@
       "pages": 106,
       "file": "EEE337-PSII/PSII-2021-22-pack.pdf",
       "printable": true,
-      "updated": "2026-12-13T08:40+06:00",
-      "source": "815b1591d142a36b",
-      "sha": "f1fe75914bea5503415f1644cf30edd0a8497bdac13d74c875b27d4ad27ebc46"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "faf03b4af1aa2e54",
+      "sha": "058fcebd71f1c1c44db24839d09706e6439a192963a6b95808015408ee11455b"
     },
     {
       "id": "EEE337-2021-22-answers-pack",
@@ -507,9 +507,9 @@
       "pages": 64,
       "file": "EEE337-PSII/PSII-2021-22-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-13T08:40+06:00",
-      "source": "c3d54bbd1445e061",
-      "sha": "30932f204093cd511b489d84880469e2e5f4eb93b1f5d2814155bab429457c3d"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "9dcedd0401b095c6",
+      "sha": "b0dd37577e183306aaba1b0e9329465e89a20560eea4837ae4680d11a36bf55b"
     },
     {
       "id": "EEE337-2021-22-question-paper",
@@ -520,9 +520,9 @@
       "pages": 4,
       "file": "EEE337-PSII/PSII-2021-22-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-13T08:40+06:00",
-      "source": "920c7299fa00003e",
-      "sha": "59a9ac5fb437707af31a7a2f95023bdf28235a46e8b4c36246f3cf21c65e81db"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "da98e1c0c593395b",
+      "sha": "2447c0239205ffac31911d77627f7517f0bec8bddd9c84f195c09f3126a3796e"
     },
     {
       "id": "EEE339-2020-21-pack",
@@ -533,9 +533,9 @@
       "pages": 96,
       "file": "EEE339-PE/PE-2020-21-pack.pdf",
       "printable": true,
-      "updated": "2026-12-13T08:51+06:00",
-      "source": "8d65d1dcb5edea75",
-      "sha": "4f9704fec15f267ab4a22bc3394de2b62143f94e6bd4c8d733103c62956de8ec"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "8810afe6edfec9ff",
+      "sha": "a06678456a63be8c39860be019f8a9b8c8f6f25a993d153267ea059cad981b7f"
     },
     {
       "id": "EEE339-2020-21-answers-pack",
@@ -546,9 +546,9 @@
       "pages": 64,
       "file": "EEE339-PE/PE-2020-21-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-13T08:51+06:00",
-      "source": "e8acc2aed42f2c4d",
-      "sha": "b34936147928dbf31e91d54d726bfb1183f06e65c807cf349f0c182878272193"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "eb2d1c41f76abc53",
+      "sha": "eb891af03610f5ae795a1f214d01c1dbe0be6e37b445eb6745896dfdd090426e"
     },
     {
       "id": "EEE339-2020-21-question-paper",
@@ -559,9 +559,9 @@
       "pages": 3,
       "file": "EEE339-PE/PE-2020-21-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-13T08:51+06:00",
-      "source": "1e2e172b35b77891",
-      "sha": "79544fd8017978d86a20e508985903c082f425417898949fe45cd4e9bcc487ed"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "4bd9893a66d1c921",
+      "sha": "3f9bb69be83d2118ea699723a8d7cc02c0d05999883514737ce2261f95778e3a"
     },
     {
       "id": "EEE339-2021-22-pack",
@@ -572,9 +572,9 @@
       "pages": 66,
       "file": "EEE339-PE/PE-2021-22-pack.pdf",
       "printable": true,
-      "updated": "2026-12-13T08:51+06:00",
-      "source": "807571c784749d65",
-      "sha": "036fc0e8fa74c3926d70f404a3dda06afaf70da90ae4d69e7e9dc03f8db90f97"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "88ab18f65f652e68",
+      "sha": "620503634fadbef56fa6ae9135b926cbbf57269897010fdc37bdf2039557addb"
     },
     {
       "id": "EEE339-2021-22-answers-pack",
@@ -585,9 +585,9 @@
       "pages": 48,
       "file": "EEE339-PE/PE-2021-22-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-13T08:51+06:00",
-      "source": "1cee2ac87d4c1c20",
-      "sha": "dd37084d15c4ec51e6651d7247ba20b8e7df561e13a9618cbb9ad664dc56438c"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "96a9b8b5aa0cb015",
+      "sha": "754ca1e24832b474e4c1abfedd447a1d7a291a39ac0910f7fd763a02a95bdf7f"
     },
     {
       "id": "EEE339-2021-22-question-paper",
@@ -598,9 +598,9 @@
       "pages": 3,
       "file": "EEE339-PE/PE-2021-22-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-13T08:51+06:00",
-      "source": "9022b1d2f8fe011e",
-      "sha": "87d5e421cb2fbd2d505329c6c6fc1ed4f64d5b7e96d6c3beb268bd56acf72bc5"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "28a1128e9b08580b",
+      "sha": "0d333a9046b51feea3a08d5c4d47a0e85d14d87d61b854d204ea9053526f4977"
     },
     {
       "id": "EEE421-2018-19-pack",
@@ -611,9 +611,9 @@
       "pages": 114,
       "file": "EEE421-SSD/SSD-2018-19-pack.pdf",
       "printable": true,
-      "updated": "2026-12-12T08:38+06:00",
-      "source": "5c9c3d88f1066345",
-      "sha": "e45fbcf4daab98733924f69c6bd384b0264313c39d2f91f4e86a0df70279480a"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "be7ed07998f1deb6",
+      "sha": "8aa401c3342e377a7ea50385ceffdce25219d4755503d2c667b25600bc5433c3"
     },
     {
       "id": "EEE421-2018-19-answers-pack",
@@ -624,9 +624,9 @@
       "pages": 76,
       "file": "EEE421-SSD/SSD-2018-19-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-12T08:38+06:00",
-      "source": "ca2cef4db3d1b53e",
-      "sha": "dbb4a636121766d25d65315b31e475e99f51324f2e42f55a38a7c69e0c1e82af"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "5a1ae912f6a051b4",
+      "sha": "3c85289a11ffb7e275bf7fd47abaed9c6ecc6aeb69360138e0436c1cb585d23b"
     },
     {
       "id": "EEE421-2018-19-question-paper",
@@ -637,9 +637,9 @@
       "pages": 3,
       "file": "EEE421-SSD/SSD-2018-19-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-12T08:38+06:00",
-      "source": "8f4272d838ab3b9a",
-      "sha": "eb9243f90345305210ffd0611260690fe8715aecae475116c748c4f95cfc55de"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "d934356ca1203ca5",
+      "sha": "35e63afb5aacd14849a972a375c224290b0e692b22d7e042a21d2854cb9d3d03"
     },
     {
       "id": "EEE421-2019-20-pack",
@@ -650,9 +650,9 @@
       "pages": 132,
       "file": "EEE421-SSD/SSD-2019-20-pack.pdf",
       "printable": true,
-      "updated": "2026-12-12T08:38+06:00",
-      "source": "1ede0a6b158ba8d5",
-      "sha": "3688211cb04d2db139af58753081b1d566d7d8c4d3a116f753b43d7eacbfb2e1"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "69d006a9addee654",
+      "sha": "cf5ddec478a437b17b6a6c2362f789679e2670a70937a0004b9ae2cc8b9970ce"
     },
     {
       "id": "EEE421-2019-20-answers-pack",
@@ -663,9 +663,9 @@
       "pages": 84,
       "file": "EEE421-SSD/SSD-2019-20-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-12T08:38+06:00",
-      "source": "cd4f558bd1299be7",
-      "sha": "0addda9d7f306acca75082089a4e961e0ea77be067a5dc37d890adea4a3eb02f"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "d9b6f5edfc00c550",
+      "sha": "a6794200ecdca6863574b17500ba5c063baa913e1eb071a85a4262ff106ce7f6"
     },
     {
       "id": "EEE421-2019-20-question-paper",
@@ -676,9 +676,9 @@
       "pages": 4,
       "file": "EEE421-SSD/SSD-2019-20-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-12T08:38+06:00",
-      "source": "c086a70fdf317bfd",
-      "sha": "d19aaaa87f2745fcdd13a09ae8ac9e34d3be7228f62bb709435b7779e797d48b"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "aa4d771b9c75e3d3",
+      "sha": "9984fa56adb48002b47edd7bd3b1fa94d386a61d9990f2e4278e901ca649ec09"
     },
     {
       "id": "EEE421-2020-21-pack",
@@ -689,9 +689,9 @@
       "pages": 162,
       "file": "EEE421-SSD/SSD-2020-21-pack.pdf",
       "printable": true,
-      "updated": "2026-12-12T08:38+06:00",
-      "source": "859370406d2c4c6b",
-      "sha": "c5ff5912c69643c1a1c3b57b9177eb9ee11ec3fdfb0fe44fad35e875cbc8d731"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "aacb966c1f102cb5",
+      "sha": "04cce59300d70f7c60ca14362e56d412758382180c101bb2f3461ff4fcca00d5"
     },
     {
       "id": "EEE421-2020-21-answers-pack",
@@ -702,9 +702,9 @@
       "pages": 82,
       "file": "EEE421-SSD/SSD-2020-21-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-12T08:38+06:00",
-      "source": "76dabfd574799b38",
-      "sha": "8f47f325d57fbe62605f4c7df27bf6f21a46b22ece0e2591f4f4359cccb25691"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "f2c687567c97c8a5",
+      "sha": "eea81a238b86981e4e4803c035be975e9745e48cb43b663c7d7bad5754dc7651"
     },
     {
       "id": "EEE421-2020-21-question-paper",
@@ -715,9 +715,9 @@
       "pages": 3,
       "file": "EEE421-SSD/SSD-2020-21-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-12T08:38+06:00",
-      "source": "6520099e95376ea3",
-      "sha": "eb1ca83c6d6233fe25a4f7cb909e3c03a9c03c8ff733f561987c4a5c23faf9f7"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "2c7c24e8f1b305a2",
+      "sha": "f38fbe798a99d506968047a1cb8bc80119ff409af5587fde767d76c42b298506"
     },
     {
       "id": "EEE421-2021-22-pack",
@@ -728,9 +728,9 @@
       "pages": 148,
       "file": "EEE421-SSD/SSD-2021-22-pack.pdf",
       "printable": true,
-      "updated": "2026-12-05T17:23+06:00",
-      "source": "c8b336f0c2147f7f",
-      "sha": "69273f53d60f3e35afe655990ccd62ba3d445179af2bf5270c08c73347f1a04a"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "068d8a6b75185d49",
+      "sha": "4b83fcb41916ee28d06c7359d83992bd9365c37675e8b192199773619179fcc2"
     },
     {
       "id": "EEE421-2021-22-answers-pack",
@@ -741,9 +741,9 @@
       "pages": 88,
       "file": "EEE421-SSD/SSD-2021-22-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-05T17:23+06:00",
-      "source": "18cc901f5d7230db",
-      "sha": "e068d93f857f7bc4fc6b48e9286fded7d866222148f94c1af428b7cf44093105"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "905b15af568d9ac0",
+      "sha": "139d57b7e825a01efd948dd7db671d3323d1e22ebf4f655570366af6fc22ec6c"
     },
     {
       "id": "EEE421-2021-22-question-paper",
@@ -754,9 +754,9 @@
       "pages": 3,
       "file": "EEE421-SSD/SSD-2021-22-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-05T17:23+06:00",
-      "source": "4953b97d04eab81b",
-      "sha": "281fc8b859fe8c703794cf602306a4253bb52dd510b87ca469f6a53dc1415761"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "ff56a70eb65fbe92",
+      "sha": "45fd3518d1d44732b59505a929391f2a25ca3671825c1dc234f8fea85018bac6"
     },
     {
       "id": "EEE443-2018-19-pack",
@@ -767,9 +767,9 @@
       "pages": 72,
       "file": "EEE443-PPE/PPE-2018-19-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "aae9f68498cb97e7",
-      "sha": "9316935a3d0bc913c7e9468d71b3863ea9762379e575f7b6f03cd3a0b7d0e252"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "a2380e37797adf32",
+      "sha": "9396a979838f4836fcb81897e587be1d4385bee4e9dfdfd5a25b10a41395cc03"
     },
     {
       "id": "EEE443-2018-19-answers-pack",
@@ -780,9 +780,9 @@
       "pages": 46,
       "file": "EEE443-PPE/PPE-2018-19-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "558654535362f55c",
-      "sha": "eab0128268507ac7df7ceae5c7f32917c7f66268b079f69615c7f05309483764"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "1b60e2e18fc29f1f",
+      "sha": "8e3d602981f8de59130165a6ad2767e11dc890d4d20733fe0d3d356a5973fae1"
     },
     {
       "id": "EEE443-2018-19-question-paper",
@@ -793,9 +793,9 @@
       "pages": 3,
       "file": "EEE443-PPE/PPE-2018-19-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "77294bbe77103b0d",
-      "sha": "124f84c4e55e44eeb8a48d9ca973163f1fd60fea0866abff1f55ec5adca08650"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "2814fc6eadac096e",
+      "sha": "6b8a4d0bac6be181e2feb4c9523eda2f082d4c9ef5e93123558783567c8db699"
     },
     {
       "id": "EEE443-2019-20-pack",
@@ -806,9 +806,9 @@
       "pages": 64,
       "file": "EEE443-PPE/PPE-2019-20-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "75be7b6e17484fe4",
-      "sha": "c20e079f6ce2dede3d29f0f4981a93ddeb7c1da575d4729e3bbcb36119248c79"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "9ef9fd2f22d2bf00",
+      "sha": "73b2c708913c7b067dec21629f70cee7411f5885b0c72b3a2dd99059dd29c170"
     },
     {
       "id": "EEE443-2019-20-answers-pack",
@@ -819,9 +819,9 @@
       "pages": 40,
       "file": "EEE443-PPE/PPE-2019-20-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "6b65076722078473",
-      "sha": "20a3f696ba64c005235303379fd39dad407e6a3f8b56a64493a5de078a3e6737"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "6b14d87e35d75241",
+      "sha": "f408b46170d7d72f93c63f2aabba4dd3355f570245a5f3a894e0ded1599584db"
     },
     {
       "id": "EEE443-2019-20-question-paper",
@@ -832,9 +832,9 @@
       "pages": 2,
       "file": "EEE443-PPE/PPE-2019-20-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "bd38402cfee0f0bb",
-      "sha": "84681ed7476ceae9d848a4b2ba4f1925ff7cbc8b5d2da17ba9840ae069ea2fb1"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "0f461ea86ac4d36d",
+      "sha": "ca806f5c9cd93bcc7bda74722ccc02a5886ebbcf18ad4682c2ac02d208d61e46"
     },
     {
       "id": "EEE443-2020-21-pack",
@@ -845,9 +845,9 @@
       "pages": 66,
       "file": "EEE443-PPE/PPE-2020-21-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "07d030fd3b091164",
-      "sha": "92683beeebc69a3acaf16ee069d95a8707b994ec9198e8c49178c09383174cb6"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "ec7a37c15314c0a2",
+      "sha": "c4d5f0ae61c49d33d967e09ad19cd00a88749697a73c28da7061aada1c0315f8"
     },
     {
       "id": "EEE443-2020-21-answers-pack",
@@ -858,9 +858,9 @@
       "pages": 46,
       "file": "EEE443-PPE/PPE-2020-21-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "423b4d676e44ddc8",
-      "sha": "7cc36b7cdfd7f1f1afda5c85c9314e3a63577963da4bfbd118cab9d21c6ee0da"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "0ac04fe49bf4f585",
+      "sha": "8732404b7dcd826c86fb6a0ebb5c4fa93a1c113673768b0eca4b96b6d685e4b1"
     },
     {
       "id": "EEE443-2020-21-question-paper",
@@ -871,9 +871,9 @@
       "pages": 2,
       "file": "EEE443-PPE/PPE-2020-21-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "c2863b097be1dcfc",
-      "sha": "fe00606957d7792f3d4934279bc1fcdcaee37791388b0edebb0bb21f46ded36b"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "209cd5d53b45b613",
+      "sha": "8731bcd93e83ed6128bc44301931f1875865906641453a153dcb9ec24d8b8cea"
     },
     {
       "id": "EEE445-2018-19-pack",
@@ -884,9 +884,9 @@
       "pages": 98,
       "file": "EEE445-PSP/PSP-2018-19-pack.pdf",
       "printable": true,
-      "updated": "2026-12-18T20:40+06:00",
-      "source": "6af73f04dff9d239",
-      "sha": "9e5313fbd5dc468e3f9cea7f440df36dc22176fb1f0c28c12b1a631c10e23dd8"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "65f25bdfb66a0b7f",
+      "sha": "bc74a920c3874ef8da8302b4e488d8c737b4eab63dafddecd40dedce9fb87be1"
     },
     {
       "id": "EEE445-2018-19-answers-pack",
@@ -897,9 +897,9 @@
       "pages": 64,
       "file": "EEE445-PSP/PSP-2018-19-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-18T20:40+06:00",
-      "source": "2b8fbd09f38a271c",
-      "sha": "93fb014f42ae5412269aa38856c9ad3d785c0f60053c2b8bf5ee6920024e53e3"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "8c35937cfb428f16",
+      "sha": "15c2619bb1e621d39e9e6291f8fbe1f1e8068e63351b1139dc4025094c46728b"
     },
     {
       "id": "EEE445-2018-19-question-paper",
@@ -910,9 +910,9 @@
       "pages": 3,
       "file": "EEE445-PSP/PSP-2018-19-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-18T20:40+06:00",
-      "source": "b71fd81b1b4bbf33",
-      "sha": "9786b33828fe67fcc032cbc2c5e1ebad20d765782d8d181a548489313ae6d8d1"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "1fad2d8060c20547",
+      "sha": "ed1b577ae0aa360ee6068b40afd4769eaef27e7d9040ff4e860df5eaf5e57646"
     },
     {
       "id": "EEE445-2019-20-pack",
@@ -923,9 +923,9 @@
       "pages": 96,
       "file": "EEE445-PSP/PSP-2019-20-pack.pdf",
       "printable": true,
-      "updated": "2026-12-05T17:37+06:00",
-      "source": "e092e796d070f9cf",
-      "sha": "527c48146c016da24d4bdbb891f0e332f3338489c21ab888bb04be0a6e9a9a20"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "389905f56e4f1386",
+      "sha": "4fa545a86d33dde82703d10dc6fe09450b70c5abff5c87cf3135052fe1039253"
     },
     {
       "id": "EEE445-2019-20-answers-pack",
@@ -936,9 +936,9 @@
       "pages": 60,
       "file": "EEE445-PSP/PSP-2019-20-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-05T17:37+06:00",
-      "source": "ba0feb0264b377f6",
-      "sha": "f7453ce63b28a58779fa14f9ff1c581124d49f2d6d9bcc2deefc3ede4c8967d1"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "8e62191ed775c47b",
+      "sha": "dcf52948d62be99ab63f90c2bc608dd643b70e019575ce522e5ffa6fa4d3d69b"
     },
     {
       "id": "EEE445-2019-20-question-paper",
@@ -949,9 +949,9 @@
       "pages": 3,
       "file": "EEE445-PSP/PSP-2019-20-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-05T17:37+06:00",
-      "source": "050bdaac3eba22e5",
-      "sha": "39fae4971850b25adb18a9132a01df62d5f5d089e4bb4b55b9d825a11f09aeaf"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "e9b480fff8623e86",
+      "sha": "d1cfa575fd7005af12091167aff3ece5e7f4b8c5119b1d3b61b63c351cec5e24"
     },
     {
       "id": "EEE445-2020-21-pack",
@@ -962,9 +962,9 @@
       "pages": 98,
       "file": "EEE445-PSP/PSP-2020-21-pack.pdf",
       "printable": true,
-      "updated": "2026-12-05T17:37+06:00",
-      "source": "046f0ce920a7c14f",
-      "sha": "4864462e79df0431b7c110fb6d846843fda4897a840cb6358ea683f15e9e8ef5"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "b8581674f13b938e",
+      "sha": "7db9dc279940e748253461f5cae4226227a775386f83134a5e9d2912babd4284"
     },
     {
       "id": "EEE445-2020-21-answers-pack",
@@ -975,9 +975,9 @@
       "pages": 64,
       "file": "EEE445-PSP/PSP-2020-21-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-05T17:37+06:00",
-      "source": "3f4cbfafc7d1e474",
-      "sha": "12d2ed06da942493460e05c7fbb93d3fd49dd442e50ae4a4719aff4ce87d6cfb"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "8e6642aab8ede468",
+      "sha": "0f7ff6db7cccab18489c0ab422a7d80c26e9f291bc9bd216209ff36436b27acc"
     },
     {
       "id": "EEE445-2020-21-question-paper",
@@ -988,9 +988,9 @@
       "pages": 3,
       "file": "EEE445-PSP/PSP-2020-21-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-05T17:37+06:00",
-      "source": "7853c7a6f541af10",
-      "sha": "4231e5b2252f254b267d3002dc7231992a357fafb981296a3d66a52731b66530"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "4c0c278caf127a1d",
+      "sha": "701407c5ef7e10ef8495530a0b71e2f092eeb0527229a6905bfa1d44a44ea962"
     },
     {
       "id": "EEE455-2018-19-pack",
@@ -1001,9 +1001,9 @@
       "pages": 104,
       "file": "EEE455-VLSI/VLSI-2018-19-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "12151480840b8584",
-      "sha": "8ba62e5562c411630a178db62ceeeb931171eac2f5a900159a86ffcdb85b1f43"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "e90027f899fdf839",
+      "sha": "9d525b2ff3a9964f93952cf144b1271c68860b7a2463e123c144f4d92e0501e3"
     },
     {
       "id": "EEE455-2018-19-answers-pack",
@@ -1014,9 +1014,9 @@
       "pages": 66,
       "file": "EEE455-VLSI/VLSI-2018-19-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "af9daf0a29844b9f",
-      "sha": "c9c6af65c25b92fd1654e1a5e0547f7eb20e684b944bfc91c5c46726f07e0ec8"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "2660551da95598d0",
+      "sha": "2f55d4c5ef68d43f5456f2d78228a4333e9adbd611a1a301aab85e570ea73d49"
     },
     {
       "id": "EEE455-2018-19-question-paper",
@@ -1027,9 +1027,9 @@
       "pages": 3,
       "file": "EEE455-VLSI/VLSI-2018-19-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "b7cf966f4762ea5c",
-      "sha": "8df603ddb753a4ba958b2091dea2957b56cd60276b1c0ab40054dddcfb44c9b4"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "d3b80bafc49267d2",
+      "sha": "4e00f6eb640c19e5f9f8e605abbcd313513f8d082729667f1aacd7a936cbedaf"
     },
     {
       "id": "EEE455-2019-20-pack",
@@ -1040,9 +1040,9 @@
       "pages": 84,
       "file": "EEE455-VLSI/VLSI-2019-20-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "fd94dc5addadc899",
-      "sha": "5ef7a25503e9fabf2c6974f5d1bee085b484f040450816ae84cb0dc39884a72f"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "196838565544ae39",
+      "sha": "f69a3b1b8ee466f3affd6ba43d96b69d425322235e5fb982a1c5f2404a969453"
     },
     {
       "id": "EEE455-2019-20-answers-pack",
@@ -1053,9 +1053,9 @@
       "pages": 56,
       "file": "EEE455-VLSI/VLSI-2019-20-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "8769b6d59381bf9d",
-      "sha": "38b92a21e408efe5849c127b9f7aaf345dae70b52408f773a4a61a896c6b7bee"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "534406124accf4bd",
+      "sha": "d09ce58ba3763a06aad20fef47e0e69d9e4edaa77d851bc717ab8337ab8ddc21"
     },
     {
       "id": "EEE455-2019-20-question-paper",
@@ -1066,9 +1066,9 @@
       "pages": 3,
       "file": "EEE455-VLSI/VLSI-2019-20-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "cb20d76630c3d19c",
-      "sha": "ae5019eda688ecb52322122a59c62b0b0f1f6d945bb930add83cfa0fd29d8b96"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "061931ae0e212fac",
+      "sha": "ef06bd208da6266b2980c4202734a1945f58498a91ba23ecd479e168e0d7c211"
     },
     {
       "id": "EEE455-2020-21-pack",
@@ -1079,9 +1079,9 @@
       "pages": 94,
       "file": "EEE455-VLSI/VLSI-2020-21-pack.pdf",
       "printable": true,
-      "updated": "2026-12-13T09:00+06:00",
-      "source": "414c1ec770beedbe",
-      "sha": "27f9113e971cf95987412e893468e01f5711a54a679bfed8ad6ae5d53a193fcc"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "105effc86780b12b",
+      "sha": "06c38e796afeeeb36c3df8cb5bcf9f6355521f8c5d74336d6707d1415d332008"
     },
     {
       "id": "EEE455-2020-21-answers-pack",
@@ -1092,9 +1092,9 @@
       "pages": 66,
       "file": "EEE455-VLSI/VLSI-2020-21-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-13T09:00+06:00",
-      "source": "1d4e71cc6bba0303",
-      "sha": "7b55eec07fb1041f45faf0bb99ef6a2d609b38f3780baaa0546de8e697f02528"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "c241cdabccb8eca7",
+      "sha": "6699a82f198b91ca6c5a54e1dba8b3375480c5e3e543eb041176302d5bfd0689"
     },
     {
       "id": "EEE455-2020-21-question-paper",
@@ -1105,9 +1105,9 @@
       "pages": 4,
       "file": "EEE455-VLSI/VLSI-2020-21-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-13T09:00+06:00",
-      "source": "5c62aa168efa2634",
-      "sha": "60859553ada1bde7ba517ce0e1f43c89cd92a80838844478c8421010333cc63e"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "5ff377628dac9e6d",
+      "sha": "efec5041cf76a8ca6a3a0b8678e8d33153d04deabdbb73a5c929e9e685c40f03"
     },
     {
       "id": "EEE459-2017-18-pack",
@@ -1118,9 +1118,9 @@
       "pages": 80,
       "file": "EEE459-Semi/Semi-2017-18-pack.pdf",
       "printable": true,
-      "updated": "2026-12-13T07:32+06:00",
-      "source": "5d73622d53524d2a",
-      "sha": "b58cc95186a81ddc460e4c8c14954bdb526dd2bf2c34510a7a11ee9cff572296"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "8305dee7645d6722",
+      "sha": "c134262394d9a022d5f143ded623d5de4fc01cf168fce6dd4faec68c56d8b5a4"
     },
     {
       "id": "EEE459-2017-18-answers-pack",
@@ -1131,9 +1131,9 @@
       "pages": 62,
       "file": "EEE459-Semi/Semi-2017-18-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-13T07:32+06:00",
-      "source": "d61575ea68e02539",
-      "sha": "76eb346fdf01f5950f12b006ac5e066781c2835929fba7a87a26c6c2eea92bf1"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "b242be65904c2172",
+      "sha": "4aa49419656e3254231900df9c4c33ab0de97dc0a51162424e04b64bfac2dfc1"
     },
     {
       "id": "EEE459-2017-18-question-paper",
@@ -1144,9 +1144,9 @@
       "pages": 3,
       "file": "EEE459-Semi/Semi-2017-18-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-13T07:32+06:00",
-      "source": "f639b2f852a5651e",
-      "sha": "cc0476873ae42233bf0975cbcf2cae346461c0f20a5f0e7084d6f1b32212d1da"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "993b0610f6217695",
+      "sha": "b81c0e30eccb217bf5acd9e76a400d5f261f957e07457af4a340ce91124db37f"
     },
     {
       "id": "EEE459-2018-19-pack",
@@ -1157,9 +1157,9 @@
       "pages": 96,
       "file": "EEE459-Semi/Semi-2018-19-pack.pdf",
       "printable": true,
-      "updated": "2026-12-05T16:56+06:00",
-      "source": "ad0a34cf805aa535",
-      "sha": "fe8d9a991ec2bc18501a9b9be64830820d50aa554044d59f4886596dcb69838a"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "0728e379d0bcc3fc",
+      "sha": "7d06222f40ef4e792f0f26cd2789b759ec692009ee030bbebba5c800606e2ceb"
     },
     {
       "id": "EEE459-2018-19-answers-pack",
@@ -1170,9 +1170,9 @@
       "pages": 70,
       "file": "EEE459-Semi/Semi-2018-19-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-05T16:56+06:00",
-      "source": "0bfa2c5e3437f702",
-      "sha": "2d3c4b2fb210b9be56dbcc02bcd9c8531ae52c1aa8122571e11173028819c810"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "4435610d340e6f05",
+      "sha": "b94fc601f70a84c9d6b12612d6abbfd9d51c6aa24dc5bf049baf96cdc9fc469c"
     },
     {
       "id": "EEE459-2018-19-question-paper",
@@ -1183,9 +1183,9 @@
       "pages": 3,
       "file": "EEE459-Semi/Semi-2018-19-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-05T16:56+06:00",
-      "source": "e63ddd2b1270824d",
-      "sha": "a2fb4c982efee3fe960a1b69da02add14ea98c83921c9f77c3d4dcd39e60a58b"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "b768ffa6d1ecf8c3",
+      "sha": "01c09f9c7339dfbc82115857b855d5f386857721595a1901c3882dd654248966"
     },
     {
       "id": "EEE459-2020-21-pack",
@@ -1196,9 +1196,9 @@
       "pages": 130,
       "file": "EEE459-Semi/Semi-2020-21-pack.pdf",
       "printable": true,
-      "updated": "2026-12-05T11:39+06:00",
-      "source": "4e1b80a52c50b3ec",
-      "sha": "c1b1408ef60a12f8eeab77827dfc9356beb84e4057d7d2f9733aca206427df6d"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "66aae04e4d213cc2",
+      "sha": "683dedba6cf4363989b52e5385c6ec3da9b5607c9d917689ddabb96a98de14c4"
     },
     {
       "id": "EEE459-2020-21-answers-pack",
@@ -1209,9 +1209,9 @@
       "pages": 68,
       "file": "EEE459-Semi/Semi-2020-21-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-05T11:39+06:00",
-      "source": "3b4651a4581533d5",
-      "sha": "b3f86a1b4e15a0f812a76aae583221c5eabe94abbe3860ffe83d5245da387831"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "72d6fd6b0b84a917",
+      "sha": "888dd591895d57b74244a71779d8abb0c9771d7bb150c87fb4c66160bdab2a48"
     },
     {
       "id": "EEE459-2020-21-question-paper",
@@ -1222,9 +1222,9 @@
       "pages": 3,
       "file": "EEE459-Semi/Semi-2020-21-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-05T11:39+06:00",
-      "source": "d9d41e72143f4829",
-      "sha": "06715f643932625b6049a61688882a7edb5f19ae42fc1096ad4ac5e22bcfa8f2"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "7beac5b01f37f904",
+      "sha": "2b47cbf484e0b8bd7a11815cc0f8d6ba1f6067f6bb7377446cd61620cc6f4ecb"
     },
     {
       "id": "EEE459-2021-22-pack",
@@ -1235,9 +1235,9 @@
       "pages": 102,
       "file": "EEE459-Semi/Semi-2021-22-pack.pdf",
       "printable": true,
-      "updated": "2026-12-05T16:56+06:00",
-      "source": "4560177fb1e0231c",
-      "sha": "6f2e94d22d3f3daba1b133c6224cd88cd9310b62c8398aa6c3d118c44ed892ef"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "0af4516b63e60b3c",
+      "sha": "1a50f5ffac1a6d99fe987bb2754c14bc65cc5d177bfb1a16f3e259b2fb507b99"
     },
     {
       "id": "EEE459-2021-22-answers-pack",
@@ -1248,9 +1248,9 @@
       "pages": 66,
       "file": "EEE459-Semi/Semi-2021-22-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-05T16:56+06:00",
-      "source": "cfce9dbb085bb9ec",
-      "sha": "1a20dc52c29330283851a4f7c19c50792d71e22b7b0d6fe178d4c9c4cae366f8"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "714e891958494ed5",
+      "sha": "691524912a1268508f0b6cbfde90d796c1307f2c9e7edc398be716f196fa2006"
     },
     {
       "id": "EEE459-2021-22-question-paper",
@@ -1261,9 +1261,9 @@
       "pages": 3,
       "file": "EEE459-Semi/Semi-2021-22-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-05T16:56+06:00",
-      "source": "a79f15fb03ffc422",
-      "sha": "efdf58f697f40f9b1dd75d5f60a18607f6370ec26fc06312084874ed91227d52"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "399dea97b8f5dc72",
+      "sha": "d0599b038c8dc37985bbd0a1bcb12d76a98179c122ee7efa1d0db7e8ee877669"
     },
     {
       "id": "EEE465-2018-19-pack",
@@ -1274,9 +1274,9 @@
       "pages": 104,
       "file": "EEE465-Opto/Opto-2018-19-pack.pdf",
       "printable": true,
-      "updated": "2026-12-18T19:54+06:00",
-      "source": "48fe6180eabc54b9",
-      "sha": "5b406923793373caf2fa8736a1e2a3b3836ece7accdeae65d7c6795e0347ecaa"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "eeada7505074c32e",
+      "sha": "7240999161aedb7d3cc70e76ad779a6d5f532b328eb8d33de614217bc83cbbc4"
     },
     {
       "id": "EEE465-2018-19-answers-pack",
@@ -1287,9 +1287,9 @@
       "pages": 62,
       "file": "EEE465-Opto/Opto-2018-19-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-18T19:54+06:00",
-      "source": "f165712a746b2fcd",
-      "sha": "139b5d7f9a92dee10a4c368f22e0e67596423cae8293c92573b3470983b61580"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "8e508ff7d66c2f21",
+      "sha": "25d51b37f65d792269d8459660125a5ca35cd051594bdf4d1c64268f73a70472"
     },
     {
       "id": "EEE465-2018-19-question-paper",
@@ -1300,9 +1300,9 @@
       "pages": 3,
       "file": "EEE465-Opto/Opto-2018-19-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-18T19:54+06:00",
-      "source": "be705a53dd44d6a5",
-      "sha": "e809a1618028096d05a79d2df84a980eb9d2b32a98e1a942d216f83a5940d0de"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "d05675a48f40267a",
+      "sha": "8ac1e9334b332518f3d8299ceb05b5c475119ef1a89da638b95e6be4869ce7e7"
     },
     {
       "id": "EEE465-2019-20-pack",
@@ -1313,9 +1313,9 @@
       "pages": 88,
       "file": "EEE465-Opto/Opto-2019-20-pack.pdf",
       "printable": true,
-      "updated": "2026-12-13T09:06+06:00",
-      "source": "d2c8bbe76c3ca6ff",
-      "sha": "bcfe2bdbcf399d3ec93fa94dfc5f9ddef8a8d9197c13677a0704baa2d0f488c1"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "064a52a235435a0a",
+      "sha": "9d55d0ecbfeb618a90c02e033d03af0ef77a8766f354c25f9d9f46e559a494b1"
     },
     {
       "id": "EEE465-2019-20-answers-pack",
@@ -1326,9 +1326,9 @@
       "pages": 56,
       "file": "EEE465-Opto/Opto-2019-20-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-13T09:06+06:00",
-      "source": "df2c9834a21c61f0",
-      "sha": "f19e0023f7845e04ebb7b955c922bf3a8c03e66b0780d46dab11afe0728d8927"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "6656a6058124b1d9",
+      "sha": "b1127a32b72ae3eb8bc94fed1ca11562383d88a161e4f41c376a34f606036007"
     },
     {
       "id": "EEE465-2019-20-question-paper",
@@ -1339,9 +1339,9 @@
       "pages": 3,
       "file": "EEE465-Opto/Opto-2019-20-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-13T09:06+06:00",
-      "source": "7a6c0c8cc286de3e",
-      "sha": "55a7966a3a5185b58c6644a0fcd2e1d3e8f8315e60b20c64f93f7045c497019b"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "5b1e96d727cf5beb",
+      "sha": "8bf09da3e64c3ddd88f00b6d72264fbd00a84b950cfceb40e26d80d5c8137c33"
     },
     {
       "id": "EEE465-2020-21-pack",
@@ -1352,9 +1352,9 @@
       "pages": 108,
       "file": "EEE465-Opto/Opto-2020-21-pack.pdf",
       "printable": true,
-      "updated": "2026-12-18T19:54+06:00",
-      "source": "64674345192bb9a8",
-      "sha": "3c8f50a63cdfb073babe2c3ec84f4e120cb9e5282c07fba50dda3460e32e1e99"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "a213b345c4a3c548",
+      "sha": "a5d5c14ca84a3889835c8e2515600a6f1d2ca978a3630e4dc044ff1e7f4943f4"
     },
     {
       "id": "EEE465-2020-21-answers-pack",
@@ -1365,9 +1365,9 @@
       "pages": 66,
       "file": "EEE465-Opto/Opto-2020-21-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-18T19:54+06:00",
-      "source": "faecaeae1f057e24",
-      "sha": "b3283ac644a7c296567096f9b67236dcf37c6ec83395c3f01913a426bbb7e722"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "3fbedc20da45735c",
+      "sha": "8f18b0fbba637b14d3370329c3c7535df77879d84fc39a215898f9bfe61e8ade"
     },
     {
       "id": "EEE465-2020-21-question-paper",
@@ -1378,9 +1378,9 @@
       "pages": 3,
       "file": "EEE465-Opto/Opto-2020-21-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-18T19:54+06:00",
-      "source": "d4d0be1411b8b5f1",
-      "sha": "b1070301ab0d562d626d7257a5a872d78050113f5f8bc4ea3ca2651404808036"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "2a683c63fc3e030f",
+      "sha": "9e7904f0164cef285dcf54371a42d23f892795722576a70058a1f540840aaea4"
     },
     {
       "id": "EEE475-2018-19-pack",
@@ -1391,9 +1391,9 @@
       "pages": 72,
       "file": "EEE475-RF/RF-2018-19-pack.pdf",
       "printable": true,
-      "updated": "2026-12-12T09:01+06:00",
-      "source": "ffcdc36735f2a72c",
-      "sha": "c1892013c11cce58ccf0f39d5255a435a8fa3cf80d3d979bdffd574401676d95"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "7e6b5ee90d6f6da1",
+      "sha": "8410e3c895758d1089dee4ef9cad32be48b89532c84b890acfc60cdd8b354921"
     },
     {
       "id": "EEE475-2018-19-answers-pack",
@@ -1404,9 +1404,9 @@
       "pages": 56,
       "file": "EEE475-RF/RF-2018-19-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-12T09:01+06:00",
-      "source": "6123bd208952048d",
-      "sha": "0a49ecb64b2eebde88fc98cb143336e9987de98c02ca4e1848d6218d701e1531"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "558a6466146a4be3",
+      "sha": "3386032030318e5430dcd4e1c75c8e24177e54417e10d5dbab9eacda5c88447d"
     },
     {
       "id": "EEE475-2018-19-question-paper",
@@ -1417,9 +1417,9 @@
       "pages": 3,
       "file": "EEE475-RF/RF-2018-19-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-12T09:01+06:00",
-      "source": "662bb9885f601112",
-      "sha": "cde9a552dc09e09e62b80e556861484deae112ccb3a49c0b80aaf82855a937cd"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "935e9700fdfa7979",
+      "sha": "1521ff717407c5f3226ee81426318cc875a1d292cf35a6a698a23816f89b6bdf"
     },
     {
       "id": "EEE475-2019-20-pack",
@@ -1430,9 +1430,9 @@
       "pages": 80,
       "file": "EEE475-RF/RF-2019-20-pack.pdf",
       "printable": true,
-      "updated": "2026-12-05T11:39+06:00",
-      "source": "aa86523cc27dd978",
-      "sha": "808f66047a9b086fe98e0f49835b10dc450f00b531c3bedd96c8b494cb2df2dc"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "a9f219385c24f756",
+      "sha": "60b9845f7c172dfa8434d4a92cf3917b72a5ed3176e337ebe2a13e6565098f78"
     },
     {
       "id": "EEE475-2019-20-answers-pack",
@@ -1443,9 +1443,9 @@
       "pages": 60,
       "file": "EEE475-RF/RF-2019-20-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-05T11:39+06:00",
-      "source": "41efd19cc70df6ce",
-      "sha": "d8af97f1f7ff077ae61f4f963f104356d66587c96a5e6ad354f63a3638df89ce"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "8a685f6ad50d2539",
+      "sha": "649f48727ac1cc3055b4948aff986ff5802facb49977a9a07f9d920da62c2759"
     },
     {
       "id": "EEE475-2019-20-question-paper",
@@ -1456,9 +1456,9 @@
       "pages": 2,
       "file": "EEE475-RF/RF-2019-20-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-05T11:39+06:00",
-      "source": "c7dddf3a822a890a",
-      "sha": "de5b4ca71d64147c2356d06e5f0f0a66703bee5f0a72e4424c002cc093f77b56"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "507722eac8a9d5dc",
+      "sha": "2e25181e9ee28a32f9ff78bf8e1a441b97380eef7d8305ade6c95e23b1a8ec51"
     },
     {
       "id": "EEE475-2020-21-pack",
@@ -1469,9 +1469,9 @@
       "pages": 86,
       "file": "EEE475-RF/RF-2020-21-pack.pdf",
       "printable": true,
-      "updated": "2026-12-05T17:23+06:00",
-      "source": "07464aeb8c0b1a2d",
-      "sha": "858f2104d09ebc51f8e39c1a420afacfe8894b93f4374db7e80e2992ef4945e9"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "84d335baaea84c54",
+      "sha": "4ebded46185211ba20be2c79f0bfb0c51e02cd604b8a33fdb88bc168dadf13a3"
     },
     {
       "id": "EEE475-2020-21-pack-bn",
@@ -1482,9 +1482,9 @@
       "pages": 84,
       "file": "EEE475-RF/RF-2020-21-pack-Bangla.pdf",
       "printable": true,
-      "updated": "2026-12-05T17:23+06:00",
-      "source": "869ede59d27aedc5",
-      "sha": "6b61b1e28bef6e15a85a1d981aeeaf29e684476592432674a0da557bdb8337cd"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "48caf4a55709284b",
+      "sha": "07db4e0e5bd96e244cc7a5116b2127111b07467238d0b9c2849d5a40a02e30a9"
     },
     {
       "id": "EEE475-2020-21-answers-pack",
@@ -1495,9 +1495,9 @@
       "pages": 60,
       "file": "EEE475-RF/RF-2020-21-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-05T17:23+06:00",
-      "source": "056c24abfc96d6d1",
-      "sha": "9b6e90e4017586b3897e06ec51afb73d246b2dfdf415f3f08bdae21d2add615b"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "263c080e197d2fd9",
+      "sha": "9d3c4b1440b18bddeee3c2feee964ec56f66cf9c1b647379406b3d268b835778"
     },
     {
       "id": "EEE475-2020-21-question-paper",
@@ -1508,9 +1508,9 @@
       "pages": 3,
       "file": "EEE475-RF/RF-2020-21-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-05T17:23+06:00",
-      "source": "ba0bb29865913c7f",
-      "sha": "0bb98fcd439fa0fca0511918f600aad2f3e400699c300e9d3fb1967e7251a924"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "b5a77f9d71b7c655",
+      "sha": "b25cc041b544e85dfbbc420dfbfca8a42846ef2dec47929e8d7f7f543d5476a2"
     },
     {
       "id": "EEE475-2021-22-pack",
@@ -1521,9 +1521,9 @@
       "pages": 134,
       "file": "EEE475-RF/RF-2021-22-pack.pdf",
       "printable": true,
-      "updated": "2026-12-11T12:07+06:00",
-      "source": "de336a526d535242",
-      "sha": "2805b36e3d604bb93c3d7ebcefda653b49541a7bcb5e09b5fbedc8d49401ea49"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "e04c7a125637964d",
+      "sha": "8ea93d39ce55effa4b69d03065d8e49a79b6a7a39144d5590fc8fcdccd51d840"
     },
     {
       "id": "EEE475-2021-22-answers-pack",
@@ -1534,9 +1534,9 @@
       "pages": 96,
       "file": "EEE475-RF/RF-2021-22-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-11T12:07+06:00",
-      "source": "ea72b5706687974d",
-      "sha": "a5063d7211f2963fcdfdf2c7675450931b02319c8f7038fcaf4e0c9c011f386c"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "f3dd37c67cc0c5c8",
+      "sha": "6512bad76a652e188615c983f7c2999d263c8c3ab6eb9aa89afbd9a2e76cb996"
     },
     {
       "id": "EEE475-2021-22-question-paper",
@@ -1547,9 +1547,9 @@
       "pages": 6,
       "file": "EEE475-RF/RF-2021-22-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-11T12:07+06:00",
-      "source": "3ff626877805cb7c",
-      "sha": "b6d92b16b7d9e21a5d4854e4804c687a246a2ffad0acb72ab528527d08c4c6be"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "5b37a03ee5f96ed2",
+      "sha": "4023c2bc11e1dbd6589e21a9763bbfee22c0d7bf3e405dc261d5ffd83639d89e"
     },
     {
       "id": "EEE481-2018-19-pack",
@@ -1560,9 +1560,9 @@
       "pages": 98,
       "file": "EEE481-OFC/OFC-2018-19-pack.pdf",
       "printable": true,
-      "updated": "2026-12-19T08:29+06:00",
-      "source": "16c12d40ece2d1cc",
-      "sha": "13726c3ed63961a85fc724023e6b6fb5f44fb5931160abfb266fe29ca83a4f4e"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "1106d931f43a6214",
+      "sha": "492df365e7840ef9d400fdeeba6521dc3e1db99fe6ff80338b806a76604d1414"
     },
     {
       "id": "EEE481-2018-19-answers-pack",
@@ -1573,9 +1573,9 @@
       "pages": 68,
       "file": "EEE481-OFC/OFC-2018-19-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-19T08:29+06:00",
-      "source": "ab46437b12a21962",
-      "sha": "537d2da4203407c6ba9e46f7bf244ae2e1896d05b355c72f4650c00e2ade8ac6"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "d7da383975f00bec",
+      "sha": "bcf3da4a1a12f8722630a06aef8d763a1111986653380e9caf7aad49fc5380b9"
     },
     {
       "id": "EEE481-2018-19-question-paper",
@@ -1586,9 +1586,9 @@
       "pages": 4,
       "file": "EEE481-OFC/OFC-2018-19-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-19T08:29+06:00",
-      "source": "20744024ea1157d6",
-      "sha": "58dcdc7ab58fec3a7b463a529862b0e847d9449470a47c901ac49a78a950ec21"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "6927f8657055f326",
+      "sha": "f98d633b88df58a582e540720d4fa345e9403b6f44812537ecf0d9f813d872fe"
     },
     {
       "id": "EEE481-2019-20-pack",
@@ -1599,9 +1599,9 @@
       "pages": 74,
       "file": "EEE481-OFC/OFC-2019-20-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "fd1e490ac84ae441",
-      "sha": "6416d80b216659eba82d172174aa1c2cd919a347eb0ee858dfdd388d63000544"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "48ba0b242e8fa534",
+      "sha": "4cb465086989a2758389ef38d714910c8f426760996ad5a595b740e131be2313"
     },
     {
       "id": "EEE481-2019-20-answers-pack",
@@ -1612,9 +1612,9 @@
       "pages": 54,
       "file": "EEE481-OFC/OFC-2019-20-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "3ca5dcd15111c137",
-      "sha": "1cb4338cd2e9ca6e03625926e9f153bcea4f369e4023f8821411bc362b70169b"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "66737c7a7a028595",
+      "sha": "5194cd8e05aa4da04c53bb27fd1497dc7876013b9a35fb40d2468e65bcfd65dd"
     },
     {
       "id": "EEE481-2019-20-question-paper",
@@ -1625,9 +1625,9 @@
       "pages": 3,
       "file": "EEE481-OFC/OFC-2019-20-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "bbd8e41e0b625353",
-      "sha": "650c84896e30b23fa1f03b2093054e0e7485f9b0b7891dfa40ea061c97990544"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "2393927322e655d6",
+      "sha": "f928788e00bff077e5dcd5d85483408d20b5bf672436bf52372ca7bee74fc4b5"
     },
     {
       "id": "EEE481-2020-21-pack",
@@ -1638,9 +1638,9 @@
       "pages": 90,
       "file": "EEE481-OFC/OFC-2020-21-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "352f48d98f58c6e4",
-      "sha": "9fd9e10ca8f15ae923643f479e2bbedf947c8c6c56dd641df5facca5cf96d43f"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "95c5a9e55df869bf",
+      "sha": "23bc1c239a985e9acac36ed8135e585d82e9e9a416d32d63c5ce1421b4691b37"
     },
     {
       "id": "EEE481-2020-21-answers-pack",
@@ -1651,9 +1651,9 @@
       "pages": 68,
       "file": "EEE481-OFC/OFC-2020-21-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "6064fc406b68360e",
-      "sha": "7471c86d7664df18110f23fabbe30c5c342743f7c1561606f72a77713e97b496"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "1256fe7c16e9e150",
+      "sha": "38e1109ea340db81671eddb81ebc714103994c749daa6fd93130ec8be6afd779"
     },
     {
       "id": "EEE481-2020-21-question-paper",
@@ -1664,9 +1664,9 @@
       "pages": 3,
       "file": "EEE481-OFC/OFC-2020-21-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "8a4076e2ce8682ed",
-      "sha": "da0a64761cfceae10536aea0388f585d8bcf005ad8808942c8265fb8721ef187"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "cb320f51a4bf0162",
+      "sha": "2cbea4ce2819d3532fa721c00900a8f21fb596eecb8a7d6ebf28545fcf275479"
     },
     {
       "id": "EEE485-2018-19-pack",
@@ -1677,9 +1677,9 @@
       "pages": 98,
       "file": "EEE485-CMSC/CMSC-2018-19-pack.pdf",
       "printable": true,
-      "updated": "2026-12-19T17:08+06:00",
-      "source": "5da986da1903cc8d",
-      "sha": "566044eee16a32cd37746acee17fd28b37b67c0ea86ed57a095613f67c1765f5"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "630a6db8d6c160c4",
+      "sha": "3cd24ea5dd6cc781e5c5f23329d4f51c2fbb711f21039bb33e302bd3dfdac9e8"
     },
     {
       "id": "EEE485-2018-19-answers-pack",
@@ -1690,9 +1690,9 @@
       "pages": 68,
       "file": "EEE485-CMSC/CMSC-2018-19-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-19T17:08+06:00",
-      "source": "64cbe25691626102",
-      "sha": "5c09af0227b7be5f4fba8e77a9f6436000a67a6929aa0e263648f89d1f964c37"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "d5569250d12cd715",
+      "sha": "1f8f686e74288f9f7bb768554b7d2528f4eddad6263b20dde912042aaec723f8"
     },
     {
       "id": "EEE485-2018-19-question-paper",
@@ -1703,9 +1703,9 @@
       "pages": 3,
       "file": "EEE485-CMSC/CMSC-2018-19-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-19T17:08+06:00",
-      "source": "8215434eac17fe86",
-      "sha": "7e61d18232e8c6d912b51bb13a727e4e8860b69af2d7a35b2098cc389193e717"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "a745b70e924a9e47",
+      "sha": "753c304d560d6f8ec856338d032dbd7313705658484ab48a653d88eecf78e977"
     },
     {
       "id": "EEE485-2019-20-pack",
@@ -1716,9 +1716,9 @@
       "pages": 72,
       "file": "EEE485-CMSC/CMSC-2019-20-pack.pdf",
       "printable": true,
-      "updated": "2026-12-12T03:53+06:00",
-      "source": "cc6d2345d885261f",
-      "sha": "785ae3bd3b86e7d3e8049aac910d01df8a551a2fcefef3aef98bc8180a39cf49"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "e3e2572a39c21e50",
+      "sha": "c9a34f5181ecf7277c572272923422d38b85677e6202121380e5893f0192a74f"
     },
     {
       "id": "EEE485-2019-20-answers-pack",
@@ -1729,9 +1729,9 @@
       "pages": 52,
       "file": "EEE485-CMSC/CMSC-2019-20-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-12T03:53+06:00",
-      "source": "213836fa8477094f",
-      "sha": "2a9d005c9a6a27169f1528d66a48da95ac01e089f039d5aed470566718cef9ee"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "b38bcae2c9887558",
+      "sha": "2ce86c44da4c5d056df7568c28d56dfb138cb6b844c369a29765584e7fbbb908"
     },
     {
       "id": "EEE485-2019-20-question-paper",
@@ -1742,9 +1742,9 @@
       "pages": 2,
       "file": "EEE485-CMSC/CMSC-2019-20-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-12T03:53+06:00",
-      "source": "682670eedc77faf4",
-      "sha": "8b25d414102b0b1e5fe51bd397dbfbc9a1c9c400b454f3f83e8800d068c148cd"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "ab0d1c72cf79c097",
+      "sha": "63a1609db2e829e75c80d3503fd2a28d5bfdf33014dbdb5a0da4b2aa15034179"
     },
     {
       "id": "EEE485-2020-21-pack",
@@ -1755,9 +1755,9 @@
       "pages": 82,
       "file": "EEE485-CMSC/CMSC-2020-21-pack.pdf",
       "printable": true,
-      "updated": "2026-12-11T20:42+06:00",
-      "source": "56f3cdb686567825",
-      "sha": "abed7db9e04f652a4e3ee29126b6bf1826b1ea255982740033eee30617f0a87b"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "547355f47dc8f384",
+      "sha": "afb879214750e68ecfeb57d6314b18edafdda9b3508a342204b6796f62d63f77"
     },
     {
       "id": "EEE485-2020-21-answers-pack",
@@ -1768,9 +1768,9 @@
       "pages": 62,
       "file": "EEE485-CMSC/CMSC-2020-21-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-11T20:42+06:00",
-      "source": "5391725f82b26606",
-      "sha": "3933d64798c0caef28d170cddb3145bb6b3ae78ad1eacb8483870b8fdca412e3"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "05f62a13aed28acf",
+      "sha": "d8c945c48a38c658e95a0793761b65c8392e5c5cadfb5d318a9d361188ee04ca"
     },
     {
       "id": "EEE485-2020-21-question-paper",
@@ -1781,9 +1781,9 @@
       "pages": 3,
       "file": "EEE485-CMSC/CMSC-2020-21-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-11T20:42+06:00",
-      "source": "0582220bb5b0e44e",
-      "sha": "0a9bc1df01b483b84592080acd555bd303047756c033e96126c708ba2b58200d"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "d6000c3a370189de",
+      "sha": "b46ca3a80d6e0a448a225b9533ed79edd376446127c3d98540afe670d863048b"
     },
     {
       "id": "EEE329-question-analysis",
@@ -1795,11 +1795,11 @@
       "file": "EEE329-COM/COM-question-analysis.pdf",
       "page": "analysis.html?subject=EEE329",
       "data": "EEE329-COM/COM-question-analysis.json",
-      "data_sha": "df3244ae0920ede699de27023402ebbe3bcb4382c2a91768693585f85d2c2a42",
+      "data_sha": "74dde32ee6b98b34558182917d21892a8c6e7c0a136facd5fd66bd274740ad6f",
       "printable": true,
-      "updated": "2026-12-13T08:12+06:00",
-      "source": "75a5005762f3f055",
-      "sha": "f8302809cc7384b4099508bdbc0b03d1c142ed84514bb11913ba044267eb3103"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "2b1206f8b2e17d6a",
+      "sha": "0f3d92e485d0951f8dc0fda2ed219a379d030ba343e73bf686201172fe4b5849"
     },
     {
       "id": "EEE329-formulas",
@@ -1810,9 +1810,9 @@
       "pages": 16,
       "file": "EEE329-COM/COM-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-13T08:12+06:00",
-      "source": "c5acd77e9cd217ac",
-      "sha": "10f345b333c10fa79684a910d79964062aa77956ad2110527f8ee82317582ee0"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "3a412b9aae3a9faf",
+      "sha": "9fd9f487e015988cdae9672f770ee7135a6505e2b94ee39f89c01eb195a77a4e"
     },
     {
       "id": "EEE337-question-analysis",
@@ -1826,9 +1826,9 @@
       "data": "EEE337-PSII/PSII-question-analysis.json",
       "data_sha": "626a36dabb0d1d4825eeea18b6220f536093d1416dba5fe7e1d57053588a1e7d",
       "printable": true,
-      "updated": "2026-12-13T08:40+06:00",
-      "source": "ee156dbb6b74fa94",
-      "sha": "d30f63b9d08e01a1716e0041c0b1460e57bb5ce4400dfd7e3dea426b1372fb18"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "00eeb23286e2d7a2",
+      "sha": "632ea6a031b02dae1391894bd2c5e03c45d2a784fb3e279f8dca340eab8a256a"
     },
     {
       "id": "EEE337-formulas",
@@ -1839,9 +1839,9 @@
       "pages": 14,
       "file": "EEE337-PSII/PSII-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-13T08:40+06:00",
-      "source": "777cda7570e4f278",
-      "sha": "e73045c5c6e245c03a6128d7809795e752ccecdee4a41dd85c3f86afadb4256c"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "02fccae5c476d265",
+      "sha": "28323fa44c061a7134f62c7e4524535798fe3571843317f2257d2269fb54875f"
     },
     {
       "id": "EEE339-question-analysis",
@@ -1855,9 +1855,9 @@
       "data": "EEE339-PE/PE-question-analysis.json",
       "data_sha": "dbcf84f025f92da5de53b24a5ba242af9e0cb0781bc5774b2af1021553af0a32",
       "printable": true,
-      "updated": "2026-12-13T08:51+06:00",
-      "source": "79f75416c5c2ffe5",
-      "sha": "a1a2c02b6bb33c5bc18cedd4b9b7adbece96d96060a8c73eb54132caf25b9bfa"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "845754ce0710a6ff",
+      "sha": "54c19ffc8f28f0e2f5eb4b010836dbfba64239f92d7275de18caf6e81cd7f9bf"
     },
     {
       "id": "EEE339-formulas",
@@ -1868,9 +1868,9 @@
       "pages": 12,
       "file": "EEE339-PE/PE-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-13T08:51+06:00",
-      "source": "3bc07f08205ff20c",
-      "sha": "6fdaa073b47a76449796329b9651746ae2dc2f2a0d8994b5057ec4d50082f0a9"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "6df01b16119ae35b",
+      "sha": "13b8cfbd2a1dbb8461ac381d63a73224d9dd72c8c66c289ef67f1f076ee3baea"
     },
     {
       "id": "EEE421-question-analysis",
@@ -1884,9 +1884,9 @@
       "data": "EEE421-SSD/SSD-question-analysis.json",
       "data_sha": "9d6f8099565d67796ddf37369411201329c4fed249cb0f4067ea3db41924edfc",
       "printable": true,
-      "updated": "2026-12-12T08:38+06:00",
-      "source": "e4297bf24bfc2cec",
-      "sha": "8d2162bfa3e5ba89f88243e779282ff6394b7eb22910b35db2671aa393bcc3cb"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "65e783fc01c6f753",
+      "sha": "6836125a7fe4df84ecbf00654cbd7bb829b1f044f69e12e6c805dbf293af3086"
     },
     {
       "id": "EEE421-formulas",
@@ -1897,9 +1897,9 @@
       "pages": 20,
       "file": "EEE421-SSD/SSD-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-12T08:38+06:00",
-      "source": "76ff522b42794c4d",
-      "sha": "eda40322c05b3039c159d5fd3e96bac06822134e07d4cd89d50dcffe98996c30"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "6c79505a0a471a19",
+      "sha": "f7b2d95fbcd525725b4d95c8f22fe48718852e5e35432b207e0a8d288b361a80"
     },
     {
       "id": "EEE443-question-analysis",
@@ -1913,9 +1913,9 @@
       "data": "EEE443-PPE/PPE-question-analysis.json",
       "data_sha": "d38d7d235763c5790f13a4d01a44b5447ebf934036726dae16c3e22c7163ca3b",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "d2bc766b9beb9220",
-      "sha": "30e8ab651503ca3420f65a19c7695db9b56e4332cebb949850c771c40cb86f35"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "921b1935cf03f7f4",
+      "sha": "b972b5fcc6c62432d92a90ae44c73f0558a5686e34b6c7c537d61b8588f3ba77"
     },
     {
       "id": "EEE443-formulas",
@@ -1926,9 +1926,9 @@
       "pages": 12,
       "file": "EEE443-PPE/PPE-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-04T15:48+06:00",
-      "source": "e91d38b0f30d18b2",
-      "sha": "2f7d1ffa587bb6a703c999150d9bc0ff3b308e10366c89c8adbcd759373adb0d"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "47d11449cbbcdcfd",
+      "sha": "a239678671a0bd3eea7c40d8862988064f49fd2f57f2b431bb8d0761b28ec757"
     },
     {
       "id": "EEE445-question-analysis",
@@ -1942,9 +1942,9 @@
       "data": "EEE445-PSP/PSP-question-analysis.json",
       "data_sha": "0ec8665a4a645ee8e14d683b9dd9de1d49b720e97bf5d8ae7367070183e3607c",
       "printable": true,
-      "updated": "2026-12-18T20:40+06:00",
-      "source": "0d05a153c68ef517",
-      "sha": "08ddabc643855b48faf6e2302d08d603690905187909aa22aad30ff923da4b60"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "db1cd1a87223c22d",
+      "sha": "d27c9041f8f52d143eaf0158f514c362948693d8ebb8b827580bcc0d54492032"
     },
     {
       "id": "EEE445-formulas",
@@ -1955,9 +1955,9 @@
       "pages": 12,
       "file": "EEE445-PSP/PSP-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-18T20:40+06:00",
-      "source": "76c54b8db38927ed",
-      "sha": "ef6d64ae87486af552ffa6c4dc7d53414dd3af232d606ac64759fdebb26116fb"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "f5e364da2b4d029c",
+      "sha": "9cf11d8b97a62dd1c7b0ac96c8f8db6d13d2663adc04975bd08ba5056686dc37"
     },
     {
       "id": "EEE455-question-analysis",
@@ -1971,9 +1971,9 @@
       "data": "EEE455-VLSI/VLSI-question-analysis.json",
       "data_sha": "076bba908b9312d75ac53ad60fb76e1de23e61fa87c218dd38b3038bd704271f",
       "printable": true,
-      "updated": "2026-12-13T09:00+06:00",
-      "source": "a42ee4c0613b51bb",
-      "sha": "4aa60321ed0e16bc874b1d94caff19bf764bfa378849c4f2a7cdc8464df596ac"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "721d605b4c66ab87",
+      "sha": "6e54f5d3e30a85dad73344c9cdc3e6ccdf6a979a52c2cedec94ed205fb32fbce"
     },
     {
       "id": "EEE455-formulas",
@@ -1984,9 +1984,9 @@
       "pages": 14,
       "file": "EEE455-VLSI/VLSI-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-13T09:00+06:00",
-      "source": "0fbada5a22efa773",
-      "sha": "ecd74482efa8118eeaa726b16d961a2d5c0ae02f99354db86ab144f943577f37"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "0f224dde1b2d2a30",
+      "sha": "d4211845ec2ee53d449070720be1c7dd9f43758070685c27fc52e8849ab17622"
     },
     {
       "id": "EEE459-question-analysis",
@@ -2000,9 +2000,9 @@
       "data": "EEE459-Semi/Semi-question-analysis.json",
       "data_sha": "32133f2c66b7029ea804d0e1547d8ba9c20a49c1b0e3ad493db29e59eefd7c85",
       "printable": true,
-      "updated": "2026-12-13T07:32+06:00",
-      "source": "b6fd5eb066183057",
-      "sha": "b2e6d1a29c7cf756bd78542a891e32243daf49a39f32e179a1d2e571579a8655"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "901af4b360f1f609",
+      "sha": "90dcf5b025db835851115f2fda842dfb2378d745d06785b52c6a6e365ba516e2"
     },
     {
       "id": "EEE459-formulas",
@@ -2013,9 +2013,9 @@
       "pages": 22,
       "file": "EEE459-Semi/Semi-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-13T07:32+06:00",
-      "source": "d5f644b3993e79b2",
-      "sha": "afc72787b6942df2c784a2ffc5a392c55d47edd7fbc970f557c6a3011b68e150"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "745f12fe2b64190f",
+      "sha": "b07433f07bb8747880a07595eb00d100f3543b6ecdebd70ea58bf098dd5f31b2"
     },
     {
       "id": "EEE465-question-analysis",
@@ -2027,11 +2027,11 @@
       "file": "EEE465-Opto/Opto-question-analysis.pdf",
       "page": "analysis.html?subject=EEE465",
       "data": "EEE465-Opto/Opto-question-analysis.json",
-      "data_sha": "596c0131804e3a2083bf6ebfecd1fa44097b76b286b8711ece147daaae033f41",
+      "data_sha": "dcede8087746d60c2e08eb525336004039bac6951414691c24b3cd273f4d3cac",
       "printable": true,
-      "updated": "2026-12-18T20:40+06:00",
-      "source": "59d7d132edda7a8d",
-      "sha": "052ba4eb6061256849c9d7407d677a84af458c9e08127fa168e38c18f7e5a41e"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "153ee0cac0818c28",
+      "sha": "0d7376a2350af5eb23a75ca665fe64368bdc6b291c577bcd83f4332e14a1823b"
     },
     {
       "id": "EEE465-formulas",
@@ -2042,9 +2042,9 @@
       "pages": 16,
       "file": "EEE465-Opto/Opto-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-18T20:40+06:00",
-      "source": "e03a349048f2b448",
-      "sha": "6b626ad32b64e6d116978202f9664b56c6667d8d8ffc8395bb2c7121d7cc7b20"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "502ebd9b3a403680",
+      "sha": "7faeb9d1aefafced716531c852b9962bab6236e3a0258eaed279ee586874d013"
     },
     {
       "id": "EEE475-question-analysis",
@@ -2058,9 +2058,9 @@
       "data": "EEE475-RF/RF-question-analysis.json",
       "data_sha": "8d4e5b917adb2ed6211a398c9bb6101b439accba5b2b349d235f388dea8a4f94",
       "printable": true,
-      "updated": "2026-12-12T09:01+06:00",
-      "source": "ad51f8add68582f4",
-      "sha": "bb477beb747dd0252cecc0bb468047e46708aaaf9b8a3ba37017a7ab6a7998b8"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "4959a8740b25dd3a",
+      "sha": "a7e0e10ac6b633bde60cfff2af53d7097cb94fbcd36bb19fa226871d081fff34"
     },
     {
       "id": "EEE475-formulas",
@@ -2071,9 +2071,9 @@
       "pages": 20,
       "file": "EEE475-RF/RF-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-12T09:01+06:00",
-      "source": "51b4850b2dc487a1",
-      "sha": "ede3eae7431ff8ab4aad26956f419e1802afecc2d2c782872c6a09a397b3af97"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "1da0f8f75e5928ee",
+      "sha": "01b6d9769db85d8e88a0da5aacd1650cd4603059b2753cf03b601c56d144079e"
     },
     {
       "id": "EEE481-question-analysis",
@@ -2087,9 +2087,9 @@
       "data": "EEE481-OFC/OFC-question-analysis.json",
       "data_sha": "ee4fd22d5650a99a9c3cdf6d14800b6107feb1b693e8402b46b3e2a23d37b62c",
       "printable": true,
-      "updated": "2026-12-19T08:29+06:00",
-      "source": "b62c5965fc3b6ed7",
-      "sha": "06791118257b2efa88b01955f49c1bb53280cf69676757a27385d029f5e5ce4e"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "71e1f2d682a9383c",
+      "sha": "e35289892a0a82b1cd6c0cfcd7dc425684ecf04c4fa6b78720ad549745883b09"
     },
     {
       "id": "EEE481-formulas",
@@ -2100,9 +2100,9 @@
       "pages": 14,
       "file": "EEE481-OFC/OFC-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-19T08:29+06:00",
-      "source": "0ca3c80aa45d03b2",
-      "sha": "68eff44325119695cd51127fe300d3bc0c930ea5ff8a4f7a6114bbaa78b7f8b9"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "7e672d3b12db3a37",
+      "sha": "5f64ac4d8a5e63bc9815894191daf2e217031504643ec9e2327d822b55be2151"
     },
     {
       "id": "EEE485-question-analysis",
@@ -2114,11 +2114,11 @@
       "file": "EEE485-CMSC/CMSC-question-analysis.pdf",
       "page": "analysis.html?subject=EEE485",
       "data": "EEE485-CMSC/CMSC-question-analysis.json",
-      "data_sha": "76574095ae144779aeb09778f618031cad769e9770131539ae2bdc76be5ab667",
+      "data_sha": "35c98c3adfbd37340bb36b4033f7afa19ce801760f1bfc15b150b408d041a211",
       "printable": true,
-      "updated": "2026-12-19T17:08+06:00",
-      "source": "793f624dc6b8247b",
-      "sha": "3221625dd38e41ca9f7ce9d0892c248aff48797be7f6b8978f93d714620ef4c3"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "fd4676fd3335e136",
+      "sha": "08dd0e19f08261313996aefcb7598d9acdeed2b4f6f147358faa4c7074b962bb"
     },
     {
       "id": "EEE485-formulas",
@@ -2129,9 +2129,9 @@
       "pages": 12,
       "file": "EEE485-CMSC/CMSC-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-19T17:08+06:00",
-      "source": "f496123f46142823",
-      "sha": "dec140acaa121ae99cbe91b751b42d85a2e47a699a2137c03be69170adf84458"
+      "updated": "2026-12-19T21:31+06:00",
+      "source": "0663a0d9f5a77284",
+      "sha": "df91babfa0e1822bbd0db3d8f85aa553f47c336e58121990cc01ef8b1c2b2c9e"
     }
   ]
 }

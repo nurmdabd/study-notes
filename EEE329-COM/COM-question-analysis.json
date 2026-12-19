@@ -3237,7 +3237,7 @@
    "subtopic": "Carson's rule",
    "type": "numerical",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE329-COM/COM-2020-21-pack.pdf#page=75",
+   "link": "https://nurmdabd.github.io/study-notes/EEE329-COM/COM-2020-21-pack.pdf#page=74",
    "text": "Consider an FM signal obtained from a modulating signal frequency of 2000 Hz and maximum Amplitude of 5 volts. The frequency sensitivity of modulator is 2 kHz/V. Find the bandwidth of the FM using Carson's rule.",
    "repeat_of": "",
    "times": 1,
@@ -3404,7 +3404,7 @@
    "subtopic": "Pre-emphasis",
    "type": "theory",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE329-COM/COM-2020-21-pack.pdf#page=73",
+   "link": "https://nurmdabd.github.io/study-notes/EEE329-COM/COM-2020-21-pack.pdf#page=72",
    "text": "Explain principle of preemphasis and deemphasis",
    "repeat_of": "",
    "times": 1,
@@ -4620,7 +4620,7 @@
    "used": [
     {
      "label": "20-21 8(e)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE329-COM/COM-2020-21-pack.pdf#page=75"
+     "link": "https://nurmdabd.github.io/study-notes/EEE329-COM/COM-2020-21-pack.pdf#page=74"
     }
    ]
   },
@@ -4632,7 +4632,7 @@
    "used": [
     {
      "label": "20-21 8(d)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE329-COM/COM-2020-21-pack.pdf#page=73"
+     "link": "https://nurmdabd.github.io/study-notes/EEE329-COM/COM-2020-21-pack.pdf#page=72"
     }
    ]
   },
