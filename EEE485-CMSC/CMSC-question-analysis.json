@@ -1215,7 +1215,7 @@
    "times": 1,
    "asked_in": [],
    "outline": "",
-   "points": "Many scattered paths with random phases and no line of sight: Gaussian I and Q parts, Rayleigh envelope $p(r) = (r/\\sigma^2)e^{-r^2/2\\sigma^2}$ (median 1.177σ, mean 1.2533σ, rms √2σ); deep fades of 20–40 dB about every λ/2, rate set by the Doppler shift $f_m = v/\\lambda$; remedies diversity, coding and interleaving, equalization.",
+   "points": "Many scattered paths with random phases and no line of sight: Gaussian I and Q parts, Rayleigh envelope $p(r) = (r/\\sigma^2)e^{-r^2/2\\sigma^2}$ (median 1.177σ, mean 1.2533σ, rms √2σ); dips about every λ/2, deep fades of 20–40 dB rarer, rate set by the Doppler shift $f_m = v/\\lambda$; remedies diversity, coding and interleaving, equalization.",
    "draws": [
     "Graph: Rayleigh fading envelope against time",
     "Graph: Rayleigh pdf"
@@ -1236,7 +1236,7 @@
    "times": 1,
    "asked_in": [],
    "outline": "",
-   "points": "Many scattered paths with random phases and no line of sight: Gaussian I and Q parts, Rayleigh envelope $p(r) = (r/\\sigma^2)e^{-r^2/2\\sigma^2}$ (median 1.177σ, mean 1.2533σ, rms √2σ); deep fades of 20–40 dB about every λ/2, rate set by the Doppler shift $f_m = v/\\lambda$; remedies diversity, coding and interleaving, equalization.",
+   "points": "Many scattered paths with random phases and no line of sight: Gaussian I and Q parts, Rayleigh envelope $p(r) = (r/\\sigma^2)e^{-r^2/2\\sigma^2}$ (median 1.177σ, mean 1.2533σ, rms √2σ); dips about every λ/2, deep fades of 20–40 dB rarer, rate set by the Doppler shift $f_m = v/\\lambda$; remedies diversity, coding and interleaving, equalization.",
    "draws": [
     "Graph: Rayleigh fading envelope against time",
     "Graph: Rayleigh pdf"

@@ -1677,9 +1677,9 @@
       "pages": 98,
       "file": "EEE485-CMSC/CMSC-2018-19-pack.pdf",
       "printable": true,
-      "updated": "2026-12-24T12:12+06:00",
-      "source": "a9a74f8499b7b1d0",
-      "sha": "99b0bc87eb24620e70606f52e7fa3233dc2a6fde2814237eebb43c6afc82fd74"
+      "updated": "2026-12-24T21:13+06:00",
+      "source": "17ce5b0e9b3ef7a3",
+      "sha": "a8f9c2a94ba5a7fff0a229e59007c8301176763fdc8d21af89242fbf9c124688"
     },
     {
       "id": "EEE485-2018-19-answers-pack",
@@ -1690,9 +1690,9 @@
       "pages": 68,
       "file": "EEE485-CMSC/CMSC-2018-19-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-24T12:12+06:00",
-      "source": "e0728b326cc12214",
-      "sha": "bdbdc7160cdabcf7573ebc4f46bb84906a001b2cf6d446764fe3129ecdebf026"
+      "updated": "2026-12-24T21:13+06:00",
+      "source": "42fd88ddd568ce44",
+      "sha": "ee99883a71aff680676e5de8f610c5bc79d3fc17a124d229027d2a159186a560"
     },
     {
       "id": "EEE485-2018-19-question-paper",
@@ -1703,9 +1703,9 @@
       "pages": 3,
       "file": "EEE485-CMSC/CMSC-2018-19-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-19T21:31+06:00",
-      "source": "a745b70e924a9e47",
-      "sha": "753c304d560d6f8ec856338d032dbd7313705658484ab48a653d88eecf78e977"
+      "updated": "2026-12-24T21:13+06:00",
+      "source": "ca17629f59aeb499",
+      "sha": "3fe23f23345653ce8457c316ddf23d250e87e16cdebe29b72a451aad9c115c23"
     },
     {
       "id": "EEE485-2019-20-pack",
@@ -1716,9 +1716,9 @@
       "pages": 72,
       "file": "EEE485-CMSC/CMSC-2019-20-pack.pdf",
       "printable": true,
-      "updated": "2026-12-24T12:12+06:00",
-      "source": "061b292eb6e4cdbb",
-      "sha": "8bb0b6183068f13e21fd1fc1bad22b1b3aa4157d6dc90110201823ac50333012"
+      "updated": "2026-12-24T21:13+06:00",
+      "source": "2fb85356c43f9f92",
+      "sha": "4e1e38e4d5143a4ae21d54820fb4b8d50baf947f3c6040f2da6aecad263254c8"
     },
     {
       "id": "EEE485-2019-20-answers-pack",
@@ -1729,9 +1729,9 @@
       "pages": 52,
       "file": "EEE485-CMSC/CMSC-2019-20-answers-pack.pdf",
       "printable": true,
-      "updated": "2026-12-24T12:12+06:00",
-      "source": "14b3197741443655",
-      "sha": "592c8d25a5a9e9c0a9e9c04cc93e615bd2bb601c7828e30c48ce2d0168c381f4"
+      "updated": "2026-12-24T21:13+06:00",
+      "source": "4075445b89a3ecc2",
+      "sha": "095fc33b7bd7c671f2a737d70c89cad8c1b115e3813a9f19d689711b42422d44"
     },
     {
       "id": "EEE485-2019-20-question-paper",
@@ -1742,9 +1742,9 @@
       "pages": 2,
       "file": "EEE485-CMSC/CMSC-2019-20-question-paper.pdf",
       "printable": true,
-      "updated": "2026-12-19T21:31+06:00",
-      "source": "ab0d1c72cf79c097",
-      "sha": "63a1609db2e829e75c80d3503fd2a28d5bfdf33014dbdb5a0da4b2aa15034179"
+      "updated": "2026-12-24T21:13+06:00",
+      "source": "ef8df139b83ce860",
+      "sha": "c06177ed018f150e22f94eaef3e6de85e91b93951bed767fcd28c0412b4c701b"
     },
     {
       "id": "EEE485-2020-21-pack",
@@ -2114,11 +2114,11 @@
       "file": "EEE485-CMSC/CMSC-question-analysis.pdf",
       "page": "analysis.html?subject=EEE485",
       "data": "EEE485-CMSC/CMSC-question-analysis.json",
-      "data_sha": "c25d0bec5edd98e566bf0dd55f99563829a79227c3a2587adb5ab67083416f31",
+      "data_sha": "673c1cb9dfa38aea538eb558cb6fb25dffa345e6cc98d969cdfd9f51cb0d8247",
       "printable": true,
-      "updated": "2026-12-24T12:12+06:00",
-      "source": "f3b8b9d4e1751e39",
-      "sha": "3b305493772862681a7e3a0ed8ae922f7f1f4d0822b75930036a8203c8b411ea"
+      "updated": "2026-12-24T21:13+06:00",
+      "source": "404a619cb63397ff",
+      "sha": "01ff3553e3e50156d1aa3e877b40a959ec7dd37a45c3127a3589f32f8896f574"
     },
     {
       "id": "EEE485-formulas",
@@ -2129,9 +2129,9 @@
       "pages": 12,
       "file": "EEE485-CMSC/CMSC-formulas.pdf",
       "printable": true,
-      "updated": "2026-12-24T12:12+06:00",
-      "source": "c226cc14af5b0fb2",
-      "sha": "8d20c4b68de60d1a753d93d0b8bac99a8ef493c6347d7081d99dfec0c6fc805c"
+      "updated": "2026-12-24T21:13+06:00",
+      "source": "e458c9226aa694f2",
+      "sha": "3716a0f0d1a35dc67534b503ca2d245296777190bd746a48f6aa96bb616dc04f"
     }
   ]
 }
