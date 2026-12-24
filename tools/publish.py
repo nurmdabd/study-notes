@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
 """Copy the share copies of the exam packs from academic-material into this site and rebuild catalogue.json.
 
-Usage:  python3 tools/publish.py [path/to/academic-material]   (default: ../academic-material)
+Usage:  python3 tools/publish.py [path/to/academic-material] [--allow-removals]   (default: ../academic-material)
+
+Safety check (2026-12-24): a wrong option or folder, or a folder without exam packs, stops the script before it does
+anything. If a published item has no PDF in the source any more, it stops before uploading, deleting or writing
+anything and names the items; --allow-removals lets them go (only when they are really meant to leave the site).
 
 catalogue.json keeps its "site" and "subjects" parts as they are; only "items" is rebuilt.
 Each exam pack's share copy (<subject>/past-papers/<session>/pdf/<session>-pack_share.pdf) is copied to
@@ -49,7 +53,27 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import site_files as sf  # noqa: E402
 
 SITE = Path(__file__).resolve().parent.parent
-SRC = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else SITE.parent / "academic-material"
+
+def arguments(args):
+    """(source folder, removals allowed) from the command line; stops on anything it does not know."""
+    if "-h" in args or "--help" in args:
+        print(__doc__)
+        sys.exit(0)
+    unknown = [a for a in args if a.startswith("-") and a != "--allow-removals"]
+    folders = [a for a in args if not a.startswith("-")]
+    if unknown or len(folders) > 1:
+        sys.exit(f"Not understood: {' '.join(unknown or folders)}\nUsage: python3 tools/publish.py "
+                 "[path/to/academic-material] [--allow-removals]\nNothing was changed.")
+    src = Path(folders[0]).resolve() if folders else SITE.parent / "academic-material"
+    if not src.is_dir():
+        sys.exit(f"{src} is not a folder. Nothing was changed.")
+    if not any(src.glob("EEE*/past-papers/*/pdf/*-pack_share.pdf")):
+        sys.exit(f"No exam packs (EEE*/past-papers/*/pdf/*-pack_share.pdf) in {src}. Is it academic-material, with its "
+                 "PDFs pulled (python3 tools/pdfs.py pull)? Nothing was changed.")
+    return src, "--allow-removals" in args
+
+
+SRC, ALLOW_REMOVALS = arguments(sys.argv[1:])
 CAT = SITE / "catalogue.json"
 
 catalogue = json.loads(CAT.read_text(encoding="utf-8"))
@@ -258,6 +282,13 @@ for share in sorted(SRC.glob("EEE*/past-papers/analysis/pdf/*-formulas_share.pdf
     }
     after = [i for i, it in enumerate(items) if it["id"] == f"{code}-question-analysis"]
     items.insert(after[0] + 1 if after else len(items), item)
+
+# safety check: nothing already published may drop out unless the user means it
+gone = sorted({it["id"] for it in catalogue["items"]} - {it["id"] for it in items})
+if gone and not ALLOW_REMOVALS:
+    sys.exit(f"{len(gone)} published item(s) have no PDF in {SRC}: {', '.join(gone)}\nPull the missing PDFs (python3 "
+             "tools/pdfs.py pull, in academic-material), or add --allow-removals if they should leave the site. "
+             "Nothing was changed.")
 
 # the encrypted copies: upload the new ones, delete those no item uses any more
 if uploads:
