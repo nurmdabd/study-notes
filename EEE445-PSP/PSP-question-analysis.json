@@ -1384,7 +1384,7 @@
     "18-19 6(a)"
    ],
    "outline": "",
-   "points": "Rod gap: two 1.5 cm rods bent at right angles, line and earth; sparks over; follow current, rods melt, weather and polarity affect it; back-up only. Horn gap: V horns, line side through R and L; arc starts at narrow gap, rises and lengthens till it goes out; birds, corrosion, slow. Ferranti: air-cored series inductor in an earthed dissipator (transformer with shorted secondary); surge energy becomes heat, flatter front.",
+   "points": "Rod gap: two 1.5 cm rods bent at right angles, line and earth; sparks over; follow current, rods melt, weather and polarity affect it; back-up only. Horn gap: V horns, one to the line through R, choke L in the lead to the apparatus; arc starts at narrow gap, rises and lengthens till it goes out; birds, corrosion, slow. Ferranti: air-cored series inductor in an earthed dissipator (transformer with shorted secondary); surge energy becomes heat, flatter front.",
    "draws": [
     "Diagram: rod-gap and horn-gap arresters",
     "Diagram: Ferranti surge absorber and its equivalent circuit"
@@ -1460,7 +1460,7 @@
    "subtopic": "Fuse law",
    "type": "derivation",
    "marks": 5.0,
-   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=65",
+   "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=66",
    "text": "Derive the fuse law for a round wire and show $I^2 \\propto d^3$ where $I$ is the fusing current and $d$ is the diameter of the wire.",
    "repeat_of": "",
    "times": 2,
@@ -2751,7 +2751,7 @@
    "used": [
     {
      "label": "18-19 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=65"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=66"
     }
    ]
   },
@@ -2763,7 +2763,7 @@
    "used": [
     {
      "label": "18-19 6(c)",
-     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=65"
+     "link": "https://nurmdabd.github.io/study-notes/EEE445-PSP/PSP-2018-19-pack.pdf#page=66"
     }
    ]
   },
