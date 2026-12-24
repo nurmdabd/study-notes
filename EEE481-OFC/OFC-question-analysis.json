@@ -1,0 +1,3899 @@
+{
+ "subject": "EEE481",
+ "title": "Optical Fiber Communication",
+ "sessions": [
+  "2020-21",
+  "2019-20",
+  "2018-19"
+ ],
+ "topics": [
+  {
+   "id": "waveguides",
+   "title": "Fiber waveguides: rays, NA and modes",
+   "book": "Senior Ch. 2",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$n_1$",
+     "meaning": "core refractive index"
+    },
+    {
+     "symbol": "$n_2$",
+     "meaning": "cladding refractive index"
+    },
+    {
+     "symbol": "$\\phi_1$, $\\phi_2$",
+     "meaning": "angles from the normal (degrees)"
+    },
+    {
+     "symbol": "$\\phi_c$",
+     "meaning": "critical angle from the normal (degrees)"
+    },
+    {
+     "symbol": "$n$",
+     "meaning": "refractive index"
+    },
+    {
+     "symbol": "$c$",
+     "meaning": "velocity of light in vacuum (m/s)"
+    },
+    {
+     "symbol": "$v$",
+     "meaning": "velocity in the material (m/s)"
+    },
+    {
+     "symbol": "$n_0$",
+     "meaning": "index of the outside medium (1 for air)"
+    },
+    {
+     "symbol": "$\\theta_a$",
+     "meaning": "acceptance angle (degrees)"
+    },
+    {
+     "symbol": "$\\Delta = (n_1^2 - n_2^2)/2n_1^2$",
+     "meaning": "relative refractive index difference"
+    },
+    {
+     "symbol": "$\\Delta$",
+     "meaning": "relative refractive index difference"
+    },
+    {
+     "symbol": "$V$",
+     "meaning": "normalized frequency"
+    },
+    {
+     "symbol": "$a$",
+     "meaning": "core radius (m)"
+    },
+    {
+     "symbol": "$\\lambda$",
+     "meaning": "shortest operating wavelength (m)"
+    },
+    {
+     "symbol": "$\\lambda_c$",
+     "meaning": "shortest wavelength for single-mode operation (m)"
+    },
+    {
+     "symbol": "$M_s$",
+     "meaning": "number of guided modes"
+    },
+    {
+     "symbol": "$n(r)$",
+     "meaning": "index at radius $r$"
+    },
+    {
+     "symbol": "$r$",
+     "meaning": "radial distance from the axis (m)"
+    },
+    {
+     "symbol": "$\\alpha$",
+     "meaning": "profile parameter (2 parabolic, $\\infty$ step)"
+    },
+    {
+     "symbol": "$M_g$",
+     "meaning": "number of guided modes"
+    },
+    {
+     "symbol": "$V_c$",
+     "meaning": "cutoff normalized frequency"
+    }
+   ]
+  },
+  {
+   "id": "transmission",
+   "title": "Attenuation and dispersion",
+   "book": "Senior Ch. 3",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$\\alpha_{\\text{dB}}$",
+     "meaning": "fiber attenuation (dB/km)"
+    },
+    {
+     "symbol": "$L$",
+     "meaning": "fiber length (km); link length (km)"
+    },
+    {
+     "symbol": "$P_i$",
+     "meaning": "launched power (W); input power (W)"
+    },
+    {
+     "symbol": "$P_o$",
+     "meaning": "received power (W); output power (W)"
+    },
+    {
+     "symbol": "$R_c$",
+     "meaning": "critical radius of curvature (m)"
+    },
+    {
+     "symbol": "$n_1$",
+     "meaning": "core (axis) refractive index"
+    },
+    {
+     "symbol": "$n_2$",
+     "meaning": "cladding refractive index"
+    },
+    {
+     "symbol": "$\\lambda$",
+     "meaning": "wavelength (m)"
+    },
+    {
+     "symbol": "$v_p$",
+     "meaning": "phase velocity (m/s)"
+    },
+    {
+     "symbol": "$\\omega$",
+     "meaning": "angular frequency (rad/s)"
+    },
+    {
+     "symbol": "$\\beta$",
+     "meaning": "propagation constant (rad/m)"
+    },
+    {
+     "symbol": "$v_g$",
+     "meaning": "group velocity (m/s)"
+    },
+    {
+     "symbol": "$c$",
+     "meaning": "velocity of light in vacuum (m/s)"
+    },
+    {
+     "symbol": "$N_g$",
+     "meaning": "group index"
+    },
+    {
+     "symbol": "$\\tau_m$",
+     "meaning": "pulse delay over the fiber (s)"
+    },
+    {
+     "symbol": "$M$",
+     "meaning": "material dispersion parameter (ps nm$^{-1}$ km$^{-1}$)"
+    },
+    {
+     "symbol": "$\\sigma_m$",
+     "meaning": "rms pulse broadening (s)"
+    },
+    {
+     "symbol": "$\\sigma_\\lambda$",
+     "meaning": "rms source spectral width (m)"
+    },
+    {
+     "symbol": "$B$",
+     "meaning": "bandwidth (Hz)"
+    },
+    {
+     "symbol": "$BL$",
+     "meaning": "bandwidth–length product (Hz km)"
+    },
+    {
+     "symbol": "$B_T$",
+     "meaning": "bit rate (bit/s)"
+    },
+    {
+     "symbol": "$\\sigma$",
+     "meaning": "pulse broadening (s)"
+    },
+    {
+     "symbol": "$\\tau$",
+     "meaning": "total pulse broadening (s)"
+    },
+    {
+     "symbol": "$B_{opt}$",
+     "meaning": "optical bandwidth (Hz)"
+    },
+    {
+     "symbol": "$P$",
+     "meaning": "optical power (W)"
+    },
+    {
+     "symbol": "$N_j$",
+     "meaning": "number of joints between sections"
+    },
+    {
+     "symbol": "$\\alpha_{jt}$",
+     "meaning": "loss per joint (dB)"
+    },
+    {
+     "symbol": "$\\eta$",
+     "meaning": "quantum efficiency"
+    },
+    {
+     "symbol": "$r_e$",
+     "meaning": "electrons collected per second (s$^{-1}$)"
+    },
+    {
+     "symbol": "$r_p$",
+     "meaning": "incident photons per second (s$^{-1}$)"
+    }
+   ]
+  },
+  {
+   "id": "fabrication",
+   "title": "Fiber fabrication and cables",
+   "book": "Senior Ch. 4",
+   "tier": "Likely",
+   "symbols": []
+  },
+  {
+   "id": "connections",
+   "title": "Joints, splices, connectors, couplers and WDM devices",
+   "book": "Senior Ch. 5",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$\\text{Loss}_{\\text{CD}}$",
+     "meaning": "joint loss (dB)"
+    },
+    {
+     "symbol": "$a_1$",
+     "meaning": "transmitting core radius (m)"
+    },
+    {
+     "symbol": "$a_2$",
+     "meaning": "receiving core radius (m)"
+    },
+    {
+     "symbol": "$\\text{Loss}_{\\text{NA}}$",
+     "meaning": "joint loss (dB)"
+    },
+    {
+     "symbol": "$\\text{NA}_1$",
+     "meaning": "transmitting fiber's NA"
+    },
+    {
+     "symbol": "$\\text{NA}_2$",
+     "meaning": "receiving fiber's NA"
+    },
+    {
+     "symbol": "$\\text{Loss}_{\\text{RI}}$",
+     "meaning": "joint loss (dB)"
+    },
+    {
+     "symbol": "$\\alpha_1$",
+     "meaning": "transmitting profile parameter"
+    },
+    {
+     "symbol": "$\\alpha_2$",
+     "meaning": "receiving profile parameter"
+    },
+    {
+     "symbol": "$L_t$",
+     "meaning": "fraction of power lost"
+    },
+    {
+     "symbol": "$y$",
+     "meaning": "lateral offset (m)"
+    },
+    {
+     "symbol": "$a$",
+     "meaning": "core radius (m)"
+    },
+    {
+     "symbol": "$\\alpha$",
+     "meaning": "profile parameter"
+    },
+    {
+     "symbol": "$\\eta_{\\text{lat}}$",
+     "meaning": "lateral coupling efficiency"
+    },
+    {
+     "symbol": "$\\eta$",
+     "meaning": "coupling efficiency"
+    },
+    {
+     "symbol": "$P_1$",
+     "meaning": "input power (W)"
+    },
+    {
+     "symbol": "$P_3$, $P_4$",
+     "meaning": "output powers (W)"
+    },
+    {
+     "symbol": "$P_2$",
+     "meaning": "power returned to port 2 (W)"
+    },
+    {
+     "symbol": "$\\lambda_B$",
+     "meaning": "reflected (blocked) wavelength (m)"
+    },
+    {
+     "symbol": "$n_{\\text{eff}}$",
+     "meaning": "effective core refractive index"
+    },
+    {
+     "symbol": "$\\Lambda$",
+     "meaning": "grating period (m)"
+    },
+    {
+     "symbol": "$\\theta_B$",
+     "meaning": "blaze angle (degrees)"
+    },
+    {
+     "symbol": "$\\lambda$",
+     "meaning": "centre wavelength (m)"
+    },
+    {
+     "symbol": "$n(r)$",
+     "meaning": "index at radius $r$"
+    },
+    {
+     "symbol": "$n_1$",
+     "meaning": "index on the axis; core refractive index"
+    },
+    {
+     "symbol": "$A$",
+     "meaning": "positive constant (m$^{-2}$)"
+    },
+    {
+     "symbol": "$r$",
+     "meaning": "distance from the axis (m); fraction reflected at one face"
+    },
+    {
+     "symbol": "$P_i$",
+     "meaning": "input power (W)"
+    },
+    {
+     "symbol": "$P_j$",
+     "meaning": "power at output $j$ (W)"
+    },
+    {
+     "symbol": "$N$",
+     "meaning": "number of output ports"
+    },
+    {
+     "symbol": "$n$",
+     "meaning": "index of the gap medium"
+    },
+    {
+     "symbol": "$\\text{Loss}_{\\text{Fres}}$",
+     "meaning": "loss at one face (dB)"
+    }
+   ]
+  },
+  {
+   "id": "lasers",
+   "title": "Lasers and injection lasers",
+   "book": "Senior Ch. 6",
+   "tier": "Likely",
+   "symbols": [
+    {
+     "symbol": "$E_1$, $E_2$",
+     "meaning": "lower and upper energy levels (J)"
+    },
+    {
+     "symbol": "$h$",
+     "meaning": "Planck's constant (J s)"
+    },
+    {
+     "symbol": "$f$",
+     "meaning": "frequency (Hz)"
+    },
+    {
+     "symbol": "$c$",
+     "meaning": "velocity of light (m/s)"
+    },
+    {
+     "symbol": "$\\lambda$",
+     "meaning": "wavelength (m)"
+    },
+    {
+     "symbol": "$N_1$, $N_2$",
+     "meaning": "populations of the lower and upper levels (m$^{-3}$)"
+    },
+    {
+     "symbol": "$g_1$, $g_2$",
+     "meaning": "degeneracies"
+    },
+    {
+     "symbol": "$K$",
+     "meaning": "Boltzmann's constant (J/K)"
+    },
+    {
+     "symbol": "$T$",
+     "meaning": "absolute temperature (K)"
+    },
+    {
+     "symbol": "$\\rho_f$",
+     "meaning": "radiation energy density per unit frequency (J s m$^{-3}$)"
+    },
+    {
+     "symbol": "$B_{12}$",
+     "meaning": "absorption coefficient"
+    },
+    {
+     "symbol": "$A_{21}$",
+     "meaning": "spontaneous emission coefficient (s$^{-1}$)"
+    },
+    {
+     "symbol": "$B_{21}$",
+     "meaning": "stimulated emission coefficient"
+    },
+    {
+     "symbol": "$J_{th}$",
+     "meaning": "threshold current density (A cm$^{-2}$)"
+    },
+    {
+     "symbol": "$T_0$",
+     "meaning": "threshold temperature coefficient (K)"
+    },
+    {
+     "symbol": "$q$",
+     "meaning": "mode number (integer)"
+    },
+    {
+     "symbol": "$n$",
+     "meaning": "refractive index of the medium; electron density (m$^{-3}$)"
+    },
+    {
+     "symbol": "$L$",
+     "meaning": "cavity length (cm)"
+    },
+    {
+     "symbol": "$\\delta f$",
+     "meaning": "frequency spacing of the modes (Hz)"
+    },
+    {
+     "symbol": "$\\bar{g}_{th}$",
+     "meaning": "threshold gain coefficient (cm$^{-1}$)"
+    },
+    {
+     "symbol": "$\\bar{\\alpha}$",
+     "meaning": "loss coefficient (cm$^{-1}$)"
+    },
+    {
+     "symbol": "$r_1$, $r_2$",
+     "meaning": "mirror reflectivities"
+    },
+    {
+     "symbol": "$\\bar{\\beta}$",
+     "meaning": "gain factor (cm A$^{-1}$)"
+    },
+    {
+     "symbol": "$r$",
+     "meaning": "reflectivity of each mirror"
+    },
+    {
+     "symbol": "$J$",
+     "meaning": "current density (A m$^{-2}$)"
+    },
+    {
+     "symbol": "$e$",
+     "meaning": "electron charge (C)"
+    },
+    {
+     "symbol": "$d$",
+     "meaning": "active layer thickness (m)"
+    },
+    {
+     "symbol": "$\\tau_{sp}$",
+     "meaning": "spontaneous lifetime (s)"
+    },
+    {
+     "symbol": "$C$",
+     "meaning": "stimulated emission coefficient (m$^3$ s$^{-1}$)"
+    },
+    {
+     "symbol": "$\\phi$",
+     "meaning": "photon density (m$^{-3}$)"
+    },
+    {
+     "symbol": "$\\delta$",
+     "meaning": "fraction of spontaneous emission in the lasing mode"
+    },
+    {
+     "symbol": "$\\tau_{ph}$",
+     "meaning": "photon lifetime (s)"
+    },
+    {
+     "symbol": "$n_{th}$",
+     "meaning": "threshold electron density (m$^{-3}$)"
+    },
+    {
+     "symbol": "$\\phi_s$",
+     "meaning": "steady photon density (m$^{-3}$)"
+    }
+   ]
+  },
+  {
+   "id": "detectors",
+   "title": "Photodetectors",
+   "book": "Senior Ch. 8",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$E$",
+     "meaning": "photon energy (J)"
+    },
+    {
+     "symbol": "$h$",
+     "meaning": "Planck's constant (J s)"
+    },
+    {
+     "symbol": "$f$",
+     "meaning": "optical frequency (Hz)"
+    },
+    {
+     "symbol": "$c$",
+     "meaning": "velocity of light (m/s)"
+    },
+    {
+     "symbol": "$\\lambda$",
+     "meaning": "wavelength (m)"
+    },
+    {
+     "symbol": "$R$",
+     "meaning": "responsivity (A/W)"
+    },
+    {
+     "symbol": "$I_p$",
+     "meaning": "photocurrent (A)"
+    },
+    {
+     "symbol": "$P_0$",
+     "meaning": "incident optical power (W)"
+    },
+    {
+     "symbol": "$\\eta$",
+     "meaning": "quantum efficiency"
+    },
+    {
+     "symbol": "$e$",
+     "meaning": "electron charge (C)"
+    },
+    {
+     "symbol": "$r_p$",
+     "meaning": "incident photons per second (s$^{-1}$)"
+    },
+    {
+     "symbol": "$hf$",
+     "meaning": "photon energy (J)"
+    },
+    {
+     "symbol": "$r_e$",
+     "meaning": "electrons collected per second (s$^{-1}$)"
+    },
+    {
+     "symbol": "$t_{drift}$",
+     "meaning": "transit time (s)"
+    },
+    {
+     "symbol": "$w$",
+     "meaning": "depletion layer width (m)"
+    },
+    {
+     "symbol": "$v_d$",
+     "meaning": "carrier drift velocity (m/s)"
+    },
+    {
+     "symbol": "$B_m$",
+     "meaning": "3 dB bandwidth (Hz)"
+    },
+    {
+     "symbol": "$M$",
+     "meaning": "multiplication factor"
+    },
+    {
+     "symbol": "$I$",
+     "meaning": "output current after gain (A)"
+    },
+    {
+     "symbol": "$P(x)$",
+     "meaning": "power left at depth $x$ (W)"
+    },
+    {
+     "symbol": "$\\alpha_0$",
+     "meaning": "absorption coefficient (m$^{-1}$)"
+    },
+    {
+     "symbol": "$x$",
+     "meaning": "depth (m)"
+    },
+    {
+     "symbol": "$R_{APD}$",
+     "meaning": "responsivity with gain (A/W)"
+    },
+    {
+     "symbol": "$R_0$",
+     "meaning": "responsivity at $M = 1$ (A/W)"
+    }
+   ]
+  },
+  {
+   "id": "receivers",
+   "title": "Receiver noise and the quantum limit",
+   "book": "Senior Ch. 9",
+   "tier": "Likely",
+   "symbols": [
+    {
+     "symbol": "$\\overline{i_t^2}$",
+     "meaning": "mean-square thermal noise current (A$^2$)"
+    },
+    {
+     "symbol": "$K$",
+     "meaning": "Boltzmann's constant (J/K)"
+    },
+    {
+     "symbol": "$T$",
+     "meaning": "absolute temperature (K)"
+    },
+    {
+     "symbol": "$B$",
+     "meaning": "post-detection bandwidth (Hz)"
+    },
+    {
+     "symbol": "$R_L$",
+     "meaning": "load resistance (Ω)"
+    },
+    {
+     "symbol": "$\\overline{i_d^2}$",
+     "meaning": "mean-square dark current noise (A$^2$)"
+    },
+    {
+     "symbol": "$e$",
+     "meaning": "electron charge (C)"
+    },
+    {
+     "symbol": "$I_d$",
+     "meaning": "dark current (A)"
+    },
+    {
+     "symbol": "$P(e)$",
+     "meaning": "probability of error"
+    },
+    {
+     "symbol": "$z_m$",
+     "meaning": "mean number of photons detected per pulse"
+    },
+    {
+     "symbol": "$\\eta$",
+     "meaning": "quantum efficiency"
+    },
+    {
+     "symbol": "$P_o$",
+     "meaning": "pulse power (W); mean received power (W)"
+    },
+    {
+     "symbol": "$\\tau$",
+     "meaning": "pulse duration (s)"
+    },
+    {
+     "symbol": "$h$",
+     "meaning": "Planck's constant (J s)"
+    },
+    {
+     "symbol": "$f$",
+     "meaning": "optical frequency (Hz)"
+    },
+    {
+     "symbol": "$E_{min}$",
+     "meaning": "minimum pulse energy (J)"
+    },
+    {
+     "symbol": "$B_T$",
+     "meaning": "bit rate (bit/s)"
+    }
+   ]
+  },
+  {
+   "id": "amplifiers",
+   "title": "Optical amplifiers (EDFA)",
+   "book": "Senior Ch. 10; Keiser Ch. 11",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$P_{s,out}$, $P_{s,in}$",
+     "meaning": "output and input signal powers (W)"
+    },
+    {
+     "symbol": "$P_{p,in}$",
+     "meaning": "pump power (W)"
+    },
+    {
+     "symbol": "$\\lambda_p$, $\\lambda_s$",
+     "meaning": "pump and signal wavelengths (m)"
+    },
+    {
+     "symbol": "$P_{out}$",
+     "meaning": "output signal power (dBm)"
+    },
+    {
+     "symbol": "$P_{in}$",
+     "meaning": "input signal power (dBm)"
+    },
+    {
+     "symbol": "$G_0$",
+     "meaning": "small-signal gain (dB)"
+    }
+   ]
+  },
+  {
+   "id": "systems",
+   "title": "Digital links, power budgets and eye diagrams",
+   "book": "Senior Ch. 12; Keiser Chs. 7 and 8",
+   "tier": "Must know",
+   "symbols": [
+    {
+     "symbol": "$P(e)$",
+     "meaning": "probability of error"
+    },
+    {
+     "symbol": "$z_m$",
+     "meaning": "mean number of pairs per \"1\" pulse"
+    },
+    {
+     "symbol": "$P_o$",
+     "meaning": "mean received power (W); receiver sensitivity (dBm)"
+    },
+    {
+     "symbol": "$hf$",
+     "meaning": "photon energy (J)"
+    },
+    {
+     "symbol": "$B_T$",
+     "meaning": "bit rate (bit/s)"
+    },
+    {
+     "symbol": "$\\eta$",
+     "meaning": "quantum efficiency"
+    },
+    {
+     "symbol": "$P$",
+     "meaning": "optical power (W)"
+    },
+    {
+     "symbol": "$C_L$",
+     "meaning": "total channel loss (dB)"
+    },
+    {
+     "symbol": "$\\alpha_{fc}$",
+     "meaning": "cabled fiber loss (dB/km)"
+    },
+    {
+     "symbol": "$L$",
+     "meaning": "link length (km)"
+    },
+    {
+     "symbol": "$N_s$",
+     "meaning": "number of splices"
+    },
+    {
+     "symbol": "$\\alpha_j$",
+     "meaning": "splice loss per km (dB/km)"
+    },
+    {
+     "symbol": "$N_c$",
+     "meaning": "number of connectors"
+    },
+    {
+     "symbol": "$\\alpha_{cr}$",
+     "meaning": "loss per connector (dB); total connector loss (dB)"
+    },
+    {
+     "symbol": "$P_{rx}$",
+     "meaning": "received power (dBm)"
+    },
+    {
+     "symbol": "$P_i$",
+     "meaning": "mean launched power (dBm)"
+    },
+    {
+     "symbol": "$L_{max}$",
+     "meaning": "longest span without repeaters (km); longest link without repeaters (km)"
+    },
+    {
+     "symbol": "$D_L$",
+     "meaning": "dispersion–equalization penalty (dB)"
+    },
+    {
+     "symbol": "$M_a$",
+     "meaning": "safety margin (dB)"
+    },
+    {
+     "symbol": "$P_{out}$",
+     "meaning": "EDFA output (dBm)"
+    },
+    {
+     "symbol": "$P_{in}$",
+     "meaning": "EDFA input (dBm)"
+    },
+    {
+     "symbol": "$G_0$",
+     "meaning": "small-signal gain (dB)"
+    },
+    {
+     "symbol": "$V_1$",
+     "meaning": "eye opening at the sampling time (V)"
+    },
+    {
+     "symbol": "$V_2$",
+     "meaning": "maximum signal from the threshold (V)"
+    },
+    {
+     "symbol": "$\\Delta T$",
+     "meaning": "spread of the threshold crossings (s)"
+    },
+    {
+     "symbol": "$T_b$",
+     "meaning": "bit period (s)"
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "2019-20-1(b)",
+   "label": "19-20 1(b)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "waveguides",
+   "subtopic": "Step index profiles and rays",
+   "type": "diagram",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=14",
+   "text": "Draw the refractive index profile and ray transmission in step index fibers: (i) multimode step index fiber, (ii) single mode step index fiber.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Uniform n1 core, step to n2 at r = a. Multimode: core 50–400 µm, many zigzag rays, intermodal dispersion. Single-mode: core 2–10 µm, V < 2.405, one mode along the axis, no intermodal dispersion.",
+   "draws": [
+    "Graph: step index profile n(r) with ray paths for multimode and single-mode fibres"
+   ],
+   "compare": [
+    "Multimode vs single-mode step index fibre: large core and many modes vs small core and one mode"
+   ]
+  },
+  {
+   "id": "2018-19-1(a)",
+   "label": "18-19 1(a)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "waveguides",
+   "subtopic": "Step index profiles and rays",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=13",
+   "text": "Using ray transmission theory, describe how light propagates through optical fiber.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Core $n_1$ > cladding $n_2$; Snell $n_1\\sin\\phi_1 = n_2\\sin\\phi_2$; critical angle $\\sin\\phi_c = n_2/n_1$; above $\\phi_c$ total internal reflection traps the ray, which zigzags along the core (meridional) or spirals (skew); only rays inside the acceptance cone ($\\sin\\theta_a = (n_1^2 - n_2^2)^{1/2}$) are guided; different path lengths give intermodal dispersion.",
+   "draws": [
+    "Diagram: refraction, critical angle and total internal reflection at the core–cladding boundary",
+    "Diagram: acceptance angle and guided zigzag ray in a step-index fibre"
+   ]
+  },
+  {
+   "id": "2020-21-7(c)",
+   "label": "20-21 TT1 7(c)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "waveguides",
+   "subtopic": "Critical angle, NA, acceptance angle",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=66",
+   "text": "The velocity of light in the core of a step index fiber is $2.01 \\times 10^8$ ms$^{-1}$, and the critical angle at the core–cladding interface is 80°. Determine the numerical aperture and the acceptance angle for the fiber in air, assuming it has a core diameter suitable for consideration by ray analysis. The velocity of light in a vacuum is $2.998 \\times 10^8$ ms$^{-1}$.",
+   "repeat_of": "2018-19 1(b)",
+   "times": 2,
+   "asked_in": [
+    "20-21 TT1 7(c)",
+    "18-19 1(b)"
+   ],
+   "outline": "",
+   "method": "n1 = c/v; n2 = n1 sin φc; NA = $(n_1^2 - n_2^2)^{1/2}$ = n1 cos φc; θa = $\\sin^{-1}$ NA.",
+   "answer": "n1 = 1.4915, n2 = 1.4689; NA = 0.259; θa = 15.0°"
+  },
+  {
+   "id": "2019-20-1(d)",
+   "label": "19-20 1(d)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "waveguides",
+   "subtopic": "Critical angle, NA, acceptance angle",
+   "type": "numerical",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=17",
+   "text": "A silica optical fiber with a core diameter large enough to be considered by ray theory analysis has a core refractive index of 1.50 and a cladding refractive index of 1.47. Determine: (i) the critical angle at the core–cladding interface; (ii) the NA for the fiber; (iii) the acceptance angle in air for the fiber.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "sin φc = n2/n1; NA = $(n_1^2 - n_2^2)^{1/2}$; θa = $\\sin^{-1}$ NA.",
+   "answer": "φc = 78.5°; NA = 0.30; θa = 17.4°"
+  },
+  {
+   "id": "2018-19-1(b)",
+   "label": "18-19 1(b)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "waveguides",
+   "subtopic": "Critical angle, NA, acceptance angle",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=16",
+   "text": "The velocity of light in the core of a step index fiber is 2.01 × 10$^{8}$ $m\\,s^{-1}$, and the critical angle at the core–cladding interface is 80°. Determine the numerical aperture and the acceptance angle for the fiber in air, assuming it has a core diameter suitable for consideration by ray analysis. The velocity of light in a vacuum is 2.998 × 10$^{8}$ $ms^{-1}$.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "20-21 TT1 7(c)",
+    "18-19 1(b)"
+   ],
+   "outline": "",
+   "method": "n1 = c/v; n2 = n1 sin φc; NA = $(n_1^2 - n_2^2)^{1/2}$ = n1 cos φc; θa = $\\sin^{-1}$ NA.",
+   "answer": "n1 = 1.4915, n2 = 1.4689; NA = 0.259; θa = 15.0°"
+  },
+  {
+   "id": "2020-21-1(a)",
+   "label": "20-21 1(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "waveguides",
+   "subtopic": "Acceptance angle and NA",
+   "type": "derivation",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=12",
+   "text": "Define acceptance angle. Establish the relation between acceptance angle and numerical aperture.",
+   "repeat_of": "2019-20 1(a)",
+   "times": 3,
+   "asked_in": [
+    "20-21 1(a)",
+    "19-20 1(a)",
+    "18-19 1(c)"
+   ],
+   "outline": "Snell at the end face n0 sin θa = n1 sin θ1; θ1 = 90° − φc so sin θ1 = cos φc; sin φc = n2/n1; NA = n0 sin θa = $(n_1^2 - n_2^2)^{1/2}$ = n1$(2\\Delta)^{1/2}$; θa = $\\sin^{-1}$ NA in air.",
+   "draws": [
+    "Diagram: acceptance angle, critical angle and acceptance cone of a step-index fibre"
+   ]
+  },
+  {
+   "id": "2019-20-1(a)",
+   "label": "19-20 1(a)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "waveguides",
+   "subtopic": "Acceptance angle and NA",
+   "type": "derivation",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=12",
+   "text": "With the aid of a suitable diagram, briefly discuss the acceptance angle for an optical fiber. Show how this is related to the numerical aperture and the refractive indices for the fiber core and cladding.",
+   "repeat_of": "2018-19 1(c)",
+   "times": 3,
+   "asked_in": [
+    "20-21 1(a)",
+    "19-20 1(a)",
+    "18-19 1(c)"
+   ],
+   "outline": "Snell at the end face n0 sin θa = n1 sin θ1; θ1 = 90° − φc so sin θ1 = cos φc; sin φc = n2/n1; NA = n0 sin θa = $(n_1^2 - n_2^2)^{1/2}$ = n1$(2\\Delta)^{1/2}$.",
+   "draws": [
+    "Diagram: acceptance angle, critical angle and acceptance cone of a step-index fibre"
+   ]
+  },
+  {
+   "id": "2018-19-1(c)",
+   "label": "18-19 1(c)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "waveguides",
+   "subtopic": "Acceptance angle and NA",
+   "type": "derivation",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=17",
+   "text": "Define acceptance angle of an optical fiber. Find the equation of acceptance angle using proper diagram.",
+   "repeat_of": "",
+   "times": 3,
+   "asked_in": [
+    "20-21 1(a)",
+    "19-20 1(a)",
+    "18-19 1(c)"
+   ],
+   "outline": "Definition: largest entry angle still guided. Snell at the end face n0 sin θa = n1 sin θ1; θ1 = 90° − φc so sin θ1 = cos φc; sin φc = n2/n1; n0 sin θa = $(n_1^2 - n_2^2)^{1/2}$ = NA; θa = $\\sin^{-1}$ NA in air; NA = n1$(2\\Delta)^{1/2}$.",
+   "draws": [
+    "Diagram: acceptance angle, critical angle and acceptance cone of a step-index fibre"
+   ]
+  },
+  {
+   "id": "2020-21-1(b)",
+   "label": "20-21 1(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "waveguides",
+   "subtopic": "Single-mode cutoff wavelength",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=15",
+   "text": "A single-mode step index fiber has a core diameter of 7 $\\mu m$ and a core refractive index of 1.49. Estimate the shortest wavelength of light which allows single-mode operation when the relative refractive index difference for the fiber is 1%.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "NA = n1$(2\\Delta)^{1/2}$; single-mode needs V = (2π/λ)a NA < 2.405, so λc = 2πa NA/2.405.",
+   "answer": "NA = 0.2107; λc = 1.93 µm (single-mode for λ ≥ 1.93 µm)"
+  },
+  {
+   "id": "2018-19-1(d)",
+   "label": "18-19 1(d)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "waveguides",
+   "subtopic": "Single-mode cutoff wavelength",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=20",
+   "text": "A single-mode step index fiber has core and cladding refractive indices of 1.498 and 1.495 respectively. Determine the core diameter required for the fiber to permit its operation over the wavelength range 1.48 to 1.60 $\\mu m$. Calculate the new fiber core diameter to enable single-mode transmission at a wavelength of 1.30 $\\mu m$.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "NA = $(n_1^2 - n_2^2)^{1/2}$; single-mode needs V = (2π/λ)a NA < 2.405 at the shortest wavelength, so a = 2.405λ/(2π NA).",
+   "answer": "NA = 0.0948; 2a ≤ 11.96 µm for 1.48–1.60 µm; 2a ≤ 10.50 µm at 1.30 µm"
+  },
+  {
+   "id": "2019-20-2(a)",
+   "label": "19-20 2(a)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "transmission",
+   "subtopic": "Attenuation windows",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=20",
+   "text": "Explain why we get minimum attenuation of glass fiber in two wavelengths.",
+   "repeat_of": "2018-19 2(a)",
+   "times": 2,
+   "asked_in": [
+    "19-20 2(a)",
+    "18-19 2(a)"
+   ],
+   "outline": "",
+   "points": "Rayleigh scattering falls as 1/$\\lambda^4$, infrared Si–O absorption rises beyond 1.6 µm, so loss is low from 1.2 to 1.6 µm; the OH$^-$ peak at 1.39 µm (and 1.24 µm) splits it into minima at 1.31 µm (about 0.35 dB/km) and 1.55 µm (about 0.2 dB/km).",
+   "draws": [
+    "Graph: attenuation spectrum of silica with Rayleigh, IR and OH$^-$ peaks and the three windows"
+   ]
+  },
+  {
+   "id": "2018-19-2(a)",
+   "label": "18-19 2(a)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "transmission",
+   "subtopic": "Attenuation windows",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=22",
+   "text": "Explain why we get minimum attenuation of glass fiber in two wavelengths.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "19-20 2(a)",
+    "18-19 2(a)"
+   ],
+   "outline": "",
+   "points": "Rayleigh scattering ($\\propto 1/\\lambda^4$) falls and Si–O infrared absorption rises with wavelength, leaving a low-loss region 1.2–1.6 µm; the OH$^-$ peak at 1.39 µm splits it into minima at 1.31 µm (about 0.35 dB/km, zero dispersion) and 1.55 µm (about 0.2 dB/km, lowest, EDFA band).",
+   "draws": [
+    "Graph: attenuation spectrum of silica fibre with Rayleigh, infrared and OH$^-$ contributions and the windows"
+   ]
+  },
+  {
+   "id": "2020-21-2(b)",
+   "label": "20-21 2(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "transmission",
+   "subtopic": "Group velocity and material dispersion",
+   "type": "derivation",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=22",
+   "text": "Define Quantum Efficiency. Find group velocity of a bandwidth limited optical pulse. Hence, find the expression for material dispersion parameter.",
+   "repeat_of": "2018-19 2(b)",
+   "times": 4,
+   "asked_in": [
+    "20-21 2(b)",
+    "20-21 TT1 7(a)",
+    "18-19 2(b)",
+    "18-19 TT2 8(b)"
+   ],
+   "outline": "η = re/rp. Envelope of two close waves moves at vg = dω/dβ; β = 2πn1/λ; chain rule through λ gives vg = c/(n1 − λ dn1/dλ) = c/Ng. τm = (L/c)(n1 − λ dn1/dλ); σm ≈ σλ|dτm/dλ| with dτm/dλ = −(Lλ/c) d²n1/dλ²; M = (λ/c)|d²n1/dλ²|, σm = σλ L M."
+  },
+  {
+   "id": "2020-21-7(a)",
+   "label": "20-21 TT1 7(a)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "transmission",
+   "subtopic": "Group velocity and material dispersion",
+   "type": "derivation",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=62",
+   "text": "Find group velocity of optical pulse. Also find the expression for material dispersion parameter.",
+   "repeat_of": "2020-21 2(b)",
+   "times": 4,
+   "asked_in": [
+    "20-21 2(b)",
+    "20-21 TT1 7(a)",
+    "18-19 2(b)",
+    "18-19 TT2 8(b)"
+   ],
+   "outline": "Envelope of two close waves moves at vg = dω/dβ; β = 2πn1/λ; chain rule gives vg = c/(n1 − λ dn1/dλ). τm = (L/c)(n1 − λ dn1/dλ); dτm/dλ = −(Lλ/c) d²n1/dλ²; σm = σλ L M with M = (λ/c)|d²n1/dλ²|."
+  },
+  {
+   "id": "2018-19-2(b)",
+   "label": "18-19 2(b)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "transmission",
+   "subtopic": "Group velocity and material dispersion",
+   "type": "derivation",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=24",
+   "text": "Find the material dispersion parameter of optical fiber.",
+   "repeat_of": "",
+   "times": 4,
+   "asked_in": [
+    "20-21 2(b)",
+    "20-21 TT1 7(a)",
+    "18-19 2(b)",
+    "18-19 TT2 8(b)"
+   ],
+   "outline": "Envelope of two close waves moves at vg = dω/dβ; β = 2πn1/λ; chain rule gives 1/vg = (n1 − λ dn1/dλ)/c; τm = (L/c)(n1 − λ dn1/dλ); σm ≈ σλ|dτm/dλ| with dτm/dλ = −(Lλ/c) d²n1/dλ²; M = (λ/c)|d²n1/dλ²|, σm = σλ L M."
+  },
+  {
+   "id": "2018-19-8(b)",
+   "label": "18-19 TT2 8(b)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "transmission",
+   "subtopic": "Group velocity and material dispersion",
+   "type": "derivation",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=79",
+   "text": "Find material dispersion parameter.",
+   "repeat_of": "2018-19 2(b)",
+   "times": 4,
+   "asked_in": [
+    "20-21 2(b)",
+    "20-21 TT1 7(a)",
+    "18-19 2(b)",
+    "18-19 TT2 8(b)"
+   ],
+   "outline": "Envelope of two close waves moves at vg = dω/dβ; β = 2πn1/λ; chain rule gives 1/vg = (n1 − λ dn1/dλ)/c; τm = (L/c)(n1 − λ dn1/dλ); dτm/dλ = −(Lλ/c) d²n1/dλ²; M = (λ/c)|d²n1/dλ²|, σm = σλ L M."
+  },
+  {
+   "id": "2018-19-2(c)",
+   "label": "18-19 2(c)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "transmission",
+   "subtopic": "Bend loss and critical radius",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=27",
+   "text": "A multimode graded index fiber has a refractive index at the core axis of 1.46 with a cladding refractive index of 1.45. The critical radius of curvature which allows large bending losses to occur is 84 $\\mu m$ when the fiber is transmitting light of a particular wavelength. Determine the wavelength of the transmitted light.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Multimode critical radius Rc = 3n1²λ/[4π$(n_1^2 - n_2^2)^{3/2}$]; solve for λ = 4πRc$(n_1^2 - n_2^2)^{3/2}$/(3n1²).",
+   "answer": "n1² − n2² = 0.0291; λ = 0.82 µm"
+  },
+  {
+   "id": "2018-19-2(d)",
+   "label": "18-19 2(d)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "transmission",
+   "subtopic": "Dispersion-flattened fibre",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=28",
+   "text": "Describe the technique employed for dispersion flattened single-mode fiber.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Total dispersion = material + waveguide; standard SMF zero at 1.31 µm, DSF at 1.55 µm. DFF: multilayer profiles give large waveguide dispersion that cancels material dispersion over 1.3–1.6 µm (|D| < 2 ps/nm/km, two zeros). W (double-clad: core, depressed inner cladding) is bend-sensitive and lossy; triple- and quadruple-clad add a raised ring that retraps light. Hard to make; superseded by NZ-DSF.",
+   "draws": [
+    "Graph: dispersion against wavelength for standard, dispersion-shifted and dispersion-flattened fibre",
+    "Diagram: W and quadruple-clad index profiles"
+   ]
+  },
+  {
+   "id": "2020-21-1(d)",
+   "label": "20-21 1(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "transmission",
+   "subtopic": "Pulse broadening and bandwidth",
+   "type": "numerical",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=18",
+   "text": "A multimode graded index fiber exhibits total pulse broadening of 0.1 $\\mu s$ over a distance of 15 km. Estimate:",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "B_T = 1/(2τ) (no ISI); dispersion per km = τ/L; bandwidth–length = B L.",
+   "answer": "5 MHz; 6.67 ns/km; 75 MHz km"
+  },
+  {
+   "id": "2018-19-3(a)",
+   "label": "18-19 3(a)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "transmission",
+   "subtopic": "Pulse broadening and bandwidth",
+   "type": "numerical",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=31",
+   "text": "The material dispersion in an optical fiber defined by $|d^2n_1/d\\lambda^2|$ is $4 \\times 10^{-2}\\,\\mu m^{-2}$. Estimate the pulse broadening per kilometer due to material dispersion within the fiber when it is illuminated with 5 $\\mu W$ LED source with a peak wavelength of 0.9 $\\mu m$ and a rms spectral width of 45 nm. If the attenuation coefficient of the fiber is 0.65 $dBkm^{-1}$, maximum bandwidth-length product is 92.6 MHz Km, maximum distance between transmitter and receiver (without any amplifier), find the maximum possible bandwidth, while the receiver requires optical power of 0.3$\\mu W$ at its input.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "18-19 3(a)",
+    "18-19 TT2 8(c)"
+   ],
+   "outline": "",
+   "method": "M = (λ/c)|d²n1/dλ²|; σm/L = σλ M; L = 10 log(Pi/Po)/α; B = (BL)/L.",
+   "answer": "M = 120.1 ps/nm/km; 5.4 ns/km; 12.22 dB; L = 18.8 km; B = 4.93 MHz"
+  },
+  {
+   "id": "2018-19-8(c)",
+   "label": "18-19 TT2 8(c)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "transmission",
+   "subtopic": "Pulse broadening and bandwidth",
+   "type": "numerical",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=82",
+   "text": "The material dispersion in an optical fiber defined by $|d^2n_1/d\\lambda^2|$ is $4 \\times 10^{-2}\\,\\mu m^{-2}$. Estimate the pulse broadening per kilometer due to material dispersion within the fiber when it is illuminated with 5 $\\mu W$ LED source with a peak wavelength of 0.9 $\\mu m$ and a rms spectral width of 45 nm. If the attenuation coefficient of the fiber is 0.65 $dBkm^{-1}$, maximum bandwidth-length product is 92.6 MHz Km, maximum distance between transmitter and receiver (without any amplifier), find the maximum possible bandwidth, while the receiver requires optical power of 0.3$\\mu W$ at its input.",
+   "repeat_of": "2018-19 3(a)",
+   "times": 2,
+   "asked_in": [
+    "18-19 3(a)",
+    "18-19 TT2 8(c)"
+   ],
+   "outline": "",
+   "method": "M = (λ/c)|d²n1/dλ²|; σm/L = σλ M; L = 10 log(Pi/Po)/α; B = (BL)/L.",
+   "answer": "5.4 ns/km; L = 18.8 km; B = 4.93 MHz"
+  },
+  {
+   "id": "2018-19-3(b)",
+   "label": "18-19 3(b)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "fabrication",
+   "subtopic": "Fibre drawing",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=33",
+   "text": "Write short note on fiber drawing.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Preform lowered by a precision feed into a furnace at 2000–2200 °C; fibre pulled from the neck-down; non-contact diameter monitor controls the capstan/drum speed by feedback (125 µm); elastic polymer coating applied at once and UV-cured; wound on a take-up drum. Double-crucible method draws multicomponent glass from concentric crucibles (800–1200 °C).",
+   "draws": [
+    "Diagram: fibre drawing tower with feed, furnace, diameter monitor, coating, curing, capstan and drum"
+   ]
+  },
+  {
+   "id": "2020-21-2(c)",
+   "label": "20-21 2(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "fabrication",
+   "subtopic": "MCVD",
+   "type": "theory",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=25",
+   "text": "Discuss the modified vapor phase deposition technique of fiber manufacturing process.",
+   "repeat_of": "2018-19 3(c)",
+   "times": 2,
+   "asked_in": [
+    "20-21 2(c)",
+    "18-19 3(c)"
+   ],
+   "outline": "",
+   "points": "Inside vapour-phase oxidation: SiCl4, GeCl4 (POCl3) and O2 flow through a rotating silica tube on a lathe; traversing oxyhydrogen burner at 1400–1600 °C; homogeneous reaction forms soot that deposits downstream and is sintered into layers (cladding first, then doped core, graded by the GeCl4 flow); collapse at 1700–1900 °C into a preform; draw at 2000–2200 °C. Clean, low OH, lowest loss (0.2 dB/km at 1.55 µm); batch process.",
+   "draws": [
+    "Diagram: MCVD lathe with rotating tube, reactant inlet, traversing burner and deposited layers"
+   ]
+  },
+  {
+   "id": "2018-19-3(c)",
+   "label": "18-19 3(c)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "fabrication",
+   "subtopic": "MCVD",
+   "type": "theory",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=35",
+   "text": "With appropriate diagram, briefly explain modified chemical vapor deposition technique of fiber fabrication.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "20-21 2(c)",
+    "18-19 3(c)"
+   ],
+   "outline": "",
+   "points": "Inside vapour-phase oxidation: SiCl4, GeCl4 (POCl3) and O2 flow through a rotating silica tube on a lathe; traversing oxyhydrogen burner at 1400–1600 °C; homogeneous reaction forms soot that deposits downstream and is sintered into layers (cladding first, then doped core, graded by the GeCl4 flow); collapse at 1700–1900 °C into a preform; draw at 2000–2200 °C. Clean, low OH, lowest loss; batch process.",
+   "draws": [
+    "Diagram: MCVD lathe with rotating tube, reactant inlet, traversing burner and deposited layers"
+   ]
+  },
+  {
+   "id": "2020-21-3(b)",
+   "label": "20-21 3(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "fabrication",
+   "subtopic": "Cable strength and structural members",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=31",
+   "text": "Explain the role of fiber strength and structural member in the design of fiber cable.",
+   "repeat_of": "2018-19 3(d)",
+   "times": 2,
+   "asked_in": [
+    "20-21 3(b)",
+    "18-19 3(d)"
+   ],
+   "outline": "",
+   "points": "Glass strength limited by surface flaws (Griffith, $S_f \\propto C^{-1/2}$) and stress corrosion, so fibre strain kept small (about 0.3 % after a 1 % proof test), coating and buffering protect the surface, water barriers. Structural member = core foundation for stranding; strength member (steel, GRP, Kevlar) carries the pulling load and gives strain relief; high modulus, flexible, light, cushioned.",
+   "draws": [
+    "Diagram: loose-tube cable cross-section with central strength member, buffer tubes, aramid yarn and sheath"
+   ]
+  },
+  {
+   "id": "2018-19-3(d)",
+   "label": "18-19 3(d)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "fabrication",
+   "subtopic": "Cable strength and structural members",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=37",
+   "text": "Discuss about the fiber strength and structural member in the design of fiber cable.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "20-21 3(b)",
+    "18-19 3(d)"
+   ],
+   "outline": "",
+   "points": "Glass strength limited by surface flaws (Griffith, $S_f \\propto C^{-1/2}$) and stress corrosion, so fibre strain kept small (about 0.3 % after a 1 % proof test), coating and buffering protect the surface, water barriers. Structural member = core foundation for stranding; strength member (steel, GRP, Kevlar) carries the pulling load and gives strain relief; high modulus, flexible, light, cushioned.",
+   "draws": [
+    "Diagram: loose-tube cable cross-section with central strength member, buffer tubes, aramid yarn and sheath"
+   ]
+  },
+  {
+   "id": "2018-19-4(a)",
+   "label": "18-19 4(a)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "connections",
+   "subtopic": "Intrinsic coupling losses",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=41",
+   "text": "A step index fiber with NA of 0.2, and radius 20 micron is to be connected with a parabolic graded index fiber with NA of 0.3, and radius 32 micron. Find the coupling losses at the fiber joint if i) step index fiber transmits optical power, ii) graded index fiber transmits optical power. If the transmitting fiber launches 0 $dBm$ of light, find the received optical power for both cases in both $dBm$ and $mW$.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "18-19 4(a)",
+    "18-19 TT1 7(b)"
+   ],
+   "outline": "",
+   "method": "Loss only when the receiving parameter is smaller: core −10 log(a2/a1)², NA −10 log(NA2/NA1)², profile −10 log[α2(α1 + 2)/(α1(α2 + 2))]; add in dB; Prx = 0 dBm − loss.",
+   "answer": "SI → GI: 3.01 dB (profile), −3.01 dBm = 0.50 mW; GI → SI: 4.08 + 3.52 = 7.60 dB, −7.60 dBm = 0.174 mW"
+  },
+  {
+   "id": "2018-19-7(b)",
+   "label": "18-19 TT1 7(b)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "connections",
+   "subtopic": "Intrinsic coupling losses",
+   "type": "numerical",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=71",
+   "text": "A step index fiber with NA of 0.2, and radius 20 micron is to be connected with a parabolic graded index fiber with NA of 0.3, and radius 32 micron. Find the coupling losses at the fiber joint if i) step index fiber transmits optical power, ii) graded index fiber transmits optical power. If the transmitting fiber launches 0 $dBm$ of light, find the received optical power for both cases in both $dBm$ and $mW$.",
+   "repeat_of": "2018-19 4(a)",
+   "times": 2,
+   "asked_in": [
+    "18-19 4(a)",
+    "18-19 TT1 7(b)"
+   ],
+   "outline": "",
+   "method": "Loss only when the receiving parameter is smaller: core −10 log(a2/a1)², NA −10 log(NA2/NA1)², profile −10 log[α2(α1 + 2)/(α1(α2 + 2))]; add in dB.",
+   "answer": "SI → GI: 3.01 dB, −3.01 dBm = 0.50 mW; GI → SI: 7.60 dB, −7.60 dBm = 0.174 mW"
+  },
+  {
+   "id": "2018-19-4(b)",
+   "label": "18-19 4(b)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "systems",
+   "subtopic": "Link length without repeaters",
+   "type": "numerical",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=43",
+   "text": "The following parameters are established for a long-haul single-mode optical fiber system operating at a wavelength of 1.3 $\\mu m$: (a) The maximum possible link length without repeaters when operating at 35 $Mbit\\,s^{-1}$ ($BER$ $10^{-9}$). It may be assumed that there is no dispersion–equalization penalty at this bit rate. (b) The maximum possible link length without repeaters when operating at 400 $Mbit\\,s^{-1}$ ($BER$ $10^{-9}$) and assuming no dispersion–equalization penalty. (c) The reduction in the maximum possible link length without repeaters of (b) when there is a dispersion–equalization penalty of 1.5 dB. It may be assumed for the purposes of this estimate that the reduced link length has the 1.5 dB penalty.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "19-20 TT1 7(c)",
+    "18-19 4(b)"
+   ],
+   "outline": "",
+   "method": "Pi − Po = (αfc + αj)L + αcr + DL + Ma, so L = (Pi − Po − αcr − DL − Ma)/(αfc + αj).",
+   "answer": "86 km at 35 Mbit/s; 64 km at 400 Mbit/s; 61 km with the 1.5 dB penalty (3 km less)"
+  },
+  {
+   "id": "2019-20-3(a)",
+   "label": "19-20 3(a)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "connections",
+   "subtopic": "GRIN-rod lens coupler",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=26",
+   "text": "With necessary diagram, explain the principle of GRIN rod lens micro-optic fiber coupler.",
+   "repeat_of": "2018-19 4(c)",
+   "times": 2,
+   "asked_in": [
+    "19-20 3(a)",
+    "18-19 4(c)"
+   ],
+   "outline": "",
+   "points": "Parabolic index rod, sinusoidal rays; quarter-pitch lens turns a point on one face into a collimated beam. Two quarter-pitch lenses with a semitransparent mirror: F1 collimated, reflected part refocused on F2, transmitted part focused by lens 2 on F3; mirror sets the split, interference filter gives WDM; loss below 1 dB.",
+   "draws": [
+    "Diagram: GRIN-rod lens three-port coupler with two quarter-pitch lenses, mirror, fibres F1, F2, F3"
+   ]
+  },
+  {
+   "id": "2018-19-4(c)",
+   "label": "18-19 4(c)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "connections",
+   "subtopic": "GRIN-rod lens coupler",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=45",
+   "text": "With necessary diagram, explain the principle of GRIN rod lens micro-optic fiber coupler.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "19-20 3(a)",
+    "18-19 4(c)"
+   ],
+   "outline": "",
+   "points": "Parabolic GRIN rod, sinusoidal rays of one pitch; quarter-pitch lens collimates a point source and focuses a collimated beam. Two quarter-pitch lenses with a semitransparent mirror: input F1 collimated, reflected part refocused onto F2 (symmetric), transmitted part onto F3 through lens 2; split set by the mirror, a filter makes it WDM; loss below 1 dB, compact.",
+   "draws": [
+    "Diagram: parallel-surface GRIN-rod lens three-port coupler with ray paths"
+   ]
+  },
+  {
+   "id": "2018-19-4(d)",
+   "label": "18-19 4(d)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "connections",
+   "subtopic": "FBT coupler losses",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=47",
+   "text": "100 $\\mu W$ of light is launched into port 1 of 4 port FBT coupler. If the measured output at 2,3 and 4 are 0.001, 40 and 35 $\\mu W$ what are the values of Excess loss, Insertion loss (from 1 to 3 and from 1 to 4), cross talk, and split ratio. If two couplers are connected in such a way that the port 3 of the first coupler is connected to the port 1 of the second coupler, what will be the outputs from the remaining ports of the second coupler.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Excess loss 10 log[P1/(P3 + P4)]; insertion loss 10 log(P1/P3), 10 log(P1/P4); crosstalk 10 log(P2/P1); split ratio P3/(P3 + P4); a cascaded identical coupler passes the same fractions.",
+   "answer": "1.25 dB; 3.98 dB and 4.56 dB; −50 dB; 53.3 : 46.7; second coupler: 16 µW, 14 µW, 0.0004 µW"
+  },
+  {
+   "id": "2018-19-5(a)",
+   "label": "18-19 5(a)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "connections",
+   "subtopic": "Fibre Bragg grating",
+   "type": "numerical",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=51",
+   "text": "A fiber Bragg grating assisted coupler is designed to block an incoming optical signal present at the input port of the device. When the fiber core refractive index is 1.6 and the grating period is 0.42 $\\mu m$, determine the wavelength of the blocked signal.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Bragg condition λB = 2 neff Λ: the reflected (blocked) wavelength.",
+   "answer": "λB = 2 × 1.6 × 0.42 = 1.344 µm"
+  },
+  {
+   "id": "2018-19-5(b)",
+   "label": "18-19 5(b)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "connections",
+   "subtopic": "Circulator and FBG multiplexer",
+   "type": "diagram",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=53",
+   "text": "Draw schematic for multiplexing 5 wavelengths using circulator and FBG devices.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "N wavelengths need N − 1 circulators and N − 1 FBGs; λn enters port 1 of Cn, leaves port 2, is reflected by FBGn back into port 2 and leaves port 3 with the wavelengths that passed through FBGn; unequal channel losses limit the channel count.",
+   "draws": [
+    "Diagram: five-wavelength multiplexer with four three-port circulators and four FBGs"
+   ]
+  },
+  {
+   "id": "2020-21-5(d)",
+   "label": "20-21 5(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "detectors",
+   "subtopic": "Responsivity and photon rate",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=51",
+   "text": "A p-n photodiode has a quantum efficiency of 50% at a wavelength of 0.9 $\\mu m$. Calculate: (i) its responsivity at 0.9 $\\mu m$; (ii) the received optical power if the mean photocurrent is $10^{-6}$ A; (iii) the corresponding number of received photons at this wavelength.",
+   "repeat_of": "2019-20 3(c)",
+   "times": 3,
+   "asked_in": [
+    "20-21 5(d)",
+    "19-20 3(c)",
+    "18-19 6(b)"
+   ],
+   "outline": "",
+   "method": "R = ηeλ/(hc); P0 = Ip/R; photon rate = P0/hf.",
+   "answer": "0.36 A/W; 2.76 µW; 1.25 × $10^{13}$ photons/s"
+  },
+  {
+   "id": "2019-20-3(c)",
+   "label": "19-20 3(c)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "detectors",
+   "subtopic": "Responsivity and photon rate",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=29",
+   "text": "A p–n photodiode has a quantum efficiency of 50% at a wavelength of 0.9 $\\mu m$. Calculate: (i) its responsivity at 0.9 $\\mu m$; (ii) the received optical power if the mean photocurrent is $10^{-6}$ $A$; (iii) the corresponding number of received photons at this wavelength.",
+   "repeat_of": "2018-19 6(b)",
+   "times": 3,
+   "asked_in": [
+    "20-21 5(d)",
+    "19-20 3(c)",
+    "18-19 6(b)"
+   ],
+   "outline": "",
+   "method": "R = ηeλ/(hc); P0 = Ip/R; photon rate = P0/hf.",
+   "answer": "0.36 A/W; 2.76 µW; 1.25 × $10^{13}$ photons/s"
+  },
+  {
+   "id": "2018-19-5(c)",
+   "label": "18-19 5(c)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "detectors",
+   "subtopic": "Responsivity and photon rate",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=54",
+   "text": "A photodiode has a quantum efficiency of 65% when photons of energy 1.5 × 10$^{-19}$ $J$ are incident upon it. (a) At what wavelength is the photodiode operating? (b) Calculate the incident optical power required to obtain a photocurrent of 2.5 $\\mu A$ when the photodiode is operating as described above.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "λ = hc/E; R = ηe/hf; P0 = Ip/R.",
+   "answer": "λ = 1.32 µm; R = 0.694 A/W; P0 = 3.6 µW"
+  },
+  {
+   "id": "2018-19-6(b)",
+   "label": "18-19 6(b)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "detectors",
+   "subtopic": "Responsivity and photon rate",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=62",
+   "text": "A p–n photodiode has a quantum efficiency of 50% at a wavelength of 0.9 $\\mu m$. Calculate: (a) its responsivity at 0.9 $\\mu m$ (b) the received optical power if the mean photocurrent is 10$^{-6}$ $A$ (c) the corresponding number of received photons at this wavelength.",
+   "repeat_of": "",
+   "times": 3,
+   "asked_in": [
+    "20-21 5(d)",
+    "19-20 3(c)",
+    "18-19 6(b)"
+   ],
+   "outline": "",
+   "method": "R = ηeλ/(hc); P0 = Ip/R; photon rate = P0/hf.",
+   "answer": "0.36 A/W; 2.76 µW; 1.25 × $10^{13}$ photons/s"
+  },
+  {
+   "id": "2019-20-6(b)",
+   "label": "19-20 6(b)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "amplifiers",
+   "subtopic": "EDFA pumping",
+   "type": "theory",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=53",
+   "text": "Briefly explain different pumping configurations of Erbium Doped Fiber Amplifier (EDFA) with necessary diagram.",
+   "repeat_of": "2018-19 5(d)",
+   "times": 2,
+   "asked_in": [
+    "19-20 6(b)",
+    "18-19 5(d)"
+   ],
+   "outline": "",
+   "points": "Forward (co-directional): pump with signal, lowest noise, lower output. Backward (counter): pump against signal, higher output and efficiency, more noise. Bidirectional: two pumps, uniform inversion, high power and low noise, more cost. 980 nm (low noise) or 1480 nm (efficient, remote); WDM couplers, isolators, filter.",
+   "draws": [
+    "Diagram: forward, backward and bidirectional EDFA pumping with isolators, WDM couplers and pump lasers"
+   ],
+   "compare": [
+    "Forward vs backward pumping: low noise vs high output power"
+   ]
+  },
+  {
+   "id": "2018-19-5(d)",
+   "label": "18-19 5(d)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "amplifiers",
+   "subtopic": "EDFA pumping",
+   "type": "theory",
+   "marks": 9.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=55",
+   "text": "Briefly explain different pumping configuration of Erbium Doped Fiber Amplifier (EDFA) with necessary diagram.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "19-20 6(b)",
+    "18-19 5(d)"
+   ],
+   "outline": "",
+   "points": "Forward (co-directional) pump: lowest noise, lower output; backward (counter-directional): highest output and conversion efficiency, more noise; bidirectional: two pumps, high output and low noise, redundancy, cost. Each with isolators, WDM coupler, 980 or 1480 nm pump laser, Er-doped fibre, filter.",
+   "draws": [
+    "Diagram: forward, backward and bidirectional EDFA pumping configurations"
+   ]
+  },
+  {
+   "id": "2020-21-6(a)",
+   "label": "20-21 6(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "amplifiers",
+   "subtopic": "EDFA principle",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=53",
+   "text": "With necessary diagram, explain the working principle of Erbium Doped Fiber Amplifier (EDFA).",
+   "repeat_of": "2018-19 6(a)",
+   "times": 2,
+   "asked_in": [
+    "20-21 6(a)",
+    "18-19 6(a)"
+   ],
+   "outline": "",
+   "points": "Er-doped silica fibre (10–30 m) pumped at 980 nm (to $^4I_{11/2}$, fast decay to metastable $^4I_{13/2}$, 10 ms) or 1480 nm (top of $^4I_{13/2}$); inversion between $^4I_{13/2}$ and ground $^4I_{15/2}$; 1530–1565 nm signal photons cause stimulated emission, gain 20–40 dB. WDM coupler, pump laser, input and output isolators, filter; ASE noise; output ≤ Ps,in + (λp/λs)Pp,in.",
+   "draws": [
+    "Diagram: EDFA block diagram with isolators, WDM coupler, pump laser, doped fibre and filter",
+    "Diagram: Er$^{3+}$ energy levels with 980 nm and 1480 nm pumping and 1550 nm emission"
+   ]
+  },
+  {
+   "id": "2018-19-6(a)",
+   "label": "18-19 6(a)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "amplifiers",
+   "subtopic": "EDFA principle",
+   "type": "theory",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=59",
+   "text": "Explain working principle of erbium-doped fiber amplifier with necessary diagrams.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "20-21 6(a)",
+    "18-19 6(a)"
+   ],
+   "outline": "",
+   "points": "Er-doped silica fibre (10–30 m) pumped at 980 nm (to $^4I_{11/2}$, fast decay to metastable $^4I_{13/2}$, 10 ms) or 1480 nm (top of $^4I_{13/2}$); inversion between $^4I_{13/2}$ and ground $^4I_{15/2}$; 1530–1565 nm signal photons cause stimulated emission, gain 20–40 dB. WDM coupler, pump laser, input and output isolators, filter; ASE noise; output ≤ Ps,in + (λp/λs)Pp,in.",
+   "draws": [
+    "Diagram: EDFA block diagram with isolators, WDM coupler, pump laser, doped fibre and filter",
+    "Diagram: Er$^{3+}$ energy levels with 980 nm and 1480 nm pumping and 1550 nm emission"
+   ]
+  },
+  {
+   "id": "2020-21-6(c)",
+   "label": "20-21 6(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "systems",
+   "subtopic": "Amplified link design",
+   "type": "design",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=57",
+   "text": "Design a 300 km long 15 Gbps fiber optic system with Bit Error Rate (BER) of $10^{-11}$ using a 1550 nm laser of 20 mW optical power. Consider splice loss = 0.1 dB, connector loss = 1 dB, fiber loss = 0.20 dBkm$^{-1}$, fiber spool length = 3 km. Use EDFA if necessary. The characteristic curve of EDFA is shown in Fig. 1.",
+   "repeat_of": "2018-19 6(c)",
+   "times": 2,
+   "asked_in": [
+    "20-21 6(c)",
+    "18-19 6(c)"
+   ],
+   "outline": "Launch 20 mW = 13.0 dBm. Sensitivity: z_m = ln $10^{11}$ = 25.3, quantum limit z_m hf B_T/2 = −46.1 dBm, practical +10 dB = −36.1 dBm. No amplifier: 100 spools, 99 splices, 2 connectors, 71.9 dB, −58.9 dBm: fails. Read Fig. 1: gain 30 dB below −22 dBm input, saturates at 14 dBm. Booster saturates, preamplifier input off the curve; one in-line EDFA at 150 km: input −23.9 dBm, output 5.8 dBm, received −31.1 dBm, margin 5.0 dB.",
+   "draws": [
+    "Graph: EDFA input–output characteristic (Fig. 1 of the paper)",
+    "Graph: signal power against distance along the 300 km link with the EDFA at 150 km"
+   ]
+  },
+  {
+   "id": "2018-19-6(c)",
+   "label": "18-19 6(c)",
+   "session": "2018-19",
+   "term_test": false,
+   "topic": "systems",
+   "subtopic": "Amplified link design",
+   "type": "design",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=63",
+   "text": "Design a 150 km long 10 Gbps fiber optic system with Bit Error Rate (BER) of 10$^{-11}$ using a 1550 nm laser of 20 mW optical power. Consider splice loss and connector loss where applicable. Length of each spool is 2 $km$. Use fiber amplifier with following gain curve if necessary.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "20-21 6(c)",
+    "18-19 6(c)"
+   ],
+   "outline": "Launch 20 mW = 13.0 dBm. Sensitivity: z_m = ln $10^{11}$ = 25.3, quantum limit z_m hf B_T/2 = −47.9 dBm, practical +10 dB = −37.9 dBm. Assumed 0.2 dB/km, 0.1 dB splice, 1 dB connector: 75 spools, 74 splices, 2 connectors, 30 + 7.4 + 2 = 39.4 dB, received −26.4 dBm, margin 11.5 dB: no EDFA needed (booster would saturate).",
+   "draws": [
+    "Graph: EDFA gain curve (figure of the paper)",
+    "Graph: signal power against distance along the 150 km link with the receiver sensitivities"
+   ]
+  },
+  {
+   "id": "2018-19-7(a)",
+   "label": "18-19 TT1 7(a)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "connections",
+   "subtopic": "Fusion splicing",
+   "type": "theory",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=68",
+   "text": "Briefly explain fusion splicing method.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Strip, clean and cleave the ends; align in V-groove holders under a microscope; heat with an electric arc (flame or laser) and push together to fuse; protect with a sleeve. Prefusion: a weak arc rounds the ends first. Surface tension self-aligns the cores. Losses about 0.1 dB (0.06 dB automatic); heat can weaken the fibre (down to 30 % strength).",
+   "draws": [
+    "Diagram: electric-arc fusion splicer with V-groove holders, electrodes and microscope",
+    "Diagram: prefusion steps"
+   ]
+  },
+  {
+   "id": "2020-21-4(b)",
+   "label": "20-21 4(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "connections",
+   "subtopic": "Littrow grating demultiplexer",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=39",
+   "text": "Describe how Littrow grating configuration is used in WDM.",
+   "repeat_of": "2018-19 7(c)",
+   "times": 2,
+   "asked_in": [
+    "20-21 4(b)",
+    "18-19 TT1 7(c)"
+   ],
+   "outline": "",
+   "points": "Littrow mount: incident and diffracted beams on the same path, θB = $\\sin^{-1}$(λ/2Λ). Fibres on the face of a quarter-pitch GRIN-rod lens; lens collimates the input onto the blazed grating (offset by a wedge); grating disperses each wavelength at its own angle; lens focuses each onto its own output fibre; reciprocal, so it also multiplexes.",
+   "draws": [
+    "Diagram: Littrow GRIN-rod lens grating demultiplexer with input and output fibres"
+   ]
+  },
+  {
+   "id": "2018-19-7(c)",
+   "label": "18-19 TT1 7(c)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "connections",
+   "subtopic": "Littrow grating demultiplexer",
+   "type": "theory",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=73",
+   "text": "Using proper schematic diagram explain how Littrow grating along with GRIN rod lens work as demultiplexer.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "20-21 4(b)",
+    "18-19 TT1 7(c)"
+   ],
+   "outline": "",
+   "points": "Littrow mount: incident and diffracted beams on the same path, θB = $\\sin^{-1}$(λ/2Λ). Fibres on the face of a quarter-pitch GRIN-rod lens; lens collimates the input onto the blazed grating (offset by a wedge); grating disperses each wavelength at its own angle; lens focuses each onto its own output fibre; reciprocal, so it also multiplexes.",
+   "draws": [
+    "Diagram: Littrow GRIN-rod lens grating demultiplexer with input and output fibres"
+   ]
+  },
+  {
+   "id": "2018-19-7(d)",
+   "label": "18-19 TT1 7(d)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "connections",
+   "subtopic": "Lateral offset loss",
+   "type": "numerical",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=75",
+   "text": "A graded index fiber with a 50 $\\mu m$ core diameter has a characteristic refractive index profile ($\\alpha$) of 2.25. The fiber is jointed with index matching and the connection exhibits an optical loss of 0.62 $dB$. This is found to be solely due to a lateral offset of the fiber ends. Estimate the magnitude of the lateral offset assuming the uniform illumination of all guided modes in the fiber core.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "η = $10^{-\\text{loss}/10}$, Lt = 1 − η; Gloge Lt = (2/π)(y/a)(α + 2)/(α + 1) for y ≤ 0.2a; solve for y.",
+   "answer": "η = 0.867, Lt = 0.133; y/a = 0.160; y = 4.0 µm"
+  },
+  {
+   "id": "2019-20-1(c)",
+   "label": "19-20 1(c)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "waveguides",
+   "subtopic": "Normalized frequency and modes",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=16",
+   "text": "A multimode step index fiber with a core diameter of 80 $\\mu m$ and a relative index difference of 1.5% is operating at a wavelength of 0.85 $\\mu m$. If the core refractive index is 1.48, estimate: (i) the normalized frequency for the fiber; (ii) the number of guided modes.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "V = (2π/λ) a n1 $(2\\Delta)^{1/2}$; M ≈ V²/2 for step index.",
+   "answer": "V = 75.8; about 2872 modes"
+  },
+  {
+   "id": "2018-19-8(a)",
+   "label": "18-19 TT2 8(a)",
+   "session": "2018-19",
+   "term_test": true,
+   "topic": "waveguides",
+   "subtopic": "Normalized frequency and modes",
+   "type": "numerical",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=77",
+   "text": "A typical single-mode fiber has a core of diameter 8$\\mu m$ and a refractive index of 1.46. The normalized index difference is 0.3%. The cladding diameter is 125$\\mu m$. Calculate the numerical aperture and the acceptance angle of the fiber. What is the single mode cutoff wavelength of the fiber? Find the number of modes for 1550nm wavelength.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "NA = n1$(2\\Delta)^{1/2}$; θa = $\\sin^{-1}$ NA; λc = 2πa NA/2.405; V = 2πa NA/λ, single mode if V < 2.405.",
+   "answer": "NA = 0.113; θa = 6.5°; λc = 1.18 µm; V = 1.83 at 1550 nm: one mode (LP$_{01}$)"
+  },
+  {
+   "id": "2020-21-2(a)",
+   "label": "20-21 2(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "transmission",
+   "subtopic": "Attenuation in dB",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=20",
+   "text": "A 15 km optical fiber link uses fiber with a loss of 1.5 dB km$^{-1}$. The fiber is joined every kilometer with connectors which give an attenuation of 0.8 dB each. Determine the minimum mean optical power which must be launched into the fiber in order to maintain a mean optical power level of 0.3 $\\mu W$ at the detector.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "20-21 2(a)",
+    "20-21 TT1 7(d)"
+   ],
+   "outline": "",
+   "method": "Joints between N sections = N − 1; loss = αL + joints × joint loss; Pi (dBm) = Po (dBm) + loss.",
+   "answer": "14 connectors; 33.7 dB; Pi = −1.5 dBm ≈ 703 µW"
+  },
+  {
+   "id": "2020-21-7(d)",
+   "label": "20-21 TT1 7(d)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "transmission",
+   "subtopic": "Attenuation in dB",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=67",
+   "text": "A 15 km optical fiber link uses fiber with a loss of 1.5 dB km$^{-1}$. The fiber is joined every kilometer with connectors which give an attenuation of 0.8 dB each. Determine the minimum mean optical power which must be launched into the fiber in order to maintain a mean optical power level of 0.3 $\\mu W$ at the detector.",
+   "repeat_of": "2020-21 2(a)",
+   "times": 2,
+   "asked_in": [
+    "20-21 2(a)",
+    "20-21 TT1 7(d)"
+   ],
+   "outline": "",
+   "method": "Joints between N sections = N − 1; loss = αL + joints × joint loss; Pi (dBm) = Po (dBm) + loss.",
+   "answer": "33.7 dB; Pi = −1.5 dBm ≈ 703 µW"
+  },
+  {
+   "id": "2019-20-2(b)",
+   "label": "19-20 2(b)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "transmission",
+   "subtopic": "Attenuation in dB",
+   "type": "numerical",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=22",
+   "text": "When the mean optical power launched into an 8 $km$ length of fiber is 120 $\\mu W$, the mean optical power at the fiber output is 3 $\\mu W$. Determine: (i) the overall signal attenuation or loss in decibels through the fiber assuming there are no connectors or splices. (ii) the signal attenuation per kilometer for the fiber. (iii) the overall signal attenuation for a 10 $km$ optical link using the same fiber with splices at 1 km intervals, each giving an attenuation of 1 $dB$. (iv) the numerical input/output power ratio in (iii).",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Loss = 10 log(Pi/Po); α = loss/L; link loss = αL + number of splices × splice loss (9 splices for 10 × 1 km); ratio = $10^{\\text{loss}/10}$.",
+   "answer": "16 dB; 2 dB/km; 29 dB; 794"
+  },
+  {
+   "id": "2019-20-2(c)",
+   "label": "19-20 2(c)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "connections",
+   "subtopic": "Star coupler losses",
+   "type": "numerical",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=24",
+   "text": "A 32 × 32 port multimode fiber transmissive star coupler has 1 $mW$ of optical power launched into a single input port. The average measured optical power at each output port is 14 $\\mu W$. Calculate the total loss incurred by the star coupler and the average insertion loss through the device.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Excess loss = 10 log(Pi/(N Po)); insertion loss = 10 log(Pi/Po) = splitting 10 log N + excess.",
+   "answer": "excess 3.49 dB; insertion 18.54 dB"
+  },
+  {
+   "id": "2019-20-3(b)",
+   "label": "19-20 3(b)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "lasers",
+   "subtopic": "Stimulated to spontaneous ratio",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=28",
+   "text": "Calculate the ratio of the stimulated emission rate to the spontaneous emission rate for an incandescent lamp operating at a temperature of 1000 $K$. It may be assumed that the average operating wavelength is 0.5 $\\mu m$.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "19-20 3(b)",
+    "19-20 TT1 7(a)"
+   ],
+   "outline": "",
+   "method": "f = c/λ; ratio = 1/(exp(hf/KT) − 1).",
+   "answer": "hf/KT = 28.77; 3.2 × $10^{-13}$"
+  },
+  {
+   "id": "2019-20-7(a)",
+   "label": "19-20 TT1 7(a)",
+   "session": "2019-20",
+   "term_test": true,
+   "topic": "lasers",
+   "subtopic": "Stimulated to spontaneous ratio",
+   "type": "numerical",
+   "marks": 2.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=58",
+   "text": "Calculate the ratio of the stimulated emission rate to the spontaneous emission rate for an incandescent lamp operating at a temperature of 1000 K. It may be assumed that the average operating wavelength is 0.5 µm.",
+   "repeat_of": "2019-20 3(b)",
+   "times": 2,
+   "asked_in": [
+    "19-20 3(b)",
+    "19-20 TT1 7(a)"
+   ],
+   "outline": "",
+   "method": "f = c/λ; ratio = 1/(exp(hf/KT) − 1).",
+   "answer": "3.2 × $10^{-13}$"
+  },
+  {
+   "id": "2019-20-3(d)",
+   "label": "19-20 3(d)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "lasers",
+   "subtopic": "Einstein relations",
+   "type": "derivation",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=31",
+   "text": "Find the Einstein relation between stimulated and spontaneous emission. Hence explain why population inversion is necessary for laser operation.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "Rates N1ρfB12 (absorption), N2A21 (spontaneous), N2ρfB21 (stimulated); balance in equilibrium; solve for ρf; insert Boltzmann N1/N2 = (g1/g2)exp(hf/KT); match Planck: B12 = (g2/g1)B21, A21/B21 = 8πhf³/c³; stimulated/absorption = N2/N1, so gain needs N2 > N1.",
+   "draws": [
+    "Diagram: absorption, spontaneous and stimulated emission between two levels"
+   ]
+  },
+  {
+   "id": "2020-21-4(c)",
+   "label": "20-21 4(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "lasers",
+   "subtopic": "Three-level vs four-level laser",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=40",
+   "text": "With proper diagrams briefly explain 3 level system and 4 level system of LASER.",
+   "repeat_of": "2019-20 3(e)",
+   "times": 2,
+   "asked_in": [
+    "20-21 4(c)",
+    "19-20 3(e)"
+   ],
+   "outline": "",
+   "points": "Two levels cannot invert (B12 = B21). Three-level (ruby): pump E0 → E2, fast decay to metastable E1, lasing E1 → E0; more than half the ground-state atoms must be pumped, high threshold, pulsed. Four-level (He–Ne, Nd:YAG): pump E0 → E3, fast decay to E2, lasing E2 → E1, fast decay to E0; E1 nearly empty so inversion with few atoms, low threshold, CW.",
+   "draws": [
+    "Diagram: three-level and four-level energy diagrams with pump, fast decays and laser transition"
+   ],
+   "compare": [
+    "Three-level vs four-level laser: ground state as lower laser level vs empty lower laser level"
+   ]
+  },
+  {
+   "id": "2019-20-3(e)",
+   "label": "19-20 3(e)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "lasers",
+   "subtopic": "Three-level vs four-level laser",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=33",
+   "text": "Explain how 4 level lasers offer advantages over 3 level lasers.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "20-21 4(c)",
+    "19-20 3(e)"
+   ],
+   "outline": "",
+   "points": "Three-level: lower laser level is the ground state, more than half the atoms must be pumped, high threshold, pulsed (ruby). Four-level: lower laser level above ground, nearly empty and quickly emptied, inversion with little pumping: low threshold, CW, efficient, less heating (Nd:YAG).",
+   "draws": [
+    "Diagram: three-level and four-level energy diagrams with pump, fast decays and laser transition"
+   ],
+   "compare": [
+    "Three-level vs four-level laser: ground state as lower laser level vs empty lower laser level"
+   ]
+  },
+  {
+   "id": "2019-20-4(a)",
+   "label": "19-20 4(a)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "lasers",
+   "subtopic": "Population inversion",
+   "type": "theory",
+   "marks": 2.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=36",
+   "text": "Define Population Inversion.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "N2 > N1 for a higher level, the reverse of the Boltzmann distribution; non-equilibrium, made by pumping; needed so stimulated emission exceeds absorption."
+  },
+  {
+   "id": "2019-20-4(b)",
+   "label": "19-20 4(b)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "detectors",
+   "subtopic": "p-i-n response time",
+   "type": "numerical",
+   "marks": 3.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=37",
+   "text": "The carrier velocity in a silicon p–i–n photodiode with a 25 $\\mu m$ depletion layer width is $3 \\times 10^4$ $ms^{-1}$. Determine the maximum response time for the device.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "t = w/vd; bandwidth about 1/(2πt).",
+   "answer": "0.83 ns (about 191 MHz)"
+  },
+  {
+   "id": "2019-20-4(c)",
+   "label": "19-20 4(c)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "lasers",
+   "subtopic": "Threshold current and temperature",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=38",
+   "text": "Explain the variation in threshold current with temperature for gain guided injection laser.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Jth $\\propto$ exp(T/T0); carriers spread in energy at higher T, Auger recombination, intervalence absorption and leakage grow; T0 120–190 K for AlGaAs, 40–75 K for InGaAsP; gain-guided stripe lasers have high thresholds and self-heating; stabilize with feedback and cooling.",
+   "draws": [
+    "Graph: light output against current at three temperatures and threshold current against temperature"
+   ]
+  },
+  {
+   "id": "2019-20-4(d)",
+   "label": "19-20 4(d)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "connections",
+   "subtopic": "Star couplers and WDM",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=40",
+   "text": "Write short notes on: (i) Star Couplers (ii) WDM.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Star coupler: N × N passive device sharing any input among all outputs; transmissive or reflective; FBT, planar, tree; splitting, excess, insertion loss; star LANs. WDM: many wavelengths in one fibre through MUX and DEMUX (gratings, filters, FBGs, AWGs); CWDM and DWDM; multiplies capacity; crosstalk, stable lasers.",
+   "draws": [
+    "Diagram: N × N star coupler",
+    "Diagram: WDM link with transmitters, MUX, fibre, DEMUX, receivers"
+   ],
+   "compare": [
+    "Star coupler vs WDM multiplexer: shares power at every wavelength vs sorts by wavelength"
+   ]
+  },
+  {
+   "id": "2020-21-5(c)",
+   "label": "20-21 5(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "detectors",
+   "subtopic": "APD multiplication factor",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=49",
+   "text": "An InGaAs APD has a quantum efficiency ($QE, \\eta_e$) of 60% at 1.55 $\\mu m$ in the absence of multiplication ($M = 1$). It is biased to operate with a multiplication of 12. Calculate the photocurrent if the incident optical power is 20 nW. What is the responsivity when the multiplication is 12?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "R0 = ηeλ/(hc); Ip = R0 P0; I = M Ip; R = M R0.",
+   "answer": "R0 = 0.75 A/W; Ip = 15 nA; I = 180 nA; R = 9 A/W"
+  },
+  {
+   "id": "2019-20-4(e)",
+   "label": "19-20 4(e)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "detectors",
+   "subtopic": "APD multiplication factor",
+   "type": "numerical",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=42",
+   "text": "The quantum efficiency of a particular silicon RAPD is 80% for the detection of radiation at a wavelength of 0.9 $\\mu m$. When the incident optical power is 0.5 $\\mu W$, the output current from the device (after avalanche gain) is 11 $\\mu A$. Determine the multiplication factor of the photodiode under these conditions.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "R = ηeλ/(hc); Ip = R P0; M = I/Ip.",
+   "answer": "0.581 A/W; 0.29 µA; M ≈ 38"
+  },
+  {
+   "id": "2020-21-5(b)",
+   "label": "20-21 5(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "detectors",
+   "subtopic": "Avalanche photodiode",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=47",
+   "text": "Explain the principle of avalanche of photodiode.",
+   "repeat_of": "2019-20 5(a)",
+   "times": 2,
+   "asked_in": [
+    "20-21 5(b)",
+    "19-20 5(a)"
+   ],
+   "outline": "",
+   "points": "High reverse bias near breakdown; photocarriers gain energy and create new pairs by impact ionization; gain M = I/Ip (10–100). Silicon RAPD $n^+p\\pi p^+$: light absorbed in wide low-field π region, electrons multiplied at the high-field n$^+$p junction. Better sensitivity; high, controlled bias; excess noise.",
+   "draws": [
+    "Diagram: reach-through APD layers with the electric field profile"
+   ]
+  },
+  {
+   "id": "2019-20-5(a)",
+   "label": "19-20 5(a)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "detectors",
+   "subtopic": "Avalanche photodiode",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=44",
+   "text": "Discuss principle of avalanche photo diode.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "20-21 5(b)",
+    "19-20 5(a)"
+   ],
+   "outline": "",
+   "points": "High reverse bias near breakdown; photocarriers gain energy and create new pairs by impact ionization; gain M = I/Ip (10–100). Silicon RAPD $n^+p\\pi p^+$: light absorbed in wide low-field π region, electrons multiplied at the high-field n$^+$p junction. Better sensitivity; high, controlled bias; excess noise.",
+   "draws": [
+    "Diagram: reach-through APD layers with the electric field profile"
+   ]
+  },
+  {
+   "id": "2019-20-5(b)",
+   "label": "19-20 5(b)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "amplifiers",
+   "subtopic": "EDFA characteristic",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=46",
+   "text": "Explain the input-output characteristic of EDFA.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Linear region: constant small-signal gain G0, Pout = Pin + G0 (slope 1 in dB). Saturation: signal depletes the erbium inversion faster than the pump restores it, gain falls, output levels at the saturated output power set by pump power; 3 dB compression point. Preamplifiers in the linear region, boosters in saturation.",
+   "draws": [
+    "Graph: EDFA output against input and gain against input with the 3 dB compression point"
+   ]
+  },
+  {
+   "id": "2019-20-5(c)",
+   "label": "19-20 5(c)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "detectors",
+   "subtopic": "p-i-n photodiode",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=47",
+   "text": "Briefly explain the p-i-n photodiode showing the combined absorption and depletion region.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Wide intrinsic layer between thin p$^+$ and n$^+$, fully depleted at low bias, so depletion region = absorption region ($P_0 e^{-\\alpha_0 x}$ absorbed within w); carriers drift, not diffuse; high η, fast, low capacitance; wider w trades speed for efficiency.",
+   "draws": [
+    "Diagram: p-i-n structure with field and absorption profile"
+   ]
+  },
+  {
+   "id": "2019-20-5(d)",
+   "label": "19-20 5(d)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "systems",
+   "subtopic": "Link power budget",
+   "type": "numerical",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=49",
+   "text": "Components chosen for a digital fiber link of overall length 10 $km$ and operating at 20 $Mbps$ are as follows: (i) LED capable of launching an average power 0.1 $mW$ at 0.85 $\\mu m$. (ii) Fiber attenuation 2.5 $dB/km$ (iii) Requires splicing every 2 $km$ with $\\alpha$ loss of 0.3 $dB$ per splice, connector loss is 1.5 $dB$ (iv) The receiver power needed of $-46$ $dBm$ in order to get $10^{-10}$ BER (v) Predicted safety margin 6 $dB$",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Pi (dBm) − Po (dBm) = available; channel loss = αL + splices × loss + connectors; add safety margin; excess = available − losses − margin.",
+   "answer": "36 dB available; 27.7 dB loss + 6 dB margin; +2.3 dB excess; received −37.7 dBm"
+  },
+  {
+   "id": "2019-20-6(a)",
+   "label": "19-20 6(a)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "receivers",
+   "subtopic": "Thermal and dark current noise",
+   "type": "theory",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=52",
+   "text": "Write short note on: (i) Thermal noise (ii) Dark current noise.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Thermal: random electron motion in the load, i² = 4KTB/R_L, white, signal independent, dominant in p-i-n receivers; reduce with large R_L, cooling, limited bandwidth. Dark current noise: shot noise of the no-light current, i² = 2eBI_d; rises with temperature and smaller band gap; multiplied in an APD.",
+   "compare": [
+    "Thermal noise vs dark current noise: load resistor and amplifier vs photodiode leakage, 4KTB/R vs 2eBI_d"
+   ]
+  },
+  {
+   "id": "2020-21-6(b)",
+   "label": "20-21 6(b)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "receivers",
+   "subtopic": "Quantum limit",
+   "type": "numerical",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=56",
+   "text": "A digital optical fiber link employing ideal binary signaling at a rate of 50 Mbits$^{-1}$ operates at a wavelength of 1.3 $\\mu m$. The detector is a germanium photodiode which has a quantum efficiency of 45% at this wavelength. An alarm is activated at the receiver when the bit-error-rate drops below $10^{-5}$. Calculate the theoretical minimum optical power required at the photodiode in order to keep the alarm inactivated.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "P(e) = exp(−z_m) gives z_m = ln(1/BER); Po = z_m hf B_T/(2η) for ideal binary signalling.",
+   "answer": "z_m = 11.5; 97.7 pW = −70.1 dBm"
+  },
+  {
+   "id": "2019-20-6(c)",
+   "label": "19-20 6(c)",
+   "session": "2019-20",
+   "term_test": false,
+   "topic": "receivers",
+   "subtopic": "Quantum limit",
+   "type": "numerical",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=56",
+   "text": "A digital optical fiber communication system operating at a wavelength of 1 $\\mu m$ requires a maximum bit-error-rate of $10^{-9}$. Determine: (i) the theoretical quantum limit at the receiver in terms of the quantum efficiency of the detector and the energy of an incident photon; (ii) the minimum incident optical power required at the detector in order to achieve the above bit-error-rate when the system is employing ideal binary signaling at 10 $Mbit$ $s^{-1}$, and assuming the detector is ideal.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "P(e) = exp(−z_m) gives z_m = ln(1/BER); E_min = z_m hf/η; Po = z_m hf B_T/(2η) for ideal binary signalling.",
+   "answer": "z_m = 20.7; 20.7hf/η; 20.6 pW = −76.9 dBm"
+  },
+  {
+   "id": "2019-20-7(b)",
+   "label": "19-20 TT1 7(b)",
+   "session": "2019-20",
+   "term_test": true,
+   "topic": "lasers",
+   "subtopic": "Ruby and He-Ne energy levels",
+   "type": "diagram",
+   "marks": 2.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=59",
+   "text": "Draw energy level diagrams showing population inversion and lasing for (i) Ruby laser, (ii) He-Ne gas Laser.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Ruby: flash lamp pumps Cr$^{3+}$ to $^4F$ bands, fast decay to metastable ²E, inversion over the ground state, 694.3 nm. He-Ne: discharge excites He 2¹S, 2³S, collisions excite Ne 3s, 2s, inversion over 3p, 2p, lines 632.8 nm, 1.15 µm, 3.39 µm.",
+   "draws": [
+    "Diagram: ruby three-level energy levels ($^4A_2$, $^4F$ bands, ²E, 694.3 nm)",
+    "Diagram: He-Ne energy levels with collisional transfer and 632.8 nm, 1.15 µm, 3.39 µm lines"
+   ]
+  },
+  {
+   "id": "2019-20-7(c)",
+   "label": "19-20 TT1 7(c)",
+   "session": "2019-20",
+   "term_test": true,
+   "topic": "systems",
+   "subtopic": "Maximum link length",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=61",
+   "text": "The following parameters are established for a long-haul single-mode optical fiber system operating at a wavelength of 1.3 µm: (a) The maximum possible link length without repeaters when operating at 35 Mbit s$^{-1}$ (BER $10^{-9}$). It may be assumed that there is no dispersion–equalization penalty at this bit rate. (b) The maximum possible link length without repeaters when operating at 400 Mbit s$^{-1}$ (BER $10^{-1}$ *[sic: should be $10^{-9}$]*) and assuming no dispersion–equalization penalty. (c) The reduction in the maximum possible link length without repeaters of (b) when there is a dispersion–equalization penalty of 1.5 dB. It may be assumed for the purposes of this estimate that the reduced link length has the 1.5 dB penalty.",
+   "repeat_of": "2018-19 4(b)",
+   "times": 2,
+   "asked_in": [
+    "19-20 TT1 7(c)",
+    "18-19 4(b)"
+   ],
+   "outline": "",
+   "method": "Pi − Po = (αfc + αj)L + αcr + D_L + Ma; L = (Pi − Po − αcr − D_L − Ma)/(αfc + αj).",
+   "answer": "86 km; 64 km; 61 km (3 km shorter)"
+  },
+  {
+   "id": "2020-21-1(c)",
+   "label": "20-21 1(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "waveguides",
+   "subtopic": "Graded index profile and rays",
+   "type": "theory",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=16",
+   "text": "Explain what is meant by a graded index optical fiber, giving an expression for the possible refractive index profile. Using simple ray theory concepts, discuss the transmission of light through the fiber.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Core index falls from n1 on the axis to n2 at r = a: $n(r) = n_1[1 - 2\\Delta(r/a)^\\alpha]^{1/2}$, n2 for r ≥ a; α = 1 triangular, 2 parabolic, ∞ step. Rays refract continuously into curved (sinusoidal) paths and turn back by TIR; outer rays travel further but in faster low-index glass, so transit times equalize and intermodal dispersion falls; Mg ≈ V²/4 for α = 2.",
+   "draws": [
+    "Graph: graded index profiles for α = 1, 2 and ∞",
+    "Diagram: sinusoidal ray paths in a parabolic-profile core"
+   ]
+  },
+  {
+   "id": "2020-21-2(d)",
+   "label": "20-21 2(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "systems",
+   "subtopic": "Eye diagram",
+   "type": "diagram",
+   "marks": 3.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=27",
+   "text": "Draw eye diagram for different signal.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Overlaid bit periods; eye height = noise margin V1/V2, width = time free of ISI, crossing spread = timing jitter ΔT/Tb; noise and dispersion close the eye; RZ gives a narrower eye.",
+   "draws": [
+    "Graph: eye diagrams of an ideal NRZ signal, an NRZ signal with noise and ISI, and an RZ signal"
+   ]
+  },
+  {
+   "id": "2020-21-3(a)",
+   "label": "20-21 3(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "connections",
+   "subtopic": "Fresnel reflection loss",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=29",
+   "text": "Show that there will be 0.36 dB loss when light is launched from a fiber into another fiber in the connector. Also, find what will happen if a drop of water is added in the interface of connection. ($\\eta_g = 1.5, \\eta_w = 1.33$)",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "r = [(n1 − n)/(n1 + n)]²; loss per face = −10 log(1 − r); two faces at a joint.",
+   "answer": "air: r = 0.04, 0.18 dB per face, 0.36 dB; water: r = 0.0036, 0.016 dB per face, 0.03 dB"
+  },
+  {
+   "id": "2020-21-3(c)",
+   "label": "20-21 3(c)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "connections",
+   "subtopic": "Splicing and V-groove splice",
+   "type": "theory",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=32",
+   "text": "Briefly explain what is meant by splicing of optical fiber. With suitable diagram describe V-groove mechanical splicing technique.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Splice = permanent joint (fusion or mechanical). V-groove: cleaved ends pressed into a precise V-groove (silicon, glass), the walls align the axes, ends butted with index-matching gel, held by a cover plate and epoxy; loss about 0.1 dB (below 0.01 dB in the laboratory); ribbon splicing with grooved chips.",
+   "draws": [
+    "Diagram: V-groove mechanical splice in side view and cross-section"
+   ]
+  },
+  {
+   "id": "2020-21-3(d)",
+   "label": "20-21 3(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "connections",
+   "subtopic": "NA mismatch loss",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=34",
+   "text": "Two fibers with NA 0.2 and 0.3 respectively are connected with a connector. If $-10$ dBm of light is launched from the fiber with NA 0.2 to the fiber with NA 0.3 how much light is transmitted in dBm and in mW. If light is launched other way how much light is transmitted in dBm and in mW.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Loss = −10 log(NA2/NA1)² if the receiving NA2 < NA1, else 0; P_out = P_in − loss.",
+   "answer": "0.2 → 0.3: 0 dB, −10 dBm = 0.1 mW; 0.3 → 0.2: 3.52 dB, −13.5 dBm = 0.044 mW"
+  },
+  {
+   "id": "2020-21-4(a)",
+   "label": "20-21 4(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "connections",
+   "subtopic": "FBT coupler",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=37",
+   "text": "Explain the preparation process of an FBT coupler.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Strip and clean two fibres, twist, heat about 1500 °C to fuse, pull into a biconical taper while monitoring P3 and P4, stop at the wanted split ratio, fix on a quartz substrate and seal; cut one input for three ports. Higher-order modes leave the narrowed cores as cladding modes and are recaptured by both fibres; excess loss below 0.5 dB, crosstalk better than −50 dB.",
+   "draws": [
+    "Diagram: four-port fused biconical taper coupler with ports and taper region"
+   ]
+  },
+  {
+   "id": "2020-21-4(d)",
+   "label": "20-21 4(d)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "lasers",
+   "subtopic": "Threshold gain and gain factor",
+   "type": "numerical",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=42",
+   "text": "A DH injection laser has an optical cavity of length 50 $\\mu m$ and width 15 $\\mu m$. At normal operating temperature the loss coefficient is 10 cm$^{-1}$ and the current threshold is 50 mA. When the mirror reflectivity at each end of the optical cavity is 0.3, estimate the gain factor $\\bar{\\beta}$ for the device. It may be assumed that the current is confined to the optical cavity.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "20-21 4(d)",
+    "20-21 TT2 8(c)"
+   ],
+   "outline": "",
+   "method": "Jth = Ith/(L w); threshold gain $\\bar{g}_{th}$ = $\\bar{\\alpha}$ + (1/L) ln(1/r); $\\bar{\\beta}$ = $\\bar{g}_{th}$/Jth.",
+   "answer": "Jth = 6.67 × $10^{3}$ A/cm²; $\\bar{g}_{th}$ = 250.8 cm$^{-1}$; $\\bar{\\beta}$ = 3.76 × $10^{-2}$ cm/A"
+  },
+  {
+   "id": "2020-21-8(c)",
+   "label": "20-21 TT2 8(c)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "lasers",
+   "subtopic": "Threshold gain and gain factor",
+   "type": "numerical",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=72",
+   "text": "A DH injection laser has an optical cavity of length 50 $\\mu m$ and width 15 $\\mu m$. At normal operating temperature the loss coefficient is 10 cm$^{-1}$ and the current threshold is 50 $mA$. When the mirror reflectivity at each end of the optical cavity is 0.3, estimate the gain factor $\\bar{\\beta}$ for the device. It may be assumed that the current is confined to the optical cavity.",
+   "repeat_of": "2020-21 4(d)",
+   "times": 2,
+   "asked_in": [
+    "20-21 4(d)",
+    "20-21 TT2 8(c)"
+   ],
+   "outline": "",
+   "method": "Jth = Ith/(L w); $\\bar{g}_{th}$ = $\\bar{\\alpha}$ + (1/L) ln(1/r); $\\bar{\\beta}$ = $\\bar{g}_{th}$/Jth.",
+   "answer": "$\\bar{\\beta}$ = 3.76 × $10^{-2}$ cm/A"
+  },
+  {
+   "id": "2020-21-5(a)",
+   "label": "20-21 5(a)",
+   "session": "2020-21",
+   "term_test": false,
+   "topic": "lasers",
+   "subtopic": "Stripe geometry laser",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=45",
+   "text": "Discuss the stripe geometry structure of injection laser mentioning how it offers benefits.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Current confined to a narrow stripe (2–65 µm) by an oxide window or proton-implanted high-resistance regions, so only a strip of the DH active layer lases (gain-guided): horizontal confinement added to the vertical DH confinement. Benefits: lower threshold, better heat sinking, single lateral mode and stable output, small emitting area for fibre coupling (divergence about 45° × 9°), longer life.",
+   "draws": [
+    "Diagram: oxide-stripe DH laser layers with the current confined to the stripe"
+   ]
+  },
+  {
+   "id": "2020-21-7(b)",
+   "label": "20-21 TT1 7(b)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "waveguides",
+   "subtopic": "Graded index modes and cutoff",
+   "type": "numerical",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=65",
+   "text": "A graded index fiber with a core axis refractive index of 1.5 has a characteristic index profile ($\\alpha$) of 1.90, a relative refractive index difference of 1.3% and a core diameter of 40 $\\mu m$. Estimate the number of guided modes propagating in the fiber when the transmitted light has a wavelength of 1.55 $\\mu m$, and determine the cutoff value of the normalized frequency for single-mode transmission in the fiber.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "V = (2π/λ)a n1$(2\\Delta)^{1/2}$; Mg ≈ [α/(α + 2)] V²/2; $V_c = 2.405(1 + 2/\\alpha)^{1/2}$.",
+   "answer": "V = 19.6; about 94 modes; Vc = 3.45"
+  },
+  {
+   "id": "2020-21-8(a)",
+   "label": "20-21 TT2 8(a)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "lasers",
+   "subtopic": "Longitudinal modes",
+   "type": "numerical",
+   "marks": 4.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=69",
+   "text": "A ruby laser contains a crystal of length 4 $cm$ with a refractive index of 1.78. The peak emission wavelength from the device is 0.55 $\\mu m$. Determine the number of longitudinal modes and their frequency separation.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "q = 2nL/λ; δf = c/(2nL).",
+   "answer": "q = 2.6 × $10^{5}$; δf = 2.1 GHz"
+  },
+  {
+   "id": "2020-21-8(b)",
+   "label": "20-21 TT2 8(b)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "lasers",
+   "subtopic": "DH laser confinement",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=70",
+   "text": "Explain how electrical and optical confinement is achieved is *[sic: should be in]* DH laser.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Thin narrow-gap GaAs active layer between wide-gap P- and N-AlGaAs. Electrical: band steps at the two heterojunctions trap injected electrons and holes (within the diffusion length) and improve injection. Optical: active layer index 5–10 % higher, a slab waveguide that confines the light to the gain region; claddings transparent. Threshold falls about 100 times.",
+   "draws": [
+    "Diagram: DH laser layers, energy bands, refractive index and optical field"
+   ]
+  },
+  {
+   "id": "2020-21-8(d)",
+   "label": "20-21 TT2 8(d)",
+   "session": "2020-21",
+   "term_test": true,
+   "topic": "lasers",
+   "subtopic": "Laser rate equations",
+   "type": "derivation",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=73",
+   "text": "Using rate equations, find the relationship between light output and laser current of semiconductor laser.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "dn/dt = J/ed − n/τsp − Cnφ; dφ/dt = Cnφ + δn/τsp − φ/τph; φ grows only if Cn ≥ 1/τph so nth = 1/(Cτph) and n clamps there; at threshold Jth/ed = nth/τsp; steady state above threshold gives φs = (τph/ed)(J − Jth), so light output $\\propto$ I − Ith.",
+   "draws": [
+    "Graph: light output against current with the threshold"
+   ]
+  }
+ ],
+ "formulas": [
+  {
+   "topic": "waveguides",
+   "subtopic": "Step index profiles and rays",
+   "title": "Snell's law",
+   "eq": "$n_1\\sin\\phi_1 = n_2\\sin\\phi_2$",
+   "used": [
+    {
+     "label": "18-19 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=13"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Step index profiles and rays",
+   "title": "**Critical angle**",
+   "eq": "$\\sin\\phi_c = \\dfrac{n_2}{n_1}$",
+   "used": [
+    {
+     "label": "20-21 7(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=66"
+    },
+    {
+     "label": "19-20 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=17"
+    },
+    {
+     "label": "18-19 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=13"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Critical angle, NA, acceptance angle",
+   "title": "Index from the speed of light",
+   "eq": "$n = \\dfrac{c}{v}$",
+   "used": [
+    {
+     "label": "20-21 7(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=66"
+    },
+    {
+     "label": "18-19 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=16"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Acceptance angle and NA",
+   "title": "**Numerical aperture**",
+   "eq": "$\\text{NA} = n_0\\sin\\theta_a = (n_1^2 - n_2^2)^{1/2}$",
+   "used": [
+    {
+     "label": "20-21 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=12"
+    },
+    {
+     "label": "19-20 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=12"
+    },
+    {
+     "label": "18-19 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=17"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Critical angle, NA, acceptance angle",
+   "title": "NA from the critical angle",
+   "eq": "$\\text{NA} = n_1\\cos\\phi_c$",
+   "used": [
+    {
+     "label": "18-19 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=16"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Acceptance angle and NA",
+   "title": "**NA from the index difference**",
+   "eq": "$\\text{NA} = n_1(2\\Delta)^{1/2}$",
+   "used": [
+    {
+     "label": "20-21 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=12"
+    },
+    {
+     "label": "19-20 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=12"
+    },
+    {
+     "label": "18-19 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=17"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Single-mode cutoff wavelength",
+   "title": "**Normalized frequency**",
+   "eq": "$V = \\dfrac{2\\pi}{\\lambda}\\,a\\,\\text{NA}$",
+   "used": [
+    {
+     "label": "18-19 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=20"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Single-mode cutoff wavelength",
+   "title": "**Single-mode core radius**",
+   "eq": "$a \\leq \\dfrac{2.405\\,\\lambda}{2\\pi\\,\\text{NA}}$",
+   "used": [
+    {
+     "label": "18-19 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=20"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Normalized frequency and modes",
+   "title": "**Cutoff wavelength**",
+   "eq": "$\\lambda_c = \\dfrac{2\\pi a n_1(2\\Delta)^{1/2}}{2.405}$",
+   "used": [
+    {
+     "label": "20-21 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=15"
+    },
+    {
+     "label": "18-19 8(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=77"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Acceptance angle and NA",
+   "title": "Relative index difference",
+   "eq": "$\\Delta = \\dfrac{n_1^2 - n_2^2}{2n_1^2} \\approx \\dfrac{n_1 - n_2}{n_1}$",
+   "used": [
+    {
+     "label": "19-20 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=12"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Normalized frequency and modes",
+   "title": "**Normalized frequency**",
+   "eq": "$V = \\dfrac{2\\pi}{\\lambda}\\,a\\,n_1(2\\Delta)^{1/2}$",
+   "used": [
+    {
+     "label": "20-21 7(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=65"
+    },
+    {
+     "label": "19-20 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=16"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Normalized frequency and modes",
+   "title": "**Modes in a step index fiber**",
+   "eq": "$M_s \\approx \\dfrac{V^2}{2}$",
+   "used": [
+    {
+     "label": "19-20 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=16"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Step index profiles and rays",
+   "title": "Single-mode condition",
+   "eq": "$V < 2.405$",
+   "used": [
+    {
+     "label": "19-20 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=14"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Graded index profile and rays",
+   "title": "**Graded index profile**",
+   "eq": "$n(r) = n_1[1 - 2\\Delta(r/a)^\\alpha]^{1/2}$ ($r < a$), $n_2$ ($r \\geq a$)",
+   "used": [
+    {
+     "label": "20-21 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=16"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Graded index modes and cutoff",
+   "title": "**Modes in a graded index fiber**",
+   "eq": "$M_g \\approx \\left(\\dfrac{\\alpha}{\\alpha + 2}\\right)\\dfrac{V^2}{2}$",
+   "used": [
+    {
+     "label": "20-21 7(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=65"
+    }
+   ]
+  },
+  {
+   "topic": "waveguides",
+   "subtopic": "Graded index modes and cutoff",
+   "title": "**Graded index single-mode cutoff**",
+   "eq": "$V_c = 2.405\\left(1 + \\dfrac{2}{\\alpha}\\right)^{1/2}$",
+   "used": [
+    {
+     "label": "20-21 7(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=65"
+    }
+   ]
+  },
+  {
+   "topic": "transmission",
+   "subtopic": "Pulse broadening and bandwidth",
+   "title": "**Attenuation**",
+   "eq": "$\\alpha_{\\text{dB}}L = 10\\log_{10}\\dfrac{P_i}{P_o}$",
+   "used": [
+    {
+     "label": "19-20 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=22"
+    },
+    {
+     "label": "18-19 3(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=31"
+    }
+   ]
+  },
+  {
+   "topic": "transmission",
+   "subtopic": "Bend loss and critical radius",
+   "title": "**Critical bend radius (multimode)**",
+   "eq": "$R_c \\simeq \\dfrac{3n_1^2\\lambda}{4\\pi(n_1^2 - n_2^2)^{3/2}}$",
+   "used": [
+    {
+     "label": "18-19 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=27"
+    }
+   ]
+  },
+  {
+   "topic": "transmission",
+   "subtopic": "Group velocity and material dispersion",
+   "title": "Phase velocity",
+   "eq": "$v_p = \\dfrac{\\omega}{\\beta}$",
+   "used": [
+    {
+     "label": "20-21 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=22"
+    },
+    {
+     "label": "18-19 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=24"
+    }
+   ]
+  },
+  {
+   "topic": "transmission",
+   "subtopic": "Group velocity and material dispersion",
+   "title": "**Group velocity**",
+   "eq": "$v_g = \\dfrac{d\\omega}{d\\beta} = \\dfrac{c}{n_1 - \\lambda\\,dn_1/d\\lambda} = \\dfrac{c}{N_g}$",
+   "used": [
+    {
+     "label": "20-21 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=22"
+    },
+    {
+     "label": "18-19 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=24"
+    }
+   ]
+  },
+  {
+   "topic": "transmission",
+   "subtopic": "Group velocity and material dispersion",
+   "title": "Material delay",
+   "eq": "$\\tau_m = \\dfrac{L}{c}\\left(n_1 - \\lambda\\dfrac{dn_1}{d\\lambda}\\right)$",
+   "used": [
+    {
+     "label": "20-21 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=22"
+    },
+    {
+     "label": "18-19 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=24"
+    }
+   ]
+  },
+  {
+   "topic": "transmission",
+   "subtopic": "Group velocity and material dispersion",
+   "title": "**Material dispersion parameter**",
+   "eq": "$M = \\dfrac{1}{L}\\left|\\dfrac{d\\tau_m}{d\\lambda}\\right| = \\dfrac{\\lambda}{c}\\left|\\dfrac{d^2n_1}{d\\lambda^2}\\right|$",
+   "used": [
+    {
+     "label": "20-21 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=22"
+    },
+    {
+     "label": "18-19 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=24"
+    }
+   ]
+  },
+  {
+   "topic": "transmission",
+   "subtopic": "Pulse broadening and bandwidth",
+   "title": "**rms material broadening**",
+   "eq": "$\\sigma_m \\simeq \\dfrac{\\sigma_\\lambda L}{c}\\left|\\lambda\\dfrac{d^2n_1}{d\\lambda^2}\\right| = \\sigma_\\lambda LM$",
+   "used": [
+    {
+     "label": "20-21 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=22"
+    },
+    {
+     "label": "18-19 3(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=31"
+    }
+   ]
+  },
+  {
+   "topic": "transmission",
+   "subtopic": "Pulse broadening and bandwidth",
+   "title": "Bandwidth from the bandwidth–length product",
+   "eq": "$B = \\dfrac{BL}{L}$",
+   "used": [
+    {
+     "label": "18-19 3(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=31"
+    }
+   ]
+  },
+  {
+   "topic": "transmission",
+   "subtopic": "Pulse broadening and bandwidth",
+   "title": "Maximum bit rate (no ISI)",
+   "eq": "$B_T = \\dfrac{1}{2\\sigma}$",
+   "used": [
+    {
+     "label": "18-19 3(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=31"
+    }
+   ]
+  },
+  {
+   "topic": "transmission",
+   "subtopic": "Attenuation in dB",
+   "title": "Ratio from decibels",
+   "eq": "$\\dfrac{P_i}{P_o} = 10^{\\text{loss}/10}$",
+   "used": [
+    {
+     "label": "19-20 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=22"
+    }
+   ]
+  },
+  {
+   "topic": "transmission",
+   "subtopic": "Pulse broadening and bandwidth",
+   "title": "**Maximum bit rate (no ISI)**",
+   "eq": "$B_T(\\max) = \\dfrac{1}{2\\tau}$",
+   "used": [
+    {
+     "label": "20-21 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=18"
+    }
+   ]
+  },
+  {
+   "topic": "transmission",
+   "subtopic": "Pulse broadening and bandwidth",
+   "title": "Bandwidth–length product",
+   "eq": "$B_{opt}L$",
+   "used": [
+    {
+     "label": "20-21 1(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=18"
+    }
+   ]
+  },
+  {
+   "topic": "transmission",
+   "subtopic": "Attenuation in dB",
+   "title": "**Loss in decibels**",
+   "eq": "$\\text{loss} = 10\\log_{10}\\dfrac{P_i}{P_o}$",
+   "used": [
+    {
+     "label": "20-21 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=20"
+    }
+   ]
+  },
+  {
+   "topic": "transmission",
+   "subtopic": "Attenuation in dB",
+   "title": "Power in dBm",
+   "eq": "$P(\\text{dBm}) = 10\\log_{10}\\dfrac{P}{1~\\text{mW}}$",
+   "used": [
+    {
+     "label": "20-21 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=20"
+    }
+   ]
+  },
+  {
+   "topic": "transmission",
+   "subtopic": "Attenuation in dB",
+   "title": "**Link loss with joints**",
+   "eq": "$\\alpha_{\\text{dB}}L + N_j\\alpha_{jt}$",
+   "used": [
+    {
+     "label": "20-21 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=20"
+    }
+   ]
+  },
+  {
+   "topic": "transmission",
+   "subtopic": "Group velocity and material dispersion",
+   "title": "**Quantum efficiency**",
+   "eq": "$\\eta = \\dfrac{r_e}{r_p}$",
+   "used": [
+    {
+     "label": "20-21 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=22"
+    }
+   ]
+  },
+  {
+   "topic": "connections",
+   "subtopic": "Intrinsic coupling losses",
+   "title": "**Core size mismatch loss**",
+   "eq": "$\\text{Loss}_{\\text{CD}} = -10\\log_{10}\\left(\\dfrac{a_2}{a_1}\\right)^2$ ($a_2 < a_1$), 0 otherwise",
+   "used": [
+    {
+     "label": "18-19 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=41"
+    }
+   ]
+  },
+  {
+   "topic": "connections",
+   "subtopic": "Intrinsic coupling losses",
+   "title": "**NA mismatch loss**",
+   "eq": "$\\text{Loss}_{\\text{NA}} = -10\\log_{10}\\left(\\dfrac{\\text{NA}_2}{\\text{NA}_1}\\right)^2$ ($\\text{NA}_2 < \\text{NA}_1$), 0 otherwise",
+   "used": [
+    {
+     "label": "20-21 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=34"
+    },
+    {
+     "label": "18-19 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=41"
+    }
+   ]
+  },
+  {
+   "topic": "connections",
+   "subtopic": "Intrinsic coupling losses",
+   "title": "**Profile mismatch loss**",
+   "eq": "$\\text{Loss}_{\\text{RI}} = -10\\log_{10}\\dfrac{\\alpha_2(\\alpha_1 + 2)}{\\alpha_1(\\alpha_2 + 2)}$ ($\\alpha_2 < \\alpha_1$), 0 otherwise",
+   "used": [
+    {
+     "label": "18-19 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=41"
+    }
+   ]
+  },
+  {
+   "topic": "connections",
+   "subtopic": "Lateral offset loss",
+   "title": "**Lateral offset loss (graded index)**",
+   "eq": "$L_t = \\dfrac{2}{\\pi}\\left(\\dfrac{y}{a}\\right)\\left(\\dfrac{\\alpha + 2}{\\alpha + 1}\\right)$, $\\;\\eta_{\\text{lat}} = 1 - L_t$",
+   "used": [
+    {
+     "label": "18-19 7(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=75"
+    }
+   ]
+  },
+  {
+   "topic": "connections",
+   "subtopic": "Lateral offset loss",
+   "title": "Loss from coupling efficiency",
+   "eq": "$\\text{Loss} = -10\\log_{10}\\eta$",
+   "used": [
+    {
+     "label": "18-19 7(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=75"
+    }
+   ]
+  },
+  {
+   "topic": "connections",
+   "subtopic": "FBT coupler losses",
+   "title": "**Coupler excess loss**",
+   "eq": "$10\\log_{10}\\dfrac{P_1}{P_3 + P_4}$",
+   "used": [
+    {
+     "label": "20-21 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=37"
+    },
+    {
+     "label": "18-19 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=47"
+    }
+   ]
+  },
+  {
+   "topic": "connections",
+   "subtopic": "FBT coupler losses",
+   "title": "Coupler insertion loss",
+   "eq": "$10\\log_{10}\\dfrac{P_1}{P_3}$, $\\;10\\log_{10}\\dfrac{P_1}{P_4}$",
+   "used": [
+    {
+     "label": "18-19 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=47"
+    }
+   ]
+  },
+  {
+   "topic": "connections",
+   "subtopic": "FBT coupler losses",
+   "title": "Coupler crosstalk",
+   "eq": "$10\\log_{10}\\dfrac{P_2}{P_1}$",
+   "used": [
+    {
+     "label": "18-19 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=47"
+    }
+   ]
+  },
+  {
+   "topic": "connections",
+   "subtopic": "FBT coupler losses",
+   "title": "Split ratio",
+   "eq": "$\\dfrac{P_3}{P_3 + P_4} \\times 100\\,\\%$",
+   "used": [
+    {
+     "label": "18-19 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=47"
+    }
+   ]
+  },
+  {
+   "topic": "connections",
+   "subtopic": "Fibre Bragg grating",
+   "title": "**Bragg wavelength**",
+   "eq": "$\\lambda_B = 2n_{\\text{eff}}\\Lambda$",
+   "used": [
+    {
+     "label": "18-19 5(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=51"
+    }
+   ]
+  },
+  {
+   "topic": "connections",
+   "subtopic": "Littrow grating demultiplexer",
+   "title": "Littrow blaze angle",
+   "eq": "$\\theta_B = \\sin^{-1}\\left(\\dfrac{\\lambda}{2\\Lambda}\\right)$",
+   "used": [
+    {
+     "label": "18-19 7(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=73"
+    }
+   ]
+  },
+  {
+   "topic": "connections",
+   "subtopic": "GRIN-rod lens coupler",
+   "title": "GRIN-rod index profile",
+   "eq": "$n(r) = n_1\\left(1 - \\dfrac{Ar^2}{2}\\right)$",
+   "used": [
+    {
+     "label": "18-19 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=45"
+    }
+   ]
+  },
+  {
+   "topic": "connections",
+   "subtopic": "Star coupler losses",
+   "title": "**Star coupler excess loss**",
+   "eq": "$10\\log_{10}\\dfrac{P_i}{\\sum_{j=1}^{N}P_j}$",
+   "used": [
+    {
+     "label": "19-20 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=24"
+    }
+   ]
+  },
+  {
+   "topic": "connections",
+   "subtopic": "Star coupler losses",
+   "title": "**Insertion loss**",
+   "eq": "$10\\log_{10}\\dfrac{P_i}{P_j}$",
+   "used": [
+    {
+     "label": "19-20 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=24"
+    }
+   ]
+  },
+  {
+   "topic": "connections",
+   "subtopic": "Star coupler losses",
+   "title": "Splitting loss",
+   "eq": "$10\\log_{10}N$",
+   "used": [
+    {
+     "label": "19-20 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=24"
+    }
+   ]
+  },
+  {
+   "topic": "connections",
+   "subtopic": "Fresnel reflection loss",
+   "title": "**Fresnel reflection**",
+   "eq": "$r = \\left(\\dfrac{n_1 - n}{n_1 + n}\\right)^2$",
+   "used": [
+    {
+     "label": "20-21 3(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=29"
+    }
+   ]
+  },
+  {
+   "topic": "connections",
+   "subtopic": "Fresnel reflection loss",
+   "title": "Fresnel loss",
+   "eq": "$\\text{Loss}_{\\text{Fres}} = -10\\log_{10}(1 - r)$",
+   "used": [
+    {
+     "label": "20-21 3(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=29"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Stimulated to spontaneous ratio",
+   "title": "Photon energy",
+   "eq": "$E_2 - E_1 = hf = \\dfrac{hc}{\\lambda}$",
+   "used": [
+    {
+     "label": "19-20 3(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=28"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Einstein relations",
+   "title": "**Boltzmann distribution**",
+   "eq": "$\\dfrac{N_2}{N_1} = \\dfrac{g_2}{g_1}\\exp\\left(-\\dfrac{hf}{KT}\\right)$",
+   "used": [
+    {
+     "label": "19-20 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=31"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Einstein relations",
+   "title": "Rate balance",
+   "eq": "$N_1\\rho_fB_{12} = N_2A_{21} + N_2\\rho_fB_{21}$",
+   "used": [
+    {
+     "label": "19-20 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=31"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Einstein relations",
+   "title": "**Einstein relations**",
+   "eq": "$B_{12} = \\dfrac{g_2}{g_1}B_{21}$, $\\;\\dfrac{A_{21}}{B_{21}} = \\dfrac{8\\pi hf^3}{c^3}$",
+   "used": [
+    {
+     "label": "19-20 3(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=31"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Stimulated to spontaneous ratio",
+   "title": "**Stimulated to spontaneous ratio**",
+   "eq": "$\\dfrac{B_{21}\\rho_f}{A_{21}} = \\dfrac{1}{\\exp(hf/KT) - 1}$",
+   "used": [
+    {
+     "label": "19-20 3(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=28"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Threshold current and temperature",
+   "title": "Threshold against temperature",
+   "eq": "$J_{th} \\propto \\exp\\left(\\dfrac{T}{T_0}\\right)$",
+   "used": [
+    {
+     "label": "19-20 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=38"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Three-level vs four-level laser",
+   "title": "Boltzmann distribution",
+   "eq": "$\\dfrac{N_2}{N_1} = \\exp\\left(-\\dfrac{E_2 - E_1}{KT}\\right)$",
+   "used": [
+    {
+     "label": "20-21 4(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=40"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Longitudinal modes",
+   "title": "**Longitudinal modes**",
+   "eq": "$q = \\dfrac{2nL}{\\lambda}$",
+   "used": [
+    {
+     "label": "20-21 8(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=69"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Longitudinal modes",
+   "title": "**Mode separation**",
+   "eq": "$\\delta f = \\dfrac{c}{2nL}$",
+   "used": [
+    {
+     "label": "20-21 8(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=69"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Threshold gain and gain factor",
+   "title": "Threshold gain",
+   "eq": "$\\bar{g}_{th} = \\bar{\\alpha} + \\dfrac{1}{2L}\\ln\\dfrac{1}{r_1r_2}$",
+   "used": [
+    {
+     "label": "20-21 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=42"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Threshold gain and gain factor",
+   "title": "**Threshold current density**",
+   "eq": "$J_{th} = \\dfrac{1}{\\bar{\\beta}}\\left[\\bar{\\alpha} + \\dfrac{1}{L}\\ln\\dfrac{1}{r}\\right]$",
+   "used": [
+    {
+     "label": "20-21 4(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=42"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Laser rate equations",
+   "title": "Electron rate equation",
+   "eq": "$\\dfrac{dn}{dt} = \\dfrac{J}{ed} - \\dfrac{n}{\\tau_{sp}} - Cn\\phi$",
+   "used": [
+    {
+     "label": "20-21 8(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=73"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Laser rate equations",
+   "title": "Photon rate equation",
+   "eq": "$\\dfrac{d\\phi}{dt} = Cn\\phi + \\delta\\dfrac{n}{\\tau_{sp}} - \\dfrac{\\phi}{\\tau_{ph}}$",
+   "used": [
+    {
+     "label": "20-21 8(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=73"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Laser rate equations",
+   "title": "Threshold from the rate equations",
+   "eq": "$n_{th} = \\dfrac{1}{C\\tau_{ph}}$, $\\;\\dfrac{J_{th}}{ed} = \\dfrac{n_{th}}{\\tau_{sp}}$",
+   "used": [
+    {
+     "label": "20-21 8(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=73"
+    }
+   ]
+  },
+  {
+   "topic": "lasers",
+   "subtopic": "Laser rate equations",
+   "title": "**Light output above threshold**",
+   "eq": "$\\phi_s = \\dfrac{\\tau_{ph}}{ed}(J - J_{th})$",
+   "used": [
+    {
+     "label": "20-21 8(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=73"
+    }
+   ]
+  },
+  {
+   "topic": "detectors",
+   "subtopic": "Responsivity and photon rate",
+   "title": "Photon energy",
+   "eq": "$E = hf = \\dfrac{hc}{\\lambda}$",
+   "used": [
+    {
+     "label": "18-19 5(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=54"
+    }
+   ]
+  },
+  {
+   "topic": "detectors",
+   "subtopic": "Responsivity and photon rate",
+   "title": "**Responsivity**",
+   "eq": "$R = \\dfrac{I_p}{P_0} = \\dfrac{\\eta e}{hf} = \\dfrac{\\eta e\\lambda}{hc}$",
+   "used": [
+    {
+     "label": "18-19 6(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=62"
+    }
+   ]
+  },
+  {
+   "topic": "detectors",
+   "subtopic": "Responsivity and photon rate",
+   "title": "Photon rate",
+   "eq": "$r_p = \\dfrac{P_0}{hf}$",
+   "used": [
+    {
+     "label": "20-21 5(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=51"
+    },
+    {
+     "label": "19-20 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=29"
+    },
+    {
+     "label": "18-19 6(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=62"
+    }
+   ]
+  },
+  {
+   "topic": "detectors",
+   "subtopic": "Responsivity and photon rate",
+   "title": "**Quantum efficiency**",
+   "eq": "$\\eta = \\dfrac{r_e}{r_p}$",
+   "used": [
+    {
+     "label": "19-20 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=29"
+    }
+   ]
+  },
+  {
+   "topic": "detectors",
+   "subtopic": "Responsivity and photon rate",
+   "title": "**Responsivity**",
+   "eq": "$R = \\dfrac{I_p}{P_0} = \\dfrac{\\eta e\\lambda}{hc}$",
+   "used": [
+    {
+     "label": "20-21 5(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=51"
+    },
+    {
+     "label": "19-20 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=29"
+    }
+   ]
+  },
+  {
+   "topic": "detectors",
+   "subtopic": "p-i-n response time",
+   "title": "**Drift (response) time**",
+   "eq": "$t_{drift} = \\dfrac{w}{v_d}$",
+   "used": [
+    {
+     "label": "19-20 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=37"
+    }
+   ]
+  },
+  {
+   "topic": "detectors",
+   "subtopic": "p-i-n response time",
+   "title": "Transit-time bandwidth",
+   "eq": "$B_m = \\dfrac{v_d}{2\\pi w}$",
+   "used": [
+    {
+     "label": "19-20 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=37"
+    }
+   ]
+  },
+  {
+   "topic": "detectors",
+   "subtopic": "APD multiplication factor",
+   "title": "**APD multiplication factor**",
+   "eq": "$M = \\dfrac{I}{I_p}$",
+   "used": [
+    {
+     "label": "19-20 4(e)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=42"
+    }
+   ]
+  },
+  {
+   "topic": "detectors",
+   "subtopic": "p-i-n photodiode",
+   "title": "Absorbed light",
+   "eq": "$P(x) = P_0\\exp(-\\alpha_0x)$",
+   "used": [
+    {
+     "label": "19-20 5(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=47"
+    }
+   ]
+  },
+  {
+   "topic": "detectors",
+   "subtopic": "APD multiplication factor",
+   "title": "**APD multiplication**",
+   "eq": "$M = \\dfrac{I}{I_p}$, $\\;R_{APD} = MR_0$",
+   "used": [
+    {
+     "label": "20-21 5(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=49"
+    }
+   ]
+  },
+  {
+   "topic": "receivers",
+   "subtopic": "Thermal and dark current noise",
+   "title": "**Thermal noise**",
+   "eq": "$\\overline{i_t^2} = \\dfrac{4KTB}{R_L}$",
+   "used": [
+    {
+     "label": "19-20 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=52"
+    }
+   ]
+  },
+  {
+   "topic": "receivers",
+   "subtopic": "Thermal and dark current noise",
+   "title": "**Dark current noise**",
+   "eq": "$\\overline{i_d^2} = 2eBI_d$",
+   "used": [
+    {
+     "label": "19-20 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=52"
+    }
+   ]
+  },
+  {
+   "topic": "receivers",
+   "subtopic": "Quantum limit",
+   "title": "Error probability (ideal receiver)",
+   "eq": "$P(e) = \\exp(-z_m)$",
+   "used": [
+    {
+     "label": "20-21 6(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=56"
+    },
+    {
+     "label": "19-20 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=56"
+    }
+   ]
+  },
+  {
+   "topic": "receivers",
+   "subtopic": "Quantum limit",
+   "title": "Photons per pulse",
+   "eq": "$z_m = \\dfrac{\\eta P_o\\tau}{hf}$",
+   "used": [
+    {
+     "label": "19-20 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=56"
+    }
+   ]
+  },
+  {
+   "topic": "receivers",
+   "subtopic": "Quantum limit",
+   "title": "**Quantum limit**",
+   "eq": "$E_{min} = P_o\\tau = \\dfrac{z_mhf}{\\eta}$",
+   "used": [
+    {
+     "label": "19-20 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=56"
+    }
+   ]
+  },
+  {
+   "topic": "receivers",
+   "subtopic": "Quantum limit",
+   "title": "**Minimum power, ideal binary**",
+   "eq": "$P_o = \\dfrac{z_m hf B_T}{2\\eta}$",
+   "used": [
+    {
+     "label": "20-21 6(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=56"
+    },
+    {
+     "label": "19-20 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=56"
+    }
+   ]
+  },
+  {
+   "topic": "amplifiers",
+   "subtopic": "EDFA principle",
+   "title": "EDFA output limit",
+   "eq": "$P_{s,out} \\leq P_{s,in} + \\dfrac{\\lambda_p}{\\lambda_s}P_{p,in}$",
+   "used": [
+    {
+     "label": "20-21 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=53"
+    },
+    {
+     "label": "19-20 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=46"
+    },
+    {
+     "label": "18-19 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=59"
+    }
+   ]
+  },
+  {
+   "topic": "amplifiers",
+   "subtopic": "EDFA characteristic",
+   "title": "EDFA linear region",
+   "eq": "$P_{out}(\\text{dBm}) = P_{in}(\\text{dBm}) + G_0$",
+   "used": [
+    {
+     "label": "19-20 5(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=46"
+    }
+   ]
+  },
+  {
+   "topic": "systems",
+   "subtopic": "Amplified link design",
+   "title": "Error probability (ideal receiver)",
+   "eq": "$P(e) = \\exp(-z_m)$",
+   "used": [
+    {
+     "label": "18-19 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=63"
+    }
+   ]
+  },
+  {
+   "topic": "systems",
+   "subtopic": "Amplified link design",
+   "title": "**Quantum limit, ideal binary**",
+   "eq": "$P_o = \\dfrac{z_m hf B_T}{2\\eta}$",
+   "used": [
+    {
+     "label": "18-19 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=63"
+    }
+   ]
+  },
+  {
+   "topic": "systems",
+   "subtopic": "Amplified link design",
+   "title": "Power in dBm",
+   "eq": "$P(\\text{dBm}) = 10\\log_{10}\\dfrac{P}{1~\\text{mW}}$",
+   "used": [
+    {
+     "label": "19-20 5(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=49"
+    },
+    {
+     "label": "18-19 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=63"
+    }
+   ]
+  },
+  {
+   "topic": "systems",
+   "subtopic": "Amplified link design",
+   "title": "**Channel loss**",
+   "eq": "$C_L = \\alpha_{fc}L + N_s\\alpha_j + N_c\\alpha_{cr}$",
+   "used": [
+    {
+     "label": "20-21 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=57"
+    },
+    {
+     "label": "18-19 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=63"
+    }
+   ]
+  },
+  {
+   "topic": "systems",
+   "subtopic": "Amplified link design",
+   "title": "**Power budget**",
+   "eq": "$P_{rx} = P_i - C_L \\geq P_o$",
+   "used": [
+    {
+     "label": "20-21 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=57"
+    },
+    {
+     "label": "18-19 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=63"
+    }
+   ]
+  },
+  {
+   "topic": "systems",
+   "subtopic": "Link length without repeaters",
+   "title": "**Maximum link length**",
+   "eq": "$L_{max} = \\dfrac{P_i - P_o - \\alpha_{cr} - D_L - M_a}{\\alpha_{fc} + \\alpha_j}$",
+   "used": [
+    {
+     "label": "19-20 7(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=61"
+    },
+    {
+     "label": "18-19 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2018-19-pack.pdf#page=43"
+    }
+   ]
+  },
+  {
+   "topic": "systems",
+   "subtopic": "Link power budget",
+   "title": "**Optical power budget**",
+   "eq": "$P_i = P_o + C_L + M_a$",
+   "used": [
+    {
+     "label": "19-20 5(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=49"
+    }
+   ]
+  },
+  {
+   "topic": "systems",
+   "subtopic": "Link power budget",
+   "title": "Channel loss",
+   "eq": "$C_L = (\\alpha_{fc} + \\alpha_j)L + \\alpha_{cr}$",
+   "used": [
+    {
+     "label": "19-20 5(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2019-20-pack.pdf#page=49"
+    }
+   ]
+  },
+  {
+   "topic": "systems",
+   "subtopic": "Amplified link design",
+   "title": "EDFA linear region",
+   "eq": "$P_{out}(\\text{dBm}) = P_{in}(\\text{dBm}) + G_0$",
+   "used": [
+    {
+     "label": "20-21 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=57"
+    }
+   ]
+  },
+  {
+   "topic": "systems",
+   "subtopic": "Eye diagram",
+   "title": "Eye noise margin",
+   "eq": "$\\dfrac{V_1}{V_2} \\times 100\\,\\%$",
+   "used": [
+    {
+     "label": "20-21 2(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=27"
+    }
+   ]
+  },
+  {
+   "topic": "systems",
+   "subtopic": "Eye diagram",
+   "title": "Timing jitter",
+   "eq": "$\\dfrac{\\Delta T}{T_b} \\times 100\\,\\%$",
+   "used": [
+    {
+     "label": "20-21 2(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE481-OFC/OFC-2020-21-pack.pdf#page=27"
+    }
+   ]
+  }
+ ]
+}

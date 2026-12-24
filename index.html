@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study Notes</title>
+<meta name="description" content="Free exam packs (past-paper solutions with formula sheets) by Nur Mohammad, and printed copies at printing cost.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #e9ecf1; --surface: #ffffff; --subtle: #f6f7f9; --text: #111827; --muted: #5f6774; --faint: #9ca3af;
+  --line: #e3e6eb; --line-strong: #cfd4dc; --card-line: #d6dbe2;
+  --accent: #0f4c81; --accent-hover: #0c3d68; --accent-text: #ffffff; --accent-soft: #eef4fa; --accent-line: #c9dcef;
+  --ok: #166534; --ok-soft: #ecfdf3; --err: #b42318; --err-soft: #fef3f2; --warn-soft: #fffaeb;
+  --wa: #128c4a; --wa-hover: #0e7a40;
+  --shadow: 0 1px 3px rgba(16, 24, 40, .08), 0 1px 2px rgba(16, 24, 40, .04);
+  --radius: 10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0b0d10; --surface: #181b21; --subtle: #1c2026; --text: #e7e9ec; --muted: #9aa1ab; --faint: #6b727c;
+    --line: #262a31; --line-strong: #343944; --card-line: #2c3139;
+    --accent: #79a9e0; --accent-hover: #93bbe8; --accent-text: #0b1420; --accent-soft: #17222f; --accent-line: #2a3e55;
+    --ok: #6dd39a; --ok-soft: #12261b; --err: #f29b92; --err-soft: #2d1716; --warn-soft: #2a2410;
+    --wa: #2fb86a; --wa-hover: #3cc977; --shadow: none;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0b0d10; --surface: #181b21; --subtle: #1c2026; --text: #e7e9ec; --muted: #9aa1ab; --faint: #6b727c;
+  --line: #262a31; --line-strong: #343944; --card-line: #2c3139;
+  --accent: #79a9e0; --accent-hover: #93bbe8; --accent-text: #0b1420; --accent-soft: #17222f; --accent-line: #2a3e55;
+  --ok: #6dd39a; --ok-soft: #12261b; --err: #f29b92; --err-soft: #2d1716; --warn-soft: #2a2410;
+  --wa: #2fb86a; --wa-hover: #3cc977; --shadow: none;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font: 14.5px/1.5 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); }
+svg { flex: none; }
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 16px; }
+
+/* top bar */
+.top { background: var(--surface); border-bottom: 1px solid var(--card-line); position: sticky; top: 0; z-index: 20; }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); min-width: 0; }
+.mark { width: 30px; height: 30px; border-radius: 8px; background: var(--accent); color: var(--accent-text);
+  display: grid; place-items: center; font-weight: 700; font-size: 0.8rem; letter-spacing: .02em; }
+.brand b { font-weight: 600; font-size: 0.98rem; white-space: nowrap; }
+.mark { flex: none; }
+.brand .by { color: var(--muted); font-size: 0.85rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* intro */
+.intro { padding: 22px 0 12px; }
+h1 { font-size: 1.45rem; line-height: 1.25; margin: 0 0 4px; letter-spacing: -0.015em; font-weight: 700; }
+.lead { color: var(--muted); margin: 0; max-width: 64ch; }
+.note { margin: 12px 0 0; max-width: 680px;
+  background: var(--surface); border: 1px solid var(--card-line); border-left: 3px solid var(--accent);
+  padding: 9px 12px; border-radius: 8px; font-size: 0.88rem; }
+.note b { font-weight: 600; }
+
+.layout { display: grid; grid-template-columns: 1fr; gap: 20px; padding: 6px 0 96px; }
+@media (min-width: 1180px) { .layout { grid-template-columns: minmax(0, 1fr) 420px; align-items: start; }
+  .panel { position: sticky; top: 70px; max-height: calc(100vh - 84px); overflow-y: auto; } }
+html { scroll-padding-top: 70px; }
+
+.toolbar { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.search { position: relative; flex: 1; min-width: 0; }
+.search svg { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); color: var(--faint); }
+.search input { padding-left: 32px; }
+.sort { width: auto; min-height: 38px; padding: 7px 8px; font-size: 0.84rem; color: var(--muted); }
+.filters { display: grid; gap: 6px; margin: 0 0 12px; }
+.chips { display: flex; align-items: center; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 1px; }
+.chips::-webkit-scrollbar { display: none; }
+.chips .lbl { color: var(--muted); font-size: 0.78rem; font-weight: 600; min-width: 74px; flex: none; }
+.chip { flex: none; min-height: 30px; padding: 0 11px; border-radius: 999px; border: 1px solid var(--line-strong);
+  background: var(--surface); color: var(--text); font: inherit; font-size: 0.82rem; cursor: pointer; }
+.chip:hover { border-color: var(--faint); }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-text); font-weight: 600; }
+.chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.count-line { color: var(--muted); font-size: 0.82rem; margin: 0 0 8px; font-variant-numeric: tabular-nums; }
+
+/* the first page's subject cards */
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+.tile { display: flex; flex-direction: column; gap: 5px; padding: 12px 14px; background: var(--surface); border: 1px solid var(--card-line);
+  border-radius: var(--radius); box-shadow: var(--shadow); color: var(--text); text-decoration: none; }
+.tile:hover { border-color: var(--accent-line); background: var(--subtle); }
+.tile:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.tile-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.tile-name { font-size: 0.95rem; font-weight: 600; line-height: 1.3; flex: 1; }
+.tile-order { align-self: flex-start; font-size: 0.78rem; font-weight: 600; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 1px 8px; }
+.back { display: inline-block; margin: 4px 0 10px; font-size: 0.88rem; font-weight: 500; color: var(--accent); text-decoration: none; }
+.back:hover { text-decoration: underline; }
+[hidden] { display: none !important; }
+
+/* subject list */
+.subject { background: var(--surface); border: 1px solid var(--card-line); border-radius: var(--radius);
+  box-shadow: var(--shadow); margin-bottom: 10px; overflow: hidden; }
+.subject-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 10px; padding: 9px 14px; background: var(--subtle);
+  border-bottom: 1px solid var(--line); }
+.subject-head .codes { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 2px 12px; color: var(--muted); font-size: 0.78rem; }
+.subject-head .codes .code { font-size: 0.74rem; }
+.code { font: 600 0.78rem/1 ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--accent); letter-spacing: .02em; }
+.subject-head h3 { margin: 0; font-size: 0.93rem; font-weight: 600; line-height: 1.3; }
+/* a subject's sections: one rounded box per kind of PDF, its colour strip down the whole left side */
+.pack-groups { display: grid; gap: 8px; padding: 8px; }
+.pack-group { --strip: #c9771b; border: 1px solid color-mix(in srgb, var(--strip) 28%, var(--line)); border-left: 4px solid var(--strip);
+  border-radius: 8px; overflow: hidden; background: var(--surface); }
+.pack-group.s1 { --strip: #7a4fc4; }
+.pack-group.s2 { --strip: #1f6fb2; }
+.pack-group.s3 { --strip: #2a8fa3; }
+.pack-group.s4 { --strip: #1f9d6b; }
+.pack-section { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin: 0; padding: 6px 12px 6px 10px;
+  font-size: 0.74rem; font-weight: 600; letter-spacing: .03em; text-transform: uppercase; color: var(--text);
+  background: color-mix(in srgb, var(--strip) 12%, var(--surface)); border-bottom: 1px solid color-mix(in srgb, var(--strip) 20%, var(--line)); }
+.pack-section .count { font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--muted); }
+.pack { display: flex; align-items: center; gap: 10px 14px; padding: 8px 14px; min-height: 50px; }
+.pack + .pack { border-top: 1px solid var(--line); }
+.pack.on { background: var(--accent-soft); }
+.pack .info { flex: 1; min-width: 0; display: grid; gap: 4px; }
+.info-line { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 10px; min-height: 1.3em; }
+.pack .year { font-weight: 600; font-variant-numeric: tabular-nums; min-width: 3.7em; }
+.pack .meta { color: var(--muted); font-size: 0.83rem; }
+/* price tags: same width and place in every row, so each kind lines up down the card */
+.prices { display: grid; grid-auto-flow: column; grid-auto-columns: 5.9rem; gap: 6px; }
+.price { font-size: 0.8rem; color: var(--text); background: var(--subtle); border: 1px solid var(--line);
+  border-radius: 999px; padding: 1px 8px; font-variant-numeric: tabular-nums; white-space: nowrap;
+  display: flex; justify-content: space-between; gap: 4px; }
+.price i { font-style: normal; color: var(--muted); }
+.actions-row { display: flex; gap: 6px; align-items: center; }
+/* a wide card: two lines beside the buttons; a narrow card: the buttons go below. "Updated" stays on the first line;
+   in a very narrow card it follows the price tags, on their line if it fits, else on a new line. */
+.subject { container-type: inline-size; }
+.pack .updated { font-size: 0.74rem; }
+/* the dot sits in the gap before "Updated"; if "Updated" wraps to its own line, the dot is clipped */
+.info-line:first-child { overflow: hidden; }
+.updated.wide { position: relative; }
+.updated.wide::before { content: "·"; position: absolute; left: -7px; }
+.updated.narrow { display: none; }
+@container (max-width: 640px) { .pack { flex-wrap: wrap; gap: 8px; } .pack .info { flex: 1 1 100%; } .actions-row { margin-left: auto; } }
+@container (max-width: 300px) { .updated.wide { display: none; } .updated.narrow { display: inline; } }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 32px;
+  padding: 0 11px; border-radius: 8px; border: 1px solid var(--line-strong); background: var(--surface);
+  color: var(--text); font: inherit; font-size: 0.84rem; font-weight: 500; cursor: pointer; text-decoration: none; white-space: nowrap; }
+.btn:hover { border-color: var(--faint); background: var(--subtle); }
+.btn.add { color: var(--accent); border-color: var(--accent-line); }
+.btn.add:hover { background: var(--accent-soft); border-color: var(--accent); }
+.btn.primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); font-weight: 600; min-height: 40px; }
+.btn.primary:hover { background: var(--accent-hover); }
+.btn.wa { background: var(--wa); color: #fff; border-color: var(--wa); font-weight: 600; min-height: 40px; }
+.btn.wa:hover { background: var(--wa-hover); }
+.btn.wa-outline { color: var(--wa); border-color: var(--line-strong); }
+.btn.ghost { border-color: transparent; background: transparent; color: var(--muted); }
+.btn.report { border-color: transparent; background: transparent; color: var(--muted); padding: 0; width: 30px; }
+.btn.report:hover { color: var(--text); background: var(--subtle); border-color: transparent; }
+.top-actions { display: flex; align-items: center; gap: 8px; flex: none; }
+.btn.report-top { color: var(--muted); border-color: var(--line-strong); }
+.btn.report-top:hover { color: var(--text); }
+footer a { color: var(--muted); }
+footer a:hover { color: var(--text); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.btn.block { width: 100%; }
+.stepper { display: inline-flex; align-items: center; border: 1px solid var(--accent); border-radius: 8px;
+  overflow: hidden; background: var(--surface); height: 32px; }
+.stepper button { width: 30px; height: 30px; border: 0; background: transparent; color: var(--accent); font-size: 1rem; cursor: pointer; }
+.stepper span { min-width: 20px; text-align: center; font-weight: 600; font-variant-numeric: tabular-nums; }
+
+/* order panel */
+.panel { background: var(--surface); border: 1px solid var(--card-line); border-radius: var(--radius); box-shadow: var(--shadow); }
+.panel-head { padding: 12px 14px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: baseline; }
+.panel-head h2 { margin: 0; font-size: 0.98rem; font-weight: 600; }
+.panel-body { padding: 12px 14px 14px; }
+.cart { list-style: none; margin: 0; padding: 0; }
+.cart li { display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; font-size: 0.86rem; border-bottom: 1px solid var(--line); }
+.cart li { align-items: center; }
+.cart li.cl { display: block; padding: 8px 0; }
+.cl-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.cl-bot { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
+.cl-bot select { width: auto; min-height: 30px; padding: 2px 8px; font-size: 0.82rem; }
+.cl-bot .type { font-size: 0.82rem; color: var(--muted); }
+.cl-bot .amt { margin-left: auto; color: var(--text); font-weight: 500; }
+.label-row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.linkbtn { border: 0; background: none; padding: 0; color: var(--accent); font: inherit; font-size: 0.8rem; cursor: pointer; text-decoration: underline; }
+.linkbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.check-inline { display: flex; gap: 8px; align-items: center; font-weight: 500; font-size: 0.84rem; margin: 8px 0 0; color: var(--muted); }
+.check-inline input { width: 16px; height: 16px; min-height: 0; margin: 0; }
+.cart li .line { flex: 1; min-width: 0; }
+.cart li .amt { white-space: nowrap; font-variant-numeric: tabular-nums; color: var(--muted); }
+.cart li .rm { flex: none; width: 26px; height: 26px; border: 0; border-radius: 6px; background: transparent;
+  color: var(--faint); font-size: 1rem; line-height: 1; cursor: pointer; }
+.cart li .rm:hover { background: var(--err-soft); color: var(--err); }
+.cart li .rm:focus-visible { outline: 2px solid var(--accent); }
+.cart .empty { color: var(--muted); border: 0; padding: 2px 0 6px; }
+.sum { display: flex; justify-content: space-between; align-items: baseline; padding-top: 8px; font-size: 0.86rem; color: var(--muted); }
+.sum b { color: var(--text); font-size: 1.02rem; font-variant-numeric: tabular-nums; }
+.seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; border: 1px solid var(--line-strong); border-radius: 8px; overflow: hidden; }
+.seg label { position: relative; margin: 0; display: flex; align-items: center; justify-content: center; min-height: 36px; font-weight: 500; font-size: 0.86rem; cursor: pointer; color: var(--muted); }
+.seg label + label { border-left: 1px solid var(--line-strong); }
+.seg input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; pointer-events: none; }
+.seg input:checked + span { color: var(--accent); }
+.seg label:has(input:checked) { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.seg label:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: -2px; }
+.paybox { margin-top: 8px; padding: 9px 11px; border-radius: 8px; background: var(--accent-soft); border: 1px solid var(--accent-line);
+  font-size: 0.86rem; display: flex; gap: 8px; align-items: center; justify-content: space-between; }
+.paybox b { font-variant-numeric: tabular-nums; }
+.paybox .btn { min-height: 28px; padding: 0 9px; font-size: 0.8rem; }
+.fixed { font-size: 0.84rem; color: var(--muted); margin-top: 10px; display: grid; gap: 2px; }
+.fixed b { color: var(--text); font-weight: 500; }
+label, .label { display: block; font-size: 0.82rem; font-weight: 600; margin: 12px 0 5px; }
+label .opt { color: var(--muted); font-weight: 400; }
+input, select, textarea { width: 100%; min-height: 38px; padding: 7px 10px; border-radius: 8px;
+  border: 1px solid var(--line-strong); background: var(--surface); color: var(--text); font: inherit; font-size: 0.9rem; }
+textarea { min-height: 56px; resize: vertical; }
+input:focus, select:focus, textarea:focus, .btn:focus-visible, .stepper button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.actions { display: grid; gap: 8px; margin-top: 14px; }
+.hint { font-size: 0.8rem; color: var(--muted); text-align: center; }
+.msg { margin-top: 10px; padding: 9px 12px; border-radius: 8px; font-size: 0.86rem; }
+.msg.ok { background: var(--ok-soft); color: var(--ok); }
+.msg.err { background: var(--err-soft); color: var(--err); }
+.msg.warn { background: var(--warn-soft); color: var(--text); margin: 0 0 10px; }
+.small { font-size: 0.84rem; color: var(--muted); }
+footer { border-top: 1px solid var(--line); padding: 14px 0 28px; color: var(--muted); font-size: 0.8rem; }
+.jump { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 5; box-shadow: 0 6px 20px rgba(0,0,0,.2); }
+@media (min-width: 1180px) { .jump { display: none !important; } }
+@media (max-width: 520px) {
+  .brand .by { display: none; }
+  .chips .lbl { min-width: 0; }
+  .sort { max-width: 132px; }
+  .pack { padding: 8px 12px; }
+  .btn.pdf span { display: none; }
+  .btn.pdf { padding: 0 9px; }
+  .btn.report-top span { display: none; }
+  .wa-long { display: none; }
+  .btn.report-top { padding: 0 9px; }
+}
+[hidden] { display: none !important; }
+</style>
+<!-- anonymous visit counts (GoatCounter: no cookies, no personal data); dashboard at nurmdabd-notes.goatcounter.com -->
+<script data-goatcounter="https://nurmdabd-notes.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><span class="mark">SN</span><b>Study Notes</b><span class="by">by <span class="owner">Nur Mohammad</span></span></a>
+    <div class="top-actions">
+    <a class="btn report-top" id="report-top" href="#" target="_blank" rel="noopener noreferrer" title="Report a mistake" aria-label="Report a mistake" hidden>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 21V4m0 0h11l-2 4 2 4H5"/></svg><span>Report a mistake</span>
+    </a>
+    <a class="btn wa-outline" id="contact" href="#" target="_blank" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>
+      <span><span class="wa-long">Contact on </span>WhatsApp</span>
+    </a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <section class="intro" id="intro">
+    <h1>Exam packs</h1>
+    <p class="lead">Each past paper fully solved, with its formula sheet. Download any pack free as a PDF, or order a printed copy.</p>
+    <p class="note"><b>Printed copies:</b> <span id="price-note"></span></p>
+  </section>
+
+  <div class="layout">
+    <main>
+      <a class="back" id="back" href="./" hidden>← All subjects</a>
+      <div class="toolbar" id="toolbar">
+        <div class="search">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="q" type="search" placeholder="Search subject or code" aria-label="Search subject or code">
+        </div>
+        <select class="sort" id="sort" aria-label="Sort subjects">
+          <option value="custom">Sort: suggested</option><option value="name">Sort: name</option>
+          <option value="code">Sort: code</option><option value="semester">Sort: semester</option>
+        </select>
+      </div>
+      <div class="filters" id="filters" hidden>
+        <div class="chips" id="f-dept" role="group" aria-label="Department"><span class="lbl">Department</span></div>
+        <div class="chips" id="f-sem" role="group" aria-label="Semester"><span class="lbl">Semester</span></div>
+      </div>
+      <p class="count-line" id="count"></p>
+      <div id="subjects"><p class="small">Loading the list…</p></div>
+    </main>
+
+    <aside class="panel" id="order" aria-labelledby="order-title">
+      <div class="panel-head"><h2 id="order-title">Your print order</h2><span class="small" id="order-count"></span></div>
+      <div class="panel-body">
+        <div class="msg warn" id="paused" hidden>Print orders are paused right now. The PDFs are still free to download.</div>
+        <div id="order-body">
+          <ul class="cart" id="cart"></ul>
+          <div class="sum" id="sum" hidden><span id="pages"></span><span id="total-wrap">Total <b id="total"></b></span></div>
+
+          <form id="form" novalidate>
+            <div class="label-row"><label for="f-name">Name</label>
+              <button class="linkbtn" type="button" id="forget" hidden>Not you? Clear my details</button></div>
+            <input id="f-name" name="name" autocomplete="name" required>
+            <label for="f-id">Student ID</label>
+            <input id="f-id" name="studentId" required>
+            <label for="f-phone">WhatsApp number</label>
+            <input id="f-phone" name="phone" type="tel" inputmode="tel" placeholder="01XXXXXXXXX" autocomplete="tel" required>
+            <label class="check-inline"><input type="checkbox" id="f-same"> Same number for calls</label>
+            <div id="mobile-wrap">
+              <label for="f-mobile">Mobile number (for calls)</label>
+              <input id="f-mobile" name="mobile" type="tel" inputmode="tel" placeholder="01XXXXXXXXX">
+            </div>
+            <div id="f-department-wrap"><label for="f-department">Department</label><select id="f-department"></select></div>
+            <div id="f-batch-wrap"><label for="f-batch">Batch</label><select id="f-batch"></select></div>
+            <div id="f-binding-wrap"><label for="f-binding">Binding</label><select id="f-binding"></select></div>
+            <div id="f-pickup-wrap"><label for="f-pickup">Pickup</label><select id="f-pickup"></select></div>
+            <div id="f-payment-wrap"><label for="f-payment">Payment</label><select id="f-payment"></select></div>
+            <div class="paybox" id="paybox" hidden><span id="paytext"></span><button class="btn" type="button" id="paycopy">Copy</button></div>
+            <div class="fixed" id="fixed"></div>
+            <div id="trx-wrap" hidden>
+              <label for="f-trx">Transaction ID <span class="opt">(if already paid)</span></label>
+              <input id="f-trx" name="trx">
+            </div>
+            <label for="f-notes">Notes <span class="opt">(optional)</span></label>
+            <textarea id="f-notes" name="notes"></textarea>
+            <div class="hp" aria-hidden="true"><label for="f-web">Website</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></div>
+
+            <div class="actions">
+              <button class="btn primary block" type="submit" id="send" hidden>Send order</button>
+              <a class="btn wa block" id="wa" href="#" target="_blank" rel="noopener" hidden>Send on WhatsApp</a>
+              <div class="hint" id="wa-hint">Add a pack and fill in your name, student ID and phone numbers to send the order.</div>
+            </div>
+            <div class="msg" id="msg" role="status" hidden></div>
+          </form>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">Free shared copies by <span class="owner">Nur Mohammad</span>. The PDFs are for reading on screen; printed copies come from the print edition.
+    <span id="report-wrap" hidden>Found a mistake? <a id="report" href="#" target="_blank" rel="noopener noreferrer">Report a mistake</a>.</span>
+    Visits are counted anonymously, with no cookies.</div>
+</footer>
+
+<a class="btn primary jump" id="jump" href="#order" hidden>View print order</a>
+
+<script>
+(function () {
+  const $ = id => document.getElementById(id);
+  const store = {
+    get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* private mode */ } },
+    del(k) { try { localStorage.removeItem(k); } catch (e) { /* private mode */ } },
+  };
+  const DETAILS = ['name', 'id', 'phone', 'mobile'];
+  const PHONE = /^[+0-9 -]{11,16}$/;
+  let cat, site, subjects = {}, items = {};
+  // the order: "packId|print type" -> copies, so one order can mix print types, even for the same pack
+  const picked = new Map();
+  const key = (id, type) => id + '|' + type;
+  const split = k => { const i = k.indexOf('|'); return [k.slice(0, i), k.slice(i + 1)]; };
+  let lastSent = null; // {d, orderId} of the order just sent, for its WhatsApp message
+  let S = null; // settings: from the web app when it answers, else from catalogue.json
+  // the list's filters and order: from the link (?dept=EEE&sem=3-2&sort=name), else this browser's last
+  // sort, else the admin's default (default_sort)
+  const params = new URLSearchParams(location.search);
+  // ?subject=EEE455-VLSI, code and short name; the code alone also works
+  const subjectOf = v => (v || '').split('-')[0];
+  const view = { subject: subjectOf(params.get('subject')), dept: params.get('dept') || '', sem: params.get('sem') || '', sort: params.get('sort') || store.get('sn-sort') || '' };
+  const baseTitle = document.title;
+  const SORTS = ['custom', 'name', 'code', 'semester'];
+
+  fetch('catalogue.json', { cache: 'no-cache' })
+    .then(r => r.json())
+    .then(init)
+    .catch(() => { $('subjects').innerHTML = '<p class="msg err">Could not load the list. Please reload the page.</p>'; });
+
+  // catalogue options are names, or {name, available, price}
+  function fromCatalogue(s) {
+    const list = l => (l || []).map(o => (typeof o === 'string' ? { name: o, available: true } : o)).filter(o => o.available !== false);
+    return {
+      accepting_orders: true, price_note: s.price_note, show_estimate: false,
+      print: list(s.print || ['Black and white']).map(o => ({ name: o.name, price_per_page: 0 })),
+      binding: list(s.binding).map(o => ({ name: o.name, price: Number(o.price) || 0 })),
+      pickup: list(s.pickup).map(o => o.name), payment: list(s.payment).map(o => o.name),
+      department: s.department, batch: s.batch,
+      hidden: { subjects: [], items: [] }, payment_details: {}, subject_order: [], item_order: {},
+    };
+  }
+
+  function init(data) {
+    cat = data; site = data.site;
+    data.subjects.forEach(s => { subjects[s.code] = s; });
+    data.items.forEach(it => { items[it.id] = it; });
+    document.querySelectorAll('.owner').forEach(el => { el.textContent = site.owner; });
+    $('contact').href = 'https://wa.me/' + site.whatsapp + '?text=' + encodeURIComponent('Hi, I have a question about the study notes.');
+    if (site.report_form) {
+      $('report').href = $('report-top').href = site.report_form;
+      $('report-wrap').hidden = $('report-top').hidden = false;
+      $('report-top').addEventListener('click', () => track('report/top-bar', 'Report a mistake (top bar)'));
+      $('report').addEventListener('click', () => track('report/footer', 'Report a mistake (footer)'));
+    }
+    DETAILS.forEach(k => { const v = store.get('sn-' + k); if (v) $('f-' + k).value = v; });
+    $('forget').hidden = !DETAILS.some(k => store.get('sn-' + k));
+    if (store.get('sn-same') === '1') { $('f-same').checked = true; $('mobile-wrap').hidden = true; }
+    new URLSearchParams(location.search).getAll('item')
+      .forEach(id => { if (items[id] && items[id].printable) picked.set(key(id, ''), 1); });
+    // an old ?item= link opens that pack's subject, so its row is on the page
+    const firstItem = [...picked.keys()][0];
+    if (firstItem && !view.subject) view.subject = items[split(firstItem)[0]].subject;
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(es => { $('jump').style.visibility = es[0].isIntersecting ? 'hidden' : ''; }).observe($('order'));
+    }
+    // The admin's settings (order, hidden packs, prices): from settings.json on this site when the web app
+    // has written it (fast), else from the web app, which can take seconds to wake. Until they arrive the
+    // list says "Loading…" and the order form is hidden, so the page never shows a wrong list first.
+    $('order-body').hidden = true;
+    const show = (st, keep) => {
+      applySettings(st);
+      if (keep) { try { localStorage.setItem('sn-settings', JSON.stringify(st)); } catch (e) { /* private mode */ } }
+    };
+    if (!site.order_endpoint) return show(fromCatalogue(site));
+    // fastest: settings.json, written to this site by the web app on every admin save
+    fetch('settings.json', { cache: 'no-cache' })
+      .then(r => (r.ok ? r.json() : null))
+      .then(st => { if (st && st.print) show(st, true); else fromWebApp(); })
+      .catch(fromWebApp);
+  }
+
+  // without settings.json: the settings this device saw last time, then the (slower) web app
+  function fromWebApp() {
+    const show = (s, keep) => {
+      applySettings(s);
+      if (keep) { try { localStorage.setItem('sn-settings', JSON.stringify(s)); } catch (e) { /* private mode */ } }
+    };
+    let first = true;
+    let cached = null;
+    try { cached = JSON.parse(localStorage.getItem('sn-settings') || 'null'); } catch (e) { /* none */ }
+    if (cached && cached.print) { show(cached); first = false; }
+    else $('order-body').hidden = true; // the "Loading…" text stays in the list until settings arrive
+    const fallback = setTimeout(() => { if (first) { show(fromCatalogue(site)); first = false; } }, 8000);
+    fetch(site.order_endpoint + '?action=settings')
+      .then(r => r.json())
+      .then(res => {
+        if (!(res.ok && res.settings && res.settings.print)) throw new Error('no settings');
+        clearTimeout(fallback);
+        show(res.settings, true);
+      })
+      .catch(() => { clearTimeout(fallback); if (first) show(fromCatalogue(site)); });
+  }
+
+  function hidden(it) {
+    const h = S.hidden || { subjects: [], items: [] };
+    // a subject or paper the admin page has not seen yet (a new one) stays hidden until it is saved there
+    return h.subjects.includes(it.subject) || h.items.includes(it.id) ||
+      (Array.isArray(S.known_subjects) && !S.known_subjects.includes(it.subject)) ||
+      (Array.isArray(S.known_items) && !S.known_items.includes(it.id));
+  }
+  const defaultType = () => (S.print[0] ? S.print[0].name : '');
+
+  function applySettings(s) {
+    S = s;
+    $('price-note').textContent = s.price_note;
+    // drop hidden packs; a line whose print type is gone (or not set yet) takes the first type
+    const lines = [...picked];
+    picked.clear();
+    lines.forEach(([k, n]) => {
+      const [id, type] = split(k);
+      if (hidden(items[id])) return;
+      const t = s.print.some(p => p.name === type) ? type : defaultType();
+      picked.set(key(id, t), (picked.get(key(id, t)) || 0) + n);
+    });
+    const fixed = [];
+    const field = (name, label, options) => {
+      const sel = $('f-' + name), keep = sel.value;
+      sel.innerHTML = '';
+      options.forEach(o => { const op = document.createElement('option'); op.textContent = o; sel.appendChild(op); });
+      if (options.includes(keep)) sel.value = keep;
+      const one = options.length <= 1;
+      $('f-' + name + '-wrap').hidden = one;
+      if (one && options.length) fixed.push('<div>' + label + ': <b>' + esc(options[0]) + '</b></div>');
+    };
+    field('department', 'Department', s.department.ask ? s.department.options : []);
+    field('batch', 'Batch', s.batch.ask ? s.batch.options : []);
+    field('binding', 'Binding', s.binding.map(b => b.name));
+    field('pickup', 'Pickup', s.pickup);
+    field('payment', 'Payment', s.payment);
+    if (s.print.length === 1) fixed.unshift('<div>Print: <b>' + esc(s.print[0].name) + '</b></div>');
+    $('fixed').innerHTML = fixed.join('');
+    $('fixed').hidden = !fixed.length;
+    const open = s.accepting_orders !== false;
+    $('paused').hidden = open; $('order-body').hidden = !open;
+    $('send').hidden = !site.order_endpoint;
+    renderSubjects(); renderCart();
+    if (!scrolled && picked.size) { // a ?item= link: show its pack once, on the first draw
+      scrolled = true;
+      const row = document.querySelector('[data-pack="' + CSS.escape(split([...picked.keys()][0])[0]) + '"]');
+      if (row) row.scrollIntoView({ block: 'center' });
+    }
+  }
+  let scrolled = false;
+
+  function bindingPrice() {
+    const b = S.binding.find(x => x.name === $('f-binding').value) || S.binding[0];
+    return b ? Number(b.price) || 0 : 0;
+  }
+  function showPrices() { return S.show_estimate && S.print.some(p => Number(p.price_per_page) > 0); }
+  function priceOf(it, type) {
+    const p = S.print.find(x => x.name === type);
+    return p && Number(p.price_per_page) > 0 ? Math.round(it.pages * p.price_per_page + bindingPrice()) : null;
+  }
+  const shortType = n => (/black|b\s*&\s*w|mono/i.test(n) ? 'B&W' : n);
+  function packName(it) { return it.session + ' ' + it.document.toLowerCase(); }
+  function lineName(it) { const s = subjects[it.subject]; return s.short + ' ' + packName(it); }
+  const copiesOf = id => [...picked].reduce((n, [k, c]) => n + (split(k)[0] === id ? c : 0), 0);
+
+  // a subject's papers: newest year first, unless the admin saved an order (item_order); papers not in
+  // that order (added since) come first, newest first
+  function sortPapers(list, code) {
+    const saved = (S.item_order || {})[code] || [];
+    const newest = (a, b) => b.session.localeCompare(a.session);
+    return list.filter(it => !saved.includes(it.id)).sort(newest)
+      .concat(saved.map(id => list.find(it => it.id === id)).filter(Boolean));
+  }
+
+  // where a subject is taught: one entry per department, semester and syllabus (old or new code)
+  const offers = s => s.offerings || [];
+  const fits = s => !(view.dept || view.sem) || offers(s).some(o => (!view.dept || o.dept === view.dept) && (!view.sem || o.semester === view.sem));
+  const semOf = s => offers(s).filter(o => !view.dept || o.dept === view.dept).map(o => o.semester).sort()[0] || '9-9';
+  const sortBy = () => (SORTS.includes(view.sort) ? view.sort : SORTS.includes(S.default_sort) ? S.default_sort : 'custom');
+
+  // the Department and Semester chips: every value the shown subjects have, plus All
+  function renderFilters(shown) {
+    const depts = [...new Set(shown.flatMap(s => offers(s).map(o => o.dept)))].sort();
+    const sems = [...new Set(shown.flatMap(s => offers(s).filter(o => !view.dept || o.dept === view.dept).map(o => o.semester)))].sort();
+    if (view.dept && !depts.includes(view.dept)) view.dept = '';
+    if (view.sem && !sems.includes(view.sem)) view.sem = '';
+    const row = (id, key, values, label) => {
+      const box = $(id);
+      box.querySelectorAll('.chip').forEach(c => c.remove());
+      ['', ...values].forEach(v => {
+        const b = document.createElement('button');
+        b.type = 'button'; b.className = 'chip'; b.textContent = v || 'All';
+        b.setAttribute('aria-pressed', String(view[key] === v));
+        if (v) b.setAttribute('aria-label', label + ' ' + v);
+        b.addEventListener('click', () => { view[key] = v; renderSubjects(); saveView(); });
+        box.appendChild(b);
+      });
+    };
+    row('f-dept', 'dept', depts, 'Department');
+    row('f-sem', 'sem', sems, 'Semester');
+    $('filters').hidden = !depts.length;
+  }
+  // the filters and a chosen order go into the link, so a filtered list can be shared
+  function saveView() {
+    const u = new URLSearchParams(location.search);
+    [['dept', view.dept], ['sem', view.sem], ['sort', view.sort]].forEach(([k, v]) => (v ? u.set(k, v) : u.delete(k)));
+    const qs = u.toString();
+    history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
+  }
+
+  const SECTIONS = ['Question analysis', 'Formula summary', 'Exam packs', 'Answers packs', 'Question papers'];
+  const sectionOf = it => (/^exam pack/i.test(it.document) ? 'Exam packs' : /^answers pack/i.test(it.document) ? 'Answers packs'
+    : /^question paper/i.test(it.document) ? 'Question papers' : /^formula/i.test(it.document) ? 'Formula summary' : 'Question analysis');
+  // the list of one subject's PDFs, the same rows for every subject
+  function subjectCard(s, list) {
+    const open = S.accepting_orders !== false;
+    const card = document.createElement('section');
+    card.className = 'subject';
+    // both codes (old and new syllabus) and the semester; a title that differs in a syllabus is named
+    const old = offers(s).filter(o => o.syllabus !== 'new'), neu = offers(s).filter(o => o.syllabus === 'new');
+    const codeLine = (o, what) => '<span title="' + esc(what + ' syllabus' + (o.title ? ': ' + o.title : '')) + '">' +
+      (what === 'New' ? 'New code ' : '') + '<span class="code">' + esc(o.code) + '</span>' + (o.title ? ' · ' + esc(o.title) : '') + '</span>';
+    const sems = [...new Set(offers(s).map(o => o.dept + ' ' + o.semester))];
+    card.innerHTML = '<div class="subject-head">' +
+      '<span class="code">' + esc(old.length ? old[0].code : s.code) + '</span>' +
+      '<h3>' + esc(s.title) + ' <span class="small">(' + esc(s.short) + ')</span></h3>' +
+      (offers(s).length ? '<div class="codes">' + neu.map(o => codeLine(o, 'New')).join('') +
+        old.filter(o => o.title).map(o => '<span>Old title: ' + esc(o.title) + '</span>').join('') +
+        '<span>' + sems.map(esc).join(', ') + '</span></div>' : '') + '</div>';
+    // the rows, one section per kind of PDF; the admin's paper order holds inside a section
+    const groups = document.createElement('div');
+    groups.className = 'pack-groups';
+    card.appendChild(groups);
+    SECTIONS.forEach(name => {
+      const part = list.filter(it => sectionOf(it) === name);
+      if (!part.length) return;
+      const group = document.createElement('div');
+      group.className = 'pack-group s' + SECTIONS.indexOf(name);
+      const head = document.createElement('h4');
+      head.className = 'pack-section';
+      head.innerHTML = esc(name) + '<span class="count">' + part.length + (part.length === 1 ? ' PDF' : ' PDFs') + '</span>';
+      group.appendChild(head);
+      groups.appendChild(group);
+      part.forEach(it => {
+        const inOrder = copiesOf(it.id);
+        const prices = showPrices() && it.printable
+          ? '<div class="prices">' + S.print.map(p => {
+              const v = priceOf(it, p.name);
+              return v == null ? '<span></span>' : '<span class="price">' + (S.print.length > 1 ? '<i>' + esc(shortType(p.name)) + '</i>' : '') + '<span>৳' + v + '</span></span>';
+            }).join('') + '</div>'
+          : '';
+        const updated = it.updated ? '<span class="meta updated">Updated ' + esc(when(it.updated)) + '</span>' : '';
+        const row = document.createElement('div');
+        row.className = 'pack' + (inOrder ? ' on' : '');
+        row.dataset.pack = it.id;
+        const fileName = it.file.split('/').pop();
+        row.innerHTML =
+          '<div class="info"><div class="info-line"><span class="year">' + esc(it.session) + '</span>' +
+          '<span class="meta">' + (/bangla/i.test(it.document) ? 'Bangla · ' : '') + it.pages + ' pages' + (inOrder ? ' · <b>' + inOrder + ' in order</b>' : '') + '</span>' +
+          updated.replace('updated', 'updated wide') + '</div>' +
+          '<div class="info-line">' + prices + updated.replace('updated', 'updated narrow') + '</div></div>' +
+          '<div class="actions-row">' +
+          (it.page ? '<a class="btn" href="' + encodeURI(it.page) + '">Explore</a>' : '') +
+          '<a class="btn open" href="' + encodeURI(it.file) + '" target="_blank" rel="noopener" ' +
+          'aria-label="Open ' + esc(lineName(it)) + ' in a new tab">Open</a>' +
+          '<a class="btn pdf" href="' + encodeURI(it.file) + '" download="' + esc(fileName) + '" ' +
+          'aria-label="Download ' + esc(lineName(it)) + ' (free PDF)">' +
+          '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"/></svg><span>PDF</span></a>' +
+          (it.printable && open
+            ? '<button class="btn add" type="button" data-add aria-label="Add ' + esc(lineName(it)) + ' to the print order">+ Print</button>'
+            : '') +
+          (site.report_form
+            ? '<a class="btn report" href="' + esc(site.report_form) + '" target="_blank" rel="noopener noreferrer" ' +
+              'title="Report a mistake" aria-label="Report a mistake in ' + esc(lineName(it)) + '">' +
+              '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 21V4m0 0h11l-2 4 2 4H5"/></svg></a>'
+            : '') + '</div>';
+        row.querySelector('.btn.open').addEventListener('click', () => track('open/' + it.id, 'Open ' + lineName(it)));
+        row.querySelector('.btn.pdf').addEventListener('click', () => track('download/' + it.id, 'Download ' + lineName(it)));
+        const flag = row.querySelector('.btn.report');
+        if (flag) flag.addEventListener('click', () => track('report/' + it.id, 'Report a mistake: ' + lineName(it)));
+        const add = row.querySelector('[data-add]');
+        if (add) add.addEventListener('click', () => {
+          track('print/' + it.id, 'Add to print order: ' + lineName(it));
+          lastSent = null;
+          const k = key(it.id, defaultType());
+          picked.set(k, Math.min(20, (picked.get(k) || 0) + 1));
+          renderSubjects(); renderCart();
+        });
+        group.appendChild(row);
+      });
+    });
+    return card;
+  }
+
+  // a card on the first page: the subject, how much it has, and how much of it is in the order
+  function subjectTile(s, list) {
+    const a = document.createElement('a');
+    a.className = 'tile';
+    a.href = subjectLink(s.code);
+    const papers = new Set(list.filter(it => it.session !== 'All papers').map(it => it.session));
+    const latest = [...papers].sort().pop();
+    const inOrder = list.reduce((n, it) => n + copiesOf(it.id), 0);
+    const old = offers(s).filter(o => o.syllabus !== 'new');
+    const sems = [...new Set(offers(s).map(o => o.dept + ' ' + o.semester))];
+    a.innerHTML = '<span class="tile-top"><span class="code">' + esc(old.length ? old[0].code : s.code) + '</span>' +
+      (sems.length ? '<span class="small">' + sems.map(esc).join(', ') + '</span>' : '') + '</span>' +
+      '<b class="tile-name">' + esc(s.title) + '</b>' +
+      '<span class="small">' + papers.size + (papers.size === 1 ? ' paper' : ' papers') + (latest ? ' · latest ' + esc(latest) : '') + '</span>' +
+      (inOrder ? '<span class="tile-order">' + inOrder + ' in order</span>' : '');
+    a.addEventListener('click', e => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      history.pushState(null, '', a.href);
+      showSubject(s.code);
+    });
+    return a;
+  }
+  function subjectLink(code) {
+    const u = new URLSearchParams(location.search);
+    u.delete('item');
+    if (code) u.set('subject', code + '-' + subjects[code].short.replace(/\s+/g, '')); else u.delete('subject');
+    const qs = u.toString();
+    return location.pathname + (qs ? '?' + qs : '');
+  }
+  function showSubject(code) {
+    view.subject = code;
+    if (code) track('subject/' + code, 'Open subject ' + code);
+    renderSubjects();
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('popstate', () => {
+    view.subject = subjectOf(new URLSearchParams(location.search).get('subject'));
+    if (S) { renderSubjects(); window.scrollTo(0, 0); }
+  });
+  $('back').addEventListener('click', e => {
+    e.preventDefault();
+    history.pushState(null, '', subjectLink(''));
+    showSubject('');
+  });
+
+  function renderSubjects() {
+    const box = $('subjects');
+    const q = $('q').value.trim().toLowerCase();
+    let nSub = 0, nPack = 0;
+    box.innerHTML = '';
+    const shown = cat.subjects.filter(s => cat.items.some(it => it.subject === s.code && !hidden(it)));
+    const one = shown.find(s => s.code === view.subject);
+    $('intro').hidden = $('toolbar').hidden = $('count').hidden = !!one;
+    $('back').hidden = !one;
+    document.title = one ? one.short + ' · Study Notes' : baseTitle;
+    if (one) {
+      $('filters').hidden = true;
+      $('back').href = subjectLink('');
+      box.appendChild(subjectCard(one, sortPapers(cat.items.filter(it => it.subject === one.code && !hidden(it)), one.code)));
+      return;
+    }
+    const grid = document.createElement('div');
+    grid.className = 'tiles';
+    box.appendChild(grid);
+    renderFilters(shown);
+    $('sort').value = sortBy();
+    // suggested: the admin's order (subject_order) first, the rest in catalogue order
+    const order = S.subject_order || [];
+    const pos = c => { const i = order.indexOf(c); return i < 0 ? 1e6 : i; };
+    const how = sortBy();
+    const cmp = {
+      custom: (a, b) => pos(a[0].code) - pos(b[0].code) || a[1] - b[1],
+      name: (a, b) => a[0].title.localeCompare(b[0].title),
+      code: (a, b) => a[0].code.localeCompare(b[0].code),
+      semester: (a, b) => semOf(a[0]).localeCompare(semOf(b[0])) || a[0].title.localeCompare(b[0].title),
+    }[how];
+    shown.map(s => [s, cat.subjects.indexOf(s)]).sort(cmp).forEach(([s]) => {
+      const list = sortPapers(cat.items.filter(it => it.subject === s.code && !hidden(it)), s.code);
+      if (!fits(s)) return;
+      const words = [s.code, s.short, s.title].concat(offers(s).flatMap(o => [o.code, o.code.replace(/\s+/g, ''), o.title || '']));
+      if (q && !words.join(' ').toLowerCase().includes(q)) return;
+      nSub++; nPack += list.length;
+      grid.appendChild(subjectTile(s, list));
+    });
+    if (!nSub) box.innerHTML = '<p class="small">' + (q ? 'No subject matches “' + esc(q) + '”' + (view.dept || view.sem ? ' with these filters' : '') + '.'
+      : view.dept || view.sem ? 'No subject for these filters. Choose All to see every subject.' : 'No packs to show right now.') + '</p>';
+    $('count').textContent = nSub + (nSub === 1 ? ' subject' : ' subjects') + ' · ' + nPack + (nPack === 1 ? ' PDF' : ' PDFs');
+  }
+
+  let total = null; // the order's price, or null when prices are not shown
+  function renderCart() {
+    const ul = $('cart');
+    ul.innerHTML = '';
+    let pages = 0, sum = 0, priced = showPrices();
+    if (!picked.size) ul.innerHTML = '<li class="empty">Nothing yet. Press “+ Print” on any pack.</li>';
+    picked.forEach((n, k) => {
+      const [id, type] = split(k);
+      const it = items[id];
+      pages += it.pages * n;
+      const each = priceOf(it, type);
+      if (each == null) priced = false; else sum += each * n;
+      const li = document.createElement('li');
+      li.className = 'cl';
+      const typePick = S.print.length > 1
+        ? '<select aria-label="Print type for ' + esc(lineName(it)) + '">' + S.print.map(p =>
+            '<option' + (p.name === type ? ' selected' : '') + '>' + esc(p.name) + '</option>').join('') + '</select>'
+        : '';
+      li.innerHTML =
+        '<div class="cl-top"><span class="line">' + esc(lineName(it)) + '</span>' +
+        '<button type="button" class="rm" aria-label="Remove ' + esc(lineName(it)) + ' (' + esc(type) + ')" title="Remove">✕</button></div>' +
+        '<div class="cl-bot">' + typePick +
+        '<span class="stepper" role="group" aria-label="Copies"><button type="button" data-dec aria-label="One copy fewer">−</button>' +
+        '<span aria-live="polite">' + n + '</span><button type="button" data-inc aria-label="One copy more">+</button></span>' +
+        '<span class="amt">' + (each == null ? '' : '৳' + each * n) + '</span></div>';
+      const change = f => { lastSent = null; f(); renderSubjects(); renderCart(); };
+      li.querySelector('.rm').addEventListener('click', () => change(() => picked.delete(k)));
+      li.querySelector('[data-inc]').addEventListener('click', () => change(() => picked.set(k, Math.min(20, n + 1))));
+      li.querySelector('[data-dec]').addEventListener('click', () => change(() => (n > 1 ? picked.set(k, n - 1) : picked.delete(k))));
+      const sel = li.querySelector('select');
+      // a new type for this line; it joins a line of the same pack that already has that type
+      if (sel) sel.addEventListener('change', () => change(() => {
+        const to = key(id, sel.value);
+        const lines = [...picked].map(([kk, c]) => (kk === k ? [to, c] : [kk, c]));
+        picked.clear();
+        lines.forEach(([kk, c]) => picked.set(kk, Math.min(20, (picked.get(kk) || 0) + c)));
+      }));
+      ul.appendChild(li);
+    });
+    total = picked.size && priced ? sum : null;
+    $('sum').hidden = !picked.size;
+    $('pages').textContent = pages + ' pages · ' + Math.ceil(pages / 2) + ' sheets';
+    $('total-wrap').hidden = total == null;
+    $('total').textContent = '৳' + sum;
+    const lines = picked.size;
+    $('order-count').textContent = lines ? lines + (lines === 1 ? ' line' : ' lines') : '';
+    $('send').disabled = !lines;
+    $('jump').hidden = !lines || S.accepting_orders === false;
+    $('jump').textContent = 'View print order (' + lines + ')';
+    paymentChanged();
+    updateWhatsApp();
+  }
+
+  function details() {
+    const its = [...picked].map(([k, copies]) => { const [id, print] = split(k); return { id, copies, print }; });
+    return {
+      name: $('f-name').value.trim(), studentId: $('f-id').value.trim(), phone: $('f-phone').value.trim(),
+      mobile: $('f-same').checked ? '' : $('f-mobile').value.trim(),
+      department: S.department.ask ? $('f-department').value : S.department.default,
+      batch: S.batch.ask ? $('f-batch').value : S.batch.default,
+      print: its.length ? its[0].print : defaultType(), // for a web app that predates one type per line
+      binding: $('f-binding').value, pickup: $('f-pickup').value, payment: $('f-payment').value,
+      trx: $('f-trx').value.trim(), notes: $('f-notes').value.trim(), website: $('f-web').value,
+      items: its, total,
+    };
+  }
+  const complete = d => d.items.length > 0 && d.name && d.studentId && PHONE.test(d.phone) && (!d.mobile ? $('f-same').checked || lastSent : PHONE.test(d.mobile));
+
+  function whatsappText(d, orderId) {
+    const many = S.print.length > 1;
+    const lines = [orderId ? 'Print order ' + orderId : 'Print order'];
+    lines.push('Name: ' + d.name + ' (' + d.studentId + ')');
+    if (d.mobile) lines.push('Mobile: ' + d.mobile);
+    lines.push('');
+    d.items.forEach(x => lines.push('• ' + subjects[items[x.id].subject].code + ' ' + lineName(items[x.id]) +
+      (many ? ', ' + x.print : '') + ' × ' + x.copies));
+    if (d.total != null) lines.push('Total: ৳' + d.total);
+    lines.push('');
+    if (!many) lines.push('Print: ' + d.print);
+    lines.push('Binding: ' + d.binding, 'Pickup: ' + d.pickup, 'Payment: ' + d.payment);
+    if (d.trx) lines.push('Transaction ID: ' + d.trx);
+    if (d.notes) lines.push('Notes: ' + d.notes);
+    return lines.join('\n');
+  }
+
+  // "Send on WhatsApp" appears only for a complete order (or the order just sent)
+  function updateWhatsApp() {
+    const d = !picked.size && lastSent ? lastSent.d : details();
+    const ready = complete(d);
+    $('wa').hidden = !ready; $('wa-hint').hidden = ready;
+    if (ready) $('wa').href = 'https://wa.me/' + site.whatsapp + '?text=' + encodeURIComponent(whatsappText(d, !picked.size && lastSent ? lastSent.orderId : ''));
+  }
+
+  // for a shared computer: forget the details this browser remembered, and empty the fields
+  $('forget').addEventListener('click', () => {
+    DETAILS.concat('same').forEach(k => store.del('sn-' + k));
+    DETAILS.forEach(k => { $('f-' + k).value = ''; });
+    $('f-same').checked = false; $('mobile-wrap').hidden = false;
+    $('forget').hidden = true;
+    lastSent = null;
+    updateWhatsApp();
+    $('f-name').focus();
+  });
+
+  $('q').addEventListener('input', renderSubjects);
+  $('sort').addEventListener('change', () => { view.sort = $('sort').value; store.set('sn-sort', view.sort); saveView(); renderSubjects(); });
+  $('f-same').addEventListener('change', () => { $('mobile-wrap').hidden = $('f-same').checked; updateWhatsApp(); });
+  // the chosen method's number (from the admin page) with the amount to send, and the transaction ID field
+  function paymentChanged() {
+    const name = $('f-payment').value, det = (S.payment_details || {})[name];
+    $('paybox').hidden = !det;
+    if (det) {
+      $('paytext').innerHTML = esc(name) + ': <b>' + esc(det) + '</b><br><span class="small">' +
+        (total != null ? 'Send <b>৳' + total + '</b>' : 'Send the total') +
+        (/bkash|nagad|rocket|upay/i.test(name) ? ' with Cash Out charge' : '') + ', then enter the Transaction ID below.</span>';
+    }
+    $('trx-wrap').hidden = !det && !/bkash|nagad|rocket|upay/i.test(name);
+  }
+  $('f-payment').addEventListener('change', paymentChanged);
+  $('paycopy').addEventListener('click', () => {
+    const det = (S.payment_details || {})[$('f-payment').value] || '';
+    const num = (det.match(/\+?\d[\d -]{8,}\d/) || [det])[0].replace(/[ -]/g, '');
+    try { navigator.clipboard.writeText(num).then(() => { $('paycopy').textContent = 'Copied'; setTimeout(() => { $('paycopy').textContent = 'Copy'; }, 1500); }); } catch (e) { /* no clipboard */ }
+  });
+  $('f-binding').addEventListener('change', () => { renderSubjects(); renderCart(); });
+  $('form').addEventListener('input', () => updateWhatsApp());
+  $('form').addEventListener('change', () => updateWhatsApp());
+
+  function show(kind, html) { const m = $('msg'); m.className = 'msg ' + kind; m.innerHTML = html; m.hidden = false; }
+
+  $('form').addEventListener('submit', e => {
+    e.preventDefault();
+    const d = details();
+    if (!d.items.length) return show('err', 'Add at least one pack to the order.');
+    if (!d.name || !d.studentId) return show('err', 'Please fill in your name and student ID.');
+    if (!PHONE.test(d.phone)) return show('err', 'Please enter a valid WhatsApp number, for example 01XXXXXXXXX.');
+    if (!$('f-same').checked && !PHONE.test(d.mobile)) return show('err', 'Please enter a valid mobile number for calls, or tick “Same number for calls”.');
+    DETAILS.forEach(k => store.set('sn-' + k, $('f-' + k).value.trim()));
+    store.set('sn-same', $('f-same').checked ? '1' : '');
+    if ($('f-same').checked) store.set('sn-mobile', '');
+    $('forget').hidden = false;
+    const btn = $('send');
+    btn.disabled = true; btn.textContent = 'Sending…';
+    fetch(site.order_endpoint, { method: 'POST', body: JSON.stringify(d) }) // text/plain: no preflight
+      .then(r => r.json())
+      .then(res => {
+        if (!res.ok) throw new Error(res.error || 'The order was not saved.');
+        lastSent = { d, orderId: res.orderId };
+        show('ok', 'Order <strong>' + esc(res.orderId) + '</strong> received' + (d.total != null ? ', total <strong>৳' + d.total + '</strong>' : '') +
+          '. I’ll message you on WhatsApp when it’s ready. To reach me sooner, press “Send on WhatsApp”.');
+        picked.clear(); renderSubjects(); renderCart();
+        $('cart').innerHTML = '<li class="empty">Sent. Add more packs for a new order.</li>';
+      })
+      .catch(err => show('err', esc(err.message || 'Could not send the order.') + ' You can send it on WhatsApp instead.'))
+      .finally(() => { btn.textContent = 'Send order'; btn.disabled = !picked.size; });
+  });
+
+  // an item's last update, the date in Dhaka, for example "2 Nov 2026"
+  function when(iso) {
+    const d = new Date(iso);
+    if (isNaN(d)) return '';
+    return d.toLocaleDateString('en-GB', { timeZone: 'Asia/Dhaka', day: 'numeric', month: 'short', year: 'numeric' });
+  }
+
+  // count an event (a PDF download, a "Report a mistake" click) in GoatCounter, when its script has loaded
+  function track(path, title) {
+    try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: path, title: title, event: true }); } catch (e) {}
+  }
+  function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+})();
+</script>
+</body>
+</html>
