@@ -2,6 +2,7 @@
  "subject": "EEE455",
  "title": "VLSI Design and Testing",
  "sessions": [
+  "2021-22",
   "2020-21",
   "2019-20",
   "2018-19"
@@ -31,11 +32,11 @@
     },
     {
      "symbol": "$n_i$",
-     "meaning": "intrinsic carrier concentration (m$^{-3}$)"
+     "meaning": "intrinsic carrier concentration (cm$^{-3}$)"
     },
     {
      "symbol": "$N_A$",
-     "meaning": "substrate acceptor concentration (m$^{-3}$)"
+     "meaning": "substrate acceptor concentration (m$^{-3}$); doping of the body (cm$^{-3}$)"
     },
     {
      "symbol": "$Q_{B0}$",
@@ -75,7 +76,7 @@
     },
     {
      "symbol": "$V_{t0}$",
-     "meaning": "threshold at $V_{ds} = 0$ (V)"
+     "meaning": "threshold voltage at $V_{sb} = 0$ (V)"
     },
     {
      "symbol": "$\\eta$",
@@ -103,15 +104,15 @@
     },
     {
      "symbol": "$t_{ox}$",
-     "meaning": "oxide thickness (m)"
+     "meaning": "oxide thickness (cm)"
     },
     {
      "symbol": "$C_{ox}$",
-     "meaning": "gate capacitance per area (F/m$^2$)"
+     "meaning": "gate capacitance per unit area (F/cm$^2$)"
     },
     {
      "symbol": "$\\varepsilon_{ox}$",
-     "meaning": "permittivity of the oxide (F/m); permittivity of SiO$_2$, $3.9\\varepsilon_0$ (F/m)"
+     "meaning": "permittivity of the oxide (F/m); permittivity of SiO$_2$, $3.9\\varepsilon_0$ (F/cm)"
     },
     {
      "symbol": "$\\beta$",
@@ -147,7 +148,7 @@
     },
     {
      "symbol": "$v_T$",
-     "meaning": "thermal voltage, $kT/q$ (25.9 mV at 300 K)"
+     "meaning": "thermal voltage, $kT/q$, 26 mV at room temperature (V)"
     },
     {
      "symbol": "$S$",
@@ -172,6 +173,18 @@
     {
      "symbol": "$C_{gd}$",
      "meaning": "gate–drain capacitance (F)"
+    },
+    {
+     "symbol": "$\\phi_s$",
+     "meaning": "surface potential at threshold (V)"
+    },
+    {
+     "symbol": "$\\varepsilon_{si}$",
+     "meaning": "permittivity of silicon, $11.7\\varepsilon_0$ (F/cm)"
+    },
+    {
+     "symbol": "$V_{sb}$",
+     "meaning": "source-to-body voltage (V)"
     }
    ]
   },
@@ -223,7 +236,7 @@
     },
     {
      "symbol": "$V_{IL}$, $V_{IH}$",
-     "meaning": "input low and high limits (V)"
+     "meaning": "input low and high limits (V); input voltages where the slope is $-1$ (V)"
     },
     {
      "symbol": "$I_{Dn}$, $I_{Dp}$",
@@ -239,7 +252,7 @@
     },
     {
      "symbol": "$V_{OL}$, $V_{OH}$",
-     "meaning": "output low and high levels, 0 and $V_{DD}$ (V)"
+     "meaning": "output low and high levels, 0 and $V_{DD}$ (V); output low and high voltages (V)"
     },
     {
      "symbol": "$NM_L$",
@@ -268,6 +281,58 @@
     {
      "symbol": "$g_d$",
      "meaning": "logical effort, falling output"
+    },
+    {
+     "symbol": "$V_{th}$",
+     "meaning": "switching threshold, where $V_{in} = V_{out}$ (V)"
+    },
+    {
+     "symbol": "$V_{t0,n}$, $V_{t0,p}$",
+     "meaning": "nMOS and pMOS thresholds, the second negative (V)"
+    },
+    {
+     "symbol": "$(W/L)_n$, $(W/L)_p$",
+     "meaning": "width over length of the nMOS and the pMOS"
+    },
+    {
+     "symbol": "$\\mu_nC_{ox}$, $\\mu_pC_{ox}$",
+     "meaning": "process gain factors (A/V$^2$)"
+    },
+    {
+     "symbol": "$V_{T0}$",
+     "meaning": "threshold of the driver (V)"
+    },
+    {
+     "symbol": "$k_n$",
+     "meaning": "gain factor of the driver (A/V$^2$)"
+    },
+    {
+     "symbol": "$R_L$",
+     "meaning": "load resistance ($\\Omega$)"
+    },
+    {
+     "symbol": "$t_{pLH}$, $t_{pHL}$",
+     "meaning": "delays of the rising and the falling output (s)"
+    },
+    {
+     "symbol": "$R$",
+     "meaning": "resistance of a unit nMOS ($\\Omega$)"
+    },
+    {
+     "symbol": "$C$",
+     "meaning": "capacitance of a unit width (F)"
+    },
+    {
+     "symbol": "$C_L$",
+     "meaning": "load capacitance (F)"
+    },
+    {
+     "symbol": "$k$",
+     "meaning": "width of the nMOS (below 1)"
+    },
+    {
+     "symbol": "$\\Delta t_{pLH}$, $\\Delta t_{pHL}$",
+     "meaning": "change from the un-skewed delays (s)"
     }
    ]
   },
@@ -379,7 +444,7 @@
     },
     {
      "symbol": "$h$",
-     "meaning": "fanout, the number of identical NOR3 loads; electrical effort, $C_{out}/C_{in}$; fanout, the number of identical NAND3 loads"
+     "meaning": "fanout, the number of identical NOR3 loads; electrical effort, load over input capacitance; fanout, the number of identical NAND3 loads"
     },
     {
      "symbol": "$R$",
@@ -399,15 +464,15 @@
     },
     {
      "symbol": "$p$",
-     "meaning": "parasitic delay: inverter 1, $n$-input gate $n$"
+     "meaning": "parasitic delay: inverter 1, $n$-input gate $n$ ($\\tau$)"
     },
     {
      "symbol": "$b$",
-     "meaning": "branching effort"
+     "meaning": "branching effort of one stage"
     },
     {
      "symbol": "$C_{on}$, $C_{off}$",
-     "meaning": "capacitance on and off the path (F)"
+     "meaning": "capacitance on and off the path (F); load on the path and off it (F)"
     },
     {
      "symbol": "$C_{on}$",
@@ -423,15 +488,15 @@
     },
     {
      "symbol": "$G$",
-     "meaning": "path logical effort, $\\prod g_i$"
+     "meaning": "path logical effort, $\\prod g_i$; product of the logical efforts"
     },
     {
      "symbol": "$B$",
-     "meaning": "path branching effort, $\\prod b_i$"
+     "meaning": "path branching effort, $\\prod b_i$; product of the branching efforts"
     },
     {
      "symbol": "$H$",
-     "meaning": "path electrical effort, $C_{out}/C_{in}$"
+     "meaning": "path electrical effort, last load over first input capacitance"
     },
     {
      "symbol": "$\\hat{f}$",
@@ -447,15 +512,15 @@
     },
     {
      "symbol": "$P$",
-     "meaning": "path parasitic delay, $\\sum p_i$; sum of parasitic delays ($\\tau$)"
+     "meaning": "path parasitic delay, $\\sum p_i$; sum of the parasitic delays ($\\tau$)"
     },
     {
      "symbol": "$C_{in}$",
-     "meaning": "input capacitance of a stage (F)"
+     "meaning": "input capacitance of a stage (F); input capacitance of the gate (F)"
     },
     {
      "symbol": "$C_{out}$",
-     "meaning": "its load (F)"
+     "meaning": "its whole load, branches included (F)"
     },
     {
      "symbol": "$p_{inv}$",
@@ -535,7 +600,7 @@
     },
     {
      "symbol": "$R_{ik}$",
-     "meaning": "resistance shared by the paths to $i$ and $k$ (Ω)"
+     "meaning": "resistance shared by the paths to $i$ and to $k$ ($\\Omega$)"
     },
     {
      "symbol": "$g_{NAND\\text{-}n}$, $g_{NOR\\text{-}n}$",
@@ -580,6 +645,46 @@
     {
      "symbol": "$W_j$",
      "meaning": "width of transistor $j$ on the path"
+    },
+    {
+     "symbol": "$k_n$",
+     "meaning": "gain factor of the nMOS (A/V$^2$)"
+    },
+    {
+     "symbol": "$\\mu_n$",
+     "meaning": "electron mobility (cm$^2$/V·s)"
+    },
+    {
+     "symbol": "$W/L$",
+     "meaning": "width over length"
+    },
+    {
+     "symbol": "$I_D$",
+     "meaning": "drain current (A)"
+    },
+    {
+     "symbol": "$V_{GS}$",
+     "meaning": "gate-to-source voltage (V)"
+    },
+    {
+     "symbol": "$V_{DS}$",
+     "meaning": "drain-to-source voltage (V)"
+    },
+    {
+     "symbol": "$t_{fall}$",
+     "meaning": "fall time, 90 % to 10 % (s)"
+    },
+    {
+     "symbol": "$C_{load}$",
+     "meaning": "load capacitance (F)"
+    },
+    {
+     "symbol": "$V_{90\\%}$, $V_{10\\%}$",
+     "meaning": "90 % and 10 % of the output swing (V)"
+    },
+    {
+     "symbol": "$I_{avg}$",
+     "meaning": "mean of the currents at those two points (A)"
     }
    ]
   },
@@ -631,7 +736,7 @@
     },
     {
      "symbol": "$P_{dyn}$",
-     "meaning": "dynamic power (W)"
+     "meaning": "dynamic (switching) power (W)"
     },
     {
      "symbol": "$A$",
@@ -672,6 +777,14 @@
     {
      "symbol": "$I_{static}$",
      "meaning": "leakage or contention current (A)"
+    },
+    {
+     "symbol": "$P(1)$, $P(0)$",
+     "meaning": "probabilities that the node is 1 and 0"
+    },
+    {
+     "symbol": "$\\alpha_i$, $C_i$",
+     "meaning": "activity factor and capacitance of node $i$"
     }
    ]
   },
@@ -884,6 +997,30 @@
     {
      "symbol": "$D_0$, $D_1$",
      "meaning": "data inputs"
+    },
+    {
+     "symbol": "$V_{out}$",
+     "meaning": "final voltage passed to a node that starts at 0 (V)"
+    },
+    {
+     "symbol": "$V_{in}$",
+     "meaning": "input voltage (V)"
+    },
+    {
+     "symbol": "$V_G$",
+     "meaning": "gate voltage (V)"
+    },
+    {
+     "symbol": "$A$, $B$, $C$, $D$, $E$",
+     "meaning": "gate inputs"
+    },
+    {
+     "symbol": "$Z$",
+     "meaning": "output"
+    },
+    {
+     "symbol": "$OUT$",
+     "meaning": "output"
     }
    ]
   },
@@ -915,7 +1052,7 @@
     },
     {
      "symbol": "$t_{hold}$",
-     "meaning": "hold time (s)"
+     "meaning": "hold time (s); longest time a 1 is still read as 1 (s)"
     },
     {
      "symbol": "$t_{ccq}$",
@@ -988,6 +1125,66 @@
     {
      "symbol": "$y$",
      "meaning": "counter output"
+    },
+    {
+     "symbol": "$V_Q$",
+     "meaning": "stored voltage (V)"
+    },
+    {
+     "symbol": "$V_{DD}$",
+     "meaning": "supply voltage (V)"
+    },
+    {
+     "symbol": "$V_T$",
+     "meaning": "threshold of the pass transistor (V)"
+    },
+    {
+     "symbol": "$C$",
+     "meaning": "storage capacitance (F)"
+    },
+    {
+     "symbol": "$V_{inv}$",
+     "meaning": "switching threshold of the output inverter (V)"
+    },
+    {
+     "symbol": "$I_{leak}$",
+     "meaning": "leakage current (A)"
+    },
+    {
+     "symbol": "$f_{min}$",
+     "meaning": "lowest clock frequency (Hz)"
+    },
+    {
+     "symbol": "$X$",
+     "meaning": "inner node of the latch"
+    },
+    {
+     "symbol": "$\\overline{reset}$",
+     "meaning": "active-low reset"
+    },
+    {
+     "symbol": "$Q$",
+     "meaning": "output"
+    },
+    {
+     "symbol": "$set$",
+     "meaning": "active-high set input"
+    },
+    {
+     "symbol": "$y_1$, $y_0$",
+     "meaning": "present state bits (A 00, B 01, C 10)"
+    },
+    {
+     "symbol": "$Y_1$, $Y_0$",
+     "meaning": "next state bits"
+    },
+    {
+     "symbol": "$w$",
+     "meaning": "input bit"
+    },
+    {
+     "symbol": "$z$",
+     "meaning": "output"
     }
    ]
   },
@@ -1044,6 +1241,46 @@
     {
      "symbol": "$A$, $B$",
      "meaning": "inputs"
+    },
+    {
+     "symbol": "$V_{BL}$",
+     "meaning": "bit-line voltage after the read (V)"
+    },
+    {
+     "symbol": "$C_s$",
+     "meaning": "cell capacitance (F)"
+    },
+    {
+     "symbol": "$V_s$",
+     "meaning": "stored voltage (V)"
+    },
+    {
+     "symbol": "$C_{BL}$",
+     "meaning": "bit-line capacitance (F)"
+    },
+    {
+     "symbol": "$V_{pre}$",
+     "meaning": "precharge voltage of the bit line (V)"
+    },
+    {
+     "symbol": "$(W/L)_1$, $(W/L)_3$",
+     "meaning": "width over length of the pull-down and the access transistor"
+    },
+    {
+     "symbol": "$V_{Tn}$",
+     "meaning": "nMOS threshold (V)"
+    },
+    {
+     "symbol": "$(W/L)_5$",
+     "meaning": "width over length of the pull-up transistor"
+    },
+    {
+     "symbol": "$\\mu_n$, $\\mu_p$",
+     "meaning": "electron and hole mobilities (cm$^2$/V·s)"
+    },
+    {
+     "symbol": "$V_{Tp}$",
+     "meaning": "pMOS threshold (V)"
     }
    ]
   },
@@ -1208,6 +1445,24 @@
    ]
   },
   {
+   "id": "2021-22-1(b)",
+   "label": "21-22 1(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "mos",
+   "subtopic": "Threshold voltage",
+   "type": "numerical",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=22",
+   "text": "Consider the nMOS transistor in a 65 nm process with a nominal threshold voltage of 0.3 V and a doping level of $8 \\times 10^{17}$ cm$^{-3}$. The body is tied to ground with a substrate contact. How much does the threshold change at room temperature if the source is at 0.6 V instead of 0 V? [In this process, the gate oxide thickness is 10.5 Å. At room temperature, the thermal voltage $v_T = kT/q$ = 26 mV and $n_i = 1.45 \\times 10^{10}$ cm$^{-3}$.]",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$\\phi_s = 2v_T\\ln(N_A/n_i)$; $C_{ox} = \\varepsilon_{ox}/t_{ox}$; $\\gamma = \\sqrt{2q\\varepsilon_{si}N_A}/C_{ox}$; $\\Delta V_t = \\gamma(\\sqrt{\\phi_s + V_{sb}} - \\sqrt{\\phi_s})$.",
+   "answer": "$\\phi_s = 0.927$ V, $\\gamma = 0.157$ V$^{1/2}$, $\\Delta V_t = +0.043$ V"
+  },
+  {
    "id": "2018-19-2(a)",
    "label": "18-19 2(a)",
    "session": "2018-19",
@@ -1370,6 +1625,24 @@
    ]
   },
   {
+   "id": "2021-22-2(a)",
+   "label": "21-22 2(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "delay",
+   "subtopic": "Gate delay",
+   "type": "numerical",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=28",
+   "text": "For the CMOS inverter shown in Fig. 2 with a power supply voltage of $V_{DD}$ = 5 V, determine the fall time; which is defined as the time elapsed between the time point at which $V_{out} = V_{90\\%}$ = 4.5 V and the time point at which $V_{out} = V_{10\\%}$ = 0.5 V. Use the average-current method for calculating the fall time. [output load capacitance is 1 pF. The nMOS transistor parameters are given as $\\mu_nC_{ox}$ = 20 $\\mu$A/V$^2$, $(W/L)_n$ = 10, $V_{t,n}$ = 1.0 V]",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Average-current method: nMOS current at 90 % (saturation) and at 10 % (linear), their mean, then $t = C\\Delta V/I_{avg}$.",
+   "answer": "1.6 mA, 0.375 mA, mean 0.9875 mA; $t_{fall} = 4.05$ ns"
+  },
+  {
    "id": "2019-20-2(b)",
    "label": "19-20 2(b)",
    "session": "2019-20",
@@ -1412,6 +1685,51 @@
    ]
   },
   {
+   "id": "2021-22-3(c)",
+   "label": "21-22 3(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "delay",
+   "subtopic": "Path delay",
+   "type": "numerical",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=45",
+   "text": "Estimate the minimum delay of the path from A to B in Fig. 6 and choose transistor sizes to achieve this delay. This initial NAND gate may present a load of $16\\lambda$ of transistor width. For an n-input NAND gate, logical effort is $(n + 2)/3$ and parasitic delay is n. For an n-input NOR gate, logical effort is $(2n + 1)/3$ and parasitic delay is n.",
+   "repeat_of": "2020-21 1(d)",
+   "times": 2,
+   "asked_in": [
+    "21-22 3(c)",
+    "20-21 1(d)"
+   ],
+   "outline": "",
+   "method": "Logical effort $G = \\prod g$, branching $B = \\prod b$, electrical $H = C_{out}/C_{in}$; $F = GBH$; $\\hat f = F^{1/N}$; $\\hat D = N\\hat f + P$; size backwards from the load: $C_{in} = gC_{out}/\\hat f$.",
+   "answer": "$F = 62.5$, $\\hat f = 3.97$, $P = 7$, $\\hat D = 18.9\\tau$; $x = 15.9\\lambda$, $y = 18.9\\lambda$ (8λ at the input: 22τ, 10λ, 15λ)",
+   "draws": [
+    "Circuit: the path with the chosen sizes"
+   ]
+  },
+  {
+   "id": "2021-22-9(a)",
+   "label": "21-22 9(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "delay",
+   "subtopic": "Path delay",
+   "type": "numerical",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=97",
+   "text": "Select gate sizes y and z to minimize delay from A to B.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Logical effort $G = \\prod g$, branching $B = \\prod b$, electrical $H = C_{out}/C_{in}$; $F = GBH$; $\\hat f = F^{1/N}$; $\\hat D = N\\hat f + P$; size backwards from the load: $C_{in} = gC_{out}/\\hat f$.",
+   "answer": "$F = 64$, $\\hat f = 4$, $P = 6$, $\\hat D = 18\\tau$; $y = z = 1.5C$",
+   "draws": [
+    "Circuit: the path with the chosen sizes"
+   ]
+  },
+  {
    "id": "2020-21-1(d)",
    "label": "20-21 1(d)",
    "session": "2020-21",
@@ -1423,8 +1741,11 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=23",
    "text": "Estimate the minimum delay of the path from $A$ to $B$ in Figure 1(d) and choose transistor sizes to achieve this delay. The initial NAND2 gate may present a load of 8 $\\lambda$ of transistor width on the input and the output load is equivalent to 45 $\\lambda$ of transistor width.",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 3(c)",
+    "20-21 1(d)"
+   ],
    "outline": "",
    "method": "Logical effort $G = \\prod g$, branching $B = \\prod b$, electrical $H = C_{out}/C_{in}$; $F = GBH$; $\\hat f = F^{1/N}$; $\\hat D = N\\hat f + P$; size backwards from the load: $C_{in} = gC_{out}/\\hat f$.",
    "answer": "$F = 125$, $\\hat f = 5$, $P = 7$, $\\hat D = 22\\tau$; $x = 10\\lambda$, $y = 15\\lambda$",
@@ -1537,6 +1858,27 @@
    "answer": "$G = 25/9$, $B = 91/16$, $H = 8$, $F = 126.4$, $f = 3.35$, $P = 7$, $D = 20.4\\tau$; $x = 2.87$, $y = 1.78$, $z = 14.3$",
    "draws": [
     "Circuit: the path with the input capacitance of every gate"
+   ]
+  },
+  {
+   "id": "2021-22-7(a)",
+   "label": "21-22 TT2 7(a)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "delay",
+   "subtopic": "Best number of stages",
+   "type": "numerical",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=80",
+   "text": "Determine the number of buffers that should be inserted to achieve the minimum delay along the following path.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$F = GBH$; $\\hat N = \\log_4F$; compare with the stages already there; check $D = NF^{1/N} + P$ with more inverters.",
+   "answer": "$F = 4.44$, $\\hat N \\approx 1.1 < 4$: 0 buffers, $11.8\\tau$",
+   "draws": [
+    "Circuit: the path with the chosen sizes"
    ]
   },
   {
@@ -1688,6 +2030,27 @@
    ]
   },
   {
+   "id": "2021-22-7(b)",
+   "label": "21-22 TT2 7(b)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "power",
+   "subtopic": "Activity factor",
+   "type": "numerical",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=83",
+   "text": "Consider the circuit shown in the following figure. Assume that all input combinations are equally likely. Let $C_{in}$ = 0.8 fF and $C_L$ = 12 fF. (a) Calculate the activity factor (switching probability) of the output signal $F$. (b) Calculate the dynamic power consumption if the inputs are switching at a frequency of 200 MHz with a supply voltage of 2.5 V.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "$P(\\text{output} = 1)$ for each gate from the input probabilities (F from its simplified function, since x and y share inputs); activity $\\alpha = P(1 - P)$; $P_{dyn} = V_{DD}^2f\\sum\\alpha_iC_i$.",
+   "answer": "$P_F = 3/4$, $\\alpha_F = 3/16$; $P_{dyn} = 4.13~\\mu$W",
+   "draws": [
+    "Diagram: the circuit with each node's probability and activity"
+   ]
+  },
+  {
    "id": "2018-19-4(c)",
    "label": "18-19 4(c)",
    "session": "2018-19",
@@ -1707,6 +2070,24 @@
    "draws": [
     "Diagram: the tree and chain with each node's probability and activity"
    ]
+  },
+  {
+   "id": "2021-22-3(a)",
+   "label": "21-22 3(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "power",
+   "subtopic": "Dynamic power",
+   "type": "numerical",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=39",
+   "text": "In the following CMOS network of Fig. 5, if the probabilities $P(A = 1)$ = 0.5, $P(B = 1)$ = 0.2, $P(C = 1)$ = 0.3 and $P(D = 1)$ = 1. Determine the dynamic power dissipation in the logic gate. Assume, $V_{DD}$ = 2.5 V, $C_{out}$ = 30 fF and system clk frequency 250 MHz.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Function from the nMOS network; $P(Z = 1)$ from the input probabilities; $\\alpha = P(1 - P)$; $P_{dyn} = \\alpha CV_{DD}^2f$.",
+   "answer": "$Z = \\overline{(A + B)(C + D)}$, $P(Z = 1) = 0.4$, $\\alpha = 0.24$, $P_{dyn} = 11.25~\\mu$W"
   },
   {
    "id": "2020-21-2(d)",
@@ -1787,6 +2168,30 @@
    "answer": "switching 6.1 W; static 859 mW (14 %)"
   },
   {
+   "id": "2021-22-9(b)",
+   "label": "21-22 9(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "logic",
+   "subtopic": "Stick diagrams",
+   "type": "diagram",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=99",
+   "text": "Draw the schematic and stick diagram of circuit implementing $Y = \\overline{(A + B + C).D}$",
+   "repeat_of": "2020-21 1(c)",
+   "times": 2,
+   "asked_in": [
+    "21-22 9(b)",
+    "20-21 1(c)"
+   ],
+   "outline": "",
+   "points": "nMOS: A, B, C in parallel, in series with D; pMOS: A–B–C in series, in parallel with D. Stick diagram with the common Euler path A, B, C, D.",
+   "draws": [
+    "Circuit: schematic of $\\overline{(A + B + C)D}$",
+    "Diagram: stick diagram"
+   ]
+  },
+  {
    "id": "2020-21-1(c)",
    "label": "20-21 1(c)",
    "session": "2020-21",
@@ -1798,8 +2203,11 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=20",
    "text": "Draw the schematic and stick diagram of the circuit implementing the logic $Y = \\overline{(A + B + C) \\cdot D}$",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 9(b)",
+    "20-21 1(c)"
+   ],
    "outline": "",
    "points": "nMOS: A, B, C in parallel, in series with D; pMOS: A–B–C in series, in parallel with D. Stick diagram with the common Euler path A, B, C, D.",
    "draws": [
@@ -2078,6 +2486,24 @@
    ]
   },
   {
+   "id": "2021-22-6(c)",
+   "label": "21-22 6(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "memory",
+   "subtopic": "DRAM",
+   "type": "numerical",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=73",
+   "text": "A 1T DRAM cell has a storage capacitor of 20 fF which is charged to HIGH at 1.2 V. The total capacitance of bit line is 100 fF and it is pre-charged to 0.6 V before the read operation. What will be the voltage of bit line when the memory is read by turning on the access transistor.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Charge sharing: total charge before = after, $V_{BL} = (C_sV_s + C_{BL}V_{pre})/(C_s + C_{BL})$.",
+   "answer": "$V_{BL} = 0.7$ V, a rise of 0.1 V"
+  },
+  {
    "id": "2018-19-6(d)",
    "label": "18-19 6(d)",
    "session": "2018-19",
@@ -2099,6 +2525,29 @@
    ],
    "compare": [
     "DRAM vs SRAM cell: 1T1C, dense, refresh, destructive read vs 6T latch, fast, no refresh"
+   ]
+  },
+  {
+   "id": "2021-22-4(c)",
+   "label": "21-22 4(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "fab",
+   "subtopic": "Lithography",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=56",
+   "text": "Describe the process sequence for patterning SiO$_2$ as illustrated in the Fig. 8.",
+   "repeat_of": "2020-21 5(d)",
+   "times": 2,
+   "asked_in": [
+    "21-22 4(c)",
+    "20-21 5(d)"
+   ],
+   "outline": "",
+   "points": "Clean, thermal oxidation, spin resist and soft bake, align and UV exposure, develop and hard bake, etch the exposed SiO$_2$ (HF or plasma), strip the resist, leaving the SiO$_2$ pattern. Wet etching also works sideways, so the walls slope.",
+   "draws": [
+    "Diagram: process sequence for patterning SiO$_2$"
    ]
   },
   {
@@ -2136,8 +2585,11 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=69",
    "text": "Describe the process sequence for patterning SiO$_2$ as illustrated in the figure 5(d).",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 4(c)",
+    "20-21 5(d)"
+   ],
    "outline": "",
    "points": "Clean, thermal oxidation, spin resist and soft bake, align and UV exposure, develop and hard bake, etch the exposed SiO$_2$ (HF or plasma), strip the resist, leaving the SiO$_2$ pattern.",
    "draws": [
@@ -2473,6 +2925,26 @@
    ]
   },
   {
+   "id": "2021-22-6(d)",
+   "label": "21-22 6(d)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "memory",
+   "subtopic": "SRAM",
+   "type": "derivation",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=75",
+   "text": "Explain the transistor sizing requirements of a 6T SRAM cell. Discuss the roles of the pull-up, pull-down, and access transistors, and derive the appropriate sizing ratios.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "Read of a 0: access saturated, pull-down linear, $V_Q \\leq V_{Tn}$ gives the cell ratio; write of a 0: pull-up saturated, access linear, $V_Q \\leq V_{Tn}$ gives the pull-up ratio; pull-down > access > pull-up.",
+   "draws": [
+    "Circuit: 6T SRAM cell",
+    "Circuit: the voltage dividers of a read and a write"
+   ]
+  },
+  {
    "id": "2020-21-5(a)",
    "label": "20-21 5(a)",
    "session": "2020-21",
@@ -2517,6 +2989,29 @@
    ],
    "compare": [
     "SRAM read vs write: pull-down stronger than access, no flip vs access stronger than pull-up, cell flips"
+   ]
+  },
+  {
+   "id": "2021-22-6(b)",
+   "label": "21-22 6(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "memory",
+   "subtopic": "ROM",
+   "type": "diagram",
+   "marks": 5.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=71",
+   "text": "Determine the value of data stored in the addresses 0, 1, 2, and 3 in the ROM of Fig. 12. Give proper explanation for your answer.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "NAND ROM: the selected word line is 0, the others 1. A transistor at the crossing turns OFF and cuts the bit line, so the pull-up gives 1; no transistor gives 0. BL[0] to BL[3]: 0100, 1001, 0101, 0000.",
+   "draws": [
+    "Circuit: the NAND ROM while one address is read"
+   ],
+   "compare": [
+    "NAND vs NOR ROM: series cells, active-low word line, small vs parallel cells, active-high word line, fast"
    ]
   },
   {
@@ -2584,6 +3079,32 @@
    ]
   },
   {
+   "id": "2021-22-5(c)",
+   "label": "21-22 5(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "fab",
+   "subtopic": "Diffusion and implantation",
+   "type": "theory",
+   "marks": 6.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=64",
+   "text": "Differentiate between diffusion and ion implantation in IC fabrication.",
+   "repeat_of": "2020-21 1(e)",
+   "times": 2,
+   "asked_in": [
+    "21-22 5(c)",
+    "20-21 1(e)"
+   ],
+   "outline": "",
+   "points": "Diffusion: dopant enters by heat, peak at the surface, more lateral spread, less precise. Ion implantation: accelerated ions, peak below the surface, precise dose and depth, low temperature, needs annealing.",
+   "draws": [
+    "Graph: dopant profiles of diffusion and implantation"
+   ],
+   "compare": [
+    "Diffusion vs ion implantation: thermal, peak at the surface, less control vs accelerated ions, buried peak, precise, needs anneal"
+   ]
+  },
+  {
    "id": "2020-21-1(e)",
    "label": "20-21 1(e)",
    "session": "2020-21",
@@ -2595,8 +3116,11 @@
    "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=26",
    "text": "Differentiate between the diffusion process and the ion implantation process in semiconductor fabrication.",
    "repeat_of": "",
-   "times": 1,
-   "asked_in": [],
+   "times": 2,
+   "asked_in": [
+    "21-22 5(c)",
+    "20-21 1(e)"
+   ],
    "outline": "",
    "points": "Diffusion: dopant enters by heat, peak at the surface, more lateral spread, less precise. Ion implantation: accelerated ions, peak below the surface, precise dose and depth, low temperature, needs annealing.",
    "draws": [
@@ -2604,6 +3128,27 @@
    ],
    "compare": [
     "Diffusion vs ion implantation: thermal, peak at the surface, less control vs accelerated ions, buried peak, precise, needs anneal"
+   ]
+  },
+  {
+   "id": "2021-22-2(b)",
+   "label": "21-22 2(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "delay",
+   "subtopic": "Elmore delay",
+   "type": "numerical",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=31",
+   "text": "For the RC circuit shown in Fig. 3, compute the Elmore delays from node 1 to node 5 and from node 1 to node 6 of this circuit in terms of R and C component values.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Elmore delay to a node: sum over every resistor on the path from the input of R times all the capacitance downstream of it.",
+   "answer": "$t_{D5} = R_2(C_2 + \\dots + C_7) + R_3(C_3 + \\dots + C_7) + R_5(C_5 + C_6 + C_7)$; $t_{D6} = t_{D5} + R_6C_6$",
+   "draws": [
+    "Circuit: the RC tree with the path to the node"
    ]
   },
   {
@@ -2626,6 +3171,24 @@
    "draws": [
     "Circuit: RC tree of Figure 2(a)"
    ]
+  },
+  {
+   "id": "2021-22-1(c)",
+   "label": "21-22 1(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "inverter",
+   "subtopic": "Beta ratio",
+   "type": "numerical",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=24",
+   "text": "Consider a CMOS inverter, with the following device parameters: $V_{t0,n}$ = 0.6 V, $\\mu_nC_{ox}$ = 60 $\\mu$A/V$^2$, $V_{t0,p}$ = $-0.8$ V, $\\mu_pC_{ox}$ = 20 $\\mu$A/V$^2$. Also, $V_{DD}$ = 3 V, $\\lambda$ = 0. Determine the (W/L) ratios of the nMOS and the pMOS transistor such that the switching threshold is $V_{th}$ = 1.5 V.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Both transistors saturated at $V_{in} = V_{out} = V_{th}$; equal currents give $\\sqrt{1/k_R}$; divide out $\\mu_n/\\mu_p$.",
+   "answer": "$k_R = 0.605$; $(W/L)_p = 4.96(W/L)_n$"
   },
   {
    "id": "2020-21-2(b)",
@@ -2666,6 +3229,52 @@
    "answer": "nMOS: A = 3/2, B = C = D = 3; pMOS: D = 3, A = B = C = 6",
    "draws": [
     "Circuit: the sized gate"
+   ]
+  },
+  {
+   "id": "2021-22-3(b)",
+   "label": "21-22 3(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "inverter",
+   "subtopic": "Skew",
+   "type": "derivation",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=42",
+   "text": "Using the Elmore delay model, show that for a high-skewed CMOS inverter, the low-to-high propagation delay is less than that of an un-skewed inverter, whereas the high-to-low propagation delay is greater than that of an un-skewed inverter.",
+   "repeat_of": "",
+   "times": 2,
+   "asked_in": [
+    "21-22 3(b)",
+    "21-22 9(c)"
+   ],
+   "outline": "Un-skewed p 2, n 1: both delays $R(3C + C_L)$; high-skewed p 2, n 1/2: own drain $2.5C$, nMOS resistance $2R$; $t_{pLH} = R(2.5C + C_L)$, $t_{pHL} = 2R(2.5C + C_L)$; subtract: smaller by $0.5RC$, larger by $R(2C + C_L)$.",
+   "draws": [
+    "Circuit: unskewed, HI-skew and LO-skew inverters with widths",
+    "Circuit: RC circuit of each output edge"
+   ]
+  },
+  {
+   "id": "2021-22-9(c)",
+   "label": "21-22 9(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "inverter",
+   "subtopic": "Skew",
+   "type": "derivation",
+   "marks": 20.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=102",
+   "text": "Using the Elmore delay model, show that for a high-skewed CMOS inverter, the low-to-high propagation delay is less than that of an unskewed inverter, whereas the high-to-low propagation delay is greater than that of an unskewed inverter.",
+   "repeat_of": "2021-22 3(b)",
+   "times": 2,
+   "asked_in": [
+    "21-22 3(b)",
+    "21-22 9(c)"
+   ],
+   "outline": "Un-skewed p 2, n 1: both delays $R(3C + C_L)$; high-skewed p 2, n $k$ (below 1): own drain $(2 + k)C$, nMOS resistance $R/k$; $t_{pLH}$ smaller by $(1 - k)RC$, $t_{pHL}$ larger by $(1/k - 1)R(2C + C_L)$ for every load.",
+   "draws": [
+    "Circuit: unskewed, HI-skew and LO-skew inverters with widths",
+    "Circuit: RC circuit of each output edge"
    ]
   },
   {
@@ -2750,6 +3359,27 @@
    ]
   },
   {
+   "id": "2021-22-1(a)",
+   "label": "21-22 1(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "logic",
+   "subtopic": "Pass transistors",
+   "type": "numerical",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=17",
+   "text": "A designer designed a NMOS pass transistor circuit shown in the Fig. 1. Calculate the output voltages $V_{out1}$, $V_{out2}$ and $V_{out3}$. Assume $V_{to}$ = 1 V, $\\gamma$ = 0.5 and that the initial voltage at all the above nodes were zero.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Each output is the source, so it stops at $V_G - V_t(V_{out})$ or at the input; put $u = \\sqrt{\\phi_s + V_{out}}$ and solve $u^2 + \\gamma u - c = 0$.",
+   "answer": "$V_{out1} = 3.39$ V, $V_{out2} = 2.51$ V, $V_{out3} = 1.97$ V ($\\phi_s = 0.6$ V)",
+   "draws": [
+    "Circuit: the pass transistors with the final node voltages"
+   ]
+  },
+  {
    "id": "2020-21-4(d)",
    "label": "20-21 4(d)",
    "session": "2020-21",
@@ -2813,6 +3443,29 @@
    ]
   },
   {
+   "id": "2021-22-5(b)",
+   "label": "21-22 5(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "hdl",
+   "subtopic": "Verilog",
+   "type": "theory",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=63",
+   "text": "Two versions of a 3-stage chain, with all of q1, q2, q3 initially 0. The input d sampled at the 4 rising edges is 1, 0, 1, 1. (i) Show q1, q2, q3 after each of the 4 edges for A and for B. (ii) How many flip-flops' worth of delay does each version actually build? Which one is the shift register?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Blocking (=) runs line by line, so d reaches q1, q2 and q3 at one edge: 111, 000, 111, 111, one flip-flop of delay. Non-blocking (<=) uses the old values: 100, 010, 101, 110, three flip-flops, the shift register.",
+   "draws": [
+    "Circuit: hardware of the blocking and the non-blocking version"
+   ],
+   "compare": [
+    "Blocking vs non-blocking assignment: takes effect at once, in order vs all right sides read first, updated together"
+   ]
+  },
+  {
    "id": "2020-21-6(b)",
    "label": "20-21 6(b)",
    "session": "2020-21",
@@ -2848,6 +3501,70 @@
    "outline": "State register `always @(posedge clk, posedge reset)`; next-state `case` (S0 → S1 → S2 → S0); `assign y = (state == S0)`."
   },
   {
+   "id": "2021-22-5(a)",
+   "label": "21-22 5(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "seq",
+   "subtopic": "FSM",
+   "type": "design",
+   "marks": 12.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=59",
+   "text": "Design an FSM that asserts (z = 1) one clock after the input stream w contains two consecutive zeros. (i) Draw the state diagram for the FSM, labeling all states and outputs. (ii) Derive the state transition table and equations for the next-state logic. (iii) Draw the complete FSM circuit. (iv) Implement the FSM in Verilog.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "Moore states A (last bit 1), B (one 0), C (two or more 0s, z = 1); codes 00, 01, 10; state table; $Y_1 = \\overline{w}(y_1 + y_0)$, $Y_0 = \\overline{w}\\,\\overline{y_1}\\,\\overline{y_0}$, $z = y_1$; two D flip-flops with NOR2, two AND2 and inverters; Verilog with a state register, next-state `case` and `assign z`.",
+   "draws": [
+    "Diagram: state transition diagram",
+    "Circuit: FSM with two D flip-flops and gates"
+   ]
+  },
+  {
+   "id": "2021-22-8(a)",
+   "label": "21-22 TT3 8(a)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "seq",
+   "subtopic": "FSM",
+   "type": "design",
+   "marks": 20.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=90",
+   "text": "When you were young, you had a habit of taking apart broken toys and electronic devices; not because you wanted to break them, but because you wanted to find out what was making them work. One toy especially fascinated you: it would start moving, slow down, stop, and then start again depending on what you did with it. You always wondered how the toy could know what it should do next. Years later, while designing a small controller, you realize that the behavior of that toy can be described using a finite number of states. A controller has three states: IDLE, waiting for a command; RUN, motor is running; STOP, motor has stopped. The controller follows these rules: From IDLE, if X=1, go to RUN; otherwise remain in IDLE. From RUN, if X=0, go to STOP; otherwise remain in RUN. From STOP, if X=1, go to RUN; otherwise remain in STOP. The motor output M should be 1 whenever the motor is running. (a) Draw the state diagram. (b) Construct the state table. (c) Is this a Moore or Mealy machine? Explain carefully. (d) Write the SystemVerilog code using a state register and next-state logic.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "States IDLE 00, RUN 01, STOP 10; X = 1 leads to RUN, X = 0 keeps IDLE and STOP and takes RUN to STOP; `always_ff` register, `always_comb` next state, `assign M = (state == RUN)`; Moore.",
+   "draws": [
+    "Diagram: state transition diagram"
+   ],
+   "compare": [
+    "Moore vs Mealy machine: output from the state only vs output from the state and the inputs"
+   ]
+  },
+  {
+   "id": "2021-22-8(b)",
+   "label": "21-22 TT3 8(b)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "seq",
+   "subtopic": "FSM",
+   "type": "design",
+   "marks": 20.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=93",
+   "text": "Consider a vending machine that sells a product for Tk. 15. The machine accepts only Tk. 5 and Tk. 10 coins. A customer can insert coins one at a time. Once the accumulated amount reaches Tk. 15, the machine should dispense the product and return to the initial state for the next customer. Assume, coin = 00: No coin inserted; coin = 01: Tk. 5 inserted; coin = 10: Tk. 10 inserted. dispense = 1 for one clock cycle when the product is dispensed. Design a finite-state machine (FSM) for this vending machine. (a) Identify the required states and explain what each state represents. Draw the complete state diagram, showing the transition for each possible coin input. (b) Prepare the corresponding state table. (c) Determine whether the FSM should be implemented as a Moore or Mealy machine if the product is dispensed only after the machine reaches the Tk. 15 state. Justify your answer. (d) Assign binary values to the states and write the SystemVerilog code using a state register, next-state logic, and output logic.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "States S0, S5, S10, S15 = amount collected; coin 01 adds 5, 10 adds 10, 00 stays; S15 dispenses for one cycle and returns to S0; register, next-state `case`, `assign dispense = (state == S15)`; Moore.",
+   "draws": [
+    "Diagram: state transition diagram"
+   ],
+   "compare": [
+    "Moore vs Mealy machine: output from the state only vs output from the state and the inputs"
+   ]
+  },
+  {
    "id": "2020-21-6(c)",
    "label": "20-21 6(c)",
    "session": "2020-21",
@@ -2865,6 +3582,112 @@
    "draws": [
     "Diagram: state transition diagram",
     "Circuit: FSM with two D flip-flops and a NOR gate"
+   ]
+  },
+  {
+   "id": "2021-22-2(c)",
+   "label": "21-22 2(c)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "logic",
+   "subtopic": "Layout to function",
+   "type": "diagram",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=33",
+   "text": "Determine the Boolean function implemented by the following simplified layout of Fig. 4.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Name every diffusion piece (metal joins equal nodes), list each transistor between two nodes, draw the networks: nMOS (D, E, A parallel) in series with (B, C parallel). $Z = \\overline{(A + D + E)(B + C)}$.",
+   "draws": [
+    "Diagram: layout with the diffusion nodes named",
+    "Circuit: transistor circuit read from the layout"
+   ]
+  },
+  {
+   "id": "2021-22-7(c)",
+   "label": "21-22 TT2 7(c)",
+   "session": "2021-22",
+   "term_test": true,
+   "topic": "logic",
+   "subtopic": "Layout to function",
+   "type": "diagram",
+   "marks": 0.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=85",
+   "text": "Determine the Boolean function implemented by the following stick-diagram layout.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "Name the diffusion nodes of the stick diagram, list the transistors, draw the networks: nMOS A in series with (D parallel E), in parallel with B–C in series. $OUT = \\overline{A(D + E) + BC}$.",
+   "draws": [
+    "Diagram: stick diagram with the diffusion nodes named",
+    "Circuit: transistor circuit read from the stick diagram"
+   ]
+  },
+  {
+   "id": "2021-22-4(a)",
+   "label": "21-22 4(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "seq",
+   "subtopic": "Latches",
+   "type": "numerical",
+   "marks": 10.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=51",
+   "text": "A dynamic NMOS pass-transistor latch shown in Fig. 7 has $V_{DD}$ = 1.8 V, $V_T$ = 0.5 V (ignore body effect), a storage capacitance of 2 fF, and a leakage current of 1 nA when holding a 1. The output inverter has a switching threshold of 0.9 V. (i) What voltage is stored when D = 1? (ii) How long can the latch hold a 1 before the inverter misreads it? (iii) The clock has a 50% duty cycle. What is the minimum clock frequency for the latch to work correctly? Why does this make dynamic latches awkward for low-speed or stopped clocks?",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "method": "Stored 1 is $V_{DD} - V_T$; $t = C(V_Q - V_{inv})/I_{leak}$; with a 50 % duty cycle the latch holds for half a period, so $f_{min} = 1/(2t)$.",
+   "answer": "1.3 V; $0.8~\\mu$s; 625 kHz",
+   "draws": [
+    "Waveform: clock and leaking stored voltage"
+   ]
+  },
+  {
+   "id": "2021-22-4(b)",
+   "label": "21-22 4(b)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "seq",
+   "subtopic": "Latches",
+   "type": "theory",
+   "marks": 8.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=53",
+   "text": "Refer to the two latches in Fig. 9 a NAND with a $\\overline{\\text{reset}}$ input, and in Fig. 10 a NOR with a set input. Both gates are at the input and in the feedback loop. (i) Explain how $\\overline{\\text{reset}}$ = 0 forces Q = 0 in latch, and how set = 1 forces Q = 1 in latch. (ii) Why is the gate needed in the feedback loop as well as at the input? (iii) Is the operation synchronous or asynchronous? Justify your answer.",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "",
+   "points": "$\\overline{reset} = 0$ makes either NAND 1, so X = 1, Q = 0; set = 1 makes either NOR 0, so X = 0, Q = 1. The input gate drives X only for $\\phi = 1$ and the feedback gate only for $\\phi = 0$, so both are needed. Asynchronous: no clock edge is needed.",
+   "draws": [
+    "Circuit: latches with asynchronous reset and set",
+    "Waveform: timing with reset"
+   ],
+   "compare": [
+    "Synchronous vs asynchronous reset: acts at the next clock edge vs acts at once, independent of the clock"
+   ]
+  },
+  {
+   "id": "2021-22-6(a)",
+   "label": "21-22 6(a)",
+   "session": "2021-22",
+   "term_test": false,
+   "topic": "inverter",
+   "subtopic": "Resistive-load inverter",
+   "type": "derivation",
+   "marks": 7.0,
+   "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=68",
+   "text": "Calculate the analytical expression of noise margin of the circuit shown in Fig. 11",
+   "repeat_of": "",
+   "times": 1,
+   "asked_in": [],
+   "outline": "$I_R = I_D$; driver off: $V_{OH} = V_{DD}$; linear with $V_{in} = V_{DD}$: quadratic for $V_{OL}$; saturated, slope $-1$: $V_{IL} = V_{T0} + 1/(k_nR_L)$; linear, slope $-1$, put back: $V_{IH} = V_{T0} + \\sqrt{8V_{DD}/(3k_nR_L)} - 1/(k_nR_L)$; subtract for $NM_L$ and $NM_H$.",
+   "draws": [
+    "Graph: VTC of the resistive-load inverter with the slope $-1$ points"
    ]
   }
  ],
@@ -2947,6 +3770,10 @@
    "title": "Oxide capacitance",
    "eq": "$C_{ox} = \\dfrac{\\varepsilon_{ox}}{t_{ox}}$",
    "used": [
+    {
+     "label": "21-22 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=22"
+    },
     {
      "label": "20-21 1(a)",
      "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=13"
@@ -3074,6 +3901,42 @@
     {
      "label": "20-21 1(a)",
      "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=13"
+    }
+   ]
+  },
+  {
+   "topic": "mos",
+   "subtopic": "Threshold voltage",
+   "title": "Surface potential",
+   "eq": "$\\phi_s = 2v_T\\ln\\dfrac{N_A}{n_i}$",
+   "used": [
+    {
+     "label": "21-22 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=22"
+    }
+   ]
+  },
+  {
+   "topic": "mos",
+   "subtopic": "Threshold voltage",
+   "title": "Body effect coefficient",
+   "eq": "$\\gamma = \\dfrac{\\sqrt{2q\\varepsilon_{si}N_A}}{C_{ox}}$",
+   "used": [
+    {
+     "label": "21-22 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=22"
+    }
+   ]
+  },
+  {
+   "topic": "mos",
+   "subtopic": "Threshold voltage",
+   "title": "**Threshold with body effect**",
+   "eq": "$V_t = V_{t0} + \\gamma\\left(\\sqrt{\\phi_s + V_{sb}} - \\sqrt{\\phi_s}\\right)$",
+   "used": [
+    {
+     "label": "21-22 1(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=22"
     }
    ]
   },
@@ -3246,6 +4109,150 @@
     {
      "label": "20-21 3(d)",
      "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=48"
+    }
+   ]
+  },
+  {
+   "topic": "inverter",
+   "subtopic": "Beta ratio",
+   "title": "**Switching threshold**",
+   "eq": "$V_{th} = \\dfrac{V_{t0,n} + \\sqrt{1/k_R}\\,(V_{DD} + V_{t0,p})}{1 + \\sqrt{1/k_R}}$",
+   "used": [
+    {
+     "label": "21-22 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=24"
+    }
+   ]
+  },
+  {
+   "topic": "inverter",
+   "subtopic": "Beta ratio",
+   "title": "**Ratio for a given threshold**",
+   "eq": "$\\sqrt{\\dfrac{1}{k_R}} = \\dfrac{V_{th} - V_{t0,n}}{V_{DD} + V_{t0,p} - V_{th}}$",
+   "used": [
+    {
+     "label": "21-22 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=24"
+    }
+   ]
+  },
+  {
+   "topic": "inverter",
+   "subtopic": "Beta ratio",
+   "title": "Sizes from the ratio",
+   "eq": "$\\dfrac{(W/L)_p}{(W/L)_n} = \\dfrac{\\mu_nC_{ox}}{\\mu_pC_{ox}}\\cdot\\dfrac{1}{k_R}$",
+   "used": [
+    {
+     "label": "21-22 1(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=24"
+    }
+   ]
+  },
+  {
+   "topic": "inverter",
+   "subtopic": "Resistive-load inverter",
+   "title": "Noise margins",
+   "eq": "$NM_L = V_{IL} - V_{OL}$, $NM_H = V_{OH} - V_{IH}$",
+   "used": [
+    {
+     "label": "21-22 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=68"
+    }
+   ]
+  },
+  {
+   "topic": "inverter",
+   "subtopic": "Resistive-load inverter",
+   "title": "Resistive load, $V_{IL}$",
+   "eq": "$V_{IL} = V_{T0} + \\dfrac{1}{k_nR_L}$",
+   "used": [
+    {
+     "label": "21-22 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=68"
+    }
+   ]
+  },
+  {
+   "topic": "inverter",
+   "subtopic": "Resistive-load inverter",
+   "title": "Resistive load, $V_{IH}$",
+   "eq": "$V_{IH} = V_{T0} + \\sqrt{\\dfrac{8V_{DD}}{3k_nR_L}} - \\dfrac{1}{k_nR_L}$",
+   "used": [
+    {
+     "label": "21-22 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=68"
+    }
+   ]
+  },
+  {
+   "topic": "inverter",
+   "subtopic": "Resistive-load inverter",
+   "title": "Resistive load, $V_{OL}$",
+   "eq": "$V_{OL} = a - \\sqrt{a^2 - \\dfrac{2V_{DD}}{k_nR_L}}$",
+   "used": [
+    {
+     "label": "21-22 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=68"
+    }
+   ]
+  },
+  {
+   "topic": "inverter",
+   "subtopic": "Resistive-load inverter",
+   "title": "**Resistive load, low margin**",
+   "eq": "$NM_L = 2V_{T0} - V_{DD} + \\sqrt{a^2 - \\dfrac{2V_{DD}}{k_nR_L}}$",
+   "used": [
+    {
+     "label": "21-22 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=68"
+    }
+   ]
+  },
+  {
+   "topic": "inverter",
+   "subtopic": "Resistive-load inverter",
+   "title": "**Resistive load, high margin**",
+   "eq": "$NM_H = V_{DD} - V_{T0} - \\sqrt{\\dfrac{8V_{DD}}{3k_nR_L}} + \\dfrac{1}{k_nR_L}$",
+   "used": [
+    {
+     "label": "21-22 6(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=68"
+    }
+   ]
+  },
+  {
+   "topic": "inverter",
+   "subtopic": "Skew",
+   "title": "Un-skewed inverter (p 2, n 1)",
+   "eq": "$t_{pLH} = t_{pHL} = R(3C + C_L)$",
+   "used": [
+    {
+     "label": "21-22 3(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=42"
+    }
+   ]
+  },
+  {
+   "topic": "inverter",
+   "subtopic": "Skew",
+   "title": "**High-skewed inverter (p 2, n 1/2)**",
+   "eq": "$t_{pLH} = R(2.5C + C_L)$, $t_{pHL} = 2R(2.5C + C_L)$",
+   "used": [
+    {
+     "label": "21-22 3(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=42"
+    }
+   ]
+  },
+  {
+   "topic": "inverter",
+   "subtopic": "Skew",
+   "title": "High-skewed, any nMOS width",
+   "eq": "$\\Delta t_{pLH} = -(1 - k)RC$, $\\Delta t_{pHL} = \\left(\\dfrac{1}{k} - 1\\right)R(2C + C_L)$",
+   "used": [
+    {
+     "label": "21-22 9(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=102"
     }
    ]
   },
@@ -3480,6 +4487,10 @@
    "eq": "$d = gh + p$",
    "used": [
     {
+     "label": "21-22 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=45"
+    },
+    {
      "label": "20-21 1(d)",
      "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=23"
     },
@@ -3500,6 +4511,10 @@
    "eq": "$b = \\dfrac{C_{on} + C_{off}}{C_{on}}$",
    "used": [
     {
+     "label": "21-22 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=45"
+    },
+    {
      "label": "19-20 3(b)",
      "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=36"
     },
@@ -3515,6 +4530,10 @@
    "title": "**Path effort**",
    "eq": "$F = GBH$",
    "used": [
+    {
+     "label": "21-22 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=45"
+    },
     {
      "label": "18-19 3(c)",
      "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2018-19-pack.pdf#page=40"
@@ -3680,6 +4699,10 @@
    "eq": "$\\hat N = \\log_4 F$",
    "used": [
     {
+     "label": "21-22 7(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=80"
+    },
+    {
      "label": "19-20 3(c)",
      "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=39"
     }
@@ -3703,6 +4726,10 @@
    "title": "**Elmore delay**",
    "eq": "$t_{D,i} = \\sum_k R_{ik}C_k$",
    "used": [
+    {
+     "label": "21-22 2(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=31"
+    },
     {
      "label": "20-21 2(a)",
      "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=29"
@@ -3794,6 +4821,90 @@
    ]
   },
   {
+   "topic": "delay",
+   "subtopic": "Gate delay",
+   "title": "Gain factor",
+   "eq": "$k_n = \\mu_nC_{ox}\\dfrac{W}{L}$",
+   "used": [
+    {
+     "label": "21-22 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=28"
+    }
+   ]
+  },
+  {
+   "topic": "delay",
+   "subtopic": "Gate delay",
+   "title": "**Drain current, linear**",
+   "eq": "$I_D = \\dfrac{k_n}{2}\\left[2(V_{GS} - V_{t})V_{DS} - V_{DS}^2\\right]$",
+   "used": [
+    {
+     "label": "21-22 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=28"
+    }
+   ]
+  },
+  {
+   "topic": "delay",
+   "subtopic": "Gate delay",
+   "title": "**Drain current, saturation**",
+   "eq": "$I_D = \\dfrac{k_n}{2}(V_{GS} - V_{t})^2$",
+   "used": [
+    {
+     "label": "21-22 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=28"
+    }
+   ]
+  },
+  {
+   "topic": "delay",
+   "subtopic": "Gate delay",
+   "title": "**Average-current method**",
+   "eq": "$t_{fall} = \\dfrac{C_{load}(V_{90\\%} - V_{10\\%})}{I_{avg}}$",
+   "used": [
+    {
+     "label": "21-22 2(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=28"
+    }
+   ]
+  },
+  {
+   "topic": "delay",
+   "subtopic": "Path delay",
+   "title": "Logical effort of a gate",
+   "eq": "NAND: $g = \\dfrac{n + 2}{3}$; NOR: $g = \\dfrac{2n + 1}{3}$",
+   "used": [
+    {
+     "label": "21-22 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=45"
+    }
+   ]
+  },
+  {
+   "topic": "delay",
+   "subtopic": "Path delay",
+   "title": "**Minimum delay**",
+   "eq": "$\\hat f = F^{1/N}$, $\\hat D = N\\hat f + P$",
+   "used": [
+    {
+     "label": "21-22 3(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=45"
+    }
+   ]
+  },
+  {
+   "topic": "delay",
+   "subtopic": "Path delay",
+   "title": "Gate size",
+   "eq": "$C_{in} = \\dfrac{g\\,C_{out}}{\\hat f}$",
+   "used": [
+    {
+     "label": "21-22 9(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=97"
+    }
+   ]
+  },
+  {
    "topic": "power",
    "subtopic": "Sources of power",
    "title": "**Switching power**",
@@ -3871,6 +4982,10 @@
    "title": "**Dynamic power**",
    "eq": "$P_{dyn} = \\alpha C V_{DD}^2 f$",
    "used": [
+    {
+     "label": "21-22 3(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=39"
+    },
     {
      "label": "19-20 4(c)",
      "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2019-20-pack.pdf#page=46"
@@ -3958,6 +5073,42 @@
     {
      "label": "20-21 2(d)",
      "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=35"
+    }
+   ]
+  },
+  {
+   "topic": "power",
+   "subtopic": "Dynamic power",
+   "title": "**Activity factor**",
+   "eq": "$\\alpha = P(1)\\,P(0) = P(1)\\left[1 - P(1)\\right]$",
+   "used": [
+    {
+     "label": "21-22 3(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=39"
+    }
+   ]
+  },
+  {
+   "topic": "power",
+   "subtopic": "Dynamic power",
+   "title": "Probability rules",
+   "eq": "AND: $P_AP_B$; OR: $1 - (1 - P_A)(1 - P_B)$",
+   "used": [
+    {
+     "label": "21-22 3(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=39"
+    }
+   ]
+  },
+  {
+   "topic": "power",
+   "subtopic": "Activity factor",
+   "title": "Several nodes",
+   "eq": "$P_{dyn} = V_{DD}^2f\\sum_i\\alpha_iC_i$",
+   "used": [
+    {
+     "label": "21-22 7(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=83"
     }
    ]
   },
@@ -4226,6 +5377,66 @@
    ]
   },
   {
+   "topic": "logic",
+   "subtopic": "Pass transistors",
+   "title": "**nMOS pass transistor**",
+   "eq": "$V_{out} = \\min(V_{in},\\, V_G - V_t)$",
+   "used": [
+    {
+     "label": "21-22 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=17"
+    }
+   ]
+  },
+  {
+   "topic": "logic",
+   "subtopic": "Pass transistors",
+   "title": "Solving with body effect",
+   "eq": "$u = \\dfrac{-\\gamma + \\sqrt{\\gamma^2 + 4c}}{2}$, $V_{out} = u^2 - \\phi_s$",
+   "used": [
+    {
+     "label": "21-22 1(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=17"
+    }
+   ]
+  },
+  {
+   "topic": "logic",
+   "subtopic": "Layout to function",
+   "title": "Layout of Fig. 4",
+   "eq": "$Z = \\overline{(A + D + E)(B + C)}$",
+   "used": [
+    {
+     "label": "21-22 2(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=33"
+    }
+   ]
+  },
+  {
+   "topic": "logic",
+   "subtopic": "Layout to function",
+   "title": "Stick diagram of 7(c)",
+   "eq": "$OUT = \\overline{A(D + E) + BC}$",
+   "used": [
+    {
+     "label": "21-22 7(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=85"
+    }
+   ]
+  },
+  {
+   "topic": "logic",
+   "subtopic": "Stick diagrams",
+   "title": "OAI31 gate",
+   "eq": "$Y = \\overline{(A + B + C)\\cdot D}$",
+   "used": [
+    {
+     "label": "21-22 9(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=99"
+    }
+   ]
+  },
+  {
    "topic": "seq",
    "subtopic": "Setup and hold",
    "title": "**Max-delay**",
@@ -4370,6 +5581,90 @@
    ]
   },
   {
+   "topic": "seq",
+   "subtopic": "Latches",
+   "title": "**Stored 1 of a dynamic latch**",
+   "eq": "$V_Q = V_{DD} - V_T$",
+   "used": [
+    {
+     "label": "21-22 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=51"
+    }
+   ]
+  },
+  {
+   "topic": "seq",
+   "subtopic": "Latches",
+   "title": "**Hold time of a dynamic latch**",
+   "eq": "$t_{hold} = \\dfrac{C(V_Q - V_{inv})}{I_{leak}}$",
+   "used": [
+    {
+     "label": "21-22 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=51"
+    }
+   ]
+  },
+  {
+   "topic": "seq",
+   "subtopic": "Latches",
+   "title": "Minimum clock frequency",
+   "eq": "$f_{min} = \\dfrac{1}{2t_{hold}}$",
+   "used": [
+    {
+     "label": "21-22 4(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=51"
+    }
+   ]
+  },
+  {
+   "topic": "seq",
+   "subtopic": "Latches",
+   "title": "Latch with reset ($\\phi = 1$)",
+   "eq": "$X = \\overline{\\overline{reset}\\cdot D}$, $Q = \\overline{X}$",
+   "used": [
+    {
+     "label": "21-22 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=53"
+    }
+   ]
+  },
+  {
+   "topic": "seq",
+   "subtopic": "Latches",
+   "title": "Latch with set ($\\phi = 1$)",
+   "eq": "$X = \\overline{set + D}$, $Q = \\overline{X}$",
+   "used": [
+    {
+     "label": "21-22 4(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=53"
+    }
+   ]
+  },
+  {
+   "topic": "seq",
+   "subtopic": "FSM",
+   "title": "**Two-zeros detector**",
+   "eq": "$Y_1 = \\overline{w}(y_1 + y_0)$, $Y_0 = \\overline{w}\\,\\overline{y_1}\\,\\overline{y_0}$, $z = y_1$",
+   "used": [
+    {
+     "label": "21-22 5(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=59"
+    }
+   ]
+  },
+  {
+   "topic": "seq",
+   "subtopic": "FSM",
+   "title": "Moore output",
+   "eq": "output fixed by the state alone",
+   "used": [
+    {
+     "label": "21-22 8(a)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=90"
+    }
+   ]
+  },
+  {
    "topic": "datapath",
    "subtopic": "Adders",
    "title": "**Full adder**",
@@ -4450,6 +5745,54 @@
     {
      "label": "20-21 6(e)",
      "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2020-21-pack.pdf#page=78"
+    }
+   ]
+  },
+  {
+   "topic": "memory",
+   "subtopic": "ROM",
+   "title": "NAND ROM bit",
+   "eq": "stored bit $= 1$ if a transistor sits at the crossing",
+   "used": [
+    {
+     "label": "21-22 6(b)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=71"
+    }
+   ]
+  },
+  {
+   "topic": "memory",
+   "subtopic": "DRAM",
+   "title": "**DRAM charge sharing**",
+   "eq": "$V_{BL} = \\dfrac{C_sV_s + C_{BL}V_{pre}}{C_s + C_{BL}}$",
+   "used": [
+    {
+     "label": "21-22 6(c)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=73"
+    }
+   ]
+  },
+  {
+   "topic": "memory",
+   "subtopic": "SRAM",
+   "title": "**SRAM read stability**",
+   "eq": "$\\dfrac{(W/L)_1}{(W/L)_3} \\geq \\dfrac{(V_{DD} - 2V_{Tn})^2}{2(V_{DD} - 1.5V_{Tn})V_{Tn}}$",
+   "used": [
+    {
+     "label": "21-22 6(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=75"
+    }
+   ]
+  },
+  {
+   "topic": "memory",
+   "subtopic": "SRAM",
+   "title": "**SRAM writability**",
+   "eq": "$\\dfrac{(W/L)_5}{(W/L)_3} \\leq \\dfrac{\\mu_n}{\\mu_p}\\cdot\\dfrac{2(V_{DD} - 1.5V_{Tn})V_{Tn}}{(V_{DD} - \\lvert V_{Tp}\\rvert)^2}$",
+   "used": [
+    {
+     "label": "21-22 6(d)",
+     "link": "https://nurmdabd.github.io/study-notes/EEE455-VLSI/VLSI-2021-22-pack.pdf#page=75"
     }
    ]
   }
