@@ -1385,7 +1385,7 @@
    "asked_in": [],
    "outline": "",
    "method": "Unit NAND3 (nMOS 3, pMOS 2); output and internal node capacitances; Elmore delay for the worst (propagation) and best (contamination) cases, rising and falling.",
-   "answer": "$t_{pdr} = 29RC$, $t_{pdf} = 32RC$, $t_{cdr} = 9.67RC$, $t_{cdf} = 29RC$",
+   "answer": "$t_{pdr} = 35RC$, $t_{pdf} = 32RC$, $t_{cdr} = 9.67RC$, $t_{cdf} = 29RC$",
    "draws": [
     "Circuit: unit NAND3 and its RC models"
    ]
@@ -3585,7 +3585,7 @@
    "topic": "delay",
    "subtopic": "Gate delay",
    "title": "NAND3 rising, worst",
-   "eq": "$t_{pdr} = (9 + 5h)RC$",
+   "eq": "$t_{pdr} = (15 + 5h)RC$",
    "used": [
     {
      "label": "19-20 2(b)",

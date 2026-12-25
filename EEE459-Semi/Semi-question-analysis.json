@@ -2988,7 +2988,7 @@
     "17-18 TT1 7(b)"
    ],
    "outline": "",
-   "points": "Compound (III–V) semiconductors give direct gaps (LEDs, lasers), high mobility and saturation velocity (MESFET, HEMT, HBT), band-gap engineering and heterojunctions, wide gaps (GaN, SiC) and semi-insulating substrates. GaAs has the higher electron mobility (≈ 8500 against ≈ 1350 cm$^2$/V·s): $\\mu = e\\tau_m/m^*$, with $m^* = 0.067m_0$ in the single sharp $\\Gamma$ valley against $0.26m_0$ for the six flat X valleys of Si, and no intervalley scattering at low field.",
+   "points": "Compound (III–V) semiconductors give direct gaps (LEDs, lasers), high mobility and peak velocity (MESFET, HEMT, HBT), band-gap engineering and heterojunctions, wide gaps (GaN, SiC) and semi-insulating substrates. GaAs has the higher electron mobility (≈ 8500 against ≈ 1350 cm$^2$/V·s): $\\mu = e\\tau_m/m^*$, with $m^* = 0.067m_0$ in the single sharp $\\Gamma$ valley against $0.26m_0$ for the six flat X valleys of Si, and no intervalley scattering at low field.",
    "compare": [
     "Si vs GaAs electrons: indirect, $m^* = 0.26m_0$, 1350 cm$^2$/V·s vs direct, $0.067m_0$, 8500 cm$^2$/V·s"
    ]
@@ -4458,7 +4458,7 @@
    "topic": "alloys",
    "subtopic": "Epitaxy",
    "title": "GaAs chloride VPE",
-   "eq": "$6\\text{GaCl} + \\text{As}_4 + 3\\text{H}_2 \\rightarrow 6\\text{GaAs} + 6\\text{HCl}$",
+   "eq": "$4\\text{GaCl} + \\text{As}_4 + 2\\text{H}_2 \\rightarrow 4\\text{GaAs} + 4\\text{HCl}$",
    "used": [
     {
      "label": "18-19 1(d)",
